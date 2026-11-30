@@ -1,0 +1,41 @@
+{
+  "passed": 6,
+  "results": [
+    {
+      "name": "motion-and-flow",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "flow 3 2\nedge_underconstrained 1\npixels_per_second 300\n"
+    },
+    {
+      "name": "stereo-and-depth",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "disparity 20.000 depth 2.000 sigma 0.050\ndisparity 5.000 depth 8.000 sigma 0.800\nraw320_pixels 20.000\ninvalid_zero 1\n"
+    },
+    {
+      "name": "calibration-and-surround",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "curvature 0.000 u 720.000\ncurvature 0.100 u 781.538\nblend 130.000\ncorrected 100.000\nempty_overlap 1\n"
+    },
+    {
+      "name": "clouds-and-registration",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "voxel_indices -1 0 1 2\ntranslation 0.4 -0.2 0.1\nAABB_extent 1 2 3\n"
+    },
+    {
+      "name": "detection-pipeline-contract",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "original 100 50 500 250\nagnostic 0 2\nclass_aware 0 1 2\n"
+    },
+    {
+      "name": "tracking-and-association",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "gain 0.800 posterior 11.600 variance 0.800\nassignment cross cost 3.100\ntentative\nconfirmed\ncoasting\nconfirmed\ncoasting\ncoasting\ndeleted\n"
+    }
+  ]
+}

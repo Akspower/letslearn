@@ -1,0 +1,44 @@
+[
+  {
+    "id": "cuda-toolchain-evidence",
+    "file": "cuda_toolchain_evidence.cpp",
+    "standard": "c++17",
+    "output": "bad_index=33\nbad_count=1 fixed_count=0\n",
+    "sha256": "6fdc72739241fde9c4f52f2a9a1bf121bcaca8b8e96948d3e238d7e38d6e37e3"
+  },
+  {
+    "id": "opencl-discovery-to-kernel",
+    "file": "opencl_discovery_to_kernel.cpp",
+    "standard": "c++17",
+    "output": "groups=16 global=1024 inactive=21\n",
+    "sha256": "24453c3cb397610ad525a42ef9980417581d99b7d2c0a22bb4800190531150cb"
+  },
+  {
+    "id": "opencl-memory-ownership",
+    "file": "opencl_memory_ownership.cpp",
+    "standard": "c++17",
+    "output": "0: aligned\n8: reject\n16: aligned\n24: reject\n",
+    "sha256": "a39dafc503cca0d51c0f2a51679164aac5adf7bade1ac1f2f6771fa9ae1c4035"
+  },
+  {
+    "id": "opencl-events-and-clock",
+    "file": "opencl_events_and_clock.cpp",
+    "standard": "c++17",
+    "output": "submit_delay_ns=30 queue_delay_ns=100 execution_ns=60\n",
+    "sha256": "146de686c9f8ccedb96d169c48ca1e48b1aa5fd4d1086f43279eed0ae68fc5f6"
+  },
+  {
+    "id": "opencl-portable-optimization",
+    "file": "opencl_portable_optimization.cpp",
+    "standard": "c++17",
+    "output": "partials=16 last_valid=43 last_padding=21\n",
+    "sha256": "8075161bae900286d3aafe0205b2baa268906fc3d572b25b313699d81f05199d"
+  },
+  {
+    "id": "opengl-state-to-pixels",
+    "file": "opengl_state_to_pixels.cpp",
+    "standard": "c++17",
+    "output": "scale_then_translate=5 translate_then_scale=8\n",
+    "sha256": "65e0fe8474dc17b2f49cb8cc3d074a36a3deb5fb1099bd95511b98c95a55325b"
+  }
+]

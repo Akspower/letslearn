@@ -1,0 +1,232 @@
+{
+  "passed": 52,
+  "checks": [
+    "transfer slope and intercept recovered",
+    "held out pressure recovered",
+    "uncertainty Jacobian finite difference",
+    "pressure standard uncertainty",
+    "bandwidth first order",
+    "step at time constant",
+    "precise but biased readings",
+    "quantization half LSB bound",
+    "uniform phase variance",
+    "quantizer midpoint",
+    "top code saturation",
+    "6Hz 2Hz alias at8Hz",
+    "clock ppm accumulation",
+    "time skew motion mismatch",
+    "quantization noise shrinks with bits",
+    "photon plus read variance",
+    "mean charge",
+    "more photons improve SNR",
+    "digital multiplication preserves modeled SNR",
+    "rolling row start skew",
+    "global row starts equal",
+    "finite exposure blur",
+    "full well clipping",
+    "Bayer repeated cell counts",
+    "event threshold polarity fixture",
+    "synthetic intrinsic recovery",
+    "held out image grid reprojection",
+    "principal point residual signature",
+    "known rectilinear FOV",
+    "sensor focal scale preserves angle",
+    "DOF boundaries bracket focus",
+    "DOF known near",
+    "infinity far boundary",
+    "sinusoidal modulation arithmetic",
+    "synthetic radar beat bin",
+    "beat range recovery",
+    "optical round trip range",
+    "ultrasound uses sound speed",
+    "FMCW bandwidth resolution",
+    "radial Doppler arithmetic",
+    "iToF wrapped range ambiguity",
+    "phase period",
+    "stationary specific force plus gravity",
+    "free fall specific force zero",
+    "acceleration bias velocity integration",
+    "acceleration bias position integration",
+    "gyro bias integration",
+    "one degree gravity leak",
+    "wheel count travel",
+    "differential turn increment",
+    "equal wheel distance straight",
+    "time skew displacement"
+  ],
+  "source_sha256": "620c6fc0ec61e5ab3918176a8a4c48bf5ab93818e801370d411c9b0c4ed02f2f",
+  "environment": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "seed": 714,
+    "device": "CPU"
+  },
+  "observations": {
+    "measurement": {
+      "slope": 0.04,
+      "offset": 0.5000000000000006,
+      "heldout": [
+        9.999999999999986,
+        34.999999999999986,
+        74.99999999999999
+      ],
+      "sigma_kPa": 0.27386127875258304,
+      "bandwidth_Hz": 7.957747154594767
+    },
+    "conversion": {
+      "lsb_V": 0.0008056640625,
+      "variance": 5.39493712271076e-08,
+      "ideal_variance": 5.4091215133666984e-08,
+      "drift_ms": 1.2,
+      "motion_m": 0.04
+    },
+    "imaging": {
+      "variance": 125.08900522390694,
+      "snr100": 8.94427190999916,
+      "snr400": 19.402850002906636,
+      "skew_ms": 9.99,
+      "blur_px": 2,
+      "events": [
+        0,
+        0,
+        1,
+        0,
+        -1
+      ],
+      "mosaic": [
+        [
+          "R",
+          "G"
+        ],
+        [
+          "G",
+          "B"
+        ]
+      ]
+    },
+    "optics": {
+      "intrinsics": [
+        [
+          600.0,
+          0.0,
+          319.99999999999983
+        ],
+        [
+          0.0,
+          609.9999999999998,
+          239.99999999999986
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "heldout_rms_px": 1.9553915763547796e-13,
+      "heldout_points": [
+        [
+          129.0909090909091,
+          129.0909090909091
+        ],
+        [
+          129.0909090909091,
+          239.99999999999997
+        ],
+        [
+          129.0909090909091,
+          350.9090909090909
+        ],
+        [
+          320.0,
+          129.0909090909091
+        ],
+        [
+          320.0,
+          239.99999999999997
+        ],
+        [
+          320.0,
+          350.9090909090909
+        ],
+        [
+          510.9090909090909,
+          129.0909090909091
+        ],
+        [
+          510.9090909090909,
+          239.99999999999997
+        ],
+        [
+          510.9090909090909,
+          350.9090909090909
+        ]
+      ],
+      "shifted_residuals": [
+        [
+          5.0,
+          0.0
+        ],
+        [
+          5.0,
+          0.0
+        ],
+        [
+          5.0,
+          0.0
+        ],
+        [
+          5.0,
+          0.0
+        ],
+        [
+          5.0,
+          0.0
+        ],
+        [
+          5.0,
+          0.0
+        ],
+        [
+          5.0,
+          0.0
+        ],
+        [
+          5.0,
+          0.0
+        ],
+        [
+          5.0,
+          0.0
+        ]
+      ],
+      "fov_deg": 77.31961650818019,
+      "near_mm": 763.8095238095239,
+      "far_mm": 1447.653429602888,
+      "hyper_mm": 3208.0
+    },
+    "range": {
+      "fft_peak": 32,
+      "range_m": 18.75,
+      "beat_Hz": 250000.0,
+      "phase_period_m": 7.5,
+      "wrapped_m": [
+        2.0,
+        2.000000000000001
+      ],
+      "optical_m": 15,
+      "ultrasound_m": 1.715
+    },
+    "inertial": {
+      "velocity_error": 0.20000000000000367,
+      "position_error": 1.0000000000000115,
+      "gyro_error_deg": 1,
+      "gravity_leak": 0.17114964158818635,
+      "wheel_distance": 0.9424777960769379,
+      "diff_drive": [
+        1.1,
+        0.3999999999999999
+      ]
+    }
+  },
+  "limits": "Synthetic measurement and physics models only; no ADC/camera/radar/LiDAR/IMU/GNSS hardware, real held-out images, optical MTF or environmental qualification."
+}

@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Guide — Fieldwork</title>
+    <meta name="author" content="Aditya Kumar Sharma" />
+    <meta name="copyright" content="Copyright © Aditya Kumar Sharma. All rights reserved." />
+    <link rel="icon" href="assets/mark.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="assets/styles.css" />
+    <script>
+      (function() {
+        var AUTHOR_NAME = "Aditya Kumar Sharma";
+        document.addEventListener("contextmenu", function(e) { e.preventDefault(); return false; }, { capture: true });
+        document.addEventListener("keydown", function(e) {
+          if (e.key === "F12" || e.keyCode === 123) { e.preventDefault(); e.stopPropagation(); return false; }
+          var ctrl = e.ctrlKey || e.metaKey;
+          var k = (e.key || "").toLowerCase();
+          if (ctrl && e.shiftKey && (k === "i" || k === "j" || k === "c")) { e.preventDefault(); e.stopPropagation(); return false; }
+          if (e.metaKey && e.altKey && (k === "i" || k === "j" || k === "c" || k === "u")) { e.preventDefault(); e.stopPropagation(); return false; }
+          if (ctrl && (k === "u" || k === "s")) { e.preventDefault(); e.stopPropagation(); return false; }
+        }, { capture: true });
+        function lockAttribution() {
+          var credits = document.querySelectorAll(".author-credit");
+          credits.forEach(function(el) {
+            if (el.textContent.trim() !== AUTHOR_NAME) el.textContent = AUTHOR_NAME;
+            el.style.display = "block";
+            el.style.visibility = "visible";
+            el.style.opacity = "1";
+          });
+        }
+        if (document.readyState === "loading") { document.addEventListener("DOMContentLoaded", lockAttribution); } else { lockAttribution(); }
+        setInterval(lockAttribution, 2000);
+      })();
+    </script>
+    <script>
+      try {
+        const s = JSON.parse(localStorage.getItem("fieldwork.v1") || "{}");
+        document.documentElement.dataset.theme =
+          s.theme === "dark" ||
+          ((!s.theme || s.theme === "system") &&
+            matchMedia("(prefers-color-scheme: dark)").matches)
+            ? "dark"
+            : "light";
+      } catch (e) {}
+    </script>
+    <style>
+      .guide {
+        max-width: 850px;
+        padding: 32px 24px 70px;
+        margin: auto;
+      }
+      .guide-header {
+        display: flex;
+        justify-content: space-between;
+        gap: 20px;
+        border-bottom: 1px solid var(--line);
+        padding-bottom: 24px;
+        margin-bottom: 35px;
+      }
+      .guide-header a {
+        text-decoration: none;
+      }
+      section {
+        scroll-margin-top: 25px;
+      }
+      .guide h1 {
+        font-size: 42px;
+      }
+      .guide h2 {
+        margin-top: 38px;
+      }
+      .guide p,
+      .guide li {
+        font-size: 16px;
+      }
+      .guide .callout p {
+        margin-bottom: 0;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="guide">
+      <div class="guide-header">
+        <a href="index.html#/learn">← Back to Fieldwork</a
+        ><span class="small muted">Study guide</span>
+      </div>
+      <p class="eyebrow">Your local workbench</p>
+      <h1>Open. Explore. Change something.</h1>
+      <p>
+        Extract the complete folder and open <code>index.html</code>. Keep the
+        assets folder beside it. The packaged site uses local files; no account
+        or API key is required.
+      </p>
+      <div class="callout">
+        <strong>Comprehensive engineering curriculum</strong>
+        <p>
+          Lessons cover modern C++, data structures, memory ownership, concurrency,
+          camera systems, computer vision, deep learning pipelines, and embedded system design.
+          Use the interactive labs and in-browser compiler to experiment directly with the code.
+        </p>
+      </div>
+      <h2>A useful way to study</h2>
+      <ol>
+        <li>
+          Choose a <strong>subject → topic → lesson</strong>. Use Quick recall,
+          Understand or Go deeper for the same concept.
+        </li>
+        <li>Predict a result before changing a value in the experiment.</li>
+        <li>
+          Edit the C++ example and run it. Compare the actual output with your
+          prediction.
+        </li>
+        <li>
+          Write a short explanation in your notes. Use
+          <strong>Interview &amp; revision</strong> later without looking at the
+          answer first.
+        </li>
+        <li>
+          Use <strong>Build</strong> to connect the ideas into a small project.
+        </li>
+      </ol>
+      <p>
+        The visual models and the compiler are separate. Editing arbitrary
+        source does not automatically change an ownership animation or a
+        numerical lab. Each model states its assumptions.
+      </p>
+      <section id="compiler">
+        <h2>A real compiler, running locally</h2>
+        <p>
+          The workbench uses Clang 20.1.2 and LLD to compile C++17/C++20 to
+          WebAssembly. Output and errors come from that run. No source is sent
+          to a remote compiler.
+        </p>
+        <p>
+          The compiler payload occupies about
+          <strong>126 MB</strong> uncompressed and loads only when requested. It
+          needs considerably more RAM while compiling. Use a desktop browser for
+          compiler work; a low-memory phone may not have enough resources.
+        </p>
+        <ul>
+          <li>
+            Supply standard input before running. Output appears after
+            completion; this is not an interactive terminal.
+          </li>
+          <li>Stop terminates the worker. A fresh run starts a new worker.</li>
+          <li>
+            Compilation has a 60-second timer after assets load; execution has a
+            3-second timer and a 64 MiB program-memory limit. Compiler memory is
+            separate.
+          </li>
+          <li>
+            The target is wasm32-wasi, with its own ABI. Browser timing and
+            object sizes do not describe your Jetson or native desktop.
+          </li>
+          <li>
+            Native threads, exceptions, Linux system calls, CUDA/OpenCL/OpenGL
+            and board APIs are not available in this runtime.
+          </li>
+        </ul>
+        <p>
+          <a href="COMPILER.md">Detailed compiler notes</a> ·
+          <a href="THIRD_PARTY_NOTICES.md">Dependency notices</a>
+        </p>
+      </section>
+      <section>
+        <h2>Keep your notes</h2>
+        <p>
+          Study preferences contains <strong>Export backup</strong> and
+          <strong>Import backup</strong>. Notes, edited source and self-ratings
+          stay in this browser when storage is available. Export before moving
+          the folder, clearing browser data or switching devices. Import
+          replaces the stored learning data for this workspace. There is no
+          automatic cross-device sync.
+        </p>
+        <h2>If the compiler cannot start</h2>
+        <p>
+          Keep the extracted folder intact and use a desktop browser with enough
+          free memory. If your browser blocks a local worker, use
+          <strong>Download .cpp</strong> and compile the example with a native
+          C++ compiler. Browser and native runtimes have different capabilities;
+          check the example's requirements before running it.
+        </p>
+        <h2>Hosting later</h2>
+        <p>
+          Keep <code>index.html</code>, this guide, assets, examples and
+          dependency notices together. Routes and asset paths are relative so
+          the site can live below a repository path. Keep private PDFs and exported learning notes out of your public repository.
+        </p>
+      </section>
+      <p style="margin-top: 38px">
+        <a class="button-link primary" href="index.html#/learn"
+          >Return to the studio →</a
+        >
+      </p>
+      <footer class="author-credit">Aditya Kumar Sharma</footer>
+    </main>
+  </body>
+</html>

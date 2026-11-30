@@ -1,0 +1,29 @@
+{
+  "passed": 4,
+  "results": [
+    {
+      "name": "fusion-with-uncertainty",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "independent 11.600 variance 0.800\ndropout 10.000 variance 4.000\nall_missing 1\ninvalid_variance 1\npropagated 11.000\nshared_variance 4.000\n"
+    },
+    {
+      "name": "driver-state-over-time",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "EAR 0.500\ncoverage 0.833 closed_fraction 0.800\nlongest_known_closure 0.200\ndegenerate_rejected 1\n"
+    },
+    {
+      "name": "scene-labels-and-space",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "class 0 IoU 0.333\nclass 1 IoU 0.667\nclass 2 IoU 0.500\nmIoU 0.500\noccupancy 0.500\nPQ_given_matches 0.467\n"
+    },
+    {
+      "name": "vectors-and-frames",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "norm 5.000 unit 0.600 0.800\ncross_z 2.000 zero_rejected 1\ndirection 3.000 -1.000 -2.000\npoint 3.500 -1.000 -1.000\n"
+    }
+  ]
+}

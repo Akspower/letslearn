@@ -1,0 +1,51 @@
+[
+  {
+    "id": "epoch-accumulation",
+    "file": "epoch_accumulation.cpp",
+    "standard": "c++17",
+    "output": "seen 10 updates 2\nw 0.240882 b 0.029463\ninference_x11 2.679167\n",
+    "sha256": "a9fc51b0126501e5219b18e2adf1918ef63241c7793465afb29f952f2d0c1970"
+  },
+  {
+    "id": "probability-uncertainty",
+    "file": "probability_uncertainty.cpp",
+    "standard": "c++17",
+    "output": "population_cov 1.333333 sample_cov 2.000000\nrow_variance 0.250000 session_variance 0.500000\nzero_mass_ce 0.000000 unsupported_is_infinite 1\n",
+    "sha256": "4c0d4845986102a908edcec24610a894c5890d2aa75a064316691f47a5742a21"
+  },
+  {
+    "id": "annotation-audit",
+    "file": "annotation_audit.cpp",
+    "standard": "c++17",
+    "output": "xyxy 2 1 6 3\ninvalid_rejected 1 duplicate_pairs 1 repaired 1\n",
+    "sha256": "5b6ce6f924fcfe2c7122052716578cc8c01b7f8b6a03a5f0a857d5424223804b"
+  },
+  {
+    "id": "sampler-verification",
+    "file": "sampler_verification.cpp",
+    "standard": "c++17",
+    "output": "minority_expected 0.500000\nvalid 10 allocated 15\nmasked_mean 5.500000 padded_mean 3.666667\n",
+    "sha256": "f325cceb41482ad281e84824ddbeb7beee971a33109c9421bb2b92768b6ea7ed"
+  },
+  {
+    "id": "augmentation-contracts",
+    "file": "augmentation_contracts.cpp",
+    "standard": "c++17",
+    "output": "flipped_box 2 1 5 3\nflipped_keypoint_x 4\ncropped_box 0 1 2 3\nmask_area 6 cropped_area 4\nmixup_target 0.250000 0.750000\ncutmix_source_weight 0.750000\n",
+    "sha256": "7c4f26fc36d12ad251fb52adab2ef8c75e8d8103f01be936c3ef6996aa7c1b56"
+  },
+  {
+    "id": "classical-model-comparison",
+    "file": "classical_model_comparison.cpp",
+    "standard": "c++17",
+    "output": "nearest_raw 0 nearest_scaled 1\nregression_at_9 25\n",
+    "sha256": "eb6145d19e1cc15aef1a528b251f5b7b0d669a0552aea34b4a7e2c1bf7c0982b"
+  },
+  {
+    "id": "shared-parameter-network",
+    "file": "shared_parameter_network.cpp",
+    "standard": "c++17",
+    "output": "loss 0.021407\nw analytic -0.132847 finite_difference -0.132847\nb analytic -0.121215 finite_difference -0.121215\na analytic -0.086224 finite_difference -0.086224\nc analytic -0.163481 finite_difference -0.163481\nlast_only_is_wrong 1\n",
+    "sha256": "376782ec37ee96537dd0c8c170760b8723be424e48d0708038dba228bfda4ddf"
+  }
+]

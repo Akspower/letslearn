@@ -1,0 +1,59 @@
+{
+  "passed": 9,
+  "results": [
+    {
+      "name": "vfy-requirements-and-oracles",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "R-SYNC case0 expected=1 observed=1\nR-SYNC case1 expected=0 observed=0\nR-SYNC case2 expected=0 observed=0\n"
+    },
+    {
+      "name": "vfy-levels-and-test-doubles",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "padded mean=35\ntruncated valid=0\ndark\nmissing\nbright\n"
+    },
+    {
+      "name": "vfy-test-design",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "age=99 skew=4 accept=1\nage=99 skew=5 accept=1\nage=99 skew=6 accept=0\nage=100 skew=4 accept=1\nage=100 skew=5 accept=1\nage=100 skew=6 accept=0\nage=101 skew=4 accept=0\nage=101 skew=5 accept=0\nage=101 skew=6 accept=0\naccepted permutations=24\n"
+    },
+    {
+      "name": "vfy-static-and-runtime-tools",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "int overflow rejected=1\nvalid=42\nwide=2147483648\nowned value=7\n"
+    },
+    {
+      "name": "vfy-coverage-and-mutation",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "weak distinguishing cases=0\nwith equality=1\n111 -> 1\n011 -> 0\n101 -> 0\n110 -> 0\n"
+    },
+    {
+      "name": "vfy-fuzzing-and-recovery",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "valid=1\nprefix0=0\nprefix1=0\nprefix2=0\nprefix3=0\nprefix4=0\nmalformed=0\nrecovery=1\n"
+    },
+    {
+      "name": "vfy-operator-numerics",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "-4 -4 \n-4 -4 \nderivative=6.000000 analytic=6.000000\nnear zero passes=1\n"
+    },
+    {
+      "name": "vfy-loss-and-optimizer-state",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "gradient=3.000 buffer=3.000 w=1.700\ngradient=0.000 buffer=2.700 w=1.430\nBCE=0.693 dlogit=-0.500\nfull mean gradient=-10.000 scaled accumulation=-10.000\n"
+    },
+    {
+      "name": "vfy-training-sanity",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "step=0 loss=9.000000 w=0.000000 b=0.000000\nstep=10 loss=0.011822 w=1.987907 b=0.892626\nstep=100 loss=0.000000 w=2.000000 b=1.000000\n"
+    }
+  ]
+}

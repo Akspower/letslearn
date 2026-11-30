@@ -1,0 +1,26 @@
+[
+  {
+    "id": "dp-paths-c++17",
+    "file": "dp_paths.cpp",
+    "standard": "c++17",
+    "output": "paths around center 2\nchecked 512 obstacle grids\n"
+  },
+  {
+    "id": "dp-paths-c++20",
+    "file": "dp_paths.cpp",
+    "standard": "c++20",
+    "output": "paths around center 2\nchecked 512 obstacle grids\n"
+  },
+  {
+    "id": "dependency-order-c++17",
+    "file": "dependency_order.cpp",
+    "standard": "c++17",
+    "output": "0 1 2 3 \ncycle accepted 0\nchecked 4096 dependency graphs\n"
+  },
+  {
+    "id": "dependency-order-c++20",
+    "file": "dependency_order.cpp",
+    "standard": "c++20",
+    "output": "0 1 2 3 \ncycle accepted 0\nchecked 4096 dependency graphs\n"
+  }
+]

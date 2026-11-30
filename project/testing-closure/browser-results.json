@@ -1,0 +1,36 @@
+{
+  "browser": "158.0.8127.0",
+  "checks": [
+    "nineteen navigable lessons",
+    "keyboard opens final lesson",
+    "keyboard changes vfy-drive-splits",
+    "keyboard changes vfy-backend-parity",
+    "keyboard changes vfy-gpu-oracles",
+    "keyboard changes vfy-camera-recovery",
+    "keyboard changes vfy-frame-age",
+    "keyboard changes vfy-bounded-stress",
+    "keyboard changes vfy-replay-boundaries",
+    "keyboard changes vfy-safety-evidence",
+    "keyboard changes vfy-paired-statistics",
+    "keyboard changes vfy-workbench-truth",
+    "exact editor/download source",
+    "theme changes",
+    "selected lesson fits at CSS zoom 125%",
+    "real browser compiler runs edited source",
+    "stdin invalidates displayed result",
+    "stop invalidates actual pending run",
+    "reset restores original and clears output",
+    "late A discarded while B is pending",
+    "current controlled callback accepted",
+    "standard change invalidates result",
+    "session notes survive rejected write with export warning",
+    "no unhandled page errors"
+  ],
+  "passed": 24,
+  "boundary": "Loopback HTTP desktop Chromium, one focused lesson at CSS zoom, nine other lesson controls. Real worker plus separately identified synthetic late-callback test. Not offline, mobile, full accessibility or release certification.",
+  "source_hashes": {
+    "assets/app.js": "606cd39cc6a073f05f1ce87af6f0b9bd1288c7be5385030654d640b0a5a899df",
+    "assets/testing-closure-labs.js": "b3ede5910c3206d97917e15c92ca259ea4c375b1f7ad59aa2ad0299844e9d32f",
+    "native/testing-closure/browser_check.py": "9984c93a5ef2aed9562c46a8e7ba8d7187a4af5fb2f18884b4d4cfcf9ed0bdc6"
+  }
+}

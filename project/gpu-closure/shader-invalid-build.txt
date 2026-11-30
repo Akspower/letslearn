@@ -1,0 +1,2 @@
+affine.comp:2: error: 'this' : Reserved word.
+affine.comp:2: error: '' :  syntax error, unexpected end of file

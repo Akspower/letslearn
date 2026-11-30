@@ -1,0 +1,38 @@
+[
+  {
+    "id": "queue-shutdown-c++17",
+    "file": "queue_shutdown_model.cpp",
+    "standard": "c++17",
+    "output": "7 8 drained 1\n"
+  },
+  {
+    "id": "queue-shutdown-c++20",
+    "file": "queue_shutdown_model.cpp",
+    "standard": "c++20",
+    "output": "7 8 drained 1\n"
+  },
+  {
+    "id": "atomic-publication-c++17",
+    "file": "publication_model.cpp",
+    "standard": "c++17",
+    "output": "write -> release -> observing acquire -> read\nlegal proof orderings 1\n"
+  },
+  {
+    "id": "atomic-publication-c++20",
+    "file": "publication_model.cpp",
+    "standard": "c++20",
+    "output": "write -> release -> observing acquire -> read\nlegal proof orderings 1\n"
+  },
+  {
+    "id": "async-ownership-c++17",
+    "file": "async_owner_model.cpp",
+    "standard": "c++17",
+    "output": "caller empty 1\ntask result 42\n"
+  },
+  {
+    "id": "async-ownership-c++20",
+    "file": "async_owner_model.cpp",
+    "standard": "c++20",
+    "output": "caller empty 1\ntask result 42\n"
+  }
+]

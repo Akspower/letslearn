@@ -1,0 +1,14 @@
+{
+  "passed": 58,
+  "native_api_checks": 55,
+  "media_checks": 3,
+  "observations": [
+    "runtime GStreamer 1.26.2",
+    "negotiated_caps video/x-raw, width=(int)8, height=(int)4, framerate=(fraction)30/1, multiview-mode=(string)mono, pixel-aspect-ratio=(fraction)1/1, interlace-mode=(string)progressive, format=(string)GRAY8",
+    "push_before_async_error ok",
+    "negotiation_error Internal data stream error. | ../libs/gst/base/gstbasesrc.c(3187): gst_base_src_loop (): /GstPipeline:pipeline3/GstAppSrc:input: streaming stopped, reason not-negotiated (-4)",
+    "latency_query min_ns=53333333 max_ns=18446744073709551615",
+    "running_time_ns 654269"
+  ],
+  "stderr_empty": true
+}

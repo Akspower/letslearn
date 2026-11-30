@@ -1,0 +1,37 @@
+[
+  {
+    "id": "autodiff-paths",
+    "file": "autodiff_paths.cpp",
+    "standard": "c++17",
+    "output": "J 7 2 / 3 3\nJv 5.000000 0.000000\nVJP 11.000000 1.000000\nfinite_difference 11.000000 1.000000\n",
+    "sha256": "bc0d8ce030778d4e4daaab1649ed7fa3c640dc37201afa27a8eb7f99f66956a2"
+  },
+  {
+    "id": "gradient-route-audit",
+    "file": "gradient_route_audit.cpp",
+    "standard": "c++17",
+    "output": "conv_dx 6 7 -5\nconv_dk 13 21\nmax_pool_dx 0 2 0\navg_pool_dx 0.5 1 0.5\n",
+    "sha256": "22f62e138798924bb3c4d14da1f181d03fc46977355d3df1065b82995586273c"
+  },
+  {
+    "id": "activation-contracts",
+    "file": "activation_contracts.cpp",
+    "standard": "c++17",
+    "output": "hard_sigmoid 0.166667\nhard_swish -0.333333\nslope -0.166667 finite_difference -0.166667\nselu_at_minus1 -1.111331\nprelu_parameter_grad -2.000000\n",
+    "sha256": "3c20adf307d6b7e0d93fe9da099897fd15ef02f520371551d3a394d9bc00ed59"
+  },
+  {
+    "id": "loss-contract-audit",
+    "file": "loss_contract_audit.cpp",
+    "standard": "c++17",
+    "output": "weighted_ce 0.693147 sample_mean 1.386294\nfocal 0.043322\nsoft_dice 0.200000\ndisjoint_giou_loss 1.333333\nangular_target_logit 12.237475\n",
+    "sha256": "8a1654d1d7c2c480f4f7ea3708f78f97e12207fa4505f0a46e8af6dc9b4778c1"
+  },
+  {
+    "id": "optimizer-state-audit",
+    "file": "optimizer_state_audit.cpp",
+    "standard": "c++17",
+    "output": "step 1 momentum 0.970000 nesterov 0.943000 adam 0.900000 adamw 0.890000\nstep 2 momentum 0.963000 nesterov 0.956700 adam 0.885548 adamw 0.866648\nstep 3 momentum 0.916700 nesterov 0.875030 adam 0.830604 adamw 0.803037\n",
+    "sha256": "4ace2eb61e332215c49265f56c31a90af9f070cf1aedd0b14b4aa6664d7b8dec"
+  }
+]

@@ -1,0 +1,9 @@
+Fictional read-only UDS session, classical CAN, normal ISO-TP addressing
+All times below are milliseconds relative to this request. CAN padding is omitted.
+0   tester -> ECU   03 22 F1 A0                  single frame, read fixture data identifier
+30  ECU -> tester   03 7F 22 78                  response pending; extended deadline at 130
+95  ECU -> tester   10 0B 62 F1 A0 53 45 4E      first frame; 11 UDS bytes
+96  tester -> ECU   30 00 00                     CTS, block size 0, STmin 0
+97  ECU -> tester   21 53 4F 52 2D 37            consecutive frame sequence 1
+Application response: 62 F1 A0 + ASCII SENSOR-7
+

@@ -1,0 +1,4 @@
+PASS checkpoint-replay
+PASS reference-evaluation
+PASS learning-signal-lab
+PASS 3 shipped compiler checks

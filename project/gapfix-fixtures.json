@@ -1,0 +1,26 @@
+[
+  {
+    "id": "multiple-inheritance-c++17",
+    "file": "multiple_inheritance.cpp",
+    "standard": "c++17",
+    "output": "rig shared base 1\nfailed pointer cast is null\n"
+  },
+  {
+    "id": "multiple-inheritance-c++20",
+    "file": "multiple_inheritance.cpp",
+    "standard": "c++20",
+    "output": "rig shared base 1\nfailed pointer cast is null\n"
+  },
+  {
+    "id": "review-regression-c++17",
+    "file": "review_regression.cpp",
+    "standard": "c++17",
+    "output": "wrong packed offset 6 fixed 8\nchecked 1120 coordinates\n"
+  },
+  {
+    "id": "review-regression-c++20",
+    "file": "review_regression.cpp",
+    "standard": "c++20",
+    "output": "wrong packed offset 6 fixed 8\nchecked 1120 coordinates\n"
+  }
+]

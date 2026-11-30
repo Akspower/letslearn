@@ -1,0 +1,27 @@
+{
+  "lessons": 211,
+  "tools": 26,
+  "native": 30,
+  "pytest": 17,
+  "wasm": 13,
+  "tests": 207,
+  "remainingGroups": 67,
+  "summary": {
+    "accepted": 684,
+    "total": 968,
+    "percent": "70.7",
+    "content": {
+      "done": 668,
+      "total": 936
+    },
+    "features": {
+      "done": 16,
+      "total": 20
+    },
+    "release": {
+      "done": 0,
+      "total": 12
+    },
+    "checkedGroups": 167
+  }
+}

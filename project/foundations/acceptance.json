@@ -1,0 +1,331 @@
+{
+  "contract": "Human scope review with executable supporting evidence. Base and companion are assessed together; lesson count alone never establishes completion.",
+  "topics": [
+    {
+      "id": "AI-02",
+      "scope": "Features/labels/parameters/hyperparameters; train/validation/test; epoch/batch/iteration; task versus architecture versus training method",
+      "lessons": [
+        "ml-learning-setup",
+        "epoch-accumulation"
+      ],
+      "review": "Terminology and full miniature workflow: all 10 samples, partial accumulation windows, reduction, inference and task/architecture/method distinctions, with equivalence limits.",
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "evidence": [
+        "native/ai-foundations/verify.py",
+        "project/foundations/native-results.json",
+        "project/ai-foundations-fixtures.json",
+        "project/ai-foundations-compiler-results.json",
+        "project/review/ai-native-results.json",
+        "tests/ai-foundations.test.cjs"
+      ],
+      "sources": [
+        [
+          "Deep Learning (Goodfellow et al.) Chapter 5",
+          "https://www.deeplearningbook.org/"
+        ],
+        [
+          "Scikit-learn Cross-Validation Guidelines",
+          "https://scikit-learn.org/stable/modules/cross_validation.html"
+        ],
+        [
+          "PyTorch gradient accumulation",
+          "https://docs.pytorch.org/docs/stable/notes/amp_examples.html#gradient-accumulation"
+        ],
+        [
+          "D2L linear regression",
+          "https://d2l.ai/chapter_linear-regression/linear-regression.html"
+        ]
+      ],
+      "next": "Accepted for the declared foundation scope. Retain native/numeric/source/compiler regressions. Device and framework performance is not certified."
+    },
+    {
+      "id": "AI-03",
+      "scope": "Probability, likelihood/log-likelihood, Bayes, expectation/variance/covariance, entropy/cross-entropy/KL, sampling distributions",
+      "lessons": [
+        "probability-learning",
+        "probability-uncertainty"
+      ],
+      "review": "Base likelihood/Bayes/information plus covariance conventions, invalid distribution/support boundaries and exact grouped-versus-row bootstrap. No real deployment confidence interval is claimed.",
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "evidence": [
+        "native/ai-foundations/verify.py",
+        "project/foundations/native-results.json",
+        "project/ai-foundations-fixtures.json",
+        "project/ai-foundations-compiler-results.json",
+        "project/review/ai-native-results.json",
+        "tests/ai-foundations.test.cjs"
+      ],
+      "sources": [
+        [
+          "D2L probability",
+          "https://classic.d2l.ai/chapter_preliminaries/probability.html"
+        ],
+        [
+          "D2L information theory",
+          "https://en.d2l.ai/chapter_appendix-mathematics-for-deep-learning/information-theory.html"
+        ],
+        [
+          "Scikit-learn calibration",
+          "https://scikit-learn.org/stable/modules/calibration.html"
+        ],
+        [
+          "NumPy covariance",
+          "https://numpy.org/doc/stable/reference/generated/numpy.cov.html"
+        ],
+        [
+          "SciPy bootstrap",
+          "https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.bootstrap.html"
+        ]
+      ],
+      "next": "Accepted for the declared foundation scope. Retain native/numeric/source/compiler regressions. Device and framework performance is not certified."
+    },
+    {
+      "id": "AI-04",
+      "scope": "Data collection, annotation formats, label ambiguity, imbalance, missing/corrupt data, dataset statistics, leakage, group/time splits, stratification, cross-validation",
+      "lessons": [
+        "dataset-integrity",
+        "annotation-audit"
+      ],
+      "review": "Collection, ambiguity, formats, statistics, missing/corrupt data, duplicate candidates, connected split repair, grouped/time evaluation and stratification. Actual decode/duplicate/group fixtures support the bounded teaching scope, not production dataset certification.",
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "evidence": [
+        "native/ai-foundations/verify.py",
+        "project/foundations/native-results.json",
+        "project/ai-foundations-fixtures.json",
+        "project/ai-foundations-compiler-results.json",
+        "project/review/ai-native-results.json",
+        "tests/ai-foundations.test.cjs"
+      ],
+      "sources": [
+        [
+          "Scikit-learn cross-validation",
+          "https://scikit-learn.org/stable/modules/cross_validation.html"
+        ],
+        [
+          "Scikit-learn common pitfalls",
+          "https://scikit-learn.org/stable/common_pitfalls.html"
+        ],
+        [
+          "Pillow decoding",
+          "https://pillow.readthedocs.io/en/stable/reference/Image.html"
+        ],
+        [
+          "Grouped/time cross-validation",
+          "https://scikit-learn.org/stable/modules/cross_validation.html"
+        ],
+        [
+          "COCO format",
+          "https://cocodataset.org/#format-data"
+        ]
+      ],
+      "next": "Accepted for the declared foundation scope. Retain native/numeric/source/compiler regressions. Device and framework performance is not certified."
+    },
+    {
+      "id": "AI-05",
+      "scope": "Dataset samplers, shuffling, weighting, replacement, mini-batches, collate, variable shapes, padding, loader workers and prefetch",
+      "lessons": [
+        "sampling-batches",
+        "sampler-verification"
+      ],
+      "review": "Sampler, weighting/replacement/shuffle, empirical frequencies, collate/padding, worker/prefetch concepts and actual bounded PNG loading. Python CPU threads are distinguished from PyTorch process workers/GPU transfers.",
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "evidence": [
+        "native/ai-foundations/verify.py",
+        "project/foundations/native-results.json",
+        "project/ai-foundations-fixtures.json",
+        "project/ai-foundations-compiler-results.json",
+        "project/review/ai-native-results.json",
+        "tests/ai-foundations.test.cjs"
+      ],
+      "sources": [
+        [
+          "PyTorch data loading",
+          "https://docs.pytorch.org/docs/stable/data.html"
+        ],
+        [
+          "PyTorch reproducibility",
+          "https://docs.pytorch.org/docs/stable/notes/randomness.html"
+        ],
+        [
+          "PyTorch data contracts",
+          "https://docs.pytorch.org/docs/stable/data.html"
+        ],
+        [
+          "NumPy choice",
+          "https://numpy.org/doc/stable/reference/random/generated/numpy.random.Generator.choice.html"
+        ],
+        [
+          "Python futures",
+          "https://docs.python.org/3/library/concurrent.futures.html"
+        ]
+      ],
+      "next": "Accepted for the declared foundation scope. Retain native/numeric/source/compiler regressions. Device and framework performance is not certified."
+    },
+    {
+      "id": "AI-06",
+      "scope": "Standardization/normalization, color order/range, resize/letterbox, geometric and photometric augmentation, mixup/CutMix/mosaic concepts, augmentation-label consistency",
+      "lessons": [
+        "letterbox-alignment",
+        "augmentation-contracts"
+      ],
+      "review": "Original letterbox plus color/range/normalization contract, paired masks/keypoints/crops/visibility, classification MixUp/CutMix and equal-tile mosaic. Task-specific semantic and detection policies are explicit.",
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "evidence": [
+        "native/ai-foundations/verify.py",
+        "project/foundations/native-results.json",
+        "project/ai-foundations-fixtures.json",
+        "project/ai-foundations-compiler-results.json",
+        "project/review/ai-native-results.json",
+        "tests/ai-foundations.test.cjs"
+      ],
+      "sources": [
+        [
+          "Ultralytics YOLO Data Augmentation and Preprocessing Pipeline",
+          "https://docs.ultralytics.com/"
+        ],
+        [
+          "Bochkovskiy et al. (2020) YOLOv4: Optimal Speed and Accuracy of Object Detection",
+          "https://arxiv.org/abs/2004.10934"
+        ],
+        [
+          "Torchvision joint transforms",
+          "https://docs.pytorch.org/vision/stable/transforms.html"
+        ],
+        [
+          "MixUp paper",
+          "https://arxiv.org/abs/1710.09412"
+        ],
+        [
+          "CutMix paper",
+          "https://arxiv.org/abs/1905.04899"
+        ]
+      ],
+      "next": "Accepted for the declared foundation scope. Retain native/numeric/source/compiler regressions. Device and framework performance is not certified."
+    },
+    {
+      "id": "AI-07",
+      "scope": "Linear/logistic regression, kNN, SVM/kernels, decision trees, forests/boosting, k-means/DBSCAN, PCA, model assumptions and bias/variance",
+      "lessons": [
+        "classical-baselines",
+        "classical-model-comparison"
+      ],
+      "review": "All named classical families explained and exercised: seven classifiers, linear regression, k-means, DBSCAN and PCA. Controlled split, actual fitted boundaries, leakage controls and bias/variance limitations.",
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "evidence": [
+        "native/ai-foundations/verify.py",
+        "project/foundations/native-results.json",
+        "project/ai-foundations-fixtures.json",
+        "project/ai-foundations-compiler-results.json",
+        "project/review/ai-native-results.json",
+        "tests/ai-foundations.test.cjs"
+      ],
+      "sources": [
+        [
+          "Scikit-learn supervised models",
+          "https://scikit-learn.org/stable/supervised_learning.html"
+        ],
+        [
+          "Scikit-learn unsupervised models",
+          "https://scikit-learn.org/stable/unsupervised_learning.html"
+        ],
+        [
+          "D2L model selection",
+          "https://en.d2l.ai/chapter_linear-regression/generalization.html"
+        ],
+        [
+          "Classifier comparison",
+          "https://scikit-learn.org/stable/auto_examples/classification/plot_classifier_comparison.html"
+        ],
+        [
+          "Common pitfalls",
+          "https://scikit-learn.org/stable/common_pitfalls.html"
+        ],
+        [
+          "Clustering",
+          "https://scikit-learn.org/1.8/modules/clustering.html"
+        ],
+        [
+          "PCA",
+          "https://scikit-learn.org/1.8/modules/generated/sklearn.decomposition.PCA.html"
+        ]
+      ],
+      "next": "Accepted for the declared foundation scope. Retain native/numeric/source/compiler regressions. Device and framework performance is not certified."
+    },
+    {
+      "id": "AI-08",
+      "scope": "Neuron, weights/bias, affine transform, linear/dense layers, nonlinear composition, forward graph and parameter sharing",
+      "lessons": [
+        "network",
+        "shared-parameter-network"
+      ],
+      "review": "Dense affine dimensions/parameter count, affine composition, nonlinear forward graph, shared parameters and all-four-parameter finite differences; overwritten-gradient failure is detected.",
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "evidence": [
+        "native/ai-foundations/verify.py",
+        "project/foundations/native-results.json",
+        "project/ai-foundations-fixtures.json",
+        "project/ai-foundations-compiler-results.json",
+        "project/review/ai-native-results.json",
+        "tests/ai-foundations.test.cjs"
+      ],
+      "sources": [
+        [
+          "PyTorch neural network modules",
+          "https://docs.pytorch.org/docs/stable/nn"
+        ],
+        [
+          "PyTorch optimizers",
+          "https://docs.pytorch.org/docs/stable/optim.html"
+        ],
+        [
+          "PyTorch AdamW",
+          "https://docs.pytorch.org/docs/stable/generated/torch.optim.AdamW"
+        ],
+        [
+          "PyTorch Linear shapes",
+          "https://docs.pytorch.org/docs/stable/generated/torch.nn.Linear.html"
+        ],
+        [
+          "D2L backpropagation",
+          "https://d2l.ai/chapter_multilayer-perceptrons/backprop.html"
+        ]
+      ],
+      "next": "Accepted for the declared foundation scope. Retain native/numeric/source/compiler regressions. Device and framework performance is not certified."
+    }
+  ]
+}

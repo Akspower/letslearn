@@ -1,0 +1,47 @@
+{
+  "passed": 7,
+  "results": [
+    {
+      "name": "boot-to-userspace",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "loader\nhandoff\nkernel\nuserspace\nunknown\n"
+    },
+    {
+      "name": "reproducible-image-contracts",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "boot 1 slot B\nboot 2 slot B\nboot 3 slot A\ntrial B\nconfirmed B\n"
+    },
+    {
+      "name": "driver-lifetime-and-uapi",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "accepted 1 state 7\naccepted 0 state 7\naccepted 0 state 7\n"
+    },
+    {
+      "name": "kernel-context-and-teardown",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "stopping active 1 free 0\nstopping active 0 free 1\ntask sleep 1 irq sleep 0 raw_spin sleep 0\n"
+    },
+    {
+      "name": "dma-sharing-and-completion",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "dequeue cpu 1\nearly requeue 0\ncompleted requeue 1\nprogram_segments 2 unmap_original_entries 3\n"
+    },
+    {
+      "name": "v4l2-buffer-lifecycle",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "bytesused 19 valid 0\nbytesused 20 valid 1\nbytesused 24 valid 1\nbytesused 25 valid 0\nwrap_delta 1\n"
+    },
+    {
+      "name": "linux-evidence-and-diagnostics",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "strace: inspect open result and errno\nperf: sample on-CPU work\nscheduler tracepoints: wake to run\nKASAN: configured debug kernel\nstate hypothesis and measurement point\n"
+    }
+  ]
+}

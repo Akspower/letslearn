@@ -1,0 +1,100 @@
+[
+  {
+    "id": "bits-gates-and-datapaths",
+    "file": "bits_gates_and_datapaths.cpp",
+    "standard": "c++17",
+    "output": "signed_count -1 scaled -0.0625\n0 -> 0\n2047 -> 2047\n2048 -> -2048\n4095 -> -1\nfull_adder sum 1 carry 1\nlittle_endian 4660 big_endian 13330\n",
+    "sha256": "103704ce1bca27fd576366a509e8837bdffe30342f244d3657bd69fc1f5e55ed"
+  },
+  {
+    "id": "instructions-and-pipeline-hazards",
+    "file": "instructions_and_pipeline_hazards.cpp",
+    "standard": "c++17",
+    "output": "ideal_cycles 12 modeled_cycles 17\nCPI_with_fill_drain 2.125\nfunctional_ADD_result 17\n",
+    "sha256": "3ff1cd619e83c58b7457ff44e471341b54f2c99bb9d2afefb8a163fb95295a11"
+  },
+  {
+    "id": "cache-lines-and-access-patterns",
+    "file": "cache_lines_and_access_patterns.cpp",
+    "standard": "c++17",
+    "output": "one_way_misses 4 two_way_misses 2\n",
+    "sha256": "cd5ddf9f919ee82375a0a335bdccba97aa4324b44ed23d9330ad8c8f4c55dfe0"
+  },
+  {
+    "id": "addresses-translation-and-dma",
+    "file": "addresses_translation_and_dma.cpp",
+    "standard": "c++17",
+    "output": "virtual 0x1234 physical 0x9234 toy_DMA 0xa234\nmissing_rejected 1 permission_rejected 1\n",
+    "sha256": "bb4c9dddfc15ba86092b2fceed97aec51ddfd0bd3fd5b81dfdd70c7a0a7f4885"
+  },
+  {
+    "id": "arm-abi-and-ordering",
+    "file": "arm_abi_and_ordering.cpp",
+    "standard": "c++17",
+    "output": "scalar_ABI_result 12 preserved_x19 99\nwrite_w_zero_extends_model 3\nscalar_lane_reference 11 22 33 44\n",
+    "sha256": "77b48367aa51111963e5e71561795c932cd4ace74f8330d67c9c16e688506c21"
+  },
+  {
+    "id": "soc-camera-to-accelerator",
+    "file": "soc_camera_to_accelerator.cpp",
+    "standard": "c++17",
+    "output": "serial_work_ms 33 stage_limit_groups_s 50\ncombined_ideal_ceiling 40\n",
+    "sha256": "ecb67eca6a246e2a79a3790e6c91eed0da9fdda489cbfb35a6eb0edcc5ce37a8"
+  },
+  {
+    "id": "tasks-scheduling-and-inversion",
+    "file": "tasks_scheduling_and_inversion.cpp",
+    "standard": "c++17",
+    "output": "A finish 6 wait 3\nB finish 4 wait 2\nC finish 5 wait 4\n",
+    "sha256": "d8b2f08705c5889397a257c8ff2cf524b4fc632db617ed37fbace903f547495e"
+  },
+  {
+    "id": "process-memory-and-open-files",
+    "file": "process_memory_and_open_files.cpp",
+    "standard": "c++17",
+    "output": "first AB\nduplicate CD\nfresh_open AB shared_offset 4\n",
+    "sha256": "2ef27718cee455e9dcfb2f611872194d1f2958174faf9aada03d9f92e4ccdbe0"
+  },
+  {
+    "id": "syscalls-readiness-and-partial-io",
+    "file": "syscalls_readiness_and_partial_io.cpp",
+    "standard": "c++17",
+    "output": "advanced 2\nretry_same_offset 2\nwait_readiness offset 2\nadvanced 6\ncomplete 1\n",
+    "sha256": "af6782e94f3beeaf73274fab55ce295be4877707b01f30909bd6d0ca0be5d11d"
+  },
+  {
+    "id": "ipc-messages-and-shared-buffers",
+    "file": "ipc_messages_and_shared_buffers.cpp",
+    "standard": "c++17",
+    "output": "payload 65 66 67\ntruncated_rejected 1 oversized_rejected 1\n",
+    "sha256": "92c6ea928aa39d97d61a88a4329f83faff5692def8e97b246c0b81434abd0dcc"
+  },
+  {
+    "id": "diagnostics-script-contracts",
+    "file": "diagnostics_script_contracts.cpp",
+    "standard": "c++17",
+    "output": "publish 0 exit_status 1\nbounded_attempts 3\n",
+    "sha256": "6565cab88823df6a7c77ee8813e7ebec4dafa6a2c51672a3c37a108cd3362f0b"
+  },
+  {
+    "id": "shell-words-and-expansion",
+    "file": "shell_words_and_expansion.cpp",
+    "standard": "c++17",
+    "output": "arg 0 length 4 [tool]\narg 1 length 9 [two words]\narg 2 length 5 [*.log]\narg 3 length 0 []\n",
+    "sha256": "235f106cd0e350d3025217255ddd99b308593fe735445b9927cba3141b85d904"
+  },
+  {
+    "id": "pipelines-redirection-and-jobs",
+    "file": "pipelines_redirection_and_jobs.cpp",
+    "standard": "c++17",
+    "output": "2>&1 >out stdout=file stderr=terminal\n>out 2>&1 stdout=file stderr=file\ndefault_status 0 pipefail_status 1\n",
+    "sha256": "062567e4adda35d82a4ef3769d4be62b6697cc989b249e80b47d0e1a391071dd"
+  },
+  {
+    "id": "scripts-with-cleanup-and-bounds",
+    "file": "scripts_with_cleanup_and_bounds.cpp",
+    "standard": "c++17",
+    "output": "retained_report known-good returned_status 7 cleanup_status 0\npreserved_arguments 4\n",
+    "sha256": "9b7e9c58a6488ff821d6df5743c10866c508e23f9d3bbc29018de261a03b2972"
+  }
+]

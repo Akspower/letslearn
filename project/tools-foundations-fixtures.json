@@ -1,0 +1,93 @@
+[
+  {
+    "id": "measure-power-before-blame",
+    "file": "measure_power_before_blame.cpp",
+    "standard": "c++17",
+    "output": "load 2 A 4 V 8 W\ncable drop 0.60 V, loss 1.80 W\n",
+    "sha256": "b5474db689f6a4a13f835d503608dd3d1c48dee57a607f7c6bad9fb74fbaf32c"
+  },
+  {
+    "id": "sample-trigger-decode",
+    "file": "sample_trigger_decode.cpp",
+    "standard": "c++17",
+    "output": "samples/bit 8.681, capture ms 100.000\nsamples/bit 17.361, capture ms 50.000\nLSB-first payload 165\n",
+    "sha256": "03ec08cb33351ca7847a7c5b32e6ea8f4c15f48d2fdb4474849bf88abbafc010"
+  },
+  {
+    "id": "console-debug-recovery",
+    "file": "console_debug_recovery.cpp",
+    "standard": "c++17",
+    "output": "console available does not imply debug access\nmissing recovery: 0\nall preflight fields: 1 (still follow target procedure)\n",
+    "sha256": "ad2ff7a19ce990b0af8cdcd6803aa45d71c04a51b87a355f0d28e21ccd93f06b"
+  },
+  {
+    "id": "repeatable-camera-bench",
+    "file": "repeatable_camera_bench.cpp",
+    "standard": "c++17",
+    "output": "RMS per 2D point 0.7906 pixels\n",
+    "sha256": "532f04c88dc59e6c396dac3a25bc26c506bc810d660592b86942b00949101ee1"
+  },
+  {
+    "id": "choose-the-execution-host",
+    "file": "choose_the_execution_host.cpp",
+    "standard": "c++17",
+    "output": "Linux artifact on Mac native=0\nsame basic target=1 (libraries still unchecked)\n",
+    "sha256": "938122110d35b59856a3f68f9fc61a3b6dd5d358d47925095122f5e1e5b38b1c"
+  },
+  {
+    "id": "compute-target-capability-matrix",
+    "file": "compute_target_capability_matrix.cpp",
+    "standard": "c++17",
+    "output": "required 7 GiB, free 6, budget fits=0\nrequired 7 GiB, free 8, budget fits=1\n",
+    "sha256": "e59fac798aa0a999b34d718f51f82e61e424cce8b942113a03adbaf820a46fa6"
+  },
+  {
+    "id": "sil-pil-hil-boundaries",
+    "file": "sil_pil_hil_boundaries.cpp",
+    "standard": "c++17",
+    "output": "serial loop 9 ms, 10ms deadline met=1\nserial loop 11 ms, 10ms deadline met=0\ncommand -1\ncommand 1\ncommand 1\n",
+    "sha256": "6918179cea3bf3743da7e0150b8b664f68c8321b2f111c4eb5272a0228d6a405"
+  },
+  {
+    "id": "robot-bench-observation-contract",
+    "file": "robot_bench_observation_contract.cpp",
+    "standard": "c++17",
+    "output": "queue 40 ms, compute 5 ms, transport 15 ms\ncapture-to-application 60 ms\n",
+    "sha256": "d54654ac683aa18883f10d1c4e7ccdb68e8149516534a9c37548368474131ce7"
+  },
+  {
+    "id": "build-targets-and-artifacts",
+    "file": "build_targets_and_artifacts.cpp",
+    "standard": "c++17",
+    "output": "A rebuild=1\nB rebuild=1\nC rebuild=1\nD rebuild=0\n",
+    "sha256": "c358ca8e88eee7d83857118f66e3d8acfca98a7b4382e4ed36b22b9d81039ced"
+  },
+  {
+    "id": "debug-with-evidence",
+    "file": "debug_with_evidence.cpp",
+    "standard": "c++17",
+    "output": "index -1: reject\nindex 0: 10\nindex 3: 40\nindex 4: reject\n",
+    "sha256": "dfaae2ec00facc48df8534a7a18a93d5847dd5e5c023e0ec4fcb781554ba90f6"
+  },
+  {
+    "id": "profile-the-bottleneck",
+    "file": "profile_the_bottleneck.cpp",
+    "standard": "c++17",
+    "output": "ideal overall speedup 1.6667\nsample share 60 percent (not wall-time proof)\nsample share 25 percent (not wall-time proof)\nsample share 15 percent (not wall-time proof)\n",
+    "sha256": "7f50a62dad3c41aba3d02b74afa0e39a27a734cb42ffc781a4ab04b7df1a0efd"
+  },
+  {
+    "id": "gpu-tools-by-question",
+    "file": "gpu_tools_by_question.cpp",
+    "standard": "c++17",
+    "output": "frame 0 compute [3,10] ms\nframe 1 compute [10,17] ms\nframe 2 compute [17,24] ms\nserial 30 ms, ideal overlap 24 ms\n",
+    "sha256": "2cc1379c9c6d3d1d9aa44c93a2d2d322a0cc913940a599d79b861d71aab3287e"
+  },
+  {
+    "id": "camera-video-toolchain",
+    "file": "camera_video_toolchain.cpp",
+    "standard": "c++17",
+    "output": "active 18, allocated 24, required extent 21 bytes\nbytesused 20 valid=0\nbytesused 21 valid=1\nbytesused 24 valid=1\nbytesused 25 valid=0\n",
+    "sha256": "4aff388b9dc43e98dafd6a4237e02d7d2e7af98c24d825ad130cb83049421a18"
+  }
+]

@@ -1,0 +1,9 @@
+case,trigger,sensor_starts,lock,vc0_starts,vc1_starts,payload_crc_errors,dequeued,exposure_skew_us
+healthy,30,30,1,30,0,0,30,40
+sensor,30,0,1,0,0,0,0,
+link,30,30,0,0,0,0,0,
+routing,30,30,1,0,30,0,0,40
+integrity,30,30,1,30,0,3,27,40
+host,30,30,1,30,0,0,20,40
+trigger,30,30,1,30,0,0,30,1900
+

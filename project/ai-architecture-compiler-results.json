@@ -1,0 +1,35 @@
+{
+  "passed": 5,
+  "results": [
+    {
+      "name": "resize-contracts",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "half_pixel\n0.000000 0.142857 0.571429 1.000000 0.571429 0.142857 0.000000\n0.100000 0.214286 0.557143 0.900000 0.557143 0.214286 0.100000\n0.500000 0.500000 0.500000 0.500000 0.500000 0.500000 0.500000\n0.900000 0.785714 0.442857 0.100000 0.442857 0.785714 0.900000\n1.000000 0.857143 0.428571 0.000000 0.428571 0.857143 1.000000\ncorners\n0.000000 0.333333 0.666667 1.000000 0.666667 0.333333 0.000000\n0.250000 0.416667 0.583333 0.750000 0.583333 0.416667 0.250000\n0.500000 0.500000 0.500000 0.500000 0.500000 0.500000 0.500000\n0.750000 0.583333 0.416667 0.250000 0.416667 0.583333 0.750000\n1.000000 0.666667 0.333333 0.000000 0.333333 0.666667 1.000000\n"
+    },
+    {
+      "name": "block-ablation",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "add 1.500000 -1.000000 2.000000 -2.000000\nconcat_channels 8\nfixed_gate 0.500000 -1.000000 1.500000 -2.000000\nresidual_derivative 0.000000\nSPPF_windows 1 5 9 13\n"
+    },
+    {
+      "name": "tiny-perception-graph",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "stage 1 C 4 H 16 W 20\nstage 2 C 8 H 8 W 10\nstage 3 C 16 H 4 W 5\nparameters 1745\nlocations 420 class_values 1260 distance_values 1680\ntap_float64_bytes 17920\n"
+    },
+    {
+      "name": "pyramid-paths",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "weighted 2.333256\ninactive 0.000000\ndouble_size 10 12\ntarget_size 9 11\nadd_channels 4 concat_channels 8\n"
+    },
+    {
+      "name": "detector-contracts",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "distance_box 4.000000 8.000000 28.000000 24.000000\nexpected_bins 1.900000 pixels 15.200000\nDFL 1.436151\ncenterness 0.408248\nanchor_cxcywh 14.000000 8.000000 16.000000 8.000000\n"
+    }
+  ]
+}

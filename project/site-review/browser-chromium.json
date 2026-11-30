@@ -1,0 +1,471 @@
+{
+  "engine": "chromium",
+  "origin": "file://, offline browser context",
+  "runs": [
+    {
+      "width": 1280,
+      "theme": "light",
+      "load_seconds": 0.434,
+      "stats": {
+        "routes": 814,
+        "lessons": 278,
+        "depths": 834,
+        "quizAnswers": 809,
+        "labs": 278,
+        "responsiveLabs": 278,
+        "controls": 545,
+        "controlEvents": 1481,
+        "traceSteps": 318,
+        "disclosures": 297
+      },
+      "problems": [],
+      "videos": [
+        "gst-clocks-segments-and-latency project/video-foundations/synthetic-ball.webm"
+      ],
+      "overflow": [],
+      "notChanged": [],
+      "passive": [
+        [
+          "network",
+          "Input row 1 column 3"
+        ],
+        [
+          "network",
+          "Input row 3 column 1"
+        ],
+        [
+          "network",
+          "neural-optimizer"
+        ],
+        [
+          "inverse-image-maps",
+          "Interpolation"
+        ],
+        [
+          "dma-sharing-and-completion",
+          "CPU cache access bracketed"
+        ]
+      ],
+      "local_targets": 89,
+      "missing_local": []
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "load_seconds": 0.228,
+      "stats": {
+        "routes": 814,
+        "lessons": 278,
+        "depths": 834,
+        "quizAnswers": 809,
+        "labs": 278,
+        "responsiveLabs": 278,
+        "controls": 542,
+        "controlEvents": 541,
+        "traceSteps": 0,
+        "disclosures": 297
+      },
+      "problems": [],
+      "videos": [
+        "gst-clocks-segments-and-latency project/video-foundations/synthetic-ball.webm"
+      ],
+      "overflow": [],
+      "notChanged": [],
+      "passive": [
+        [
+          "pipeline",
+          "lab-policy"
+        ],
+        [
+          "network",
+          "Input row 1 column 3"
+        ],
+        [
+          "network",
+          "Input row 3 column 1"
+        ],
+        [
+          "network",
+          "neural-optimizer"
+        ],
+        [
+          "buffer-layout",
+          "gx-x"
+        ],
+        [
+          "buffer-layout",
+          "gx-y"
+        ],
+        [
+          "buffer-layout",
+          "gx-channel"
+        ],
+        [
+          "gpu-indexing",
+          "gx-x"
+        ],
+        [
+          "measurements-and-datasheets",
+          "Sensitivity standard uncertainty (V/kPa)"
+        ],
+        [
+          "photons-shutters-and-spectrum",
+          "Exposure (ms)"
+        ],
+        [
+          "inertial-motion-and-drift",
+          "Gyro bias (degrees/s)"
+        ],
+        [
+          "color-tone-and-hdr",
+          "HDR input validity"
+        ],
+        [
+          "components-with-testable-contracts",
+          "Normalized decision threshold"
+        ],
+        [
+          "reliability-and-observable-recovery",
+          "Good results needed for recovery"
+        ]
+      ],
+      "local_targets": 89,
+      "missing_local": []
+    },
+    {
+      "width": 320,
+      "theme": "light",
+      "load_seconds": 0.181,
+      "stats": {
+        "routes": 814,
+        "lessons": 278,
+        "depths": 834,
+        "quizAnswers": 809,
+        "labs": 278,
+        "responsiveLabs": 278,
+        "controls": 542,
+        "controlEvents": 541,
+        "traceSteps": 0,
+        "disclosures": 297
+      },
+      "problems": [],
+      "videos": [
+        "gst-clocks-segments-and-latency project/video-foundations/synthetic-ball.webm"
+      ],
+      "overflow": [],
+      "notChanged": [],
+      "passive": [
+        [
+          "pipeline",
+          "lab-policy"
+        ],
+        [
+          "network",
+          "Input row 1 column 3"
+        ],
+        [
+          "network",
+          "Input row 3 column 1"
+        ],
+        [
+          "network",
+          "neural-optimizer"
+        ],
+        [
+          "buffer-layout",
+          "gx-x"
+        ],
+        [
+          "buffer-layout",
+          "gx-y"
+        ],
+        [
+          "buffer-layout",
+          "gx-channel"
+        ],
+        [
+          "gpu-indexing",
+          "gx-x"
+        ],
+        [
+          "measurements-and-datasheets",
+          "Sensitivity standard uncertainty (V/kPa)"
+        ],
+        [
+          "photons-shutters-and-spectrum",
+          "Exposure (ms)"
+        ],
+        [
+          "inertial-motion-and-drift",
+          "Gyro bias (degrees/s)"
+        ],
+        [
+          "color-tone-and-hdr",
+          "HDR input validity"
+        ],
+        [
+          "components-with-testable-contracts",
+          "Normalized decision threshold"
+        ],
+        [
+          "reliability-and-observable-recovery",
+          "Good results needed for recovery"
+        ]
+      ],
+      "local_targets": 89,
+      "missing_local": []
+    },
+    {
+      "width": 768,
+      "theme": "dark",
+      "load_seconds": 0.155,
+      "stats": {
+        "routes": 814,
+        "lessons": 278,
+        "depths": 834,
+        "quizAnswers": 809,
+        "labs": 278,
+        "responsiveLabs": 278,
+        "controls": 542,
+        "controlEvents": 541,
+        "traceSteps": 0,
+        "disclosures": 297
+      },
+      "problems": [],
+      "videos": [
+        "gst-clocks-segments-and-latency project/video-foundations/synthetic-ball.webm"
+      ],
+      "overflow": [],
+      "notChanged": [],
+      "passive": [
+        [
+          "pipeline",
+          "lab-policy"
+        ],
+        [
+          "network",
+          "Input row 1 column 3"
+        ],
+        [
+          "network",
+          "Input row 3 column 1"
+        ],
+        [
+          "network",
+          "neural-optimizer"
+        ],
+        [
+          "buffer-layout",
+          "gx-x"
+        ],
+        [
+          "buffer-layout",
+          "gx-y"
+        ],
+        [
+          "buffer-layout",
+          "gx-channel"
+        ],
+        [
+          "gpu-indexing",
+          "gx-x"
+        ],
+        [
+          "measurements-and-datasheets",
+          "Sensitivity standard uncertainty (V/kPa)"
+        ],
+        [
+          "photons-shutters-and-spectrum",
+          "Exposure (ms)"
+        ],
+        [
+          "inertial-motion-and-drift",
+          "Gyro bias (degrees/s)"
+        ],
+        [
+          "color-tone-and-hdr",
+          "HDR input validity"
+        ],
+        [
+          "components-with-testable-contracts",
+          "Normalized decision threshold"
+        ],
+        [
+          "reliability-and-observable-recovery",
+          "Good results needed for recovery"
+        ]
+      ],
+      "local_targets": 89,
+      "missing_local": []
+    },
+    {
+      "width": 1024,
+      "theme": "light",
+      "load_seconds": 0.189,
+      "stats": {
+        "routes": 814,
+        "lessons": 278,
+        "depths": 834,
+        "quizAnswers": 809,
+        "labs": 278,
+        "responsiveLabs": 278,
+        "controls": 542,
+        "controlEvents": 541,
+        "traceSteps": 0,
+        "disclosures": 297
+      },
+      "problems": [],
+      "videos": [
+        "gst-clocks-segments-and-latency project/video-foundations/synthetic-ball.webm"
+      ],
+      "overflow": [],
+      "notChanged": [],
+      "passive": [
+        [
+          "pipeline",
+          "lab-policy"
+        ],
+        [
+          "network",
+          "Input row 1 column 3"
+        ],
+        [
+          "network",
+          "Input row 3 column 1"
+        ],
+        [
+          "network",
+          "neural-optimizer"
+        ],
+        [
+          "buffer-layout",
+          "gx-x"
+        ],
+        [
+          "buffer-layout",
+          "gx-y"
+        ],
+        [
+          "buffer-layout",
+          "gx-channel"
+        ],
+        [
+          "gpu-indexing",
+          "gx-x"
+        ],
+        [
+          "measurements-and-datasheets",
+          "Sensitivity standard uncertainty (V/kPa)"
+        ],
+        [
+          "photons-shutters-and-spectrum",
+          "Exposure (ms)"
+        ],
+        [
+          "inertial-motion-and-drift",
+          "Gyro bias (degrees/s)"
+        ],
+        [
+          "color-tone-and-hdr",
+          "HDR input validity"
+        ],
+        [
+          "components-with-testable-contracts",
+          "Normalized decision threshold"
+        ],
+        [
+          "reliability-and-observable-recovery",
+          "Good results needed for recovery"
+        ]
+      ],
+      "local_targets": 89,
+      "missing_local": []
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "load_seconds": 0.153,
+      "stats": {
+        "routes": 814,
+        "lessons": 278,
+        "depths": 834,
+        "quizAnswers": 809,
+        "labs": 278,
+        "responsiveLabs": 278,
+        "controls": 542,
+        "controlEvents": 541,
+        "traceSteps": 0,
+        "disclosures": 297
+      },
+      "problems": [],
+      "videos": [
+        "gst-clocks-segments-and-latency project/video-foundations/synthetic-ball.webm"
+      ],
+      "overflow": [],
+      "notChanged": [],
+      "passive": [
+        [
+          "pipeline",
+          "lab-policy"
+        ],
+        [
+          "network",
+          "Input row 1 column 3"
+        ],
+        [
+          "network",
+          "Input row 3 column 1"
+        ],
+        [
+          "network",
+          "neural-optimizer"
+        ],
+        [
+          "buffer-layout",
+          "gx-x"
+        ],
+        [
+          "buffer-layout",
+          "gx-y"
+        ],
+        [
+          "buffer-layout",
+          "gx-channel"
+        ],
+        [
+          "gpu-indexing",
+          "gx-x"
+        ],
+        [
+          "measurements-and-datasheets",
+          "Sensitivity standard uncertainty (V/kPa)"
+        ],
+        [
+          "photons-shutters-and-spectrum",
+          "Exposure (ms)"
+        ],
+        [
+          "inertial-motion-and-drift",
+          "Gyro bias (degrees/s)"
+        ],
+        [
+          "color-tone-and-hdr",
+          "HDR input validity"
+        ],
+        [
+          "components-with-testable-contracts",
+          "Normalized decision threshold"
+        ],
+        [
+          "reliability-and-observable-recovery",
+          "Good results needed for recovery"
+        ]
+      ],
+      "local_targets": 89,
+      "missing_local": []
+    }
+  ],
+  "errors": [],
+  "failed_requests": [],
+  "version": "158.0.8127.0"
+}

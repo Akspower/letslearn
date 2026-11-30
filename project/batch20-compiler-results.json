@@ -1,0 +1,53 @@
+{
+  "passed": 8,
+  "results": [
+    {
+      "name": "template-forward-c++17",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "mutable lvalue\nconst lvalue\nrvalue\nextent 3\n"
+    },
+    {
+      "name": "template-forward-c++20",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "mutable lvalue\nconst lvalue\nrvalue\nextent 3\n"
+    },
+    {
+      "name": "optional-view-c++17",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "[0] 0\n[255] 255\n[256] invalid\n[12x] invalid\n[] invalid\nCam\nchecked 1000 numbers\n"
+    },
+    {
+      "name": "optional-view-c++20",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "[0] 0\n[255] 255\n[256] invalid\n[12x] invalid\n[] invalid\nCam\nchecked 1000 numbers\n"
+    },
+    {
+      "name": "merge-intervals-c++17",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "[1,8) [10,12) \nchecked 3375 interval sets\n"
+    },
+    {
+      "name": "merge-intervals-c++20",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "[1,8) [10,12) \nchecked 3375 interval sets\n"
+    },
+    {
+      "name": "bfs-distances-c++17",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "0 1 1 2 -1 \nchecked 16384 graph sources\n"
+    },
+    {
+      "name": "bfs-distances-c++20",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "0 1 1 2 -1 \nchecked 16384 graph sources\n"
+    }
+  ]
+}

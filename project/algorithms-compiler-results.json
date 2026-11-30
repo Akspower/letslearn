@@ -1,0 +1,29 @@
+{
+  "passed": 4,
+  "results": [
+    {
+      "name": "search-c++17",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "5 -> 0 value 10\n20 -> 1 value 20\n21 -> 3 value 40\n80 -> 5 end\nchecked 420 cases\n"
+    },
+    {
+      "name": "search-c++20",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "5 -> 0 value 10\n20 -> 1 value 20\n21 -> 3 value 40\n80 -> 5 end\nchecked 420 cases\n"
+    },
+    {
+      "name": "equal-range-c++17",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "5 range [0,0) count 0\n20 range [1,4) count 3\n30 range [4,4) count 0\n50 range [5,5) count 0\nchecked 420 ranges\n"
+    },
+    {
+      "name": "equal-range-c++20",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "5 range [0,0) count 0\n20 range [1,4) count 3\n30 range [4,4) count 0\n50 range [5,5) count 0\nchecked 420 ranges\n"
+    }
+  ]
+}

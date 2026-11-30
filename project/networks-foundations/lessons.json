@@ -1,0 +1,673 @@
+[
+  {
+    "id": "net-wire-budget",
+    "file": "net_wire_budget.cpp",
+    "title": "Where do the bytes and microseconds go?",
+    "subtitle": "Follow one camera datagram from payload to the last bit on an Ethernet link.",
+    "tag": "Packet anatomy",
+    "time": "12 min",
+    "keywords": "frame packet segment UDP MAC IP MTU padding goodput bandwidth delay product latency throughput jitter loss queues",
+    "prerequisites": [],
+    "quick": [
+      "Name the unit at each boundary",
+      "Your application supplies bytes. UDP adds a header to form a datagram. IP wraps it in a packet. Ethernet carries that packet in a frame for one link. TCP calls its transport unit a segment. A port identifies an endpoint within a host, an IP address guides forwarding, and a MAC address selects a neighbor on the link."
+    ],
+    "understand": [
+      [
+        "A parcel on two delivery vans",
+        "The final address stays on the parcel. Each depot attaches a local delivery slip for the next van. Similarly a router normally replaces the Ethernet header and decrements the IPv4 TTL. A switch on one LAN forwards the frame within that link. Address translation is a separate case."
+      ],
+      [
+        "Count one transmission",
+        "Start with 1,200 application bytes. Add 8 UDP bytes and 20 IPv4 bytes to get 1,228. Add 14 Ethernet header bytes and 4 FCS bytes to get 1,246. The 8-byte preamble/SFD and 12 byte-times of idle gap give a slot of 1,266 byte-times. This fixture assumes Ethernet II, full duplex, no VLAN and no IP options."
+      ],
+      [
+        "Measure at the right boundary",
+        "At 100 Mbit/s the slot takes 101.28 µs. A run of identical packets delivers at most 100 × 1,200 / 1,266 = 94.79 Mbit/s of application payload. A NIC byte counter, an application counter and a capture which omits the FCS measure different quantities."
+      ]
+    ],
+    "deep": [
+      [
+        "When a low average rate still misses a deadline",
+        "Two equal packets queued ahead add 202.56 µs. Serialization through this frame’s FCS takes (1,266 − 12) × 0.08 = 100.32 µs. Add the fixture’s 500 µs one-way propagation to get 802.88 µs. The idle time after our own FCS does not delay its arrival. Real hosts add scheduling, copies and possible switch queues."
+      ],
+      [
+        "Choose a metric before diagnosing",
+        "Report delivered unique payload per observation interval for goodput. Give one-way latency percentiles with a clock-alignment bound, interarrival variation with its definition, and missing sequence numbers divided by expected packets after a reorder window. RTT uses one host clock but includes the return path. A 100 Mbit/s bottleneck at 10 ms RTT has a bandwidth–delay product of 125,000 bytes. It estimates the data in flight to fill the path, not an ideal application queue size."
+      ],
+      [
+        "Predict, then run",
+        "Enter 12 0. IPv4 occupies 40 bytes and Ethernet pads to a 64-byte MAC frame. Change the input to 1472 0, then 1473 0. The second packet would need a 1,501-byte IP MTU with DF set. In a real design, fit payloads to the effective path MTU and account for tunnels or IPv6 headers."
+      ]
+    ],
+    "cards": [
+      [
+        "Which address is normally rewritten at each routed Ethernet hop?",
+        "The link-layer addresses change for the new link. The destination IP normally continues to identify the final host."
+      ],
+      [
+        "Why count the inter-frame gap for goodput?",
+        "It occupies link time before another frame can begin transmitting."
+      ],
+      [
+        "What does a 125 kB BDP describe?",
+        "The bottleneck rate times RTT, an estimate of the bytes that can be in flight."
+      ],
+      [
+        "Which clock measurement needs synchronization?",
+        "A one-way latency computed from different hosts’ clocks."
+      ]
+    ],
+    "quiz": [
+      "A packet is waiting behind two equal frames. Which arrival time includes only work before its final FCS?",
+      [
+        "Three entire slots plus a final idle gap",
+        "Two full slots, its own serialization through FCS, and propagation",
+        "One full slot plus half the RTT in all networks"
+      ],
+      1,
+      "Packets ahead consume their slots. The receiver has our FCS before the following idle gap finishes."
+    ],
+    "sources": [
+      [
+        "RFC 894 · IPv4 over Ethernet",
+        "https://www.rfc-editor.org/rfc/rfc894.html"
+      ],
+      [
+        "RFC 6349 · throughput, RTT and bandwidth–delay product",
+        "https://www.rfc-editor.org/rfc/rfc6349.html"
+      ],
+      [
+        "RFC 8085 · UDP message size and congestion",
+        "https://www.rfc-editor.org/rfc/rfc8085.html"
+      ]
+    ],
+    "output": "IP bytes 1228\nMAC frame 1246 B, slot 1266 byte-times\nslot 101.28 us\npayload goodput 94.79 Mbit/s\nlast FCS arrives 802.88 us\n10 ms RTT BDP 125000.00 B\n"
+  },
+  {
+    "id": "net-next-hop",
+    "file": "net_next_hop.cpp",
+    "title": "Who should the camera ARP for?",
+    "subtitle": "Read a route and a packet capture to distinguish a wrong prefix from a missing gateway.",
+    "tag": "Ethernet & IP",
+    "time": "15 min",
+    "keywords": "PHY MAC switch VLAN flooding broadcast multicast ARP NDP IPv4 IPv6 CIDR subnet router NAT DHCP DNS Ethernet pcap",
+    "prerequisites": [
+      "net-wire-budget"
+    ],
+    "quick": [
+      "Find the next hop first",
+      "The PHY establishes the physical link. Ethernet delivers within a VLAN. IP chooses the most specific matching route. A directly connected IPv4 destination needs its own MAC address. An off-link destination needs the gateway’s MAC. Both packets still carry the final destination IP. An unresolved neighbor at the first hop stops the packet here."
+    ],
+    "understand": [
+      [
+        "Draw the boundary with the mask",
+        "The camera is 192.0.2.10/25. Its connected prefix covers .0 through .127. Peer .42 is local. Logger .200 is on a different link, reached via .1. A /24 accidentally configured on the camera tells it that .200 is on-link. It broadcasts an ARP for .200 on the wrong side of the router. This topology has no proxy ARP."
+      ],
+      [
+        "Read the capture in order",
+        "The supplied good trace contains a VLAN 20 broadcast asking for .1, a unicast reply with the gateway MAC, then a UDP frame to that MAC carrying destination IP .200. In the wrong-prefix trace compare the target protocol address in the ARP request. The IP payload is never sent in that trace."
+      ],
+      [
+        "What a switch learns",
+        "A switch learns source MAC addresses per VLAN. It forwards a known unicast to the associated port. Broadcasts and unknown unicasts are generally flooded within the VLAN. Multicast targets a group and forwarding can be narrowed by snooping. An access port can deliver untagged frames to its host while an observed trunk carries an 802.1Q tag."
+      ]
+    ],
+    "deep": [
+      [
+        "Separate link, route, name and lease",
+        "On your own Linux host, ip -br link shows carrier state, ip -br addr shows the assigned prefix, ip route get 192.0.2.200 shows the selected next hop and ip neigh shows resolution state. Use the offline capture for this example. DHCP can supply an IPv4 address, prefix, gateways and DNS servers. DNS resolves a name to records. A numeric-address connection bypasses that lookup."
+      ],
+      [
+        "IPv6 and the edge router",
+        "IPv6 uses a prefix and longest-prefix routing too. Neighbor Discovery uses ICMPv6 solicitations and advertisements, commonly solicited-node multicast for address resolution. IPv6 has no broadcast. Router advertisements help hosts discover routers and prefixes. IPv4 NAT can rewrite an address and, for port translation, a transport port. A router can forward between these fixture subnets without NAT."
+      ],
+      [
+        "Predict a failure",
+        "Case 2 puts the camera on VLAN 30, with .1 reachable only on VLAN 20. The ARP target is correct but nobody answers. Case 3 removes the default route, so the camera sends no ARP for .200. Silence alone cannot identify the fault. Compare the route decision, VLAN observation point, known-good peer and capture placement."
+      ]
+    ],
+    "links": [
+      [
+        "Open the routed Ethernet capture",
+        "native/networks-foundations/routed.pcap"
+      ],
+      [
+        "Open the wrong-prefix capture",
+        "native/networks-foundations/wrong-prefix.pcap"
+      ]
+    ],
+    "cards": [
+      [
+        "With /25, is .200 local to 192.0.2.10?",
+        "No. In this topology the next hop is .1."
+      ],
+      [
+        "What does an ARP broadcast ask?",
+        "Which interface on this local IPv4 link owns the target IPv4 address?"
+      ],
+      [
+        "What replaces ARP for IPv6?",
+        "ICMPv6 Neighbor Discovery."
+      ],
+      [
+        "Can DHCP succeed while name lookup fails?",
+        "Yes. The lease and later queries to the DNS resolver are separate operations."
+      ]
+    ],
+    "quiz": [
+      "The trunk shows an ARP asking for .200 from .10. The intended mask is /25 and .200 is behind .1. What should you examine first?",
+      [
+        "The application’s UDP port",
+        "The DNS record TTL",
+        "The camera’s prefix and on-link routes"
+      ],
+      2,
+      "The requested neighbor reveals that the host classified .200 as on-link. Inspect its route and prefix before debugging the transport."
+    ],
+    "sources": [
+      [
+        "RFC 826 · ARP",
+        "https://www.rfc-editor.org/rfc/rfc826.html"
+      ],
+      [
+        "RFC 4632 · CIDR",
+        "https://www.rfc-editor.org/rfc/rfc4632.html"
+      ],
+      [
+        "RFC 4861 · IPv6 Neighbor Discovery",
+        "https://www.rfc-editor.org/rfc/rfc4861.html"
+      ],
+      [
+        "RFC 2131 · DHCP",
+        "https://www.rfc-editor.org/rfc/rfc2131.html"
+      ],
+      [
+        "RFC 1034 · DNS concepts",
+        "https://www.rfc-editor.org/rfc/rfc1034.html"
+      ],
+      [
+        "RFC 3022 · traditional NAT",
+        "https://www.rfc-editor.org/rfc/rfc3022.html"
+      ]
+    ],
+    "output": "IPv4 destination 192.0.2.200 source prefix /25\nARP target 192.0.2.1\nreply from gateway\nUDP frame for 192.0.2.200\n"
+  },
+  {
+    "id": "net-stream-framing",
+    "file": "net_stream_frames.cpp",
+    "title": "Why did one TCP read return half a message?",
+    "subtitle": "Build a length-prefixed parser and compare its boundaries with UDP datagrams.",
+    "tag": "Transport",
+    "time": "15 min",
+    "keywords": "UDP TCP datagram stream SYN ACK FIN RST handshake window cwnd congestion receive buffer partial read write framing reconnect",
+    "prerequisites": [
+      "net-next-hop"
+    ],
+    "quick": [
+      "Pick the delivery contract",
+      "TCP delivers an ordered byte stream while the connection is viable. One send can require several reads, or one read can contain several sends. UDP preserves datagram boundaries. Loss, duplication or reordering need application handling when they matter. A UDP receive buffer that is too small can truncate a datagram."
+    ],
+    "understand": [
+      [
+        "Read a sentence through a letter slot",
+        "Encode CAM and OK as 03 C A M 02 O K, where each leading number is one binary length byte. Two bytes per read gives [03 C], [A M], [02 O], [K]. Save the outstanding length and partial body across reads. Emit only when the entire declared body is present."
+      ],
+      [
+        "Connection setup and shutdown",
+        "The active opener sends SYN with its initial sequence number. The peer sends SYN+ACK, then the opener ACKs. An ACK indicates the next byte expected, independently in each direction. FIN closes one sending direction after earlier bytes. A read returning zero on a TCP socket with a nonempty requested buffer indicates orderly EOF. A reset is an error and needs a separate path."
+      ],
+      [
+        "Choose a transport for the job",
+        "A firmware download can wait for missing bytes. A video preview may prefer a recent complete frame over an old retransmission. TCP retransmission restores order and can delay newer bytes behind a gap. UDP gives the application responsibility for pacing, congestion response and any recovery it needs."
+      ]
+    ],
+    "deep": [
+      [
+        "Why a writable socket can still fall behind",
+        "The receive window is flow control advertised by the peer. The congestion window limits outstanding data according to network feedback. Both constrain a TCP sender. A successful send usually means that some bytes entered a local buffer. Track the returned count, retain the unsent suffix, and get application-level confirmation if the operation requires durable processing."
+      ],
+      [
+        "EOF is a parser event",
+        "Enter 7 0 to deliver both records in one read. Enter 2 1 to drop the final K. The parser emits CAM and reports EOF inside a record. It must never emit O as a complete message. Bound the length before growing storage. Run the native loopback companion to see real connect, accept, recv, orderly half-close and UDP receive boundaries."
+      ],
+      [
+        "Interview check",
+        "If the receiver sees a clean FIN, did a database commit finish? A transport ACK and FIN describe the TCP stream. Add a typed application reply carrying a request identity, result and retry policy. The active closer normally enters TIME_WAIT so old segments from the previous connection can expire."
+      ]
+    ],
+    "links": [
+      [
+        "Run the local TCP and UDP companion",
+        "native/networks-foundations/loopback.py"
+      ]
+    ],
+    "cards": [
+      [
+        "Does one send match one TCP read?",
+        "TCP preserves the byte order, independent of the application’s send boundaries."
+      ],
+      [
+        "What does an ACK number identify?",
+        "The next in-sequence byte the receiver expects."
+      ],
+      [
+        "What limits a slow-reader case?",
+        "As buffers fill, the receiver advertises a smaller receive window."
+      ],
+      [
+        "What should EOF halfway through a record do?",
+        "Finish already complete records and report truncation for the unfinished record."
+      ]
+    ],
+    "quiz": [
+      "A single read contains the tail of CAM and all of OK. How should the decoder advance?",
+      [
+        "Finish CAM, emit it, then parse the remaining bytes as the next record",
+        "Discard bytes after the first complete message",
+        "Treat the whole read as one string"
+      ],
+      0,
+      "The application length prefix identifies the boundary. TCP may coalesce bytes belonging to multiple records."
+    ],
+    "sources": [
+      [
+        "RFC 9293 · TCP",
+        "https://www.rfc-editor.org/rfc/rfc9293.html"
+      ],
+      [
+        "RFC 5681 · TCP congestion control",
+        "https://www.rfc-editor.org/rfc/rfc5681.html"
+      ],
+      [
+        "RFC 8085 · UDP usage",
+        "https://www.rfc-editor.org/rfc/rfc8085.html"
+      ]
+    ],
+    "output": "record CAM\nrecord OK\nreads 4\nEOF on boundary\n"
+  },
+  {
+    "id": "net-socket-record",
+    "file": "net_record_crc.cpp",
+    "title": "Can this socket record be trusted to parse?",
+    "subtitle": "Decode a bounded wire format and follow nonblocking I/O from connect to cleanup.",
+    "tag": "Socket engineering",
+    "time": "16 min",
+    "keywords": "socket bind listen accept connect poll epoll nonblocking EAGAIN SO_ERROR timeout deadline endianness CRC8 checksum serialization version",
+    "prerequisites": [
+      "net-stream-framing"
+    ],
+    "quick": [
+      "Separate three decisions",
+      "Readiness means an operation can be attempted. A complete buffer means the declared bytes are present. A valid record also passes its version, length and integrity rules. Use a monotonic deadline across all waits. Release each file descriptor on every exit path."
+    ],
+    "understand": [
+      [
+        "A label before opening the crate",
+        "Our record contains a one-byte version, a two-byte unsigned big-endian length, the payload and a one-byte CRC. Version 1 permits zero to eight payload bytes. In 01 00 03 43 41 4D 82, 00 03 means three and 43 41 4D spells CAM. The final 82 is the hexadecimal CRC over the preceding six bytes."
+      ],
+      [
+        "Follow a POSIX connection",
+        "A TCP server creates a socket, binds a local address, listens and accepts a new connected descriptor while keeping its listener. A client connects to the server. With nonblocking connect, EINPROGRESS means wait for writability and then read SO_ERROR. Zero indicates successful connection. The loopback companion runs this sequence with finite deadlines."
+      ],
+      [
+        "A short or corrupt record",
+        "Use case 1 to flip a bit in the stored A. The original CRC stays in the buffer, so the recomputed value disagrees. Case 4 swaps the length bytes. The receiver sees 768 and rejects it before allocating. Apply the size rules before accessing the payload or CRC. This example expects one full record per supplied buffer. TCP needs framing first."
+      ]
+    ],
+    "deep": [
+      [
+        "Write an event loop that can finish",
+        "poll watches descriptors for requested events on each call. epoll retains an interest set and returns ready entries. In edge-triggered mode drain a nonblocking descriptor until EAGAIN. Handle short sends and recv counts, EOF, errors and hangups with pending data. Recompute remaining time after EINTR from one monotonic deadline. Repeated readiness or retry must not reset that budget."
+      ],
+      [
+        "Make the byte format portable",
+        "Decode bytes with explicit shifts or standard network-byte-order functions. A raw C++ struct can contain padding and native-endian fields. This CRC uses polynomial 0x07, initial value 0, no reflection and final XOR 0. Both peers must agree on the convention. An Internet checksum uses one’s-complement addition. CRCs and checksums catch transmission errors. Authentication requires a cryptographic mechanism with trusted keys."
+      ],
+      [
+        "Choose options with a reason",
+        "SO_REUSEADDR affects address rebinding rules. TCP_NODELAY changes small-write batching. SO_RCVBUF/SO_SNDBUF tune buffers. None defines a record boundary. Test case 2 for truncation, 3 for an unsupported version and 5 for unexpected trailing bytes. A reconnect can replay work already accepted by the peer. Bound retries and design idempotent operations or use durable request IDs."
+      ]
+    ],
+    "links": [
+      [
+        "Inspect the nonblocking connection and deadline example",
+        "native/networks-foundations/loopback.py"
+      ]
+    ],
+    "cards": [
+      [
+        "What follows writability after EINPROGRESS?",
+        "Read SO_ERROR and handle a nonzero pending error."
+      ],
+      [
+        "What should an edge-triggered reader do before sleeping?",
+        "Drain available input until EAGAIN, EOF or a terminal error."
+      ],
+      [
+        "How is 00 03 decoded?",
+        "As (0 × 256) + 3 in network byte order."
+      ],
+      [
+        "Can a valid CRC prove who sent the record?",
+        "No. It detects certain transmission errors and provides no sender authentication."
+      ]
+    ],
+    "quiz": [
+      "The header says 768 bytes but the protocol maximum is eight. Which step comes next?",
+      [
+        "Allocate 768 and wait for the CRC",
+        "Reject the declared length immediately",
+        "Check an imaginary CRC byte beyond the received buffer"
+      ],
+      1,
+      "The header already violates the version’s limit. Validate the bound before allocating or indexing."
+    ],
+    "sources": [
+      [
+        "Linux connect(2) · nonblocking result",
+        "https://man7.org/linux/man-pages/man2/connect.2.html"
+      ],
+      [
+        "Linux poll(2) · readiness and timeouts",
+        "https://man7.org/linux/man-pages/man2/poll.2.html"
+      ],
+      [
+        "Linux epoll(7) · level and edge triggering",
+        "https://man7.org/linux/man-pages/man7/epoll.7.html"
+      ]
+    ],
+    "output": "wire 01 00 03 43 41 4D 82\naccepted\n"
+  },
+  {
+    "id": "net-telemetry-events",
+    "file": "net_telemetry_delivery.cpp",
+    "title": "Did the logger receive a new event or an old state?",
+    "subtitle": "Choose HTTP, WebSocket or MQTT, then follow one telemetry session through reconnect.",
+    "tag": "Application protocols",
+    "time": "15 min",
+    "keywords": "HTTP REST TLS certificate trust WebSocket MQTT broker pubsub QoS retained session clean start reconnect TTL duplicates telemetry",
+    "prerequisites": [
+      "net-stream-framing"
+    ],
+    "quick": [
+      "Choose by conversation",
+      "HTTP fits a request and a response. WebSocket keeps a bidirectional message channel open. MQTT sends publications through a broker to topic subscribers. For a camera-health dashboard decide whether the consumer needs the latest state, an event log, or both. That decision determines how it should handle a reconnect."
+    ],
+    "understand": [
+      [
+        "The notice board and the incident notebook",
+        "A retained MQTT publication is the latest retained value for a topic, like the current value on a notice board. It can seed a new subscription. An event log is an ordered history with a retention policy. A saved session can resume subscriptions and pending QoS traffic within its configured expiry. Its backlog and a retained snapshot have different meanings."
+      ],
+      [
+        "A protocol for each part of the dashboard",
+        "Use an HTTP resource such as GET /cameras/7 for a snapshot. PUT to a known resource has idempotent semantics. A POST recording a new event can require an application idempotency key on retry. WebSocket messages can span several frames and allow either endpoint to speak on the connection. MQTT decouples topic publishers and subscribers through a broker. Distinguish receiving bytes, broker acknowledgment and processing a business event."
+      ],
+      [
+        "Read the delivery tape",
+        "The logger accepts events 40 and 41. A replay of 41 is a duplicate. In the resumed fixture, event 42 arrives at 260 ms with capture time 100 ms. With a freshness limit of 100 ms it is stale. Event 43 arrives aged 30 ms. The sink emits three unique fresh events. In clean-session mode 42 is absent. A retained snapshot can describe 41 again without adding an incident."
+      ]
+    ],
+    "deep": [
+      [
+        "What the QoS promise covers",
+        "QoS 0 provides at-most-once delivery, QoS 1 at-least-once, and QoS 2 exactly-once protocol delivery for a given MQTT exchange. The broker’s outgoing hop negotiates its own QoS. A durable side effect across process crashes needs a stable application identity such as (device, boot epoch, sequence) and an atomic deduplication/commit decision. Expire stored keys against the replay window and bound their memory."
+      ],
+      [
+        "Identity, time and reconnect",
+        "TLS authenticates a server when the client validates the certification path, validity time and expected service identity and the server proves key possession. Use mutual authentication if clients must also present certificates. TLS protects transport in transit. Reconnect with bounded exponential backoff and jitter, revalidate identity, check session-present and expiry, and restore subscriptions when necessary. This fixture’s capture and arrival clocks share an origin."
+      ],
+      [
+        "Try the policy at a boundary",
+        "Enter 0 159, then 0 160. Only the second admits event 42 because age equal to the limit is allowed. Enter 2 300 and inspect the retained snapshot. The accompanying broker exercise runs two local clients on loopback, checks session recovery and sends the same application event twice so you can test deduplication."
+      ]
+    ],
+    "links": [
+      [
+        "Inspect the local MQTT client and broker exercise",
+        "native/networks-foundations/telemetry.cjs"
+      ]
+    ],
+    "cards": [
+      [
+        "What does RETAIN store on one topic?",
+        "The most recent retained publication, subject to expiry or clearing."
+      ],
+      [
+        "Does a clean reconnect guarantee an old event will be replayed?",
+        "No. Replaying history needs a suitable persistent session or application storage."
+      ],
+      [
+        "What is a robust application event key?",
+        "A persistent source identity, a boot/session epoch and an event sequence number."
+      ],
+      [
+        "Which failure can a TLS time check reveal?",
+        "The certificate is outside its validity period according to the validating clock."
+      ]
+    ],
+    "quiz": [
+      "The dashboard subscribes after reconnect and receives a retained temperature of 42 °C. What can it conclude?",
+      [
+        "Exactly one temperature event occurred while disconnected",
+        "All offline events were replayed",
+        "It received the retained state for that topic and must check freshness"
+      ],
+      2,
+      "A retained value supplies a snapshot. It does not encode the number or order of changes during disconnection."
+    ],
+    "sources": [
+      [
+        "RFC 9110 · HTTP semantics",
+        "https://www.rfc-editor.org/rfc/rfc9110.html"
+      ],
+      [
+        "RFC 8446 · TLS 1.3",
+        "https://www.rfc-editor.org/rfc/rfc8446.html"
+      ],
+      [
+        "RFC 6455 · WebSocket",
+        "https://www.rfc-editor.org/rfc/rfc6455.html"
+      ],
+      [
+        "OASIS · MQTT 5.0 specification",
+        "https://docs.oasis-open.org/mqtt/mqtt/v5.0/os/mqtt-v5.0-os.html"
+      ]
+    ],
+    "output": "40 new event age 10 ms\n41 new event age 10 ms\n41 duplicate age 40 ms\n42 stale age 160 ms\n43 new event age 30 ms\nevents 3\n"
+  },
+  {
+    "id": "net-video-playout",
+    "file": "net_video_playout.cpp",
+    "title": "Can this video frame still make its display time?",
+    "subtitle": "Map RTP timestamps to capture time and decide which H.264 frames are complete and on time.",
+    "tag": "Video transport",
+    "time": "15 min",
+    "keywords": "RTP RTCP RTSP H264 NAL FU-A STAP-A sender report jitter timestamps loss reorder playout clock synchronization latency",
+    "prerequisites": [
+      "net-wire-budget",
+      "net-stream-framing"
+    ],
+    "quick": [
+      "Keep three clocks in view",
+      "RTP sequence numbers order packets within one source. RTP timestamps describe media sampling time. Receiver arrivals show when packets reached this observer. RTCP sender reports map media ticks to a reference time. RTSP negotiates and controls a session. Frame age requires a usable mapping between the sender and receiver clocks."
+    ],
+    "understand": [
+      [
+        "A frame can travel in several envelopes",
+        "At 25 fps, frame starts are 40 ms apart. With the H.264 90 kHz RTP clock that is 3,600 ticks. A large NAL unit may be fragmented into FU-A packets in non-interleaved mode. The fragments share the access unit’s RTP timestamp and have distinct sequence numbers. A marker can identify the last packet of an access unit. It cannot tell you that every earlier fragment arrived."
+      ],
+      [
+        "Trace the middle frame",
+        "The sender report anchors 0xfffff000 to capture time zero on the fixture clock. Frame 1 is captured at 40 ms. Its two packets arrive at 75 and 98 ms. Five milliseconds of decode makes it ready at 103 ms. With a 50 ms capture-to-display target its deadline is 90 ms. That complete frame misses display by 13 ms."
+      ],
+      [
+        "Recover from reorder, then decide",
+        "The last frame’s end fragment arrives at 108 ms, before its start at 113 ms. Tracking sequence and fragment identity lets the receiver assemble it at 113 ms and decode by 118 ms. Without both fragments it cannot reconstruct this NAL. The fixture gives each frame an independent decode budget and omits codec dependency losses."
+      ]
+    ],
+    "deep": [
+      [
+        "Sender reports are clock mappings",
+        "Use the RTCP SR pair of NTP reference time and RTP ticks for the same source. Unsigned modular subtraction handles this short trace’s timestamp wrap. Longer runs need sequence/timestamp extension, multiple reports for clock-rate drift, and an error bound for the sender/receiver wall-clock relationship. RTCP receiver reports can summarize loss and interarrival jitter. RTP jitter is a smoothed variation in transit time in timestamp units, not end-to-end display latency."
+      ],
+      [
+        "Choose packetization and control separately",
+        "An H.264 payload can carry one small NAL, aggregate several NALs in a STAP-A packet, or split a large one into FU-A fragments where negotiated. Keep packets inside the path MTU. RTSP SETUP negotiates transport and PLAY starts the session. RTP/RTCP can use UDP ports or an interleaved TCP connection depending on the setup. TCP retransmission can shift a stall into the playout deadline."
+      ],
+      [
+        "Trade delay for usable frames",
+        "Set the delay to 70 ms. All three complete frames now meet their deadlines, and each displayed frame is 20 ms older than under the original target. Drop the final fragment and increase the delay to 100 ms. Two frames can display, but waiting does not reconstruct a missing fragment. The supplied capture contains synthetic RTP/H.264 fragment headers and example bytes for analysis, not a decodable video."
+      ]
+    ],
+    "links": [
+      [
+        "Open the timestamp-wrap and reordering capture",
+        "native/networks-foundations/video-rtp.pcap"
+      ]
+    ],
+    "cards": [
+      [
+        "Which RTP field separates successive packets of one source?",
+        "The sequence number. Several packets can share one frame’s RTP timestamp."
+      ],
+      [
+        "How many ticks per frame at 25 fps and 90 kHz?",
+        "90,000 / 25 = 3,600."
+      ],
+      [
+        "At which moment can a two-fragment NAL be reconstructed?",
+        "After both required fragments are available and their identities and order are established."
+      ],
+      [
+        "What does a larger jitter buffer cost?",
+        "More capture-to-display latency for frames that are presented."
+      ]
+    ],
+    "quiz": [
+      "Frame 1 is ready at 103 ms after the session starts. It was captured at 40 ms. What minimum target delay admits it?",
+      [
+        "63 ms",
+        "103 ms",
+        "40 ms"
+      ],
+      0,
+      "The target is measured from capture. 103 − 40 = 63 ms, and a frame ready exactly at its deadline is accepted."
+    ],
+    "sources": [
+      [
+        "RFC 3550 · RTP and RTCP",
+        "https://www.rfc-editor.org/rfc/rfc3550.html"
+      ],
+      [
+        "RFC 6184 · H.264 RTP payload format",
+        "https://www.rfc-editor.org/rfc/rfc6184.html"
+      ],
+      [
+        "RFC 7826 · RTSP 2.0",
+        "https://www.rfc-editor.org/rfc/rfc7826.html"
+      ]
+    ],
+    "output": "frame 0 capture 0 ms: ready 25, deadline 50, display age 50\nframe 1 capture 40 ms: ready 103, deadline 90, late\nframe 2 capture 80 ms: ready 118, deadline 130, display age 50\ndisplayed 2/3\n"
+  },
+  {
+    "id": "net-serial-traces",
+    "file": "net_serial_trace.cpp",
+    "title": "Read a serial trace one sampling edge at a time",
+    "subtitle": "Decode UART, SPI, I²C and GPIO captures from the levels the receiver actually samples.",
+    "tag": "Board interfaces",
+    "time": "17 min",
+    "keywords": "UART baud framing parity TTL CMOS voltage SPI CPOL CPHA mode CS MOSI MISO I2C ACK NACK pull-up clock stretching GPIO IRQ rising edge logic analyzer",
+    "prerequisites": [],
+    "quick": [
+      "Identify the receiver’s sampling rule",
+      "UART finds a start bit and samples at its configured baud. SPI uses a clock and chip select. I²C uses a shared clock and an address plus acknowledgment. GPIO gives a level or an edge. A logic trace becomes meaningful only when you know which wire, voltage domain, polarity and sample instant it represents."
+    ],
+    "understand": [
+      [
+        "UART spells an S",
+        "In 8E1 there is one start bit, eight data bits least-significant first, one even-parity bit and one stop bit. For 0x53 the data samples are 1 1 0 0 1 0 1 0. Four ones make the parity bit zero. Stop is high. At 115,200 baud, eleven bit periods take about 95.49 µs. Wrong baud or sampling position can corrupt several fields. An even parity bit cannot detect every two-bit change."
+      ],
+      [
+        "SPI has two decisions",
+        "CPOL sets the idle clock level. CPHA selects the first or second active edge for sampling. Modes 0/1 have idle low, modes 2/3 idle high. Modes 0 and 3 sample on rising edges, modes 1 and 2 on falling edges. Check CS polarity, bit order, setup/hold and clock limit against the peripheral. With active-low CS and mode 0, this fixture’s eight rising samples decode to 0xA6. Its known post-falling samples give 0x4C. Real wrong-edge data depends on timing."
+      ],
+      [
+        "I²C counts a ninth clock",
+        "Open-drain devices pull SDA/SCL low and release them for pull-ups to raise them. START is SDA going low while SCL is high. STOP is SDA going high while SCL is high. Seven-bit address 0x48 followed by a write bit yields the transmitted byte 0x90. During the ninth clock the sender releases SDA. Low is ACK and high is NACK. Repeated START lets a register-read sequence keep ownership of the transfer."
+      ]
+    ],
+    "deep": [
+      [
+        "Diagnose from a second observation",
+        "UART stop low is a framing error in this sample. Check baud, format, idle polarity and measured bit time. I²C NACK on the address phase can follow a wrong seven-bit address, unavailable device or electrical fault. Check the address phase separately from later data ACKs. In the stretch case a target holds SCL low an extra 5 µs. Honor the actual observed clock and the controller’s supported timeout."
+      ],
+      [
+        "Choose the interface that meets the job",
+        "A UART console fits asynchronous serial text. SPI can clock bursts to a peripheral with a selected device and often independent transmit/receive data lines. I²C lets slow configuration devices share an addressed bus. GPIO can signal data-ready. Rising-edge interrupts record transitions. Level-sensitive interrupts depend on the asserted level and can reassert until the condition clears. With levels 0,1,1,0,1 there are two rising edges and the final line is high."
+      ],
+      [
+        "From a digital trace to a board decision",
+        "Enter cases 0, 1 and 2 to separate data, parity and stop. Then compare 5, 6 and 7 for ACK, NACK and stretching. Digital replay cannot measure rise time, contention, voltage compatibility or setup/hold margin. For actual measurements read the board’s pinout and I/O voltage specification first. TTL/CMOS-level UART pins and RS-232 signaling require suitable interfaces. Use a common reference where the board documentation specifies it."
+      ]
+    ],
+    "links": [
+      [
+        "Download all nine sampled traces as CSV",
+        "native/networks-foundations/serial-traces.csv"
+      ]
+    ],
+    "cards": [
+      [
+        "In I²C, is 0x90 the seven-bit address in this example?",
+        "No. The address is 0x48. Shift it left and add write bit zero to get 0x90 on the wire."
+      ],
+      [
+        "Which UART field distinguishes case 1 from case 2?",
+        "Case 1 has bad parity. Case 2 has a low stop bit."
+      ],
+      [
+        "What do CPOL and CPHA control?",
+        "The idle clock level and the sampling edge relative to the start of a transfer."
+      ],
+      [
+        "Does a high GPIO sample prove a new rising edge?",
+        "It needs a prior low sample or edge-latched event to establish the transition."
+      ]
+    ],
+    "quiz": [
+      "The first eight SDA bits decode to 0x90, and SDA is high on the ninth SCL pulse. What did the observer see?",
+      [
+        "Read from 0x90 and ACK",
+        "Write to seven-bit address 0x48 and NACK",
+        "Write to seven-bit address 0x90 and ACK"
+      ],
+      1,
+      "The eighth address byte bit is R/W = 0. The remaining seven bits encode 0x48. A high ninth sample means there was no acknowledgment."
+    ],
+    "sources": [
+      [
+        "NXP UM10204 · I²C bus specification",
+        "https://www.nxp.com/docs/en/user-guide/UM10204.pdf"
+      ],
+      [
+        "Linux kernel · SPI introduction",
+        "https://docs.kernel.org/spi/spi-summary.html"
+      ],
+      [
+        "Linux kernel · I²C protocol",
+        "https://docs.kernel.org/i2c/i2c-protocol.html"
+      ],
+      [
+        "Microchip · USART frame formats",
+        "https://onlinedocs.microchip.com/oxy/GUID-B990D80E-52D0-4869-8631-E8A045F89631-en-US-4/GUID-24859506-5273-4ECA-A26F-0DABBF7D777C.html"
+      ],
+      [
+        "Microchip · SPI modes",
+        "https://onlinedocs.microchip.com/oxy/GUID-74578654-4F5F-4B29-9F3C-6C3B1F1DF670-en-US-2/GUID-A7DA5A86-7BEA-4E52-9A30-68D9FEF59332.html"
+      ]
+    ],
+    "output": "UART 0x53, parity ok, stop ok\n"
+  }
+]
+

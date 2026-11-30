@@ -1,0 +1,2 @@
+1 error generated.
+{"passed": 35, "opencl_checks": 18, "gl_checks": 10, "opencl_device": {"platform": "Portable Computing Language", "device": "pthread-AMD EPYC 9V74 80-Core Processor", "device_type": "CPU", "device_version": "OpenCL 3.0 PoCL HSTR: pthread-x86_64-unknown-linux-gnu-znver3", "driver": "3.0-rc2", "opencl_c": "OpenCL C 1.2 PoCL", "max_group": 4096, "local_memory": 524288, "image_support": true, "queue_properties": 3, "pyopencl": "2025.2.7"}, "renderer": "llvmpipe (LLVM 19.1.7, 256 bits)"}

@@ -1,0 +1,35 @@
+{
+  "passed": 5,
+  "results": [
+    {
+      "name": "detection-operators",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "agnostic 0 3\naware 0 2 3\nIoU 0.680672\nmatching 3.100000\n"
+    },
+    {
+      "name": "dense-task-heads",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "Dice 0.500000\nvalid_MAE 1.000000\ndown 4 5\nresize_target 7 9\n"
+    },
+    {
+      "name": "cnn-family-contracts",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "dense_MAC 18874368\nseparable_MAC 2392064\nratio 7.890411\n"
+    },
+    {
+      "name": "attention-contracts",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "query 0 output 1.000000\nquery 1 output 1.500000\nquery 2 output 2.000000\nquery 3 output 2.500000\nglobal_pairs 256\nwindow_pairs 64\n"
+    },
+    {
+      "name": "sequence-state",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "0.000000 0.000000 1\n0.100000 0.393469 0\n0.200000 0.632121 0\n1.200000 0.000000 1\n1.300000 0.393469 0\ncausal 0 3 6 11 16 22 28 34\n"
+    }
+  ]
+}

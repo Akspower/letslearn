@@ -1,0 +1,3 @@
+Construction/delegation lesson integrated with six-step trace, five revision cards, quiz and editable source. Native C++17/20 traces verify normal construction and partial failure (four runs). Browser compiler checks pass for the normal program in both standards. Native exceptions explicitly excluded from browser execution. CPP-08 remains partial pending invariant factory and further construction cases. Nine C++ lessons / 24 overall; accepted progress unchanged.
+
+Validated RGB8 factory added: private constructor, optional result, zero-dimension rejection, pitch/allocation checks, pre-arithmetic overflow guards and checked coordinate access. Native C++17/20 pass. The descriptor does not own storage or assert hardware alignment.

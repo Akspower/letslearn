@@ -1,0 +1,18 @@
+[
+  {
+    "standard": "c++17",
+    "passed": true,
+    "queue_rounds": 20,
+    "items_per_round": 1000,
+    "publication_rounds": 100,
+    "future_result_and_exception": true
+  },
+  {
+    "standard": "c++20",
+    "passed": true,
+    "queue_rounds": 20,
+    "items_per_round": 1000,
+    "publication_rounds": 100,
+    "future_result_and_exception": true
+  }
+]

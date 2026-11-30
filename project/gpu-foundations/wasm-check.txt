@@ -1,0 +1,7 @@
+PASS gpu-residency-and-latency
+PASS cuda-domains-and-build-contract
+PASS cuda-memory-paths-and-pitch
+PASS cuda-access-and-collectives
+PASS cuda-stream-dependency-timeline
+PASS cuda-libraries-and-roofline
+PASS 6 shipped compiler checks

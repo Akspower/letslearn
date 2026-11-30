@@ -1,0 +1,2049 @@
+{
+  "compiler": "Apple clang version 17.0.0 (clang-1700.0.13.5)",
+  "results": [
+    {
+      "file": "camera_fov.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "horizontal FOV: 77.32 deg\nwidth on forward plane: 16.00 m\n"
+    },
+    {
+      "file": "frame_ownership.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "acquire frame 7\ninspect frame 7\nconsume frame 7\nrelease frame 7\nsource empty: true\n"
+    },
+    {
+      "file": "pipeline_queue.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "completed: 136\ndropped: 44\np95 frame age: 153.00 ms\n"
+    },
+    {
+      "file": "tiny_network.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "pooled: 0.250000\nprediction: 0.125000\nloss: 0.382812\ndw: -0.218750\ndb: -0.875000\nafter one SGD step, w: 0.521875 b: 0.087500\n"
+    },
+    {
+      "file": "static_duration.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "1 1\n1 2\n1 3\n"
+    },
+    {
+      "file": "scope_lifetime.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "+ frame 1\n+ frame 2\nborrow 2\n- frame 1\nstill owned 2\n- frame 2\nowner empty true\n"
+    },
+    {
+      "file": "virtual_defaults.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "Derived 1\nDerived 2\nDerived 7\n"
+    },
+    {
+      "file": "virtual_dispatch.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "object Camera\npointer Camera\nreference Camera\nnonvirtual generic\nqualified Sensor\nvalue Sensor\nreference Camera\n"
+    },
+    {
+      "file": "hidden_overload.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "Hidden double\nBase int\nExposed double\n"
+    },
+    {
+      "file": "construction_dispatch.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "Base ctor: Base\nmember ctor\nDerived ctor: Derived\nbody: Derived\nDerived dtor: Derived\nmember dtor\nBase dtor: Base\n"
+    },
+    {
+      "file": "abstract_interface.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "Processor ctor\nDetector ctor\ndetect\nDetector dtor\nProcessor dtor\n"
+    },
+    {
+      "file": "buffer_layout.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "alias 11 pointer 20\nconst views 11 11\narray extent 3\nsum 62\ndistance 3\nspan tail 2 20\npitch 18 allocation 54\ncorrect byte 25 value 61\npacked byte 22 value 56\npadding intact true\n"
+    },
+    {
+      "file": "gpu_index_model.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "groups 4 3 1\nactive 91 padded 53\ncovered once true\n"
+    },
+    {
+      "file": "handoff_model.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "missing kernel 0-4 result complete 6 dependencies false\nwaited kernel 3-7 result complete 9 dependencies true\nat 2 host input reusable false device input reusable false host output ready false\nat 3 host input reusable true device input reusable false host output ready false\nat 7 host input reusable true device input reusable true host output ready false\nat 9 host input reusable true device input reusable true host output ready true\n"
+    },
+    {
+      "file": "value_categories.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "frame: mutable lvalue\nfixed: const view\ntemporary: rvalue overload\nmove(frame): rvalue overload\nnamed Frame&&: mutable lvalue\nmove(named): rvalue overload\nmove(fixed): const view\nids unchanged 7 8 9\n"
+    },
+    {
+      "file": "argument_order.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "0 1\nafter 2\n"
+    },
+    {
+      "file": "copy_move_trace.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "construct 7\ncopy 7\nmove 7\nstate -1 7 7\ncopy assign 7\nmove assign 7\nconstruct 9\ncopy 9\nconst source 9 target 9\ndestroy 9\ndestroy 9\ndestroy 7\ndestroy -1\ndestroy -1\n"
+    },
+    {
+      "file": "sequencing_defined.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "list 0 1 i 2\nshort circuit false i 2\ncomma 30 i 3\nassignment 9 0 9 index 1\n"
+    },
+    {
+      "file": "elision_required.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "construct 7\nready\ndestroy\n"
+    },
+    {
+      "file": "move_if_noexcept.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "nothrow false true\nRisky copy\nSafe move\nRisky move\n"
+    },
+    {
+      "file": "pixel_formats.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "NV12 offsets 8 26 27\nYUV 100 90 180\nRGB 181 70 21\nshared chroma true\nUYVY luma 100 120\nbad plane rejected true\nbad coordinate rejected true\npadding unchanged true\n"
+    },
+    {
+      "file": "convolution.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "output 4 3 3\nweights 72 dense MACs 648\nfirst channel -5 8 5 -5 0 -5 5 -10 9\nother group unchanged true\nbad group rejected true\n"
+    },
+    {
+      "file": "pooling.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "max 6 6 2 4\nindices 5 6 9 10\naverage -0.75 -0.50 -4.75 2.00\ncorner avg exclude -4.00 include -1.00\ncorner max -4.00 wrong zero-pad max 0\nselected max gradient index 5 value 1.00\nunpool original[0] -4.00 reconstructed[0] 0.00\nadaptive intervals [0,2) [1,3) [2,4)\n"
+    },
+    {
+      "file": "tensor_layout.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "source 3 destination 1\ncorrect 25 reshape-only 80\nnormalized -1.608\ntranspose(2,1) 5\nalias changed storage[1] 99\nchannel mean 0.400 wrong trailing mean 0.300\npermutation preserved values true\n"
+    },
+    {
+      "file": "resampling.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "nearest mean 0.000 area mean 0.500\nhalf-pixel source x 0.500\nresized 640 480 padding 0 80\nmodel box 100.000 130.000 300.000 280.000\noriginal box 100.000 50.000 300.000 200.000\n"
+    },
+    {
+      "file": "classification_loss.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "binary probability 0.880797 loss 0.126928 gradient -0.119203\ncategorical loss 0.241311\nclass 0 probability 0.039113 gradient 0.039113\nclass 1 probability 0.785597 gradient -0.214403\nclass 2 probability 0.175290 gradient 0.175290\nwrong extreme binary loss 1000.000000\n"
+    },
+    {
+      "file": "activations.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "sigmoid 0.119203 derivative 0.104994\ntanh -0.964028 derivative 0.070651\nrelu 0.000000 backward convention 0\nsilu -0.238406 derivative -0.090784\nsilu upstream 3.000000 input gradient -0.272353\nsilu finite difference -0.090784\nleakyrelu -0.200000 derivative convention 0.100000\nelu -0.864665 derivative 0.135335\nsoftplus 0.126928 derivative 0.119203\ngelu tanh approximation -0.045402 derivative -0.086099\nmish -0.252501 derivative -0.108355\n"
+    },
+    {
+      "file": "optimizer_steps.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "1 old 4.000000 g 3.000000 m 0.300000 v 0.009000 decay 0.080000 new 3.820000\n2 old 3.820000 g 2.820000 m 0.552000 v 0.016943 decay 0.076400 new 3.643809\n3 old 3.643809 g 2.643809 m 0.761181 v 0.023916 decay 0.072876 new 3.471503\n4 old 3.471503 g 2.471503 m 0.932213 v 0.030001 decay 0.069430 new 3.303167\n5 old 3.303167 g 2.303167 m 1.069309 v 0.035275 decay 0.066063 new 3.138894\n"
+    },
+    {
+      "file": "regression_losses.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "residual 3.000000\nmse 9.000000 gradient 6.000000\nmae 3.000000 gradient convention 1.000000\nhuber 4.000000 gradient 2.000000\nsmoothl1 2.000000 gradient 1.000000\nhuber finite difference 2.000000\n"
+    },
+    {
+      "file": "learning_rate.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "0 rate 0.066667 before 4.000000 after 3.800000\n1 rate 0.133333 before 3.800000 after 3.426667\n2 rate 0.200000 before 3.426667 after 2.941333\n3 rate 0.200000 before 2.941333 after 2.553067\n4 rate 0.198098 before 2.553067 after 2.245408\n5 rate 0.192464 before 2.245408 after 2.005711\n6 rate 0.183315 before 2.005711 after 1.821349\n7 rate 0.171004 before 1.821349 after 1.680895\n8 rate 0.156001 before 1.680895 after 1.574675\n9 rate 0.138886 before 1.574675 after 1.494861\n10 rate 0.120314 before 1.494861 after 1.435322\n11 rate 0.101000 before 1.435322 after 1.391354\n12 rate 0.081686 before 1.391354 after 1.359386\n13 rate 0.063114 before 1.359386 after 1.336704\n14 rate 0.045999 before 1.336704 after 1.321216\n15 rate 0.030996 before 1.321216 after 1.311259\n16 rate 0.018685 before 1.311259 after 1.305444\n17 rate 0.009536 before 1.305444 after 1.302531\n18 rate 0.003902 before 1.302531 after 1.301350\n19 rate 0.002000 before 1.301350 after 1.300748\n"
+    },
+    {
+      "file": "ownership_handles.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "acquire 7\nsource empty 1 borrow 7\nreturn 7\ndestroy 7\nacquire 8\nowners 2\nlocked 8\ndestroy 8\nexpired 1\nnode destroyed\nnode destroyed\n"
+    },
+    {
+      "file": "member_construction.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "construct input\nconstruct output\nbody width 640\ndelegating body\ndevice body\ndestroy output\ndestroy input\n"
+    },
+    {
+      "file": "frame_pool.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "slots 0 1 full -1\nreturns 3 all free\n"
+    },
+    {
+      "file": "function_choices.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "int\ndouble\ntext\nrepeat 7 times 2\nsnapshot 5 live 9\ncounter 1\ncounter 2\nsource empty 1 task 42\n"
+    },
+    {
+      "file": "vector_lifetime.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "reserved, size 0\nstable first 10\nreacquired 10\n10 20 7 7 \nafter erase 20\ncleared size 0\n"
+    },
+    {
+      "file": "image_invariant.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "extent 44 last pixel 41\ninvalid dimensions, pitch, allocation and overflow rejected\n"
+    },
+    {
+      "file": "search_boundary.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "5 -> 0 value 10\n20 -> 1 value 20\n21 -> 3 value 40\n80 -> 5 end\nchecked 420 cases\n"
+    },
+    {
+      "file": "equal_range_count.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "5 range [0,0) count 0\n20 range [1,4) count 3\n30 range [4,4) count 0\n50 range [5,5) count 0\nchecked 420 ranges\n"
+    },
+    {
+      "file": "window_counts.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "1 2 3 3 2 \nchecked 5465 windows\n"
+    },
+    {
+      "file": "top_k.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "9 9 8 \nchecked 8201 selections\n"
+    },
+    {
+      "file": "bounded_ring.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "full accepts 0\npop 10\n20 30 40 \nchecked 49152 queue operations\n"
+    },
+    {
+      "file": "detection_reduce.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "1 90 1\n2 95 2\nchecked 1365 reductions\n"
+    },
+    {
+      "file": "optional_view.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "[0] 0\n[255] 255\n[256] invalid\n[12x] invalid\n[] invalid\nCam\nchecked 1000 numbers\n"
+    },
+    {
+      "file": "template_forward.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "mutable lvalue\nconst lvalue\nrvalue\nextent 3\n"
+    },
+    {
+      "file": "template_contracts.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "dependent 7 sfinae 1 2\ncapacity 4 square 25 generic 6\n"
+    },
+    {
+      "file": "timestamp_matching.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "0 -> 4\n5 -> 6\n256 oracle comparisons; duplicates checked\n"
+    },
+    {
+      "file": "merge_intervals.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "[1,8) [10,12) \nchecked 3375 interval sets\n"
+    },
+    {
+      "file": "bfs_distances.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "0 1 1 2 -1 \nchecked 16384 graph sources\n"
+    },
+    {
+      "file": "sensor_bits.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "raw 3996 signed -100\nchecked 4096 signed fields\n"
+    },
+    {
+      "file": "dp_paths.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "paths around center 2\nchecked 512 obstacle grids\n"
+    },
+    {
+      "file": "dependency_order.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "0 1 2 3 \ncycle accepted 0\nchecked 4096 dependency graphs\n"
+    },
+    {
+      "file": "initialization_types.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "source 9 copy 8\nparen size 3 brace size 2\nzero 0\n"
+    },
+    {
+      "file": "constexpr_traits.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "constant 49 runtime 9\nzero 1 text 0\n"
+    },
+    {
+      "file": "iterator_erase.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "size before erase 5 retained 3\n3 0 5 \nchecked 1093 filters\n"
+    },
+    {
+      "file": "strategy_pipeline.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "accepted 1\nfake calls 1 frame 42\nchecked 5 thresholds\n"
+    },
+    {
+      "file": "layout_compare.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "AoS 6 SoA 6\nchecked 257 sizes\n"
+    },
+    {
+      "file": "library_contracts.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "result missing\nfiltered squares 20 span 20 view 42\nlist 7 first key 1 saved 10\nmilliseconds 1\n"
+    },
+    {
+      "file": "validate_commit.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "invalid accepted 0 width 640\nvalid accepted 1 width 1280\nchecked 25 updates\n"
+    },
+    {
+      "file": "aligned_lifetime.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "construct 7\ndestroy 7\nconstruct 9\ndestroy 9\ntwo lifetimes, one storage region\n"
+    },
+    {
+      "file": "build_boundary.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "80\n"
+    },
+    {
+      "file": "queue_shutdown_model.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "7 8 drained 1\n"
+    },
+    {
+      "file": "publication_model.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "write -> release -> observing acquire -> read\nlegal proof orderings 1\n"
+    },
+    {
+      "file": "async_owner_model.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "caller empty 1\ntask result 42\n"
+    },
+    {
+      "file": "multiple_inheritance.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "rig shared base 1\nfailed pointer cast is null\n"
+    },
+    {
+      "file": "review_regression.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "wrong packed offset 6 fixed 8\nchecked 1120 coordinates\n"
+    },
+    {
+      "file": "c_linkage.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "C linkage result 42\n"
+    },
+    {
+      "file": "optimizer_contract.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "checked 1001 bounded sums\n"
+    },
+    {
+      "file": "build_target_model.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "host adapter -> core: 100\n"
+    },
+    {
+      "file": "contention_model.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "result 4000 shared updates 4000 merge inputs 4\n"
+    },
+    {
+      "file": "backprop.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "forward z1 0.700000\nforward a1 (relu) 0.700000\nforward z2 0.660000\nloss 0.057800\ngrad dL/dz2 -0.340000\ngrad dL/dw2 -0.238000\ngrad dL/db2 -0.340000\ngrad dL/da1 -0.272000\ngrad dL/dz1 (thru relu) -0.272000\ngrad dL/dw1 -0.544000\ngrad dL/db1 -0.272000\ngrad dL/dx  -0.136000\nfinite-diff dL/dw1 -0.544000\nanalytic vs finite-diff error 0.000000\ngradient L2 norm 0.736318\nclip scale 1.000000\ndL/dw1 after clip -0.544000\ngradient after 10 sigmoid-slope multiplications 0.000001\n"
+    },
+    {
+      "file": "normalization.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "=== BatchNorm ===\nchannel 0 mean 3.000000 var 4.000000\n  sample 0 normed -0.999999 out -0.999999\n  sample 1 normed 0.999999 out 0.999999\nchannel 1 mean 4.000000 var 4.000000\n  sample 0 normed -0.999999 out -0.999999\n  sample 1 normed 0.999999 out 0.999999\nchannel 2 mean 5.000000 var 4.000000\n  sample 0 normed -0.999999 out -0.999999\n  sample 1 normed 0.999999 out 0.999999\nchannel 3 mean 6.000000 var 4.000000\n  sample 0 normed -0.999999 out -0.999999\n  sample 1 normed 0.999999 out 0.999999\n=== LayerNorm ===\nsample 0 mean 2.500000 var 1.250000\n  channel 0 normed -1.341635 out -1.341635\n  channel 1 normed -0.447212 out -0.447212\n  channel 2 normed 0.447212 out 0.447212\n  channel 3 normed 1.341635 out 1.341635\nsample 1 mean 6.500000 var 1.250000\n  channel 0 normed -1.341635 out -1.341635\n  channel 1 normed -0.447212 out -0.447212\n  channel 2 normed 0.447212 out 0.447212\n  channel 3 normed 1.341635 out 1.341635\n=== GroupNorm (G=2) ===\nsample 0 group 0 mean 1.500000 var 0.250000\n  channel 0 normed -0.999980 out -0.999980\n  channel 1 normed 0.999980 out 0.999980\nsample 0 group 1 mean 3.500000 var 0.250000\n  channel 2 normed -0.999980 out -0.999980\n  channel 3 normed 0.999980 out 0.999980\nsample 1 group 0 mean 5.500000 var 0.250000\n  channel 0 normed -0.999980 out -0.999980\n  channel 1 normed 0.999980 out 0.999980\nsample 1 group 1 mean 7.500000 var 0.250000\n  channel 2 normed -0.999980 out -0.999980\n  channel 3 normed 0.999980 out 0.999980\n=== RMSNorm ===\nsample 0 rms 2.738615\n  channel 0 normed 0.365148 out 0.365148\n  channel 1 normed 0.730296 out 0.730296\n  channel 2 normed 1.095444 out 1.095444\n  channel 3 normed 1.460593 out 1.460593\nsample 1 rms 6.595454\n  channel 0 normed 0.758098 out 0.758098\n  channel 1 normed 0.909718 out 0.909718\n  channel 2 normed 1.061337 out 1.061337\n  channel 3 normed 1.212957 out 1.212957\n"
+    },
+    {
+      "file": "regularization.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "=== L2 weight decay (adds lambda*w to gradient) ===\nw[0] 0.500000 data_grad 0.300000 reg_grad 0.305000 updated 0.496950\nw[1] -1.200000 data_grad -0.100000 reg_grad -0.112000 updated -1.198880\nw[2] 0.000000 data_grad 0.400000 reg_grad 0.400000 updated -0.004000\nw[3] 2.300000 data_grad -0.800000 reg_grad -0.777000 updated 2.307770\n=== L1 penalty (adds lambda*sign(w) to gradient) ===\nw[0] 0.500000 l1_grad 0.305000\nw[1] -1.200000 l1_grad -0.105000\nw[2] 0.000000 l1_grad 0.400000\nw[3] 2.300000 l1_grad -0.795000\n=== Dropout (p_drop=0.5, inverted scaling) ===\ntraining (mask and scale by 1/keep):\n  act[0] 1.000000 keep 1 out 2.000000\n  act[1] -0.500000 keep 0 out 0.000000\n  act[2] 2.300000 keep 1 out 4.600000\n  act[3] 0.000000 keep 0 out 0.000000\n  act[4] -1.100000 keep 1 out -2.200000\n  act[5] 0.800000 keep 0 out 0.000000\ninference (no dropout, identity):\n  act[0] 1.000000\n  act[1] -0.500000\n  act[2] 2.300000\n  act[3] 0.000000\n  act[4] -1.100000\n  act[5] 0.800000\n=== Overfitting indicator ===\nepoch 0 train 0.900000 val 0.950000\nepoch 1 train 0.600000 val 0.650000\nepoch 2 train 0.400000 val 0.500000\nepoch 3 train 0.250000 val 0.520000 [overfit!]\nepoch 4 train 0.150000 val 0.580000 [overfit!]\nepoch 5 train 0.080000 val 0.670000 [overfit!]\nbest epoch 2 val_loss 0.500000\n"
+    },
+    {
+      "file": "ml_workflow.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "Initial model: w = 0.500000, b = 0.000000\nEpoch 0 Batch MSE loss: 25.175000\nGradients: dL/dw = -27.350000, dL/db = -9.500000\nAfter update: w = 1.867500, b = 0.475000\nVal sample (x=2.5, y=6.0) pred: 5.143750, loss: 0.733164\n"
+    },
+    {
+      "file": "weight_init.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "Layer dimensions: fan_in = 512, fan_out = 256\nXavier / Glorot (tanh / sigmoid):\n  Normal std: 0.051031\n  Uniform limit: +/- 0.088388\nHe / Kaiming (ReLU):\n  Normal std: 0.062500\n  Uniform limit: +/- 0.108253\nVerification He std: 0.062500\n"
+    },
+    {
+      "file": "residual_blocks.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "Input x: 1.200000\nBranch F(x): 0.840000\nSum (F(x) + x): 2.040000\nOutput y: 2.040000\nGradient via branch: 0.700000\nGradient via identity skip: 1.000000\nTotal dL/dx: 1.700000\nZero-branch total grad highway: 1.000000\n"
+    },
+    {
+      "file": "feature_pyramids.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "P5 (size 2, stride 32):\n  5.000000  10.000000\nP4 (size 4, stride 16):\n  5.500000  6.000000  11.500000  12.000000\nP3 (size 8, stride 8):\n  5.550000  5.600000  6.150000  6.200000  11.750000  11.800000  12.350000  12.400000\n"
+    },
+    {
+      "file": "anchor_decode.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "Grid cell: (4, 3), Stride: 16.000000\nDecoded corner coordinates (x1, y1, x2, y2):\n  x1: 40.000000, y1: 40.000000\n  x2: 104.000000, y2: 72.000000\nDecoded center: (72.000000, 56.000000)\nDecoded size: (64.000000, 32.000000)\n"
+    },
+    {
+      "file": "nms_suppression.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "IoU between Box 1 and duplicate Box 2: 0.8948\nIoU between Box 1 and separate Box 4: 0.0000\nInput proposals: 4\nKept detections after NMS (threshold 0.5000):\n  Box 1 (score: 0.9200) [100.0000, 100.0000, 200.0000, 200.0000]\n  Box 4 (score: 0.8800) [300.0000, 300.0000, 400.0000, 400.0000]\n"
+    },
+    {
+      "file": "segmentation_unet.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "Pixel predictions vs targets:\n  Pixel 0: pred=0.900250 (target=1.000000)\n  Pixel 1: pred=0.689974 (target=1.000000)\n  Pixel 2: pred=0.182426 (target=0.000000)\n  Pixel 3: pred=0.047426 (target=0.000000)\nBCE loss: 0.181546\nDice coefficient: 0.832562 (Dice loss: 0.167438)\nCombined segmentation loss: 0.174492\n"
+    },
+    {
+      "file": "vision_attention.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "Attention weights matrix A (rows sum to 1.0):\n  Token 0: [ 0.5065 0.1863 0.3072 ] (sum: 1.0000)\n  Token 1: [ 0.1863 0.5065 0.3072 ] (sum: 1.0000)\n  Token 2: [ 0.3333 0.3333 0.3333 ] (sum: 1.0000)\nContextualized output tokens (A * V):\n  Out 0: [ 5.0648 3.7265 9.2159 0.0000 ]\n  Out 1: [ 1.8632 10.1296 9.2159 0.0000 ]\n  Out 2: [ 3.3333 6.6667 10.0000 0.0000 ]\n"
+    },
+    {
+      "file": "quantization_int8.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "Dynamic range: [-3.500000, 7.800000]\nQuantization Scale: 0.044314, Zero-Point: -49\nQuantized values and recovery error:\n  Float: -3.500000 -> INT8: -128 -> Recovered: -3.500784 (Err: 0.000784)\n  Float:  0.000000 -> INT8:  -49 -> Recovered:  0.000000 (Err: 0.000000)\n  Float:  1.250000 -> INT8:  -21 -> Recovered:  1.240784 (Err: 0.009216)\n  Float:  7.800000 -> INT8:  127 -> Recovered:  7.799216 (Err: 0.000784)\nRoot Mean Squared Quantization Error: 0.004641\n"
+    },
+    {
+      "file": "onnx_parity.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "Unfused pipeline intermediate values:\n  Conv: 3.100000 -> BN: 0.599999 -> ReLU: 0.599999\nFused operator weights:\n  w_fused: 1.499995, b_fused: -2.999989\n  Fused result: 0.599999\nDiscrepancy (Parity check): 0.000000\n"
+    },
+    {
+      "file": "letterbox_alignment.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "scales 0.998440 0.997912\npadding 0 81 0 81\nmapped x1 y1 99.843994 130.895616\nroundtrip error 0.000000\n"
+    },
+    {
+      "file": "eval_metrics.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "Rank | Score  | Result | Precision | Recall\n-----|--------|--------|-----------|-------\n   1 | 0.9500 |   TP   |    1.0000 | 0.2500\n   2 | 0.8800 |   TP   |    1.0000 | 0.5000\n   3 | 0.7200 |   FP   |    0.6667 | 0.5000\n   4 | 0.6500 |   TP   |    0.7500 | 0.7500\n   5 | 0.4000 |   FP   |    0.6000 | 0.7500\nMonotonic envelope AP: 0.6875 (Max possible recall achieved: 0.7500)\n"
+    },
+    {
+      "file": "temporal_smoothing.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "Frame | Raw Score | Smoothed EMA | Alarm Active?\n------|-----------|--------------|--------------\n    0 |    0.1000 |       0.0350 |   Normal  \n    1 |    0.1200 |       0.0648 |   Normal  \n    2 |    0.0800 |       0.0701 |   Normal  \n    3 |    0.9500 |       0.3781 |   Normal  \n    4 |    0.1500 |       0.2982 |   Normal  \n    5 |    0.1000 |       0.2289 |   Normal  \n    6 |    0.8800 |       0.4568 |   Normal  \n    7 |    0.9200 |       0.6189 |   Normal  \n    8 |    0.9500 |       0.7348 |   ALARM!  \n    9 |    0.9300 |       0.8031 |   ALARM!  \n   10 |    0.9000 |       0.8370 |   ALARM!  \n   11 |    0.3000 |       0.6491 |   ALARM!  \n   12 |    0.2000 |       0.4919 |   ALARM!  \nSynthetic sequence policy check: YES\n"
+    },
+    {
+      "file": "distillation.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "Teacher soft probabilities (T=3.0):\n  Class 0: 0.652925\n  Class 1: 0.283760\n  Class 2: 0.063315\nStudent soft probabilities (T=3.0):\n  Class 0: 0.483397\n  Class 1: 0.313407\n  Class 2: 0.203196\nHard CE loss (T=1.0): 0.297735\nDistillation loss (T^2 * KL): 0.848321\nTotal blended loss: 0.683145\n"
+    },
+    {
+      "file": "probability_learning.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "posterior 0.083333\nlikelihood 0.128000\nentropy 0.693147\ncross_entropy 0.916291\nKL 0.223144\n"
+    },
+    {
+      "file": "sampling_batches.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "minority probability 0.500000\nuseful tokens 10\npadded slots 15\nutilization 0.666667\n"
+    },
+    {
+      "file": "dataset_integrity.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "leaked groups before 2\nafter 0\n"
+    },
+    {
+      "file": "classical_baselines.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "slope 2.000000\nintercept 0.000000\nlinear 3.600000\n1NN 4.000000\n"
+    },
+    {
+      "file": "gradient_debugging.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "y 3.000000\ndx 4.500000\ndw 6.000000\nfinite dx 4.500000\nfinite dw 6.000000\nclipped joint norm 1.000000\n"
+    },
+    {
+      "file": "network_anatomy.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "C3 shape 1 64 32 32 bytes 262144\nC4 shape 1 128 16 16 bytes 131072\nC5 shape 1 256 8 8 bytes 65536\ntap bytes 458752\nhead values 9408\n"
+    },
+    {
+      "file": "cnn_families.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "dense parameters 4608\nseparable parameters 656\ndense MACs 4718592\nseparable MACs 671744\nMAC ratio 7.024390\n"
+    },
+    {
+      "file": "training_resume.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "full 3.106447\nresumed 3.106447\nreset momentum 1.897124\nsample mean 3.000000\nmean of batch means 2.500000\n"
+    },
+    {
+      "file": "learning_without_labels.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "pseudo label 1\npseudo label 0\naccepted 2\nQ target 4.700000\nQ updated 1.370000\n"
+    },
+    {
+      "file": "voice_generative.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "probability 0.665241\nprobability 0.244728\nprobability 0.090031\ntop-p count 2\nretained probability 0.731059\nretained probability 0.268941\nKV bytes 4096\n"
+    },
+    {
+      "file": "probability_uncertainty.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "population_cov 1.333333 sample_cov 2.000000\nrow_variance 0.250000 session_variance 0.500000\nzero_mass_ce 0.000000 unsupported_is_infinite 1\n"
+    },
+    {
+      "file": "epoch_accumulation.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "seen 10 updates 2\nw 0.240882 b 0.029463\ninference_x11 2.679167\n"
+    },
+    {
+      "file": "annotation_audit.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "xyxy 2 1 6 3\ninvalid_rejected 1 duplicate_pairs 1 repaired 1\n"
+    },
+    {
+      "file": "augmentation_contracts.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "flipped_box 2 1 5 3\nflipped_keypoint_x 4\ncropped_box 0 1 2 3\nmask_area 6 cropped_area 4\nmixup_target 0.250000 0.750000\ncutmix_source_weight 0.750000\n"
+    },
+    {
+      "file": "sampler_verification.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "minority_expected 0.500000\nvalid 10 allocated 15\nmasked_mean 5.500000 padded_mean 3.666667\n"
+    },
+    {
+      "file": "classical_model_comparison.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "nearest_raw 0 nearest_scaled 1\nregression_at_9 25\n"
+    },
+    {
+      "file": "shared_parameter_network.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "loss 0.021407\nw analytic -0.132847 finite_difference -0.132847\nb analytic -0.121215 finite_difference -0.121215\na analytic -0.086224 finite_difference -0.086224\nc analytic -0.163481 finite_difference -0.163481\nlast_only_is_wrong 1\n"
+    },
+    {
+      "file": "autodiff_paths.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "J 7 2 / 3 3\nJv 5.000000 0.000000\nVJP 11.000000 1.000000\nfinite_difference 11.000000 1.000000\n"
+    },
+    {
+      "file": "gradient_route_audit.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "conv_dx 6 7 -5\nconv_dk 13 21\nmax_pool_dx 0 2 0\navg_pool_dx 0.5 1 0.5\n"
+    },
+    {
+      "file": "activation_contracts.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "hard_sigmoid 0.166667\nhard_swish -0.333333\nslope -0.166667 finite_difference -0.166667\nselu_at_minus1 -1.111331\nprelu_parameter_grad -2.000000\n"
+    },
+    {
+      "file": "loss_contract_audit.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "weighted_ce 0.693147 sample_mean 1.386294\nfocal 0.043322\nsoft_dice 0.200000\ndisjoint_giou_loss 1.333333\nangular_target_logit 12.237475\n"
+    },
+    {
+      "file": "optimizer_state_audit.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "step 1 momentum 0.970000 nesterov 0.943000 adam 0.900000 adamw 0.890000\nstep 2 momentum 0.963000 nesterov 0.956700 adam 0.885548 adamw 0.866648\nstep 3 momentum 0.916700 nesterov 0.875030 adam 0.830604 adamw 0.803037\n"
+    },
+    {
+      "file": "scheduler_replay.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "update 1 lr 0.100000 p 0.980000 q 2.001000\nupdate 2 lr 0.100000 p 0.941000 q 2.002900\nupdate 3 lr 0.100000 p 0.883900 q 2.005610\nupdate 4 lr 0.050000 p 0.846705 q 2.007329\nupdate 5 lr 0.050000 p 0.801229 q 2.009377\nupdate 6 lr 0.050000 p 0.747802 q 2.011720\nupdate 7 lr 0.025000 p 0.717259 q 2.013024\nupdate 8 lr 0.025000 p 0.683021 q 2.014448\nupdate 9 lr 0.025000 p 0.645206 q 2.015979\nupdate 10 lr 0.012500 p 0.624565 q 2.016794\nupdate 11 lr 0.012500 p 0.602237 q 2.017651\nupdate 12 lr 0.012500 p 0.578268 q 2.018548\nresume_error 0.000000\nSWA 3.000000 EMA 2.120000\n"
+    },
+    {
+      "file": "initialization_depth.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "xavier_variance 0.015625 he_variance 0.031250\nideal_layer 1 xavier_q 0.500000 he_q 1.000000\nideal_layer 2 xavier_q 0.250000 he_q 1.000000\nideal_layer 3 xavier_q 0.125000 he_q 1.000000\nideal_layer 4 xavier_q 0.062500 he_q 1.000000\nideal_layer 5 xavier_q 0.031250 he_q 1.000000\nideal_layer 6 xavier_q 0.015625 he_q 1.000000\nmean 1.000000 second_moment 2.500000 variance 1.500000\n"
+    },
+    {
+      "file": "normalization_axes.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "mean 2.375000 biased_var 4.078125 running_mean 0.237500 running_var 1.366071\nx 0.000000 train -0.676069 eval 0.296799\nx 0.250000 train -0.552272 eval 0.510695\nx 0.500000 train -0.428476 eval 0.724590\nx 0.750000 train -0.304679 eval 0.938486\nx 4.000000 train 1.304679 eval 3.719128\nx 4.250000 train 1.428476 eval 3.933023\nx 4.500000 train 1.552272 eval 4.146919\nx 4.750000 train 1.676069 eval 4.360814\n"
+    },
+    {
+      "file": "generalization_experiment.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "best_epoch 2 stop_epoch 4\ndropout 2 0 6 0\noutput_mean 2.000000 input_mean 2.500000\nL1 0.500000 half_L2 0.650000\n"
+    },
+    {
+      "file": "resize_contracts.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "half_pixel\n0.000000 0.142857 0.571429 1.000000 0.571429 0.142857 0.000000\n0.100000 0.214286 0.557143 0.900000 0.557143 0.214286 0.100000\n0.500000 0.500000 0.500000 0.500000 0.500000 0.500000 0.500000\n0.900000 0.785714 0.442857 0.100000 0.442857 0.785714 0.900000\n1.000000 0.857143 0.428571 0.000000 0.428571 0.857143 1.000000\ncorners\n0.000000 0.333333 0.666667 1.000000 0.666667 0.333333 0.000000\n0.250000 0.416667 0.583333 0.750000 0.583333 0.416667 0.250000\n0.500000 0.500000 0.500000 0.500000 0.500000 0.500000 0.500000\n0.750000 0.583333 0.416667 0.250000 0.416667 0.583333 0.750000\n1.000000 0.666667 0.333333 0.000000 0.333333 0.666667 1.000000\n"
+    },
+    {
+      "file": "block_ablation.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "add 1.500000 -1.000000 2.000000 -2.000000\nconcat_channels 8\nfixed_gate 0.500000 -1.000000 1.500000 -2.000000\nresidual_derivative 0.000000\nSPPF_windows 1 5 9 13\n"
+    },
+    {
+      "file": "tiny_perception_graph.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "stage 1 C 4 H 16 W 20\nstage 2 C 8 H 8 W 10\nstage 3 C 16 H 4 W 5\nparameters 1745\nlocations 420 class_values 1260 distance_values 1680\ntap_float64_bytes 17920\n"
+    },
+    {
+      "file": "pyramid_paths.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "weighted 2.333256\ninactive 0.000000\ndouble_size 10 12\ntarget_size 9 11\nadd_channels 4 concat_channels 8\n"
+    },
+    {
+      "file": "detector_contracts.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "distance_box 4.000000 8.000000 28.000000 24.000000\nexpected_bins 1.900000 pixels 15.200000\nDFL 1.436151\ncenterness 0.408248\nanchor_cxcywh 14.000000 8.000000 16.000000 8.000000\n"
+    },
+    {
+      "file": "detection_operators.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "agnostic 0 3\naware 0 2 3\nIoU 0.680672\nmatching 3.100000\n"
+    },
+    {
+      "file": "dense_task_heads.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "Dice 0.500000\nvalid_MAE 1.000000\ndown 4 5\nresize_target 7 9\n"
+    },
+    {
+      "file": "cnn_family_contracts.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "dense_MAC 18874368\nseparable_MAC 2392064\nratio 7.890411\n"
+    },
+    {
+      "file": "attention_contracts.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "query 0 output 1.000000\nquery 1 output 1.500000\nquery 2 output 2.000000\nquery 3 output 2.500000\nglobal_pairs 256\nwindow_pairs 64\n"
+    },
+    {
+      "file": "sequence_state.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "0.000000 0.000000 1\n0.100000 0.393469 0\n0.200000 0.632121 0\n1.200000 0.000000 1\n1.300000 0.393469 0\ncausal 0 3 6 11 16 22 28 34\n"
+    },
+    {
+      "file": "checkpoint_replay.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "full 3.106447\nresumed 3.106447\nmissing_momentum 1.897124\nweighted 1.400000\nworker_mean 1.250000\n"
+    },
+    {
+      "file": "reference_evaluation.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "AP101 0.834983\nBrier 0.158125\nECE_two_bins 0.087500\nIDF1 0.666667\nMOTA 0.666667\n"
+    },
+    {
+      "file": "learning_signal_lab.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "accepted 0 2 3\naudited_precision 0.666667\nQ_nonterminal 1.370000\nQ_terminal 1.100000\n"
+    },
+    {
+      "file": "runtime_parity.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "roundtrip 1\nreshape_equal 0\nNHWC_pixel0 0 12\n"
+    },
+    {
+      "file": "quantization_evidence.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "-2.000000 -8 -0.800000\n-0.200000 -2 -0.200000\n0.000000 0 0.000000\n0.200000 2 0.200000\n2.000000 7 0.700000\nrange -0.800000 0.700000\n"
+    },
+    {
+      "file": "compression_measurements.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "dense_weights 2048\nrank8_weights 768\ndense_FP32_bytes 8192\nzeroed_dense_FP32_bytes 8192\nmedian_ms 3\n"
+    },
+    {
+      "file": "voice_token_workflows.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "CTC 1\nCTC 1 1\nKV_bytes 640\ntop_p 0 1\n"
+    },
+    {
+      "file": "pixel_neighborhoods.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "zero 1 2 2 2 -3\nreplicate 1 2 2 2 1\nreflect101 0 2 2 2 0\ndirect 101606400 separable 29030400\n"
+    },
+    {
+      "file": "edges_and_regions.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "diagonal 3 1\nbridge 2 1\nthreshold 0 0 1\n"
+    },
+    {
+      "file": "features_and_consensus.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "Hamming 4\nratio 0.75 0\nratio 0.9 1\nduplicates 0\ntrials 72 2876\nHarris 0\nHarris -4\nHarris 84\n"
+    },
+    {
+      "file": "inverse_image_maps.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "project 3.333333 1.666667\nroundtrip 2.000000 1.000000\nbilinear 12.500000\ninvalid 1\n"
+    },
+    {
+      "file": "motion_and_flow.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "flow 3 2\nedge_underconstrained 1\npixels_per_second 300\n"
+    },
+    {
+      "file": "stereo_and_depth.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "disparity 20.000 depth 2.000 sigma 0.050\ndisparity 5.000 depth 8.000 sigma 0.800\nraw320_pixels 20.000\ninvalid_zero 1\n"
+    },
+    {
+      "file": "calibration_and_surround.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "curvature 0.000 u 720.000\ncurvature 0.100 u 781.538\nblend 130.000\ncorrected 100.000\nempty_overlap 1\n"
+    },
+    {
+      "file": "clouds_and_registration.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "voxel_indices -1 0 1 2\ntranslation 0.4 -0.2 0.1\nAABB_extent 1 2 3\n"
+    },
+    {
+      "file": "detection_pipeline_contract.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "original 100 50 500 250\nagnostic 0 2\nclass_aware 0 1 2\n"
+    },
+    {
+      "file": "tracking_and_association.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "gain 0.800 posterior 11.600 variance 0.800\nassignment cross cost 3.100\ntentative\nconfirmed\ncoasting\nconfirmed\ncoasting\ncoasting\ndeleted\n"
+    },
+    {
+      "file": "fusion_with_uncertainty.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "independent 11.600 variance 0.800\ndropout 10.000 variance 4.000\nall_missing 1\ninvalid_variance 1\npropagated 11.000\nshared_variance 4.000\n"
+    },
+    {
+      "file": "vectors_and_frames.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "norm 5.000 unit 0.600 0.800\ncross_z 2.000 zero_rejected 1\ndirection 3.000 -1.000 -2.000\npoint 3.500 -1.000 -1.000\n"
+    },
+    {
+      "file": "scene_labels_and_space.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "class 0 IoU 0.333\nclass 1 IoU 0.667\nclass 2 IoU 0.500\nmIoU 0.500\noccupancy 0.500\nPQ_given_matches 0.467\n"
+    },
+    {
+      "file": "driver_state_over_time.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "EAR 0.500\ncoverage 0.833 closed_fraction 0.800\nlongest_known_closure 0.200\ndegenerate_rejected 1\n"
+    },
+    {
+      "file": "probability_and_estimation.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "posterior 0.153846\npositive_event_impossible 1\nsum_variance 19.000000\ninvalid_covariance 1\nindependent_mean_variance 0.400000\n"
+    },
+    {
+      "file": "matrices_and_poses.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "translate_rotate 0 2\nrotate_translate 1 1\nroundtrip 1 0\nquaternion_sign_error 0 zero_rejected 1\n"
+    },
+    {
+      "file": "derivatives_and_solvers.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "slope 2 intercept 1\nrank_rejected 1\nalpha 0.25 after4 2.8125\nalpha 0.5 after4 3\nalpha 1 after4 0\nconstrained 2 gradient -2\n"
+    },
+    {
+      "file": "measurements_and_datasheets.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "pressure_kPa 50.00000 sigma_kPa 0.27386\noutside_range 1\nstep_at_tau 0.63212 bandwidth_Hz 7.95775\n"
+    },
+    {
+      "file": "sampling_and_numerics.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "alias_agrees 1\nFIR_DC_gain 1\nEuler_dt 0.25 after4 0.0625\nEuler_dt 1.1 after4 2.0736\nh 0.100000 derivative -0.840069 error 0.001402\nh 0.010000 derivative -0.841457 error 0.000014\nh 0.001000 derivative -0.841471 error 0.000000\nsmall_increment_lost 1\n"
+    },
+    {
+      "file": "projective_geometry_and_fitting.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "left 20 10 right 0 10\ndepth 2 row_residual 0\ntrials 17 no_inliers_rejected 1\nbehind_camera_rejected 1\n"
+    },
+    {
+      "file": "photons_shutters_and_spectrum.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "signal_e 100.000 SNR 8.944\nsignal_e 400.000 SNR 19.403\nrow_skew_ms 9.990 motion_skew_px 9.990\nexposure_blur_px 2.000\nsaturated 1 stored_charge 500.000\ninvalid_noise 1\n"
+    },
+    {
+      "file": "optics_focus_and_calibration.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "FOV_deg 77.32\nhyper_mm 3208.00 near_mm 763.81 far_mm 1447.65\nfar_infinite 1 invalid_aperture 1\nprojection_u 380.00 cx_shift_error 5.00\n"
+    },
+    {
+      "file": "conversion_and_sensor_clocks.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "LSB_mV 0.805664\ncode 2048 reconstructed_V 1.650403\noverrange_clipped 1 invalid_bits 1\nclock_drift_ms 1.200000 motion_m 0.040000\n"
+    },
+    {
+      "file": "range_return_and_doppler.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "optical_range_m 15.000\nultrasound_m 1.715 radar_resolution_m 0.150\nradial_doppler_Hz 5133.333\nphase_period_m 7.500\ntrue_m 2.000 wrapped_m 2.000\ntrue_m 9.500 wrapped_m 2.000\nnegative_time_rejected 1\n"
+    },
+    {
+      "file": "supporting_sensors_and_health.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "current_A 5.000 shunt_W 0.250\nRTD_temperature_C 50.000\nnormal\nhot\nhot\nhot\nnormal\ninvalid_shunt 1\n"
+    },
+    {
+      "file": "inertial_motion_and_drift.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "velocity_error 0.20000 position_error 1.00000\ngyro_angle_error_deg 1.00000\ngravity_leak_m_s2 0.17115\nwheel_distance_m 0.94248 invalid_CPR 1\ndiff_drive_distance 1.10000 turn_rad 0.40000\n"
+    },
+    {
+      "file": "sensor_links_and_bringup.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "premature_start 0\nready_start 1\nactive_payload_Gbps 2.986\nwrite_16bit_MB_s 497.664 one_read_write_MB_s 995.328\nillustrative_20percent_Gbps 3.583\n"
+    },
+    {
+      "file": "characterize_before_tuning.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "temporal_estimate_DN2 2\nfixed_pattern_cancels 2\nshape_rejected 1\nsignal_DN 200 shot_variance_DN2 400\n"
+    },
+    {
+      "file": "sensor_message_contracts.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "accept last 10\nsequence last 10\ncontract last 10\naccept last 11\ntime last 11\n"
+    },
+    {
+      "file": "raw_packing_and_corrections.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "bytes 0 0 128 255 196\nsamples 0 1 512 1023\ncorrected 200 wrong_order 264\ntruncated_rejected 1 overflow_rejected 1\n"
+    },
+    {
+      "file": "color_tone_and_hdr.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "linear 0.20000 0.20000 0.09000\nencoded 0.48453 0.48453 0.33183\nHDR_radiance 0.80000 all_clipped_unknown 1\n"
+    },
+    {
+      "file": "image_quality_and_temporal_tradeoffs.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "unclipped 0.000000 -0.333333 1.333333 1.000000\ntemporal_step 0.250000 0.437500 0.578125\nvariance_factor 0.142857\nPSNR_peak1_dB 20.000000\n"
+    },
+    {
+      "file": "pipeline_contracts_and_budgets.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "cancel_reclaims_inflight 0\nreuse_before_completion 0\nstale_release 0 new_generation 2\ncancel_before_submit 1\nactive_pool_bytes 49766400\npath_ms 75 slack_ms 25\n"
+    },
+    {
+      "file": "concurrency_and_service_contracts.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "invalid_publish 0 revision 1\nvalid_publish 1\nold_revision 1 new_revision 2\nold_completion accept\nwrong_revision request_mismatch\nafter_restart stale_epoch\n"
+    },
+    {
+      "file": "components_with_testable_contracts.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "before_start not_running\ndecision accept\nactive 0 observer_drops 1\nfailure backend_error active 0\nstrict reject\n"
+    },
+    {
+      "file": "reliability_and_observable_recovery.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "ready\ndegraded\ndegraded\ndegraded\nready\non_time_valid 3/5 p95_ms 120\nheartbeat_fresh 1 progress_stalled 1\nretry_waits_ms 100 200 400 800 total 1500\n"
+    },
+    {
+      "file": "bits_gates_and_datapaths.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "signed_count -1 scaled -0.0625\n0 -> 0\n2047 -> 2047\n2048 -> -2048\n4095 -> -1\nfull_adder sum 1 carry 1\nlittle_endian 4660 big_endian 13330\n"
+    },
+    {
+      "file": "instructions_and_pipeline_hazards.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "ideal_cycles 12 modeled_cycles 17\nCPI_with_fill_drain 2.125\nfunctional_ADD_result 17\n"
+    },
+    {
+      "file": "arm_abi_and_ordering.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "scalar_ABI_result 12 preserved_x19 99\nwrite_w_zero_extends_model 3\nscalar_lane_reference 11 22 33 44\n"
+    },
+    {
+      "file": "addresses_translation_and_dma.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "virtual 0x1234 physical 0x9234 toy_DMA 0xa234\nmissing_rejected 1 permission_rejected 1\n"
+    },
+    {
+      "file": "cache_lines_and_access_patterns.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "one_way_misses 4 two_way_misses 2\n"
+    },
+    {
+      "file": "soc_camera_to_accelerator.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "serial_work_ms 33 stage_limit_groups_s 50\ncombined_ideal_ceiling 40\n"
+    },
+    {
+      "file": "process_memory_and_open_files.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "first AB\nduplicate CD\nfresh_open AB shared_offset 4\n"
+    },
+    {
+      "file": "tasks_scheduling_and_inversion.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "A finish 6 wait 3\nB finish 4 wait 2\nC finish 5 wait 4\n"
+    },
+    {
+      "file": "syscalls_readiness_and_partial_io.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "advanced 2\nretry_same_offset 2\nwait_readiness offset 2\nadvanced 6\ncomplete 1\n"
+    },
+    {
+      "file": "ipc_messages_and_shared_buffers.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "payload 65 66 67\ntruncated_rejected 1 oversized_rejected 1\n"
+    },
+    {
+      "file": "diagnostics_script_contracts.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "publish 0 exit_status 1\nbounded_attempts 3\n"
+    },
+    {
+      "file": "shell_words_and_expansion.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "arg 0 length 4 [tool]\narg 1 length 9 [two words]\narg 2 length 5 [*.log]\narg 3 length 0 []\n"
+    },
+    {
+      "file": "pipelines_redirection_and_jobs.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "2>&1 >out stdout=file stderr=terminal\n>out 2>&1 stdout=file stderr=file\ndefault_status 0 pipefail_status 1\n"
+    },
+    {
+      "file": "scripts_with_cleanup_and_bounds.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "retained_report known-good returned_status 7 cleanup_status 0\npreserved_arguments 4\n"
+    },
+    {
+      "file": "driver_lifetime_and_uapi.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "accepted 1 state 7\naccepted 0 state 7\naccepted 0 state 7\n"
+    },
+    {
+      "file": "boot_to_userspace.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "loader\nhandoff\nkernel\nuserspace\nunknown\n"
+    },
+    {
+      "file": "reproducible_image_contracts.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "boot 1 slot B\nboot 2 slot B\nboot 3 slot A\ntrial B\nconfirmed B\n"
+    },
+    {
+      "file": "kernel_context_and_teardown.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "stopping active 1 free 0\nstopping active 0 free 1\ntask sleep 1 irq sleep 0 raw_spin sleep 0\n"
+    },
+    {
+      "file": "dma_sharing_and_completion.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "dequeue cpu 1\nearly requeue 0\ncompleted requeue 1\nprogram_segments 2 unmap_original_entries 3\n"
+    },
+    {
+      "file": "v4l2_buffer_lifecycle.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "bytesused 19 valid 0\nbytesused 20 valid 1\nbytesused 24 valid 1\nbytesused 25 valid 0\nwrap_delta 1\n"
+    },
+    {
+      "file": "orin_camera_to_inference.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "serial 19.00 ms, ideal 83.33 fps\nserial 27.00 ms, ideal 50.00 fps\nconsumer complete=0 reuse=0\nconsumer complete=1 reuse=1\n"
+    },
+    {
+      "file": "linux_evidence_and_diagnostics.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "strace: inspect open result and errno\nperf: sample on-CPU work\nscheduler tracepoints: wake to run\nKASAN: configured debug kernel\nstate hypothesis and measurement point\n"
+    },
+    {
+      "file": "orin_platform_contract.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "30 fps: 373.248 MB/s\n60 fps: 746.496 MB/s\nbuffer bytes 49766400\n"
+    },
+    {
+      "file": "iq9075_identity_and_engines.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "ready=0\nfields complete=1 (values still require evidence)\n"
+    },
+    {
+      "file": "qualcomm_inference_contract.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "0.23 -> 130 -> 0.20\n20.00 -> 255 -> 12.70\nCPU 8 ms, partition 10 ms\n"
+    },
+    {
+      "file": "v4h_hardware_responsibilities.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "RGB frame 2764800 bytes\nintermediate roundtrip 5529600 bytes/frame\nextra traffic 165.888 MB/s\nA76: application\nR52 lockstep: qualified real-time role\nISP: image formation\nIMR: geometry\nCNN engine: supported inference\n"
+    },
+    {
+      "file": "v4h_graph_to_target.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "16x16: 17984 bytes, fits simplified 16KiB=0\n14x14: 14976 bytes, fits simplified 16KiB=1\n"
+    },
+    {
+      "file": "ros_communication_contracts.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "retained: 3 4 5\ndropped=2\n"
+    },
+    {
+      "file": "ros_frames_and_time.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "base 3.00 -0.20 0.90\nyaw90 0.20 3.00 0.90\n"
+    },
+    {
+      "file": "ros_qos_and_execution.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "reliability pub=0 sub=0 match=1\nreliability pub=0 sub=1 match=0\nreliability pub=1 sub=0 match=1\nreliability pub=1 sub=1 match=1\nvolatile to transient=0\n45ms work at 30Hz overloaded=1\n"
+    },
+    {
+      "file": "ros_record_replay_evidence.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "missing=2 backward_jumps=1\n"
+    },
+    {
+      "file": "simulation_truth_and_step.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "dt=0.100 distance=10.500\ndt=0.010 distance=10.050\nanalytic=10.000\n"
+    },
+    {
+      "file": "gazebo_carla_frame_contract.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "target=41 match=1 stale=1 future=1\nOnly an equal frame is accepted.\n"
+    },
+    {
+      "file": "isaac_and_vehicle_workflows.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "delay 0.2 s: model distance 44.0 m\ndelay 0.5 s: model distance 50.0 m\nIllustrative kinematics, not vehicle validation.\n"
+    },
+    {
+      "file": "measure_power_before_blame.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "load 2 A 4 V 8 W\ncable drop 0.60 V, loss 1.80 W\n"
+    },
+    {
+      "file": "sample_trigger_decode.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "samples/bit 8.681, capture ms 100.000\nsamples/bit 17.361, capture ms 50.000\nLSB-first payload 165\n"
+    },
+    {
+      "file": "console_debug_recovery.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "console available does not imply debug access\nmissing recovery: 0\nall preflight fields: 1 (still follow target procedure)\n"
+    },
+    {
+      "file": "repeatable_camera_bench.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "RMS per 2D point 0.7906 pixels\n"
+    },
+    {
+      "file": "compute_target_capability_matrix.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "required 7 GiB, free 6, budget fits=0\nrequired 7 GiB, free 8, budget fits=1\n"
+    },
+    {
+      "file": "sil_pil_hil_boundaries.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "serial loop 9 ms, 10ms deadline met=1\nserial loop 11 ms, 10ms deadline met=0\ncommand -1\ncommand 1\ncommand 1\n"
+    },
+    {
+      "file": "choose_the_execution_host.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "Linux artifact on Mac native=0\nsame basic target=1 (libraries still unchecked)\n"
+    },
+    {
+      "file": "build_targets_and_artifacts.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "A rebuild=1\nB rebuild=1\nC rebuild=1\nD rebuild=0\n"
+    },
+    {
+      "file": "debug_with_evidence.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "index -1: reject\nindex 0: 10\nindex 3: 40\nindex 4: reject\n"
+    },
+    {
+      "file": "robot_bench_observation_contract.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "queue 40 ms, compute 5 ms, transport 15 ms\ncapture-to-application 60 ms\n"
+    },
+    {
+      "file": "gpu_tools_by_question.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "frame 0 compute [3,10] ms\nframe 1 compute [10,17] ms\nframe 2 compute [17,24] ms\nserial 30 ms, ideal overlap 24 ms\n"
+    },
+    {
+      "file": "camera_video_toolchain.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "active 18, allocated 24, required extent 21 bytes\nbytesused 20 valid=0\nbytesused 21 valid=1\nbytesused 24 valid=1\nbytesused 25 valid=0\n"
+    },
+    {
+      "file": "profile_the_bottleneck.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "ideal overall speedup 1.6667\nsample share 60 percent (not wall-time proof)\nsample share 25 percent (not wall-time proof)\nsample share 15 percent (not wall-time proof)\n"
+    },
+    {
+      "file": "python_contracts_not_glue.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "-1: reject\n0: accept\n7: accept\n8: reject\n"
+    },
+    {
+      "file": "numpy_layout_before_speed.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "0.500000\n0.001961\n-0.500000\n"
+    },
+    {
+      "file": "bounded_python_automation.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "attempts=3\n"
+    },
+    {
+      "file": "datasets_you_can_replay.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "0 ms\n16.5 ms\n33 ms\n"
+    },
+    {
+      "file": "local_object_store_contract.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "wait_ms=300 maximum_model_ms=900\n"
+    },
+    {
+      "file": "services_observable_by_contract.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "missing_sequences=2\n"
+    },
+    {
+      "file": "protocol_tools_by_layer.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "raw=4660 scaled=46.6\n"
+    },
+    {
+      "file": "inspect_models_before_deploying.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "max_abs=0.040\n"
+    },
+    {
+      "file": "vendor_inference_evidence_chain.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "total_ms=7.6\n"
+    },
+    {
+      "file": "reproducible_environment_artifacts.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "clean_s=60 rebuild_s=30\n"
+    },
+    {
+      "file": "requirements_to_test_evidence.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "requirements=3/4 percent=75\n"
+    },
+    {
+      "file": "simulation_tools_one_scenario.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "age=45 reject\nage=25 fresh\nage=5 fresh\n"
+    },
+    {
+      "file": "gpu_residency_and_latency.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "resident_blocks=4 warps=32 occupancy_model=50%\n"
+    },
+    {
+      "file": "cuda_domains_and_build_contract.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "grid=2x2 launched=32 covered=15 inactive=17\n"
+    },
+    {
+      "file": "board_update_recovery_evidence.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "trial failed; remaining=1\ntrial failed; remaining=0\nselect known-good slot\n"
+    },
+    {
+      "file": "cuda_memory_paths_and_pitch.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "active=60 allocation=96 extent=84\nrow0 starts=0\nrow1 starts=32\nrow2 starts=64\n"
+    },
+    {
+      "file": "cuda_access_and_collectives.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "stride=4 partial=6\nstride=2 partial=16\nstride=1 partial=36\nsum=36\n"
+    },
+    {
+      "file": "cuda_stream_dependency_timeline.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "frame=0 complete_ms=12\nframe=1 complete_ms=19\nframe=2 complete_ms=26\nserial_ms=36\n"
+    },
+    {
+      "file": "opencl_discovery_to_kernel.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "groups=16 global=1024 inactive=21\n"
+    },
+    {
+      "file": "cuda_libraries_and_roofline.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "intensity=0.167 bound_GFLOPs=33.333\nintensity=0.250 bound_GFLOPs=50.000\nintensity=100.000 bound_GFLOPs=10000.000\n"
+    },
+    {
+      "file": "cuda_toolchain_evidence.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "bad_index=33\nbad_count=1 fixed_count=0\n"
+    },
+    {
+      "file": "opencl_memory_ownership.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "0: aligned\n8: reject\n16: aligned\n24: reject\n"
+    },
+    {
+      "file": "opencl_events_and_clock.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "submit_delay_ns=30 queue_delay_ns=100 execution_ns=60\n"
+    },
+    {
+      "file": "opencl_portable_optimization.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "partials=16 last_valid=43 last_padding=21\n"
+    },
+    {
+      "file": "opengl_state_to_pixels.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "scale_then_translate=5 translate_then_scale=8\n"
+    },
+    {
+      "file": "gl_images_and_framebuffers.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "useful=15 stride4=16 allocation=48\nlinear half encoded=0.735357\n"
+    },
+    {
+      "file": "gl_streaming_and_compute.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "frame2 before completion=blocked\nslot0 owner=2 slot1 owner=1\n"
+    },
+    {
+      "file": "vulkan_device_and_command_contract.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "family=0 compatible=1\nfamily=1 compatible=0\nfamily=2 compatible=0\nreset while pending=0\nafter completion reset=1\n"
+    },
+    {
+      "file": "egl_images_and_ownership.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "linear NV12 valid=1\nY offset=0 UV offset=322560 allocation=483840\nproducer FD ownership retained; completion tracked separately\n"
+    },
+    {
+      "file": "gles_mobile_contracts.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "bits=10 bound_px=2.0000 observed_px=1.1968\nbits=12 bound_px=0.5000 observed_px=0.1968\n"
+    },
+    {
+      "file": "vulkan_memory_and_image_contract.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "flush [64,192) bytes=128\nbind offset=64 end=164\n"
+    },
+    {
+      "file": "vulkan_dependencies_and_visibility.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "wrong consumer scopes=0\nvertex consumer scopes=1\ncross-family ownership valid=0\ncross-family ownership valid=1\n"
+    },
+    {
+      "file": "vulkan_shaders_and_bindings.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "host type=1 compatible=1\nhost type=2 compatible=0\ngroups=16 guarded=21\n"
+    },
+    {
+      "file": "vulkan_performance_and_portability.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "frames=10 baseline_ms=22.0 candidate_ms=37.0\nframes=40 baseline_ms=88.0 candidate_ms=88.0\nframes=100 baseline_ms=220.0 candidate_ms=190.0\nillustrative median_ms=2.2 max_ms=8.0\n"
+    },
+    {
+      "file": "cross_api_memory_and_fences.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "handoff=0\nhandoff=0\nhandoff=1\nframe_bytes=8294400 copy_bytes_per_s=497664000\n"
+    },
+    {
+      "file": "vulkan_frames_and_presentation.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "out-of-date retains signaled fence=1\nticks=16 elapsed_ns=32\nframe0 owns present semaphore for image=2\n"
+    },
+    {
+      "file": "hpc_scaling_and_efficiency.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "amdahl=4.705882 gustafson=7.300000\nroofline_Gops_s=200.000000\nJ_per_result_A=0.400000 B=0.333333\n"
+    },
+    {
+      "file": "gst_objects_pads_and_ownership.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "parent=1 lookup=1 pad=1 request=1\nafter application cleanup child_alive=1\nafter NULL and parent release child_alive=0\n"
+    },
+    {
+      "file": "gst_caps_and_negotiation.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "direct common formats=0\nafter supported conversion=RGB\ncapsfilter alone converts=0; allocation still separate\n"
+    },
+    {
+      "file": "gst_clocks_segments_and_latency.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "running_ns=2100000000 due_ns=2150000000\narrival=2120000000 lateness_ms=-30\narrival=2180000000 lateness_ms=30\nmodel: rate1 offset0 known timestamps; not camera-to-display measurement\n"
+    },
+    {
+      "file": "gst_states_bus_and_shutdown.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "bounded wait or bus\nlive: continue PLAYING path\ninspect bus error\nEOS resources_open=1\nafter NULL resources_open=0\n"
+    },
+    {
+      "file": "gst_buffers_memory_and_pools.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "shared users=2\nedited=99 original=10\nfree pool slots=0\nafter release=1\n"
+    },
+    {
+      "file": "gst_appsrc_appsink_cpp_bridge.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "owned pixels: 10 20 30 40 50 60\ncopy_bytes=6 original_stride=4\n"
+    },
+    {
+      "file": "gst_hardware_memory_paths.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "NV12 packed_bytes=3110400 copy_bytes_per_s=186624000\ncontracts=7 safe_handoff=0\ncontracts=11 safe_handoff=0\ncontracts=13 safe_handoff=0\ncontracts=14 safe_handoff=0\ncontracts=15 safe_handoff=1\nmodel excludes pitch/modifier/cache overhead; target evidence required\n"
+    },
+    {
+      "file": "gst_queues_backpressure_and_probes.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "policy=0 queue: 0 1 2 rejected=0 evicted=0\npolicy=1 queue: 0 1 2 rejected=3 evicted=0\npolicy=2 queue: 3 4 5 rejected=0 evicted=3\n"
+    },
+    {
+      "file": "vfy_requirements_and_oracles.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "R-SYNC case0 expected=1 observed=1\nR-SYNC case1 expected=0 observed=0\nR-SYNC case2 expected=0 observed=0\n"
+    },
+    {
+      "file": "gst_codecs_rtp_and_jitter.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "ticks_per_frame=3000\nordered sequence: 100 101 102 104\nmissing_packets=1 decoded_frames_lost=not_determined\n"
+    },
+    {
+      "file": "gst_debugging_and_custom_transform.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "row0: 30 255 50 7\nrow1: 60 70 80 9\n"
+    },
+    {
+      "file": "vfy_test_design.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "age=99 skew=4 accept=1\nage=99 skew=5 accept=1\nage=99 skew=6 accept=0\nage=100 skew=4 accept=1\nage=100 skew=5 accept=1\nage=100 skew=6 accept=0\nage=101 skew=4 accept=0\nage=101 skew=5 accept=0\nage=101 skew=6 accept=0\naccepted permutations=24\n"
+    },
+    {
+      "file": "vfy_static_and_runtime_tools.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "int overflow rejected=1\nvalid=42\nwide=2147483648\nowned value=7\n"
+    },
+    {
+      "file": "vfy_levels_and_test_doubles.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "padded mean=35\ntruncated valid=0\ndark\nmissing\nbright\n"
+    },
+    {
+      "file": "vfy_fuzzing_and_recovery.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "valid=1\nprefix0=0\nprefix1=0\nprefix2=0\nprefix3=0\nprefix4=0\nmalformed=0\nrecovery=1\n"
+    },
+    {
+      "file": "vfy_operator_numerics.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "-4 -4 \n-4 -4 \nderivative=6.000000 analytic=6.000000\nnear zero passes=1\n"
+    },
+    {
+      "file": "vfy_coverage_and_mutation.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "weak distinguishing cases=0\nwith equality=1\n111 -> 1\n011 -> 0\n101 -> 0\n110 -> 0\n"
+    },
+    {
+      "file": "vfy_drive_splits.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "t=0.4 TP FP FN TN: 2 1 0 1\nt=0.5 TP FP FN TN: 1 1 1 1\nt=0.7 TP FP FN TN: 1 0 1 2\nBrier mean squared error=0.185625\n"
+    },
+    {
+      "file": "vfy_loss_and_optimizer_state.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "gradient=3.000 buffer=3.000 w=1.700\ngradient=0.000 buffer=2.700 w=1.430\nBCE=0.693 dlogit=-0.500\nfull mean gradient=-10.000 scaled accumulation=-10.000\n"
+    },
+    {
+      "file": "vfy_training_sanity.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "step=0 loss=9.000000 w=0.000000 b=0.000000\nstep=10 loss=0.011822 w=1.987907 b=0.892626\nstep=100 loss=0.000000 w=2.000000 b=1.000000\n"
+    },
+    {
+      "file": "vfy_gpu_oracles.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "groups=3 skipped over two passes=14\nlast=67 guard intact=1 oracle=1\n"
+    },
+    {
+      "file": "vfy_camera_recovery.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "seq 0: visible\nseq 1: black\nseq 3: gap time-regression short-plane\nseq 4: visible\n"
+    },
+    {
+      "file": "vfy_backend_parity.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "pixel 120 center -8 ref -1 restored -1 flip 0\npixel 127 center -1 ref -0.125 restored 0 flip 0\npixel 128 center 0 ref 0 restored 0 flip 0\npixel 129 center 1 ref 0.125 restored 0 flip 1\npixel 140 center 12 ref 1.5 restored 1.5 flip 0\nchanged decisions=1\n"
+    },
+    {
+      "file": "vfy_replay_boundaries.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "tick 0 arrival 1 healthy 1 transition\ntick 1 arrival 1 healthy 1\ntick 2 arrival 0 healthy 1\ntick 3 arrival 0 healthy 1\ntick 4 arrival 0 healthy 0 transition\ntick 5 arrival 1 healthy 1 transition\ntick 6 arrival 1 healthy 1\ntick 7 arrival 1 healthy 1\n"
+    },
+    {
+      "file": "vfy_frame_age.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "p50 age=34 ms\np95 age=38 ms\np99 age=38 ms\noutput FPS=28.57\n"
+    },
+    {
+      "file": "vfy_bounded_stress.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "produced 150 served 65 dropped 81 drained 4\npeak 4 conserved 1 empty 1\n"
+    },
+    {
+      "file": "vfy_workbench_truth.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "after late A: Running\nafter current B: 42\nafter reset: Original source restored\n"
+    },
+    {
+      "file": "vfy_safety_evidence.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "stale 0 monitor 0 stale used 0\nstale 0 monitor 1 stale used 0\nstale 1 monitor 0 stale used 1\nstale 1 monitor 1 stale used 0\nobserved detection fraction 18/20\nA fresh frame can still be obscured by glare.\n"
+    },
+    {
+      "file": "vfy_paired_statistics.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "mean saving 1.167 ms\nsample SD 1.169 ms\ndrives slower under B=1\n"
+    },
+    {
+      "file": "net_wire_budget.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "IP bytes 1228\nMAC frame 1246 B, slot 1266 byte-times\nslot 101.28 us\npayload goodput 94.79 Mbit/s\nlast FCS arrives 802.88 us\n10 ms RTT BDP 125000.00 B\n"
+    },
+    {
+      "file": "net_next_hop.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "IPv4 destination 192.0.2.200 source prefix /25\nARP target 192.0.2.1\nreply from gateway\nUDP frame for 192.0.2.200\n"
+    },
+    {
+      "file": "net_stream_frames.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "record CAM\nrecord OK\nreads 4\nEOF on boundary\n"
+    },
+    {
+      "file": "net_telemetry_delivery.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "40 new event age 10 ms\n41 new event age 10 ms\n41 duplicate age 40 ms\n42 stale age 160 ms\n43 new event age 30 ms\nevents 3\n"
+    },
+    {
+      "file": "net_video_playout.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "frame 0 capture 0 ms: ready 25, deadline 50, display age 50\nframe 1 capture 40 ms: ready 103, deadline 90, late\nframe 2 capture 80 ms: ready 118, deadline 130, display age 50\ndisplayed 2/3\n"
+    },
+    {
+      "file": "net_record_crc.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "wire 01 00 03 43 41 4D 82\naccepted\n"
+    },
+    {
+      "file": "net_serial_trace.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "UART 0x53, parity ok, stop ok\n"
+    },
+    {
+      "file": "net_can_filter.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "0x120 wins at ID bit 3 (LSB is 0)\nspeed 46.60 km/h\nbudget 2.60% of 500 kbit/s\n"
+    },
+    {
+      "file": "net_uds_reply.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "first frame 11 bytes; flow control CTS\npositive 62 F1 A0: SENSOR-7\n"
+    },
+    {
+      "file": "net_csi_counters.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "trigger/start 30/30 lock 1 VC0/VC1 30/0 CRC 0 dequeued 30\nframes delivered within skew budget\n"
+    },
+    {
+      "file": "net_io_boundary.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "observed: USB descriptors\nobserved: UVC driver\nfirst unverified: isochronous bandwidth\n"
+    },
+    {
+      "file": "net_service_age.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "service offer observed\nDDS sample delivered at 72 ms\ncapture age 32 ms; accept\n"
+    },
+    {
+      "file": "net_clock_pairs.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "signed skew 300 us; pair\nsigned skew 300 us; pair\nadmitted 2/2\n"
+    },
+    {
+      "file": "net_trace_diagnosis.cpp",
+      "compiled": true,
+      "exit": 0,
+      "match": true,
+      "stdout": "sent/NIC capture/app 6/6/4\ninspect receive queue overflow\n"
+    }
+  ]
+}

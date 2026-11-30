@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/0bf0a362168c/current/Fieldwork_Engineering_Studio/native/gpu-closure/vulkan_compute.py", line 65, in <module>
+    if __name__=='__main__':print(json.dumps(run('--validation' in sys.argv),indent=2))
+                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/0bf0a362168c/current/Fieldwork_Engineering_Studio/native/gpu-closure/vulkan_compute.py", line 16, in run
+    instance=v.vkCreateInstance(v.VkInstanceCreateInfo(pApplicationInfo=v.VkApplicationInfo(pApplicationName='Fieldwork affine',apiVersion=v.VK_MAKE_VERSION(1,0,0)),ppEnabledLayerNames=['VK_LAYER_KHRONOS_validation'] if validation else []),None)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/fieldwork-gpuclosure-deps/vulkan/_vulkan.py", line 11045, in vkCreateInstance
+    raise exception_codes[result]
+vulkan._vulkan.VkErrorIncompatibleDriver

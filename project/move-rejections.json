@@ -1,0 +1,22 @@
+[
+  [
+    "named rvalue reference is lvalue",
+    "void f(int&&){}int main(){int&& r=3;f(r);}",
+    "compile"
+  ],
+  [
+    "explicit deleted move wins",
+    "#include <utility>\nstruct T{T()=default;T(const T&)=default;T(T&&)=delete;};int main(){T a;T b(std::move(a));}",
+    "compile"
+  ],
+  [
+    "const move-only source",
+    "#include <utility>\nstruct T{T()=default;T(const T&)=delete;T(T&&)=default;};int main(){const T a;T b(std::move(a));}",
+    "compile"
+  ],
+  [
+    "named return needs valid fallback",
+    "struct T{T()=default;T(const T&)=delete;T(T&&)=delete;};T make(){T t;return t;}int main(){T t=make();}",
+    "compile"
+  ]
+]

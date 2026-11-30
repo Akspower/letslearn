@@ -1,0 +1,15 @@
+{
+  "board": "",
+  "soc": "",
+  "carrier_revision": "",
+  "module_revision": "",
+  "bsp": "",
+  "runtime": "",
+  "compiler": "",
+  "model_sha256": "",
+  "input": {"name": "", "shape": [], "layout": "", "dtype": "", "color_order": "", "normalization": "", "resize": ""},
+  "outputs": [],
+  "calibration_provenance": "",
+  "power_and_thermal_conditions": "",
+  "reference_and_target_evidence": []
+}

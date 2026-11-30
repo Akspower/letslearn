@@ -1,0 +1,44 @@
+[
+  {
+    "id": "measurements-and-datasheets",
+    "file": "measurements_and_datasheets.cpp",
+    "standard": "c++17",
+    "output": "pressure_kPa 50.00000 sigma_kPa 0.27386\noutside_range 1\nstep_at_tau 0.63212 bandwidth_Hz 7.95775\n",
+    "sha256": "fa1daa6845ca81ea2551a3fad6d3b6bcf6fc6927393df59f353faea2bd4ac0c5"
+  },
+  {
+    "id": "conversion-and-sensor-clocks",
+    "file": "conversion_and_sensor_clocks.cpp",
+    "standard": "c++17",
+    "output": "LSB_mV 0.805664\ncode 2048 reconstructed_V 1.650403\noverrange_clipped 1 invalid_bits 1\nclock_drift_ms 1.200000 motion_m 0.040000\n",
+    "sha256": "c10cd75893a28e666e36a8f40b5ebed2124c70b39925ba04b1308a527d76a7eb"
+  },
+  {
+    "id": "photons-shutters-and-spectrum",
+    "file": "photons_shutters_and_spectrum.cpp",
+    "standard": "c++17",
+    "output": "signal_e 100.000 SNR 8.944\nsignal_e 400.000 SNR 19.403\nrow_skew_ms 9.990 motion_skew_px 9.990\nexposure_blur_px 2.000\nsaturated 1 stored_charge 500.000\ninvalid_noise 1\n",
+    "sha256": "1b946ad9df2296d2f5c5a8199bc7106894c43f77d2063c716ab98237927dac3f"
+  },
+  {
+    "id": "optics-focus-and-calibration",
+    "file": "optics_focus_and_calibration.cpp",
+    "standard": "c++17",
+    "output": "FOV_deg 77.32\nhyper_mm 3208.00 near_mm 763.81 far_mm 1447.65\nfar_infinite 1 invalid_aperture 1\nprojection_u 380.00 cx_shift_error 5.00\n",
+    "sha256": "595cd782dc81065141d30e6630c7ca3fe1c3986e6dba63df98b54798c3ba905d"
+  },
+  {
+    "id": "range-return-and-doppler",
+    "file": "range_return_and_doppler.cpp",
+    "standard": "c++17",
+    "output": "optical_range_m 15.000\nultrasound_m 1.715 radar_resolution_m 0.150\nradial_doppler_Hz 5133.333\nphase_period_m 7.500\ntrue_m 2.000 wrapped_m 2.000\ntrue_m 9.500 wrapped_m 2.000\nnegative_time_rejected 1\n",
+    "sha256": "799bdc2c0694a1efe9fd5016344197fe210c24e410390d8797a4d3808af562cc"
+  },
+  {
+    "id": "inertial-motion-and-drift",
+    "file": "inertial_motion_and_drift.cpp",
+    "standard": "c++17",
+    "output": "velocity_error 0.20000 position_error 1.00000\ngyro_angle_error_deg 1.00000\ngravity_leak_m_s2 0.17115\nwheel_distance_m 0.94248 invalid_CPR 1\ndiff_drive_distance 1.10000 turn_rad 0.40000\n",
+    "sha256": "e269b9c09fd4e163914b1a3d4109e29fc0537c8c1f4f8d1da54ae4a46c01a946"
+  }
+]

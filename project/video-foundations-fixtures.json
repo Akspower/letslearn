@@ -1,0 +1,37 @@
+[
+  {
+    "id": "gst-objects-pads-and-ownership",
+    "file": "gst_objects_pads_and_ownership.cpp",
+    "standard": "c++17",
+    "output": "parent=1 lookup=1 pad=1 request=1\nafter application cleanup child_alive=1\nafter NULL and parent release child_alive=0\n",
+    "sha256": "00740e71c339f8e1cba0a148f8d297f2f8946e113736592578bd513fdaec687c"
+  },
+  {
+    "id": "gst-caps-and-negotiation",
+    "file": "gst_caps_and_negotiation.cpp",
+    "standard": "c++17",
+    "output": "direct common formats=0\nafter supported conversion=RGB\ncapsfilter alone converts=0; allocation still separate\n",
+    "sha256": "da9836d603aaf32731d3a0c066c7ce69eeb17a5cc20bc039382ae5c4224e3f16"
+  },
+  {
+    "id": "gst-states-bus-and-shutdown",
+    "file": "gst_states_bus_and_shutdown.cpp",
+    "standard": "c++17",
+    "output": "bounded wait or bus\nlive: continue PLAYING path\ninspect bus error\nEOS resources_open=1\nafter NULL resources_open=0\n",
+    "sha256": "ea77972cd13399b8efbba638280ef4b9159944c3a3b3eed5268033370d587599"
+  },
+  {
+    "id": "gst-buffers-memory-and-pools",
+    "file": "gst_buffers_memory_and_pools.cpp",
+    "standard": "c++17",
+    "output": "shared users=2\nedited=99 original=10\nfree pool slots=0\nafter release=1\n",
+    "sha256": "a3584de0e45675754d52d807efe1edfa4bd1107b44c6a8b8ca5c79e60627116b"
+  },
+  {
+    "id": "gst-clocks-segments-and-latency",
+    "file": "gst_clocks_segments_and_latency.cpp",
+    "standard": "c++17",
+    "output": "running_ns=2100000000 due_ns=2150000000\narrival=2120000000 lateness_ms=-30\narrival=2180000000 lateness_ms=30\nmodel: rate1 offset0 known timestamps; not camera-to-display measurement\n",
+    "sha256": "9cfa139674015039738c01710d3ad723d71de370d3b92570471e54ff3e4d75d0"
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "compiler": "c++ (Ubuntu 13.3.0-6ubuntu2~24.04) 13.3.0",
+  "target": "x86_64-linux-gnu",
+  "checks": [
+    {
+      "flags": [
+        "-std=c++17",
+        "-O0"
+      ],
+      "passed": true
+    },
+    {
+      "flags": [
+        "-std=c++17",
+        "-O2"
+      ],
+      "passed": true
+    }
+  ]
+}

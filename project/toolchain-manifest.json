@@ -1,0 +1,36 @@
+{
+  "browsercc": {
+    "name": "browsercc",
+    "version": "0.1.1",
+    "tarball": "https://registry.npmjs.org/browsercc/-/browsercc-0.1.1.tgz",
+    "integrity": "sha512-zKSm2b10XjqRBPkY67rS5FK+YgcXd5CH2GRVwyK2+f7EOQRmHR0IN2lQCvJZQfTytSFbwFmlIpZaxSMFcE+jxw==",
+    "gitHead": "86168bacf0fe7c662e3e65a2e3006ceb159cd0dc"
+  },
+  "browser_wasi_shim": {
+    "name": "@bjorn3/browser_wasi_shim",
+    "version": "0.4.2",
+    "tarball": "https://registry.npmjs.org/@bjorn3/browser_wasi_shim/-/browser_wasi_shim-0.4.2.tgz",
+    "integrity": "sha512-/iHkCVUG3VbcbmEHn5iIUpIrh7a7WPiwZ3sHy4HZKZzBdSadwdddYDZAII2zBvQYV0Lfi8naZngPCN7WPHI/hA==",
+    "gitHead": "4a55f2a519d0ddfa7e4609c42e0c9769c37c9ae8"
+  },
+  "packaged_assets": {
+    "compiler-sysroot.js": {
+      "bytes": 38161207,
+      "sha256": "154e896f3bc7625899d3523c3fd3e7b370b699c7e4dca015179aaa6876289666"
+    },
+    "compiler-clang.js": {
+      "bytes": 56738645,
+      "sha256": "0305c3922fdb299eeb57b5fa3174ea49ced361be225cf86ebc0d16dda15bc688"
+    },
+    "compiler-worker-source.js": {
+      "bytes": 114832,
+      "sha256": "0a6fe243c774fdd94591b4c1973a8fd765e90bbf840983256e85520799cf69f7"
+    },
+    "compiler-lld.js": {
+      "bytes": 30936899,
+      "sha256": "95fc1657a31bfcfc724779345dfee95944c93ba566f87df74cd4bb5438e46b59"
+    }
+  },
+  "clang_revision": "58df0ef89dd64126512e4ee27b4ac3fd8ddf6247",
+  "esbuild_version": "0.28.2"
+}

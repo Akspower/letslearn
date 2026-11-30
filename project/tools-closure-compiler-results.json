@@ -1,0 +1,83 @@
+{
+  "passed": 13,
+  "results": [
+    {
+      "name": "python-contracts-not-glue",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "-1: reject\n0: accept\n7: accept\n8: reject\n"
+    },
+    {
+      "name": "numpy-layout-before-speed",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "0.500000\n0.001961\n-0.500000\n"
+    },
+    {
+      "name": "bounded-python-automation",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "attempts=3\n"
+    },
+    {
+      "name": "datasets-you-can-replay",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "0 ms\n16.5 ms\n33 ms\n"
+    },
+    {
+      "name": "local-object-store-contract",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "wait_ms=300 maximum_model_ms=900\n"
+    },
+    {
+      "name": "services-observable-by-contract",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "missing_sequences=2\n"
+    },
+    {
+      "name": "inspect-models-before-deploying",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "max_abs=0.040\n"
+    },
+    {
+      "name": "vendor-inference-evidence-chain",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "total_ms=7.6\n"
+    },
+    {
+      "name": "protocol-tools-by-layer",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "raw=4660 scaled=46.6\n"
+    },
+    {
+      "name": "requirements-to-test-evidence",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "requirements=3/4 percent=75\n"
+    },
+    {
+      "name": "simulation-tools-one-scenario",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "age=45 reject\nage=25 fresh\nage=5 fresh\n"
+    },
+    {
+      "name": "reproducible-environment-artifacts",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "clean_s=60 rebuild_s=30\n"
+    },
+    {
+      "name": "board-update-recovery-evidence",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "trial failed; remaining=1\ntrial failed; remaining=0\nselect known-good slot\n"
+    }
+  ]
+}

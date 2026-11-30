@@ -1,0 +1,209 @@
+[
+  {
+    "case": "contracts",
+    "standard": "c++17",
+    "mode": "debug",
+    "passed": true,
+    "stdout": "PASS cleanup, strong guarantee, ownership, containers, deduction, ADL and 256 DP oracles\n",
+    "command": [
+      "c++",
+      "-std=c++17",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-pedantic",
+      "-O1",
+      "-g",
+      "-fsanitize=undefined",
+      "-fno-sanitize-recover=all",
+      "/workspace/scratch/0bf0a362168c/current/Fieldwork_Engineering_Studio/native/acceptance/contracts.cpp",
+      "-o",
+      "/tmp/tmpjtt56pl7/test"
+    ]
+  },
+  {
+    "case": "contracts",
+    "standard": "c++17",
+    "mode": "release",
+    "passed": true,
+    "stdout": "PASS cleanup, strong guarantee, ownership, containers, deduction, ADL and 256 DP oracles\n",
+    "command": [
+      "c++",
+      "-std=c++17",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-pedantic",
+      "-O2",
+      "-DNDEBUG",
+      "/workspace/scratch/0bf0a362168c/current/Fieldwork_Engineering_Studio/native/acceptance/contracts.cpp",
+      "-o",
+      "/tmp/tmpjtt56pl7/test"
+    ]
+  },
+  {
+    "case": "contracts",
+    "standard": "c++20",
+    "mode": "debug",
+    "passed": true,
+    "stdout": "PASS cleanup, strong guarantee, ownership, containers, deduction, ADL and 256 DP oracles\n",
+    "command": [
+      "c++",
+      "-std=c++20",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-pedantic",
+      "-O1",
+      "-g",
+      "-fsanitize=undefined",
+      "-fno-sanitize-recover=all",
+      "/workspace/scratch/0bf0a362168c/current/Fieldwork_Engineering_Studio/native/acceptance/contracts.cpp",
+      "-o",
+      "/tmp/tmpjtt56pl7/test"
+    ]
+  },
+  {
+    "case": "contracts",
+    "standard": "c++20",
+    "mode": "release",
+    "passed": true,
+    "stdout": "PASS cleanup, strong guarantee, ownership, containers, deduction, ADL and 256 DP oracles\n",
+    "command": [
+      "c++",
+      "-std=c++20",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-pedantic",
+      "-O2",
+      "-DNDEBUG",
+      "/workspace/scratch/0bf0a362168c/current/Fieldwork_Engineering_Studio/native/acceptance/contracts.cpp",
+      "-o",
+      "/tmp/tmpjtt56pl7/test"
+    ]
+  },
+  {
+    "case": "ascending-DP-mutation",
+    "expected": "regression failure",
+    "passed": true,
+    "diagnostic": "terminate called after throwing an instance of 'std::runtime_error'\n  what():  acceptance contract failed\n"
+  },
+  {
+    "case": "narrowing",
+    "expected": "compile rejection",
+    "passed": true,
+    "command": [
+      "c++",
+      "-std=c++20",
+      "-pedantic-errors",
+      "-fsyntax-only",
+      "/tmp/tmpjtt56pl7/narrowing.cpp"
+    ],
+    "diagnostic": "/tmp/tmpjtt56pl7/narrowing.cpp: In function \u2018int main()\u2019:\n/tmp/tmpjtt56pl7/narrowing.cpp:1:18: error: narrowing conversion of \u20182.5e+0\u2019 from \u2018double\u2019 to \u2018int\u2019 [-Wnarrowing]\n    1 | int main(){int x{2.5};return x;}\n      |                  ^~~\n"
+  },
+  {
+    "case": "ambiguous_overload",
+    "expected": "compile rejection",
+    "passed": true,
+    "command": [
+      "c++",
+      "-std=c++20",
+      "-pedantic-errors",
+      "-fsyntax-only",
+      "/tmp/tmpjtt56pl7/ambiguous_overload.cpp"
+    ],
+    "diagnostic": "/tmp/tmpjtt56pl7/ambiguous_overload.cpp: In function \u2018int main()\u2019:\n/tmp/tmpjtt56pl7/ambiguous_overload.cpp:1:45: error: call of overloaded \u2018f(int)\u2019 is ambiguous\n    1 | void f(long){} void f(double){} int main(){f(1);}\n      |                                            ~^~~\n/tmp/tmpjtt56pl7/ambiguous_overload.cpp:1:6: note: candidate: \u2018void f(long int)\u2019\n    1 | void f(long){} void f(double){} int main(){f(1);}\n      |      ^\n/tmp/tmpjtt56pl7/ambiguous_overload.cpp:1:21: note: candidate: \u2018void f(double)\u2019\n    1 | void f(long){} void f(double){} int main(){f(1);}\n      |                     ^\n"
+  },
+  {
+    "case": "explicit_conversion",
+    "expected": "compile rejection",
+    "passed": true,
+    "command": [
+      "c++",
+      "-std=c++20",
+      "-pedantic-errors",
+      "-fsyntax-only",
+      "/tmp/tmpjtt56pl7/explicit_conversion.cpp"
+    ],
+    "diagnostic": "/tmp/tmpjtt56pl7/explicit_conversion.cpp: In function \u2018int main()\u2019:\n/tmp/tmpjtt56pl7/explicit_conversion.cpp:1:45: error: conversion from \u2018int\u2019 to non-scalar type \u2018X\u2019 requested\n    1 | struct X{explicit X(int){}}; int main(){X x=1;}\n      |                                             ^\n"
+  },
+  {
+    "case": "copy_unique",
+    "expected": "compile rejection",
+    "passed": true,
+    "command": [
+      "c++",
+      "-std=c++20",
+      "-pedantic-errors",
+      "-fsyntax-only",
+      "/tmp/tmpjtt56pl7/copy_unique.cpp"
+    ],
+    "diagnostic": "/tmp/tmpjtt56pl7/copy_unique.cpp: In function \u2018int main()\u2019:\n/tmp/tmpjtt56pl7/copy_unique.cpp:2:51: error: use of deleted function \u2018std::unique_ptr<_Tp, _Dp>::unique_ptr(const std::unique_ptr<_Tp, _Dp>&) [with _Tp = int; _Dp = std::default_delete<int>]\u2019\n    2 | int main(){auto a=std::make_unique<int>(1);auto b=a;}\n      |                                                   ^\nIn file included from /usr/include/c++/14/memory:78,\n                 from /tmp/tmpjtt56pl7/copy_unique.cpp:1:\n/usr/include/c++/14/bits/unique_ptr.h:517:7: note: declared here\n  517 |       unique_ptr(const unique_ptr&) = delete;\n      |       ^~~~~~~~~~\n/tmp/tmpjtt56pl7/copy_unique.cpp:2:51: note: use \u2018-fdiagnostics-all-candidates\u2019 to display considered candidates\n    2 | int main(){auto a=std::make_unique<int>(1);auto b=a;}\n      |                                                   ^\n"
+  },
+  {
+    "case": "missing_typename",
+    "expected": "compile rejection",
+    "passed": true,
+    "command": [
+      "c++",
+      "-std=c++20",
+      "-pedantic-errors",
+      "-fsyntax-only",
+      "/tmp/tmpjtt56pl7/missing_typename.cpp"
+    ],
+    "diagnostic": "/tmp/tmpjtt56pl7/missing_typename.cpp: In function \u2018void f()\u2019:\n/tmp/tmpjtt56pl7/missing_typename.cpp:1:43: error: \u2018p\u2019 was not declared in this scope\n    1 | template<class T> void f(){T::value_type* p; (void)p;} struct X{using value_type=int;};int main(){f<X>();}\n      |                                           ^\n/tmp/tmpjtt56pl7/missing_typename.cpp: In instantiation of \u2018void f() [with T = X]\u2019:\n/tmp/tmpjtt56pl7/missing_typename.cpp:1:103:   required from here\n    1 | template<class T> void f(){T::value_type* p; (void)p;} struct X{using value_type=int;};int main(){f<X>();}\n      |                                                                                                   ~~~~^~\n/tmp/tmpjtt56pl7/missing_typename.cpp:1:31: error: dependent-name \u2018T::value_type\u2019 is parsed as a non-type, but instantiation yields a type\n    1 | template<class T> void f(){T::value_type* p; (void)p;} struct X{using value_type=int;};int main(){f<X>();}\n      |                               ^~~~~~~~~~\n/tmp/tmpjtt56pl7/missing_typename.cpp:1:31: note: say \u2018typename T::value_type\u2019 if a type is meant\n"
+  },
+  {
+    "case": "partial_function_specialization",
+    "expected": "compile rejection",
+    "passed": true,
+    "command": [
+      "c++",
+      "-std=c++20",
+      "-pedantic-errors",
+      "-fsyntax-only",
+      "/tmp/tmpjtt56pl7/partial_function_specialization.cpp"
+    ],
+    "diagnostic": "/tmp/tmpjtt56pl7/partial_function_specialization.cpp:1:54: error: non-class, non-variable partial specialization \u2018f<T*>\u2019 is not allowed\n    1 | template<class T> void f(T){} template<class T> void f<T*>(T*){} int main(){}\n      |                                                      ^~~~~\n"
+  },
+  {
+    "case": "immediate_runtime",
+    "expected": "compile rejection",
+    "passed": true,
+    "command": [
+      "c++",
+      "-std=c++20",
+      "-pedantic-errors",
+      "-fsyntax-only",
+      "/tmp/tmpjtt56pl7/immediate_runtime.cpp"
+    ],
+    "diagnostic": "/tmp/tmpjtt56pl7/immediate_runtime.cpp: In function \u2018int main(int, char**)\u2019:\n/tmp/tmpjtt56pl7/immediate_runtime.cpp:1:69: error: call to consteval function \u2018f(argc)\u2019 is not a constant expression\n    1 | consteval int f(int x){return x;} int main(int argc,char**){return f(argc);}\n      |                                                                    ~^~~~~~\n/tmp/tmpjtt56pl7/immediate_runtime.cpp:1:69: error: \u2018argc\u2019 is not a constant expression\n"
+  },
+  {
+    "case": "concept_rejection",
+    "expected": "compile rejection",
+    "passed": true,
+    "command": [
+      "c++",
+      "-std=c++20",
+      "-pedantic-errors",
+      "-fsyntax-only",
+      "/tmp/tmpjtt56pl7/concept_rejection.cpp"
+    ],
+    "diagnostic": "/tmp/tmpjtt56pl7/concept_rejection.cpp: In function \u2018int main()\u2019:\n/tmp/tmpjtt56pl7/concept_rejection.cpp:2:66: error: no matching function for call to \u2018f(double)\u2019\n    2 | template<std::integral T> T f(T x){return x;} int main(){return f(1.5);}\n      |                                                                 ~^~~~~\n/tmp/tmpjtt56pl7/concept_rejection.cpp:2:29: note: candidate: \u2018template<class T>  requires  integral<T> T f(T)\u2019\n    2 | template<std::integral T> T f(T x){return x;} int main(){return f(1.5);}\n      |                             ^\n/tmp/tmpjtt56pl7/concept_rejection.cpp:2:29: note:   template argument deduction/substitution failed:\n/tmp/tmpjtt56pl7/concept_rejection.cpp:2:29: note: constraints not satisfied\nIn file included from /tmp/tmpjtt56pl7/concept_rejection.cpp:1:\n/usr/include/c++/14/concepts: In substitution of \u2018template<class T>  requires  integral<T> T f(T) [with T = double]\u2019:\n/tmp/tmpjtt56pl7/concept_rejection.cpp:2:66:   required from here\n    2 | template<std::integral T> T f(T x){return x;} int main(){return f(1.5);}\n      |                                                                 ~^~~~~\n/usr/include/c++/14/concepts:107:13:   required for the satisfaction of \u2018integral<T>\u2019 [with T = double]\n/usr/include/c++/14/concepts:107:24: note: the expression \u2018is_integral_v<_Tp> [with _Tp = double]\u2019 evaluated to \u2018false\u2019\n  107 |     concept integral = is_integral_v<_Tp>;\n      |                        ^~~~~~~~~~~~~~~~~~\n"
+  },
+  {
+    "case": "ambiguous_base",
+    "expected": "compile rejection",
+    "passed": true,
+    "command": [
+      "c++",
+      "-std=c++20",
+      "-pedantic-errors",
+      "-fsyntax-only",
+      "/tmp/tmpjtt56pl7/ambiguous_base.cpp"
+    ],
+    "diagnostic": "/tmp/tmpjtt56pl7/ambiguous_base.cpp: In function \u2018int main()\u2019:\n/tmp/tmpjtt56pl7/ambiguous_base.cpp:1:73: error: \u2018B\u2019 is an ambiguous base of \u2018D\u2019\n    1 | struct B{};struct L:B{};struct R:B{};struct D:L,R{};int main(){D d;B* b=&d;(void)b;}\n      |                                                                         ^~\n"
+  }
+]

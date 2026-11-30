@@ -1,0 +1,7 @@
+PASS cuda-toolchain-evidence
+PASS opencl-discovery-to-kernel
+PASS opencl-memory-ownership
+PASS opencl-events-and-clock
+PASS opencl-portable-optimization
+PASS opengl-state-to-pixels
+PASS 6 shipped compiler checks

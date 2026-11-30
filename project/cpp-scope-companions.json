@@ -1,0 +1,282 @@
+[
+  {
+    "topic": "CPP-01",
+    "title": "From text to a running process",
+    "mechanism": "Preprocessing expands includes and macros; parsing and semantic analysis check language rules; optimization transforms an intermediate representation; code generation and assembly produce object files. Linking resolves references and applies relocations. The loader maps an executable and its shared dependencies before main. Headers normally declare interfaces, while source files supply definitions. Include guards prevent duplicate textual inclusion inside one translation unit, not duplicate external definitions across units. Templates and inline definitions have their own consistency requirements. A compilation database records the actual flags and include paths used for each source file.",
+    "analogy": "Object files are components with labelled connectors. A component can pass inspection while final assembly still has an unmatched connector; the linker does not understand ownership or application intent.",
+    "failure": "A missing header, invalid overload, unresolved symbol and missing shared library are failures at different stages. A successful build does not establish runtime correctness.",
+    "practice": "Run native/advanced/compiler_experiments.py to retain evidence for preprocessing, assembly, object symbols, LTO and PGO. In native/build, remove one definition in a copy and identify the failed stage.",
+    "answer": "The compiler can validate one translation unit without resolving every external definition. Fix the definition or dependency at the stage that failed rather than randomly adding includes.",
+    "source": "lex.phases"
+  },
+  {
+    "topic": "CPP-02",
+    "title": "Choose the arithmetic domain first",
+    "mechanism": "Types define ranges, signedness and conversion ranks. Small integer operands commonly promote to int; mixed signed/unsigned operands can convert a negative value to a large positive value. Unsigned arithmetic is modulo 2^N, while signed overflow is undefined. A shift count must be nonnegative and smaller than the promoted operand width; signed shifting has further restrictions. Cast bytes to a suitable unsigned type before assembling sensor fields. Byte endianness and bit numbering are different conventions. Floating point introduces rounding, infinities and NaNs: NaN is unequal to itself, and a tolerance must reflect the numerical error budget rather than one universal epsilon.",
+    "analogy": "A measuring scale has a limited domain. The program must choose whether an out-of-range input is rejected, saturated or handled with explicitly defined modular arithmetic.",
+    "failure": "Assigning a*b to int64_t does not widen an overflowing int multiplication that already happened. Comparing a negative index with size() can change the comparison domain.",
+    "practice": "Predict -1 < 1u. Decode a signed sensor field with an explicit width and byte order. Test zero, maximum, minimum and malformed inputs.",
+    "answer": "The ordinary int/unsigned comparison converts -1 to unsigned and is false. Validate sign before converting a size, and widen an operand before arithmetic while checking the widened range.",
+    "source": "expr.arith.conv"
+  },
+  {
+    "topic": "CPP-03",
+    "title": "Initialization and deduction are operations",
+    "mechanism": "Braces prefer initializer_list constructors when viable and reject many narrowing conversions; parentheses may choose a count/value constructor. const limits modification through a type; const pointer and pointer-to-const constrain different objects. volatile is not inter-thread synchronization. auto usually drops top-level const and references, while auto& retains reference binding. decltype(name) follows the declared type; decltype((expression)) follows value category and can produce a reference. decltype(auto) preserves that difference. Default-initialization and value-initialization differ for scalar values. Read only initialized values; storage duration alone does not tell you every initialization rule.",
+    "analogy": "A declaration attaches a contract to a particular handle or object. Making one handle read-only does not necessarily prevent another handle from changing the object.",
+    "failure": "Returning decltype(auto) with a parenthesized local can return a dangling reference. auto x={1,2} creates an initializer_list, not a vector.",
+    "practice": "For const int n=3, classify auto a=n, auto& b=n, decltype(n) c=4 and decltype((n)) d=n. Compare vector<int>(3,7) with vector<int>{3,7}.",
+    "answer": "a is int, b is const int&, c is const int and d is const int&. The vectors contain three sevens versus the two values 3 and 7.",
+    "source": "dcl.init"
+  },
+  {
+    "topic": "CPP-07",
+    "title": "Resolve the call, then audit the capture",
+    "mechanism": "Overload resolution gathers candidates, checks viability, and compares conversion sequences and formal tie-breakers. Return type alone cannot distinguish ordinary overloads. Default arguments are supplied at the call site and do not create a new function type. Templates participate alongside non-template functions; do not treat overload resolution as one universal numeric scoring table. A lambda is an object with an operator() and captured state: [x] copies, [&x] borrows, and [p=std::move(p)] can transfer ownership. Capturing this stores a pointer and does not extend the object lifetime. mutable permits changes to by-value captures. std::function erases callable type with copyability and possible allocation costs.",
+    "analogy": "The overload selects the socket; captures pack the tools that travel with the callback. A correct socket match does not keep borrowed tools alive.",
+    "failure": "A queued callback can dangle after a local variable or its enclosing object dies, even with no explicit new or delete in the lambda.",
+    "practice": "Compare overloads for int, double and const char* with 1, 1.0 and nullptr. Replace an asynchronous reference capture with an owning init-capture and explain the lifetime change.",
+    "answer": "The first two select exact numeric types; nullptr converts to the pointer overload here. Owning a captured resource does not extend unrelated borrowed lifetimes.",
+    "source": "over.match"
+  },
+  {
+    "topic": "CPP-08",
+    "title": "Make the invariant true before use",
+    "mechanism": "A class invariant states what must hold for every externally usable object. Establish it during construction and preserve it in mutating operations. Bases initialize before members; members initialize in declaration order regardless of initializer-list order. The body runs afterward. Delegating constructors reuse another constructor of the same class. In-class member initializers provide defaults; explicit prevents unwanted implicit conversions through eligible constructors/conversion functions. Reference members still borrow lifetime and must bind during initialization. Access control restricts names, not physical memory access. Prefer composition unless there is a substitutable is-a contract.",
+    "analogy": "A workshop should open only after its machinery is installed. Reordering the opening speech does not change the installation order.",
+    "failure": "An earlier-declared member initialized using a later-declared member can read an uninitialized value. When construction throws, the incomplete most-derived object\u2019s destructor does not run.",
+    "practice": "Design checked image dimensions and stride\u00d7height. Inject a failure after one resource member constructs, then identify every destructor that must run.",
+    "answer": "Completed base/member subobjects unwind in reverse construction order. Put resource ownership into member objects so partial construction cleanup follows RAII.",
+    "source": "class.base.init"
+  },
+  {
+    "topic": "CPP-10",
+    "title": "Ownership is a graph with a release rule",
+    "mechanism": "unique_ptr owns exclusively and can use a custom deleter for non-delete resources. shared_ptr copies share a control block; copying a raw address does not share ownership. Distinct shared_ptr handles can manipulate their common ownership count concurrently, but the same handle needs atomic operations or locking for concurrent mutation. Ownership bookkeeping does not synchronize mutable payload access. weak_ptr observes without retaining the managed object; lock attempts to acquire a strong owner. Strong cycles prevent release. make_shared may co-allocate object and control block, so weak owners can retain that allocation after object destruction. An aliasing shared_ptr may expose a subobject while owning another object.",
+    "analogy": "A claim ticket keeps a resource alive; it does not serialize what every ticket holder does with that resource.",
+    "failure": "Two independently constructed shared_ptr handles from the same raw pointer can double-delete. shared_ptr(this) is not a substitute for a correctly established enable_shared_from_this relationship.",
+    "practice": "Draw a parent/child cycle, replace a non-owning back-edge with weak_ptr, and predict destruction. Run native/exercises/snapshot.cpp and distinguish publication from final release.",
+    "answer": "A reader already holding a strong owner retains the old snapshot after replacement. Break cycles according to ownership intent; use const payloads or a separate data-access protocol.",
+    "source": "util.smartptr"
+  },
+  {
+    "topic": "CPP-11",
+    "title": "Storage, alignment and lifetime are separate",
+    "mechanism": "Allocation obtains storage; construction begins an object lifetime. new T normally combines allocation and construction, while placement new constructs in supplied storage. delete combines destruction with the matching deallocation contract. malloc/free do not perform arbitrary class construction/destruction. Alignment constrains valid addresses. Padding is not a portable serialization format. Permitted character/byte access can inspect object representation, but reinterpret_cast does not create a live object or waive aliasing rules. Standard-layout and trivially-copyable are distinct traits. C++20 bit_cast copies representation between suitable equally sized trivially copyable types; it is not numeric conversion. Pools add capacity, fragmentation and lifetime bookkeeping obligations.",
+    "analogy": "Allocated floor space is not an installed machine. An address must have suitable alignment and contain the right live object before it is used.",
+    "failure": "A pointer cast over bytes is not sufficient evidence of safe zero-copy. memcmp on structs can compare padding rather than logical values.",
+    "practice": "Trace allocate, construct, use, destroy and deallocate. For a frame pool define exhaustion, alignment, outstanding leases and shutdown before timing it.",
+    "answer": "Every constructed object needs appropriate destruction and its storage must outlive all uses. A storage address and a live typed object are different facts.",
+    "source": "basic.life"
+  },
+  {
+    "topic": "CPP-14",
+    "title": "Subobjects explain casts and ABI layout",
+    "mechanism": "Repeated non-virtual inheritance creates distinct base subobjects; an ambiguous base conversion requires selecting a path. Virtual inheritance gives a shared virtual-base subobject initialized by the most-derived constructor. dynamic_cast supports checked down/cross casts on suitable polymorphic types: pointer failure yields null and reference failure throws bad_cast. static_cast does not provide that runtime dynamic-type check. typeid on a polymorphic glvalue can report dynamic type; implementation type names are not stable portable identifiers. Typical ABIs use vptrs, vtables, offsets and adjustment thunks, but the standard specifies behavior, not one mandatory layout. Optimization may devirtualize a call.",
+    "analogy": "A multi-role device can contain separate interfaces. Virtual inheritance determines whether a common base is shared, not whether every field or interface becomes identical.",
+    "failure": "Guessing layout from sizeof or one compiler\u2019s vtable is not portable. reinterpret_cast cannot replace a checked cross-cast.",
+    "practice": "Compare the Rig/Camera/Clock virtual diamond with a non-virtual version. Predict ambiguous conversions and distinguish pointer cast failure from reference cast failure.",
+    "answer": "The inheritance graph and actual dynamic object determine valid checked casts. Treat layout inspection as evidence for the recorded compiler and target only.",
+    "source": "class.mi"
+  },
+  {
+    "topic": "CPP-15",
+    "title": "Specify the promised state after failure",
+    "mechanism": "Exceptions transfer control while unwinding destroys completed automatic objects. RAII composes cleanup. The basic guarantee preserves invariants without leaks; the strong guarantee preserves observable state on failure; the no-throw guarantee promises no escaping exception. Candidate-then-commit can provide the strong guarantee only if commit has the required failure behavior. Destructors should not let exceptions escape. An exception escaping noexcept invokes termination. Catch by const reference to preserve identity. Status codes, optional and expected-style results offer other error contracts but still require caller handling. Assertions may disappear in release builds and are not input validation.",
+    "analogy": "A transaction can reject a candidate before replacing the live state, provided the final replacement itself has the promised guarantees.",
+    "failure": "Mutating live state before a throwing allocation can invalidate a strong-guarantee claim. Container swap is not universally no-throw for every allocator policy.",
+    "practice": "Inject failure at each candidate-building stage, compare the original state, and test rejected input in a release build with assertions disabled.",
+    "answer": "Test cleanup and invariants as well as the returned error. Separate expected input rejection from violated internal assumptions.",
+    "source": "except"
+  },
+  {
+    "topic": "CPP-16",
+    "title": "Templates have dependency and instantiation rules",
+    "mechanism": "A template defines a family of declarations. Deduction extracts arguments; constraints can restrict them. In the relevant deduction context T&& is a forwarding reference: reference collapsing and forward<T> preserve the caller\u2019s category. A named rvalue-reference variable is an lvalue expression. Class templates permit partial specialization; function templates do not, so use overloads or helper classes. typename identifies dependent types, and template disambiguates a dependent template member. Non-dependent lookup generally occurs at definition; dependent lookup has additional rules including ADL. Definitions commonly need visibility at instantiation unless deliberate explicit instantiation establishes the boundary.",
+    "analogy": "A recipe is checked partly when written and partly when the selected ingredients become known. It is not textual macro replacement.",
+    "failure": "Unconditional move on a forwarding parameter can steal from lvalue callers. A declaration-only template header can leave needed definitions unavailable.",
+    "practice": "Load the dependent-name scenario in template-forward. Change Source::value_type and compare forward<T>(x) with move(x). Predict specialization and SFINAE participation.",
+    "answer": "Forward uses deduced T to preserve category; move offers an xvalue regardless of the original caller category. Dependent-name syntax tells the parser how a name is intended.",
+    "source": "temp"
+  },
+  {
+    "topic": "CPP-17",
+    "title": "Participation and constant evaluation differ",
+    "mechanism": "Traits ask compile-time properties. SFINAE removes candidates for qualifying substitution failures in immediate contexts; errors deep inside an instantiated body are not automatically soft failures. Concepts and requires-expressions express requirements, but syntactic satisfaction does not prove semantic laws such as strict weak ordering. Constraint subsumption has formal identity rules, so similar-looking boolean expressions are not always interchangeable. constexpr permits constant evaluation when its conditions are met, but a call may execute at runtime. consteval requires immediate evaluation for relevant calls. if constexpr discards a branch during instantiation; an ordinary if does not. C++20 templated lambdas expose explicit template parameters.",
+    "analogy": "A concept is an admission rule, constexpr a capability, and consteval an evaluation requirement. Admission alone does not establish correct behavior.",
+    "failure": "A requirement that a+b compiles does not establish associativity or safe overflow behavior. Treating all template errors as SFINAE hides real body failures.",
+    "practice": "Run the checked_area exercise and its signed, mixed-type and bool rejections. Replace if constexpr with if in a type-dependent branch.",
+    "answer": "An ordinary-if branch still needs to be well-formed in the instantiated function. A discarded constexpr-if branch avoids instantiating its dependent code.",
+    "source": "temp.constr"
+  },
+  {
+    "topic": "CPP-18",
+    "title": "Choose a container with its invalidation rules",
+    "mechanism": "vector is contiguous, with amortized constant-time append; reallocation invalidates element handles. Insertion/erase without reallocation can still invalidate positions at or after the change. reserve creates capacity, not elements. string owns contiguous characters; small-string optimization is an implementation detail. deque provides segmented random access with operation-specific iterator/reference rules. list preserves other element handles across insertion or erasure elsewhere, at the cost of allocations and locality. map/set provide ordered traversal and logarithmic lookup. Unordered lookup is average constant and worst linear; rehash invalidates iterators but not pointers/references to surviving elements. Hash/equality must agree and ordering predicates must obey strict weak ordering.",
+    "analogy": "A stable house address does not imply every road-map iterator remains valid after the neighbourhood changes.",
+    "failure": "map::operator[] can insert when used merely for inspection. A <= comparator violates irreflexivity; an approximate floating comparator can violate transitivity.",
+    "practice": "Run the library-contracts scenario. Explain each saved handle across list insertion and unordered-map rehash. Compare find/at/operator[] behavior.",
+    "answer": "Validity belongs to the exact operation and handle type. Choose by order, ownership, access pattern, memory budget and measured workload, not just one Big-O label.",
+    "source": "containers"
+  },
+  {
+    "topic": "CPP-19",
+    "title": "Ranges describe access, not automatic ownership",
+    "mechanism": "Iterator categories express capabilities: input, forward, bidirectional, random access and contiguous have different contracts. Algorithms also need semantic preconditions: sort needs a suitable strict weak ordering; lower_bound needs partitioning. [first,last) excludes the endpoint. remove compacts and returns a logical end; erase changes size. Range algorithms may return dangling for some temporary non-borrowed ranges. Views often lazily adapt and borrow source storage. borrowed_range decouples iterator validity from the range object\u2019s lifetime, not from the underlying data lifetime. Filter views can cache a beginning, so mutation and predicate consistency require review.",
+    "analogy": "A view is a query over shelves, not necessarily a box of copied results. Delaying the query changes when source values must remain valid.",
+    "failure": "Returning a view referring to a local vector dangles. A comparator that changes its answers during sorting violates the algorithm contract.",
+    "practice": "Filter even values, square them, then mutate a span over the same vector. Explain why the recorded total was computed before the mutation. Materialize an independent snapshot when needed.",
+    "answer": "Laziness shifts when reads occur. Materializing a vector adds allocation/copy work but gives independent ownership and snapshot semantics.",
+    "source": "ranges"
+  },
+  {
+    "topic": "CPP-20",
+    "title": "Absence, alternatives, errors and borrowed views",
+    "mechanism": "optional<T> represents possible absence, not its cause. variant stores one discriminated alternative; visit/get_if avoid assuming its type, and some throwing changes can leave it valueless_by_exception. expected<T,E> is a C++23 value-or-error type, not a C++20 feature. span<T> is a C++20 sized view over contiguous elements. string_view need not end in a null character. Neither extends storage lifetime. chrono distinguishes durations, clock time_points and clock types: integer duration_cast can truncate, steady_clock suits elapsed intervals, and system_clock may be adjusted. tuple/pair package values; a named domain struct can better communicate meaning.",
+    "analogy": "Choose the envelope: an empty slot, one of several payloads, value-or-error, or a borrowed window. These encode different contracts.",
+    "failure": "Passing arbitrary string_view.data() to a C-string API can read beyond the view. Mixing timestamp units can create plausible but wrong synchronization results.",
+    "practice": "Run library_contracts.cpp in C++20 and native/advanced/expected.cpp in C++23. Explain 1500 microseconds becoming 1 millisecond and how to preserve its fractional part.",
+    "answer": "Use a suitable floating duration when a fractional quantity is wanted. Borrowed views need live storage; use owning data for asynchronous retention unless lifetime is otherwise guaranteed.",
+    "source": "utilities"
+  },
+  {
+    "topic": "CPP-21",
+    "title": "Shutdown belongs in the thread protocol",
+    "mechanism": "A joinable std::thread must be joined or detached before destruction; otherwise destruction terminates. Detaching does not remove lifetime obligations. C++20 jthread requests stop and joins on destruction; cancellation is cooperative. A stop-aware condition_variable_any wait observes a stop_token. Ordinary waits need predicates because wakeups can be spurious and notifications do not retain an event count. Predicate state changes and inspection must follow the mutex protocol. scoped_lock can acquire multiple mutexes with deadlock avoidance, but cannot eliminate cycles involving callbacks, external resources or waits. Race freedom, deadlock freedom, fairness and bounded latency are distinct properties.",
+    "analogy": "A stop request is a cancellation letter, not a power switch. A waiting worker needs an appropriate way to notice it.",
+    "failure": "Joining while holding a mutex needed by the worker can deadlock. Synchronization storage must outlive every thread that accesses it.",
+    "practice": "Run advanced_contracts.cpp. Trace stop arriving before wait and while waiting. Explain why both reader and writer conditions must wake when a bounded queue closes.",
+    "answer": "The token retains requested state, and stop-aware waiting combines it with the predicate. Explicit completion and member lifetime ordering protect the synchronization objects.",
+    "source": "thread"
+  },
+  {
+    "topic": "CPP-22",
+    "title": "Reusable data needs a two-way handoff",
+    "mechanism": "Atomic operations are indivisible under their contract; several atomics are not one transaction. Relaxed operations provide atomicity and per-object modification order without publishing unrelated data. An acquire that observes the relevant release sequence can synchronize with it; this combines with sequenced-before into happens-before. Sequential consistency adds ordering constraints, not correctness for arbitrary algorithms. CAS updates expected on failure, and weak CAS can fail spuriously. Fences need appropriate atomic communication to connect threads; adding a fence around ordinary racing accesses is not a repair. volatile provides no equivalent inter-thread guarantee.",
+    "analogy": "A published cursor is a handoff receipt. Data must be ready before publication, and reuse must wait until the reader returns ownership.",
+    "failure": "Making the SPSC head release/acquire but tail relaxed omits the return handoff. Adding another producer violates this implementation\u2019s single-writer assumptions.",
+    "practice": "Explain every ordering in Spsc inside advanced_contracts.cpp, including why capacity is N\u22121 and the payload array need not itself be atomic.",
+    "answer": "Head release/acquire publishes the write. Tail release/acquire orders the completed read before reuse. Each thread alone writes its own cursor. Stress testing supports but does not prove the memory-order argument.",
+    "source": "atomics.order"
+  },
+  {
+    "topic": "CPP-23",
+    "title": "Progress, contention and reclamation differ",
+    "mechanism": "True sharing writes the same logical data; false sharing writes independent data in one coherence unit. Padding is target-dependent and increases footprint. Batching/local accumulation changes shared traffic. Blocking, lock-free and wait-free describe progress under a model, not just whether source code shows a mutex. Atomics may use locks; CAS loops may starve a participant. ABA hides intervening changes when a compared value returns to its previous representation. Tags can distinguish generations but do not protect memory lifetime. Hazard-pointer readers publish protection and validate before dereference; reclamation checks protected nodes. Epoch schemes defer recycling until relevant readers leave protected epochs; a stalled reader can retain memory.",
+    "analogy": "Removing a shelf label does not establish that nobody still holds a borrowed item from that shelf.",
+    "failure": "Deleting immediately after an atomic unlink can race with existing readers. alignas(64) is not a portable cache-line or measured-speed guarantee.",
+    "practice": "Compare the shared snapshot and SPSC implementations. Run workload_check.py and distinguish shared-counter contention, local aggregation and a true false-sharing experiment.",
+    "answer": "Shared ownership retains old objects; SPSC reuses fixed slots under two-way ordering. Hazard/epoch mechanisms are explained rather than supplied as production algorithms. Profile the target before accepting lock-free complexity.",
+    "source": "https://timsong-cpp.github.io/cppwp/n4659/util.smartptr.shared.atomic"
+  },
+  {
+    "topic": "CPP-24",
+    "title": "Separate a result, a scheduler and a suspension",
+    "mechanism": "future represents a result becoming ready; promise or packaged_task supplies it. get consumes a result and can rethrow its stored exception. async policies differ: deferred work may execute when waited on, while async policy launches asynchronously; default policy permits choices. Some async-associated future destruction can wait. A pool reuses workers and needs explicit submission, overload, shutdown and error contracts. Executor names a scheduling abstraction, not one universally available standard API in every language mode. C++20 coroutines suspend/resume through promise, awaiter and handle mechanisms. initial_suspend controls start; co_yield delegates to the promise; final_suspend controls final state handling. A coroutine does not create a thread.",
+    "analogy": "A future is an answer ticket, an executor dispatches work, and a coroutine stores a bookmark plus continuation state.",
+    "failure": "A pool worker waiting for another job in the same exhausted pool can deadlock. Coroutine reference parameters can outlive their referents; destroying a running coroutine is invalid.",
+    "practice": "Trace advanced_contracts.cpp through normal results, exceptions, close/reject, moving the Sequence and destroying it early.",
+    "answer": "The pool drains queued tasks and packaged_task captures errors for futures. The synchronous generator owns and destroys its suspended frame once. No realtime scheduling or concurrent handle safety is claimed.",
+    "source": "dcl.fct.def.coroutine"
+  },
+  {
+    "topic": "CPP-25",
+    "title": "Source compatibility is not binary compatibility",
+    "mechanism": "The ODR governs definitions within and across translation units; repeated inline/template definitions still require consistency. Linkage, visibility and language linkage differ. ELF objects contain sections, symbols and relocations; loaders use program segments and dynamic metadata. Static archives supply selected objects at link time; shared dependencies must also be found at runtime. ABI includes calling convention, layout, name mangling, runtimes, exceptions and allocator boundaries. extern-C does not turn std::string into a C structure. Stable boundaries often use explicit buffers/status codes or opaque handles with matching destruction. Changing a public class layout can break an old binary client even when new sources compile.",
+    "analogy": "A shared phone number does not establish the message format or who owns and disposes of a delivered package.",
+    "failure": "A library found during linking can be missing at runtime. An absolute build-directory rpath is not a deployment design.",
+    "practice": "Inspect native/toolchain/check.py output from nm and readelf. Explain which evidence identifies a symbol, machine architecture, static archive and loaded shared object.",
+    "answer": "Each tool examines one layer. Test an independent client against the artifact and record its target/compiler/runtime; host tests do not establish board ABI compatibility.",
+    "source": "basic.def.odr"
+  },
+  {
+    "topic": "CPP-26",
+    "title": "Validate before interpreting generated code",
+    "mechanism": "The as-if rule permits transformations preserving required observable behavior of valid executions. Undefined behavior invalidates ordinary reasoning. inline has language/ODR consequences and does not force inlining. Vectorization depends on legal dependencies, aliasing, reductions, target support and profitability. LTO exposes cross-unit information at link time. PGO uses execution profiles, which must match the program and represent its real workload. Aggressive flags, especially fast-math, need separate numerical justification. Read diagnostics and assembly alongside compiler version, target and flags. Consume benchmark results, keep logging outside timed regions and distinguish warm/cold conditions.",
+    "analogy": "A route planner can rearrange deliveries while preserving the contract. Training it on empty roads does not establish rush-hour performance.",
+    "failure": "An unused calculation can disappear. Timing that excludes transfers does not represent complete camera-to-result latency.",
+    "practice": "Run compiler_experiments.py: plain, LTO, PGO generation and PGO use must produce 499500. Inspect the vectorizer report and identify an actual transformation.",
+    "answer": "These checks establish functioning build modes and tested output, not a board speedup. Report repeated representative timings, variations and exactly which costs were included.",
+    "source": "intro.abstract"
+  },
+  {
+    "topic": "CPP-27",
+    "title": "Targets carry environment contracts",
+    "mechanism": "PRIVATE requirements build a CMake target; INTERFACE requirements apply to consumers; PUBLIC applies to both. A public C++ header requiring a language feature makes it an interface requirement, unlike a C-compatible header hiding a C++ implementation. BUILD_INTERFACE and INSTALL_INTERFACE distinguish local and installed paths. Exported imported targets propagate dependencies. A cross toolchain can specify target system, compilers, sysroot and find-root policy before configuration. Host generators must be distinguished from target executables. Configure probes may compile but be unable to run on the host; use an appropriate emulator or documented strategy. Vendor SDK/BSP paths and runtimes are version-specific.",
+    "analogy": "The core recipe can stay stable while the kitchen\u2019s tools and ingredients change. Host testing cannot certify the board\u2019s actual ingredients.",
+    "failure": "Setting CMAKE_SYSTEM_PROCESSOR alone does not create a cross compiler. Mismatched sysroots can compile headers and still produce unusable binaries.",
+    "practice": "Run the Debug/Release installed-package consumer tests. For a board handoff document compiler triple, SDK, sysroot, loader, dependencies and execution method instead of inventing paths.",
+    "answer": "The host packaging workflow is executed and relocatable. Real vendor cross-build/deployment remains environment-dependent; the lesson explains its contract without claiming a hardware result.",
+    "source": "https://cmake.org/cmake/help/latest/manual/cmake-toolchains.7.html"
+  },
+  {
+    "topic": "CPP-28",
+    "title": "Choose patterns for concrete constraints",
+    "mechanism": "Strategy varies an algorithm; Adapter translates an external interface; Factory centralizes construction; Observer distributes notifications but needs subscription, reentrancy and delivery-thread contracts; State makes transitions explicit. Decorator composes behavior and Facade narrows a subsystem interface. Dependency injection supplies collaborators so the core can be tested without hardware. PImpl hides implementation with indirection/allocation tradeoffs. Rule of zero and explicit ownership reduce custom lifetime code. Prefer named request/result types over opaque sequences of booleans. Composition should serve the application contract rather than maximizing pattern count.",
+    "analogy": "Patterns name workshop arrangements. Choose one because it addresses variation, ownership or control flow, not because every workshop needs identical furniture.",
+    "failure": "A camera singleton hides lifetime/test dependencies. Observers can form ownership cycles; callbacks under internal locks can reenter and deadlock.",
+    "practice": "Design capture, preprocess and infer boundaries. Specify frame ownership, formats, timestamp units, calling thread, cancellation, recovery and shutdown. Compare strategy and adapter roles.",
+    "answer": "A design becomes reviewable when every boundary says what it owns/borrows, where it runs and how failure/shutdown complete. Pattern names alone do not establish those facts.",
+    "source": "class"
+  },
+  {
+    "topic": "CPP-29",
+    "title": "Account for data movement and allocation",
+    "mechanism": "AoS groups fields of an entity; SoA groups one field across entities. Layout choice depends on hot fields, cache/TLB behavior, vectorization and update patterns. Contiguous scans can beat pointer-heavy equivalents. reserve reduces some reallocations but creates no elements. Pools, arenas and polymorphic memory resources change allocation policy; the resource must outlive dependent allocations, and resource release does not call arbitrary client destructors. Batching can improve throughput while increasing latency. Zero-copy eliminates a particular copy, not ownership, synchronization or format-conversion obligations. CPU/GPU placement is a platform contract. Tail latency matters in realtime perception.",
+    "analogy": "Arrange parts for the next operation, not only for a tidy catalogue. Bigger batches may deliver more work while making each frame wait longer.",
+    "failure": "A view over reused camera memory is not a snapshot. Packed structs can create misalignment and are not automatically portable network formats.",
+    "practice": "Run workload_check.py. Compare 100 heap allocations with a fixed arena and verify equal results. Count hot-field strides, bytes, queue occupancy and ownership transitions.",
+    "answer": "Use measured bottlenecks and explicit budgets. The host workload gives allocation/layout evidence and limited timings, not universal proof that SoA, pooling or zero-copy wins.",
+    "source": "mem.res"
+  },
+  {
+    "topic": "CPP-30",
+    "title": "Debug from the contract to a counterexample",
+    "mechanism": "First reproduce a failure and state the expected invariant. Distinguish compile, link, load, runtime, logic, race and performance errors. Warnings and static analysis detect some patterns, not absence of defects. ASan targets memory errors, UBSan selected undefined behavior, TSan data races, and Valgrind tools provide other instrumentation with target-dependent support/overhead. Debug symbols help stepping/backtraces; optimized variables may be moved or removed. Refactoring should preserve a characterized observable contract with boundary/failure tests. Fuzzing explores inputs; property and differential tests use invariants or independent implementations. Coverage measures exercised structure, not assertion quality.",
+    "analogy": "A diagnostic is one instrument\u2019s observation, not a verdict on the entire system.",
+    "failure": "Undefined behavior has no portable output to predict. Tests that merely assert their own setup can be green while the implementation is wrong.",
+    "practice": "Use review_regression.cpp and the spatial oracle. In a copy introduce a boundary defect, require a regression failure, then restore the source.",
+    "answer": "Record reproducer, root cause, minimal fix and regression evidence. A UBSan run does not imply TSan, complete memory safety or target-board execution.",
+    "source": "intro.compliance"
+  },
+  {
+    "topic": "DSA-01",
+    "title": "Prove the invariant and the cost separately",
+    "mechanism": "Big-O describes growth under a stated operation model; worst-case, expected and amortized costs differ. vector append is amortized O(1) but growth can cost O(n). Hash lookup is average O(1), worst O(n), with hashing itself potentially proportional to key length. Two pointers are linear only when their advances are bounded monotonically. Sliding windows need state that can be updated at boundaries; nonnegative-sum assumptions fail with negative values. Binary search maintains a shrinking partition and must avoid midpoint overflow. Sorting may simplify later reasoning; tie and stability requirements matter. Strings require distinguishing byte processing from Unicode text units.",
+    "analogy": "A moving window maintains an inventory ledger at its edges. Recounting every shelf each step discards the intended saving.",
+    "failure": "Binary search on unpartitioned input has no valid correctness proof. Rescanning each window hides O(nk) work behind a linear-looking outer loop.",
+    "practice": "For existing search/window/filter programs, write initialization, preservation and termination arguments. Test empty, singleton, duplicates, equal values and extremes.",
+    "answer": "Invariants establish correctness; bounded advances/comparisons establish complexity. Input domain and tie policy are part of the contract.",
+    "source": "algorithms"
+  },
+  {
+    "topic": "DSA-02",
+    "title": "Resource bounds and tie rules come first",
+    "mechanism": "A ring reuses bounded storage with explicit full/empty conventions. Block, reject-new and drop-old policies change semantics and latency. A size-k min-heap retains top candidates in O(n log k) time and O(k) space; k=0 and k>n need defined behavior. A heap is not sorted order. Interval merging requires sorting and a closed/half-open touching rule. Timestamp matching needs units, sortedness and a clear objective: earliest feasible, nearest and maximum-count matching are not equivalent. Greedy choices need a justification for that objective. A bounded queue does not guarantee bounded waiting time.",
+    "analogy": "A shortlist keeps the strongest candidates; a conveyor controls outstanding work. They solve different capacity problems.",
+    "failure": "Confidence-only comparison can leave ties unspecified. Dropping a frame without releasing the correct ownership can recycle storage while downstream work still reads it.",
+    "practice": "Combine top-k, ring and interval programs with explicit ties/overload policy. Construct timestamps where nearest-now differs from earliest-valid.",
+    "answer": "Test capacities 0/1/full/wrapped, equal scores, touching intervals and exact tolerance boundaries. Separate algorithm, scheduling and resource-lifetime correctness.",
+    "source": "priority.queue"
+  },
+  {
+    "topic": "DSA-03",
+    "title": "Model the graph before choosing the frontier",
+    "mechanism": "Trees form an acyclic hierarchy; general graphs can be cyclic, shared or disconnected. DFS uses recursion or a stack. BFS uses a queue and gives minimum edge-count distances for unweighted graphs; weighted shortest paths need an appropriate algorithm such as Dijkstra for nonnegative weights. Mark discovery at enqueue time. Topological sorting needs a directed acyclic graph; a detected cycle is a failure result. A grid is a graph with chosen connectivity and obstacles. Balanced search trees support ordered lookup. KD trees split spatial points along dimensions; pruning needs a valid distance lower bound. KD queries can degrade to linear work, especially in difficult distributions or high dimension.",
+    "analogy": "The frontier chooses which legal road to explore next. A spatial map index does not promise every neighbourhood is equally populated.",
+    "failure": "Deep recursive DFS can exhaust the stack. BFS is not arbitrary weighted shortest path. Pruning equality can break nearest-neighbour tie rules.",
+    "practice": "Run spatial_index.cpp and compare its 600 queries against brute force, including empty data, duplicates and equal distances. Explain the tie-preserving pruning test.",
+    "answer": "The supplied KD tree visits the far side on equality and chooses the lowest original index. Sorting at each build level makes this implementation O(n log\u00b2 n); queries have O(n) worst case. Coordinates are bounded to keep squared distances representable.",
+    "source": "algorithms"
+  },
+  {
+    "topic": "DSA-04",
+    "title": "Define state before caching it",
+    "mechanism": "Recursion needs base cases and a decreasing measure. Memoization avoids repeating subproblems only when its key identifies the complete state. Tabulation evaluates states in dependency order. DP requires a state definition, recurrence, bases and an order that reads available dependencies. One-row memory reduction changes which old/new values are visible, making traversal direction part of correctness. Backtracking explores choices and undoes mutations; pruning must not remove valid answers. Bitmasks represent small subset states but bring shift-width and exponential-state limits. A greedy rule needs its own proof and is not DP merely because it stores intermediate values.",
+    "analogy": "Memoization records answers to precisely identified subquestions. Equal positions with different remaining resources can be different subproblems.",
+    "failure": "Caching only an index can merge distinct states when capacity or previous choices affect the answer. Small recursive examples can conceal stack limits and exponential recomputation.",
+    "practice": "For dp-paths derive the recurrence, compare memoization/tabulation on tiny grids, add obstacles, and explain one-row update direction.",
+    "answer": "State each entry\u2019s meaning before and after an update. Compare tiny cases with exhaustive enumeration and test empty, unreachable and large-count boundaries with a declared numeric range.",
+    "source": "algorithms"
+  }
+]

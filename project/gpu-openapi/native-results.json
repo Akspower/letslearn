@@ -1,0 +1,176 @@
+{
+  "passed": 35,
+  "checks": [
+    "CUDA bad-guard oracle identifies exactly33",
+    "CUDA fixed-guard oracle excludes invalid indices",
+    "OpenCL rounded NDRange has21 tail items",
+    "alignment bits convert to byte multiples",
+    "event duration model distinguishes queue and execution",
+    "partial reduction last group43 items",
+    "transform order changes result",
+    "OpenCL: actual invalid OpenCL source rejected with build log",
+    "OpenCL: local64 supported by device and each kernel",
+    "OpenCL: actual cross-queue uneven affine output",
+    "OpenCL: event ordered 3",
+    "OpenCL: event ordered 4",
+    "OpenCL: event ordered 5",
+    "OpenCL: cross-queue producer completes before dependent kernel",
+    "OpenCL: read waits for kernel",
+    "OpenCL: mapped edit/unmap dependency output",
+    "OpenCL: COPY_HOST_PTR retains initialization not later host mutation",
+    "OpenCL: stencil_simple matches independent zero-border oracle",
+    "OpenCL: event ordered 11",
+    "OpenCL: stencil_tiled matches independent zero-border oracle",
+    "OpenCL: event ordered 13",
+    "OpenCL: actual local reduction partial sum matches CPU",
+    "OpenCL: same-device binary reload output",
+    "OpenCL: supported out-of-order queue explicit edge output",
+    "OpenCL: supported image/sampler copies original channels",
+    "OpenGL: actual invalid shader rejected",
+    "OpenGL: identity sampled quadrant (24, 24)",
+    "OpenGL: identity sampled quadrant (40, 24)",
+    "OpenGL: identity sampled quadrant (24, 40)",
+    "OpenGL: identity sampled quadrant (40, 40)",
+    "OpenGL: identity outside geometry stays clear",
+    "OpenGL: translation clears previous left region",
+    "OpenGL: translation moves red region",
+    "OpenGL: translation moves green region",
+    "OpenGL: OpenGL reports no outstanding error"
+  ],
+  "environment": {
+    "python": "3.12.14",
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "packages": {
+      "numpy": "2.5.5",
+      "pyopencl": "2025.2.7",
+      "moderngl": "5.12.0"
+    },
+    "nvcc": null
+  },
+  "observations": {
+    "opencl": {
+      "checks": [
+        "actual invalid OpenCL source rejected with build log",
+        "local64 supported by device and each kernel",
+        "actual cross-queue uneven affine output",
+        "event ordered 3",
+        "event ordered 4",
+        "event ordered 5",
+        "cross-queue producer completes before dependent kernel",
+        "read waits for kernel",
+        "mapped edit/unmap dependency output",
+        "COPY_HOST_PTR retains initialization not later host mutation",
+        "stencil_simple matches independent zero-border oracle",
+        "event ordered 11",
+        "stencil_tiled matches independent zero-border oracle",
+        "event ordered 13",
+        "actual local reduction partial sum matches CPU",
+        "same-device binary reload output",
+        "supported out-of-order queue explicit edge output",
+        "supported image/sampler copies original channels"
+      ],
+      "device": {
+        "platform": "Portable Computing Language",
+        "device": "pthread-AMD EPYC 9V74 80-Core Processor",
+        "device_type": "CPU",
+        "device_version": "OpenCL 3.0 PoCL HSTR: pthread-x86_64-unknown-linux-gnu-znver3",
+        "driver": "3.0-rc2",
+        "opencl_c": "OpenCL C 1.2 PoCL",
+        "max_group": 4096,
+        "local_memory": 524288,
+        "image_support": true,
+        "queue_properties": 3,
+        "pyopencl": "2025.2.7"
+      },
+      "source_sha256": "77c3b2c39677ca26a3df0f12ccc384349b1c8ba4e3f49dfa2eaa033221e1f8b4",
+      "build_options": [
+        "-cl-std=CL1.2"
+      ],
+      "event_times_ns": {
+        "write": {
+          "queued": 691600093694,
+          "submit": 691600094305,
+          "start": 691600158054,
+          "end": 691600159196
+        },
+        "kernel": {
+          "queued": 691600175235,
+          "submit": 691600175325,
+          "start": 691600267677,
+          "end": 691600283030
+        },
+        "read": {
+          "queued": 691600198459,
+          "submit": 691600283350,
+          "start": 691600285474,
+          "end": 691600285984
+        }
+      },
+      "host_pipeline_ns": 244079,
+      "stencil_event_times_ns": {
+        "stencil_simple": {
+          "queued": 691600761365,
+          "submit": 691600761485,
+          "start": 691600847879,
+          "end": 691600882755
+        },
+        "stencil_tiled": {
+          "queued": 691600978877,
+          "submit": 691600978968,
+          "start": 691601065661,
+          "end": 691601093262
+        }
+      },
+      "binary_cache": {
+        "bytes": 233715,
+        "sha256": "b734b8fe7140e5eeecdbed81c1c72658e050e3f827e3cdca5648c0f26dd77d48",
+        "same_environment_only": true
+      },
+      "out_of_order_executed": true,
+      "image": "executed RGBA unsigned integer nearest sampling",
+      "physical_zero_copy_measured": false,
+      "performance_ranking_claimed": false
+    },
+    "opengl": {
+      "checks": [
+        "actual invalid shader rejected",
+        "identity sampled quadrant (24, 24)",
+        "identity sampled quadrant (40, 24)",
+        "identity sampled quadrant (24, 40)",
+        "identity sampled quadrant (40, 40)",
+        "identity outside geometry stays clear",
+        "translation clears previous left region",
+        "translation moves red region",
+        "translation moves green region",
+        "OpenGL reports no outstanding error"
+      ],
+      "renderer": "llvmpipe (LLVM 19.1.7, 256 bits)",
+      "vendor": "Mesa",
+      "version": "4.5 (Core Profile) Mesa 25.0.7-2+deb13u1",
+      "context_backend": "EGL headless",
+      "moderngl": "5.12.0",
+      "renders": [
+        "identity",
+        "translated"
+      ],
+      "pixel_origin": "readback bottom-left; PNG flipped to top-left",
+      "display_or_browser_tested": false
+    }
+  },
+  "source_hashes": {
+    "README.md": "995e370cf34b89fb68901d1d8f7335e7155aa5ed1200ade6fddea301ac3f4173",
+    "cuda_fault.cu": "2fb2c2632c16fca96a9112d459a604a175aedfa392d353333dc1e4711451e7cf",
+    "gl_lab.py": "7f97bbe0b05fceb2d2266cadb333c9a4c7f25dc949a999e02ea360b3ac769bc9",
+    "image.cl": "fd9d14821f72ab9f3e83e536348434cfe70570b3470158562fc409c54b20e7df",
+    "kernels.cl": "77c3b2c39677ca26a3df0f12ccc384349b1c8ba4e3f49dfa2eaa033221e1f8b4",
+    "opencl_lab.py": "fd4bf4d4ecf8bf420edd3d0796c622491be0b89200252d72ad9cc1935d9cae21",
+    "verify.py": "5dedf63ea48d267d33140d5cb1552287c4eebeabdf61386492e228217210ff56"
+  },
+  "not_executed": [
+    "CUDA compilation/PTX/SASS, CUDA-GDB, Compute Sanitizer, Nsight and physical NVIDIA target",
+    "OpenCL on Qualcomm/NVIDIA/other physical GPUs; SVM/subgroups/later scoped atomics/fast math/GL sharing",
+    "Physical zero-copy traffic and cross-device performance portability",
+    "Hardware OpenGL renderer, window/display behavior, GLES and cross-API interoperability",
+    "Broad browser/mobile/offline/release checks deferred"
+  ]
+}

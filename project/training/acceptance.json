@@ -1,0 +1,168 @@
+{
+  "contract": "Teaching acceptance with explicit execution boundaries.",
+  "topics": [
+    {
+      "id": "AI-30",
+      "scope": "Training-loop order, zeroing versus accumulating gradients, mixed precision/loss scaling, gradient accumulation, validation, checkpoints, freezing/fine-tuning, distributed-training concepts",
+      "lessons": [
+        "training-resume",
+        "checkpoint-replay"
+      ],
+      "review": "Actual CPU autocast/scaler, AdamW/scheduler/dropout checkpoint serialization and exact resumed losses/parameters/data state; omission control, nonfinite skip, accumulation and freeze/buffer checks. Distributed behavior is conceptual arithmetic only.",
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "sources": [
+        [
+          "PyTorch AMP examples",
+          "https://docs.pytorch.org/docs/stable/notes/amp_examples.html"
+        ],
+        [
+          "PyTorch checkpoint recipe",
+          "https://docs.pytorch.org/tutorials/recipes/recipes/saving_and_loading_a_general_checkpoint.html"
+        ],
+        [
+          "PyTorch reproducibility",
+          "https://docs.pytorch.org/docs/stable/notes/randomness.html"
+        ],
+        [
+          "General checkpoint",
+          "https://docs.pytorch.org/tutorials/recipes/recipes/saving_and_loading_a_general_checkpoint.html"
+        ],
+        [
+          "AMP examples",
+          "https://docs.pytorch.org/docs/2.9/notes/amp_examples.html"
+        ],
+        [
+          "Reproducibility",
+          "https://docs.pytorch.org/docs/2.9/notes/randomness.html"
+        ],
+        [
+          "DistributedDataParallel",
+          "https://docs.pytorch.org/docs/2.9/generated/torch.nn.parallel.DistributedDataParallel.html"
+        ]
+      ],
+      "evidence": [
+        "native/ai-training/verify.py",
+        "project/training/native-results.json",
+        "project/ai-training-fixtures.json",
+        "project/ai-training-compiler-results.json",
+        "tests/ai-training.test.cjs"
+      ],
+      "next": "Accepted for the stated teaching scope across base and companion. Fixed CPU/synthetic fixtures do not certify real data accuracy, target performance, distributed execution or safety."
+    },
+    {
+      "id": "AI-31",
+      "scope": "Accuracy/precision/recall/F1, confusion matrix, ROC/PR, AP/mAP, IoU/Dice, class/size/slice metrics, tracking IDs and metrics, calibration/reliability, uncertainty, confidence intervals",
+      "lessons": [
+        "precision-recall-map",
+        "reference-evaluation"
+      ],
+      "review": "Pinned sklearn and COCO references, 101-point AP oracle, absent classes, Brier/ECE, held-out calibration, grouped bootstrap and bounded tracking identity arithmetic.",
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "sources": [
+        [
+          "Everingham et al. (2010) The Pascal Visual Object Classes (VOC) Challenge",
+          "https://www.robots.ox.ac.uk/~vgg/projects/pascal/VOC/pubs/everingham10.html"
+        ],
+        [
+          "Lin et al. (2014) Microsoft COCO: Common Objects in Context",
+          "https://arxiv.org/abs/1405.0312"
+        ],
+        [
+          "COCO evaluator source",
+          "https://raw.githubusercontent.com/cocodataset/cocoapi/master/PythonAPI/pycocotools/cocoeval.py"
+        ],
+        [
+          "COCO evaluator source",
+          "https://raw.githubusercontent.com/cocodataset/cocoapi/master/PythonAPI/pycocotools/cocoeval.py"
+        ],
+        [
+          "Scikit-learn metrics",
+          "https://scikit-learn.org/1.7/modules/model_evaluation.html"
+        ],
+        [
+          "Calibration",
+          "https://scikit-learn.org/1.7/modules/calibration.html"
+        ],
+        [
+          "Identity-based metrics",
+          "https://arxiv.org/abs/1609.01775"
+        ]
+      ],
+      "evidence": [
+        "native/ai-training/verify.py",
+        "project/training/native-results.json",
+        "project/ai-training-fixtures.json",
+        "project/ai-training-compiler-results.json",
+        "tests/ai-training.test.cjs"
+      ],
+      "next": "Accepted for the stated teaching scope across base and companion. Fixed CPU/synthetic fixtures do not certify real data accuracy, target performance, distributed execution or safety."
+    },
+    {
+      "id": "AI-32",
+      "scope": "Semi/self-supervision, pseudo-labeling, consistency, contrastive/masked pretraining, active learning/domain adaptation; RL state/action/reward/policy/value and exploration",
+      "lessons": [
+        "learning-without-labels",
+        "learning-signal-lab"
+      ],
+      "review": "Actual trained contrastive, masked and pseudo-label consistency objectives; confident-error audit, diversity-budget selection and terminal Q arithmetic. Full named papers and driving policies are not reproduced.",
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "sources": [
+        [
+          "FixMatch",
+          "https://arxiv.org/abs/2001.07685"
+        ],
+        [
+          "SimCLR",
+          "https://arxiv.org/abs/2002.05709"
+        ],
+        [
+          "Masked autoencoders",
+          "https://arxiv.org/abs/2111.06377"
+        ],
+        [
+          "Sutton and Barto, Reinforcement Learning",
+          "http://incompleteideas.net/book/the-book-2nd.html"
+        ],
+        [
+          "SimCLR",
+          "https://arxiv.org/abs/2002.05709"
+        ],
+        [
+          "FixMatch",
+          "https://arxiv.org/abs/2001.07685"
+        ],
+        [
+          "Masked autoencoders",
+          "https://arxiv.org/abs/2111.06377"
+        ],
+        [
+          "Reinforcement learning text",
+          "http://incompleteideas.net/book/the-book-2nd.html"
+        ]
+      ],
+      "evidence": [
+        "native/ai-training/verify.py",
+        "project/training/native-results.json",
+        "project/ai-training-fixtures.json",
+        "project/ai-training-compiler-results.json",
+        "tests/ai-training.test.cjs"
+      ],
+      "next": "Accepted for the stated teaching scope across base and companion. Fixed CPU/synthetic fixtures do not certify real data accuracy, target performance, distributed execution or safety."
+    }
+  ]
+}

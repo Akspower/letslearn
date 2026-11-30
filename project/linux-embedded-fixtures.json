@@ -1,0 +1,51 @@
+[
+  {
+    "id": "boot-to-userspace",
+    "file": "boot_to_userspace.cpp",
+    "standard": "c++17",
+    "output": "loader\nhandoff\nkernel\nuserspace\nunknown\n",
+    "sha256": "2f2b00689daab203588c533d5ebed231a03b0cc3aec7a6905ec71588dad50182"
+  },
+  {
+    "id": "reproducible-image-contracts",
+    "file": "reproducible_image_contracts.cpp",
+    "standard": "c++17",
+    "output": "boot 1 slot B\nboot 2 slot B\nboot 3 slot A\ntrial B\nconfirmed B\n",
+    "sha256": "bd6d1351b3efa4e766344af8bd4d19237ec8d7d8542232472bc17f39ca7d15a3"
+  },
+  {
+    "id": "driver-lifetime-and-uapi",
+    "file": "driver_lifetime_and_uapi.cpp",
+    "standard": "c++17",
+    "output": "accepted 1 state 7\naccepted 0 state 7\naccepted 0 state 7\n",
+    "sha256": "755454be8f891cf70266bde08fbc4385d9517a1189c42e5526aeb997ff7655fb"
+  },
+  {
+    "id": "kernel-context-and-teardown",
+    "file": "kernel_context_and_teardown.cpp",
+    "standard": "c++17",
+    "output": "stopping active 1 free 0\nstopping active 0 free 1\ntask sleep 1 irq sleep 0 raw_spin sleep 0\n",
+    "sha256": "3ec0a33012201caa563d3ec59ce3a46cc78945c573e596df033e10eaed49f8fa"
+  },
+  {
+    "id": "dma-sharing-and-completion",
+    "file": "dma_sharing_and_completion.cpp",
+    "standard": "c++17",
+    "output": "dequeue cpu 1\nearly requeue 0\ncompleted requeue 1\nprogram_segments 2 unmap_original_entries 3\n",
+    "sha256": "a1c2160ef7615fd507996b6d6a5a0995e3181410058cdb68ade3476de1c5cc88"
+  },
+  {
+    "id": "v4l2-buffer-lifecycle",
+    "file": "v4l2_buffer_lifecycle.cpp",
+    "standard": "c++17",
+    "output": "bytesused 19 valid 0\nbytesused 20 valid 1\nbytesused 24 valid 1\nbytesused 25 valid 0\nwrap_delta 1\n",
+    "sha256": "ee2e16047f41b00997fceacaf9ab4be864458014b67033e5a7e81091e51c947c"
+  },
+  {
+    "id": "linux-evidence-and-diagnostics",
+    "file": "linux_evidence_and_diagnostics.cpp",
+    "standard": "c++17",
+    "output": "strace: inspect open result and errno\nperf: sample on-CPU work\nscheduler tracepoints: wake to run\nKASAN: configured debug kernel\nstate hypothesis and measurement point\n",
+    "sha256": "a4d3bb6a351d1030e383e14efc4644f5c937d6bc88d433d54db904b49c2446a2"
+  }
+]

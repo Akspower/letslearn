@@ -1,0 +1,41 @@
+{
+  "passed": 6,
+  "results": [
+    {
+      "name": "validate-commit-c++17",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "invalid accepted 0 width 640\nvalid accepted 1 width 1280\nchecked 25 updates\n"
+    },
+    {
+      "name": "validate-commit-c++20",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "invalid accepted 0 width 640\nvalid accepted 1 width 1280\nchecked 25 updates\n"
+    },
+    {
+      "name": "aligned-lifetime-c++17",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "construct 7\ndestroy 7\nconstruct 9\ndestroy 9\ntwo lifetimes, one storage region\n"
+    },
+    {
+      "name": "aligned-lifetime-c++20",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "construct 7\ndestroy 7\nconstruct 9\ndestroy 9\ntwo lifetimes, one storage region\n"
+    },
+    {
+      "name": "build-boundary-c++17",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "80\n"
+    },
+    {
+      "name": "build-boundary-c++20",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "80\n"
+    }
+  ]
+}

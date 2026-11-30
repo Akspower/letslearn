@@ -1,0 +1,37 @@
+[
+  {
+    "id": "gst-queues-backpressure-and-probes",
+    "file": "gst_queues_backpressure_and_probes.cpp",
+    "standard": "c++17",
+    "output": "policy=0 queue: 0 1 2 rejected=0 evicted=0\npolicy=1 queue: 0 1 2 rejected=3 evicted=0\npolicy=2 queue: 3 4 5 rejected=0 evicted=3\n",
+    "sha256": "aba2d4b1b676bf1f444206c0b4e6e85776f90ba69862b575dd6a9fc527e426bf"
+  },
+  {
+    "id": "gst-appsrc-appsink-cpp-bridge",
+    "file": "gst_appsrc_appsink_cpp_bridge.cpp",
+    "standard": "c++17",
+    "output": "owned pixels: 10 20 30 40 50 60\ncopy_bytes=6 original_stride=4\n",
+    "sha256": "bc3cb262bb58dab4da765a19c9a3c707fef50cbb00eb84a77cc68692ed3ce52a"
+  },
+  {
+    "id": "gst-hardware-memory-paths",
+    "file": "gst_hardware_memory_paths.cpp",
+    "standard": "c++17",
+    "output": "NV12 packed_bytes=3110400 copy_bytes_per_s=186624000\ncontracts=7 safe_handoff=0\ncontracts=11 safe_handoff=0\ncontracts=13 safe_handoff=0\ncontracts=14 safe_handoff=0\ncontracts=15 safe_handoff=1\nmodel excludes pitch/modifier/cache overhead; target evidence required\n",
+    "sha256": "6ab81affa0d5f0aeb9a08bd3438d3ef85513d6a6a276c7502b337b24ec1df262"
+  },
+  {
+    "id": "gst-codecs-rtp-and-jitter",
+    "file": "gst_codecs_rtp_and_jitter.cpp",
+    "standard": "c++17",
+    "output": "ticks_per_frame=3000\nordered sequence: 100 101 102 104\nmissing_packets=1 decoded_frames_lost=not_determined\n",
+    "sha256": "9f3dda56e38b6473b4712626bf537e13cdaf6da37dc10c61e1c6743dba0a7cc8"
+  },
+  {
+    "id": "gst-debugging-and-custom-transform",
+    "file": "gst_debugging_and_custom_transform.cpp",
+    "standard": "c++17",
+    "output": "row0: 30 255 50 7\nrow1: 60 70 80 9\n",
+    "sha256": "c95c6b6e49dc4b677981df004dded0191c35b8780edf3d249cef91bdeb00a70e"
+  }
+]

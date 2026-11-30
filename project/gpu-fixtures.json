@@ -1,0 +1,26 @@
+[
+  {
+    "id": "buffer_cpp17",
+    "file": "buffer_layout.cpp",
+    "standard": "c++17",
+    "output": "alias 11 pointer 20\nconst views 11 11\narray extent 3\nsum 62\ndistance 3\nspan needs C++20\npitch 18 allocation 54\ncorrect byte 25 value 61\npacked byte 22 value 56\npadding intact true\n"
+  },
+  {
+    "id": "buffer_cpp20",
+    "file": "buffer_layout.cpp",
+    "standard": "c++20",
+    "output": "alias 11 pointer 20\nconst views 11 11\narray extent 3\nsum 62\ndistance 3\nspan tail 2 20\npitch 18 allocation 54\ncorrect byte 25 value 61\npacked byte 22 value 56\npadding intact true\n"
+  },
+  {
+    "id": "gpu_index_model",
+    "file": "gpu_index_model.cpp",
+    "standard": "c++17",
+    "output": "groups 4 3 1\nactive 91 padded 53\ncovered once true\n"
+  },
+  {
+    "id": "handoff_model",
+    "file": "handoff_model.cpp",
+    "standard": "c++17",
+    "output": "missing kernel 0-4 result complete 6 dependencies false\nwaited kernel 3-7 result complete 9 dependencies true\nat 2 host input reusable false device input reusable false host output ready false\nat 3 host input reusable true device input reusable false host output ready false\nat 7 host input reusable true device input reusable true host output ready false\nat 9 host input reusable true device input reusable true host output ready true\n"
+  }
+]

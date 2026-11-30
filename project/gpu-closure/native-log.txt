@@ -1,0 +1,140 @@
+{
+  "passed": 44,
+  "checks": [
+    "RGB width5 alignment4",
+    "RGB width6 alignment4",
+    "sRGB half light",
+    "10-bit coordinate bound",
+    "12-bit coordinate bound",
+    "NV12 padded allocation",
+    "noncoherent lower bound",
+    "noncoherent upper bound",
+    "uneven dispatch domain",
+    "one-wrap timestamp",
+    "copy traffic",
+    "Amdahl fixed workload",
+    "roofline bandwidth bound",
+    "setup break-even",
+    "energy comparison",
+    "CPU affine checksum run0",
+    "CPU affine checksum run1",
+    "CPU affine checksum run2",
+    "CPU affine checksum run3",
+    "CPU affine checksum run4",
+    "CPU affine checksum run5",
+    "shaderc valid Vulkan GLSL",
+    "SPIR-V binary magic",
+    "shaderc deliberate invalid shader",
+    "OpenGL: tight RGB upload/readback",
+    "OpenGL: default-style RGB row alignment",
+    "OpenGL: mipmap generation no GL error",
+    "OpenGL: FBO clear pixel oracle",
+    "OpenGL: depth rejects farther draw",
+    "OpenGL: straight-alpha blend",
+    "OpenGL: PBO readback equals direct read",
+    "OpenGL: compute SSBO uneven affine oracle",
+    "OpenGL: compute to compute visibility",
+    "OpenGL: orphan plus update contents",
+    "OpenGL: GL no outstanding error",
+    "GLES/EGL: EGL binds ES API",
+    "GLES/EGL: EGL ES3 pbuffer config",
+    "GLES/EGL: EGL pbuffer and ES3 context",
+    "GLES/EGL: EGL context current",
+    "GLES/EGL: actual ES version string",
+    "GLES/EGL: ES pbuffer pixel oracle",
+    "GLES/EGL: actual GLSL ES300 fragment compilation",
+    "GLES/EGL: fragment mediump precision queried",
+    "GLES/EGL: ES no outstanding error"
+  ],
+  "environment": {
+    "python": "3.12.14",
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41"
+  },
+  "observations": {
+    "opengl": {
+      "renderer": "llvmpipe (LLVM 19.1.7, 256 bits)",
+      "version": "4.5 (Core Profile) Mesa 25.0.7-2+deb13u1",
+      "moderngl": "5.13.0",
+      "checks": [
+        "tight RGB upload/readback",
+        "default-style RGB row alignment",
+        "mipmap generation no GL error",
+        "FBO clear pixel oracle",
+        "depth rejects farther draw",
+        "straight-alpha blend",
+        "PBO readback equals direct read",
+        "compute SSBO uneven affine oracle",
+        "compute to compute visibility",
+        "orphan plus update contents",
+        "GL no outstanding error"
+      ],
+      "boundary": "Actual EGL-headless desktop GL; software renderer when identified as llvmpipe. No GLES, mobile, WSI, DMA-BUF or physical GPU timing claim."
+    },
+    "gles_egl": {
+      "egl_version": "1.5",
+      "version": "OpenGL ES 3.2 Mesa 25.0.7-2+deb13u1",
+      "renderer": "llvmpipe (LLVM 19.1.7, 256 bits)",
+      "mediump": {
+        "range": [
+          15,
+          15
+        ],
+        "precision": 10
+      },
+      "dma_buf_import_advertised": true,
+      "checks": [
+        "EGL binds ES API",
+        "EGL ES3 pbuffer config",
+        "EGL pbuffer and ES3 context",
+        "EGL context current",
+        "actual ES version string",
+        "ES pbuffer pixel oracle",
+        "actual GLSL ES300 fragment compilation",
+        "fragment mediump precision queried",
+        "ES no outstanding error"
+      ],
+      "boundary": "Actual Mesa software ES and EGL pbuffer, no mobile GPU/window/EGLImage/DMA-BUF/fence import."
+    },
+    "shaderc": {
+      "compiled_bytes": 1120,
+      "invalid_status": 2
+    },
+    "vulkan": {
+      "executed": false,
+      "returncode": 1,
+      "reason": "vulkan._vulkan.VkErrorIncompatibleDriver"
+    },
+    "host_benchmark": {
+      "kind": "Python CPU, warm first trial excluded",
+      "elements": 20000,
+      "trials_ms": [
+        0.91048,
+        0.79017,
+        0.693073,
+        0.655327,
+        0.655567
+      ],
+      "median_ms": 0.693073,
+      "checksum": 400000000,
+      "gpu_speedup_claim": false
+    }
+  },
+  "not_executed": [
+    "Physical GPU and mobile tiler timing",
+    "CUDA tools/device execution",
+    "DMA-BUF/EGLImage/external-memory/fence import",
+    "Vulkan device dispatch/validation layers and WSI resize/presentation",
+    "Multi-GPU/distributed/NUMA/power measurements",
+    "Broad browser/offline/release checks"
+  ],
+  "source_hashes": {
+    "shader_compile.py": "d88f710473284e9a22f0a880535e2d11fb8660bb05ab06e74e036029c0918551",
+    "verify.py": "afb7414e97fd046d0731ce34c0f043bdfcd4f1d1bafb85267e35cd23c9304d63",
+    "gl_lab.py": "2f2ef1d076e18456ed5a0ac7f99c556f01546d7c2384cae877a8dd30a179e336",
+    "vulkan_compute.py": "2d5ae9fa112541cf287dc4d2da647ae6cb0bfbd122d2ba85e96dccfd2ac536cc",
+    "affine.comp": "6eea92e4f26c251a61c607cfebe266f53082fc1a884d579a00a6e4062ca92173",
+    "README.md": "b23c019c26437604519d890a3f549fadf69c00bd98cfd4c4903f16a053fbf0e0",
+    "mobile.frag": "a24926e376349cba09cdae6887e54d937cf8cb4cef460e84abac47eb4731ac3d",
+    "egl_es_lab.py": "8cd231eccbeb2ce396b673c27664a4fe6bdca91ea0e90584d6b681a89242082b"
+  }
+}

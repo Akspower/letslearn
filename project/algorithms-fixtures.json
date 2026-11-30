@@ -1,0 +1,26 @@
+[
+  {
+    "id": "search-c++17",
+    "file": "search_boundary.cpp",
+    "standard": "c++17",
+    "output": "5 -> 0 value 10\n20 -> 1 value 20\n21 -> 3 value 40\n80 -> 5 end\nchecked 420 cases\n"
+  },
+  {
+    "id": "search-c++20",
+    "file": "search_boundary.cpp",
+    "standard": "c++20",
+    "output": "5 -> 0 value 10\n20 -> 1 value 20\n21 -> 3 value 40\n80 -> 5 end\nchecked 420 cases\n"
+  },
+  {
+    "id": "equal-range-c++17",
+    "file": "equal_range_count.cpp",
+    "standard": "c++17",
+    "output": "5 range [0,0) count 0\n20 range [1,4) count 3\n30 range [4,4) count 0\n50 range [5,5) count 0\nchecked 420 ranges\n"
+  },
+  {
+    "id": "equal-range-c++20",
+    "file": "equal_range_count.cpp",
+    "standard": "c++20",
+    "output": "5 range [0,0) count 0\n20 range [1,4) count 3\n30 range [4,4) count 0\n50 range [5,5) count 0\nchecked 420 ranges\n"
+  }
+]

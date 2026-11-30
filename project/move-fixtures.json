@@ -1,0 +1,36 @@
+[
+  {
+    "id": "value_categories",
+    "file": "value_categories.cpp",
+    "output": "frame: mutable lvalue\nfixed: const view\ntemporary: rvalue overload\nmove(frame): rvalue overload\nnamed Frame&&: mutable lvalue\nmove(named): rvalue overload\nmove(fixed): const view\nids unchanged 7 8 9\n"
+  },
+  {
+    "id": "sequencing_defined",
+    "file": "sequencing_defined.cpp",
+    "output": "list 0 1 i 2\nshort circuit false i 2\ncomma 30 i 3\nassignment 9 0 9 index 1\n"
+  },
+  {
+    "id": "argument_order",
+    "file": "argument_order.cpp",
+    "output": "Permitted output A:\n0 1\nafter 2\n\nPermitted output B:\n1 0\nafter 2\n",
+    "outputs": [
+      "0 1\nafter 2\n",
+      "1 0\nafter 2\n"
+    ]
+  },
+  {
+    "id": "copy_move_trace",
+    "file": "copy_move_trace.cpp",
+    "output": "construct 7\ncopy 7\nmove 7\nstate -1 7 7\ncopy assign 7\nmove assign 7\nconstruct 9\ncopy 9\nconst source 9 target 9\ndestroy 9\ndestroy 9\ndestroy 7\ndestroy -1\ndestroy -1\n"
+  },
+  {
+    "id": "elision_required",
+    "file": "elision_required.cpp",
+    "output": "construct 7\nready\ndestroy\n"
+  },
+  {
+    "id": "move_if_noexcept",
+    "file": "move_if_noexcept.cpp",
+    "output": "nothrow false true\nRisky copy\nSafe move\nRisky move\n"
+  }
+]

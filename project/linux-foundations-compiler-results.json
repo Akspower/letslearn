@@ -1,0 +1,89 @@
+{
+  "passed": 14,
+  "results": [
+    {
+      "name": "bits-gates-and-datapaths",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "signed_count -1 scaled -0.0625\n0 -> 0\n2047 -> 2047\n2048 -> -2048\n4095 -> -1\nfull_adder sum 1 carry 1\nlittle_endian 4660 big_endian 13330\n"
+    },
+    {
+      "name": "instructions-and-pipeline-hazards",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "ideal_cycles 12 modeled_cycles 17\nCPI_with_fill_drain 2.125\nfunctional_ADD_result 17\n"
+    },
+    {
+      "name": "cache-lines-and-access-patterns",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "one_way_misses 4 two_way_misses 2\n"
+    },
+    {
+      "name": "addresses-translation-and-dma",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "virtual 0x1234 physical 0x9234 toy_DMA 0xa234\nmissing_rejected 1 permission_rejected 1\n"
+    },
+    {
+      "name": "arm-abi-and-ordering",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "scalar_ABI_result 12 preserved_x19 99\nwrite_w_zero_extends_model 3\nscalar_lane_reference 11 22 33 44\n"
+    },
+    {
+      "name": "soc-camera-to-accelerator",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "serial_work_ms 33 stage_limit_groups_s 50\ncombined_ideal_ceiling 40\n"
+    },
+    {
+      "name": "tasks-scheduling-and-inversion",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "A finish 6 wait 3\nB finish 4 wait 2\nC finish 5 wait 4\n"
+    },
+    {
+      "name": "process-memory-and-open-files",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "first AB\nduplicate CD\nfresh_open AB shared_offset 4\n"
+    },
+    {
+      "name": "syscalls-readiness-and-partial-io",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "advanced 2\nretry_same_offset 2\nwait_readiness offset 2\nadvanced 6\ncomplete 1\n"
+    },
+    {
+      "name": "ipc-messages-and-shared-buffers",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "payload 65 66 67\ntruncated_rejected 1 oversized_rejected 1\n"
+    },
+    {
+      "name": "diagnostics-script-contracts",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "publish 0 exit_status 1\nbounded_attempts 3\n"
+    },
+    {
+      "name": "shell-words-and-expansion",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "arg 0 length 4 [tool]\narg 1 length 9 [two words]\narg 2 length 5 [*.log]\narg 3 length 0 []\n"
+    },
+    {
+      "name": "pipelines-redirection-and-jobs",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "2>&1 >out stdout=file stderr=terminal\n>out 2>&1 stdout=file stderr=file\ndefault_status 0 pipefail_status 1\n"
+    },
+    {
+      "name": "scripts-with-cleanup-and-bounds",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "retained_report known-good returned_status 7 cleanup_status 0\npreserved_arguments 4\n"
+    }
+  ]
+}

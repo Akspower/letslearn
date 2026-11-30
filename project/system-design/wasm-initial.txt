@@ -1,0 +1,13 @@
+PASS pipeline-contracts-and-budgets
+AssertionError [ERR_ASSERTION]: {"type":"result","ok":false,"phase":"compile","diagnostics":"main.cpp:19:40: error: cannot use 'throw' with exceptions disabled\n   19 |     int score100() override { if(fail) throw std::runtime_error(\"backend\"); return 80; }\n      |                                        ^\nmain.cpp:24:5: error: cannot use 'throw' with exceptions disabled\n   24 |     throw std::invalid_argument(\"unknown backend\");\n      |     ^\nmain.cpp:41:13: error: cannot use 'throw' with exceptions disabled\n   41 |             throw std::invalid_argument(\"contract\");\n      |             ^\nmain.cpp:48:9: error: cannot use 'try' with exceptions disabled\n   48 |         try {\n      |         ^\n4 errors generated.\n","version":"clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)","exitCode":1}
+
+false !== true
+
+    at /workspace/scratch/0bf0a362168c/current/Fieldwork_Engineering_Studio/tests/cpp-compiler.test.cjs:63:12 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: 'strictEqual',
+  diff: 'simple'
+}

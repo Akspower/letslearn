@@ -1,0 +1,91 @@
+{
+  "passed": 48,
+  "checks": [
+    "same declared inputs produce identical tar bytes",
+    "version change changes artifact digest",
+    "archive ordering affects bytes and is fixed by builder",
+    "archive manifest exactly two teaching files",
+    "executable mode retained",
+    "version payload retained",
+    "context sleep rule hard_irq=False raw_spin=False",
+    "context sleep rule hard_irq=True raw_spin=False",
+    "context sleep rule hard_irq=False raw_spin=True",
+    "context sleep rule hard_irq=True raw_spin=True",
+    "admit initial worker",
+    "worker actually in flight",
+    "stop closes admission",
+    "stop alone does not permit free",
+    "worker drained without holding worker lock",
+    "state release after drain",
+    "UYVY payload 19",
+    "UYVY payload 20",
+    "UYVY payload 24",
+    "UYVY payload 25",
+    "odd packed width rejected",
+    "short pitch rejected",
+    "zero height rejected",
+    "sequence wrap is forward",
+    "sequence gap accounted",
+    "duplicate identified",
+    "backward sequence not huge drop count",
+    "queue three original buffers",
+    "double queue rejected",
+    "stream begins with buffers",
+    "first metadata frame accepted",
+    "consumer holds frame",
+    "early reuse rejected",
+    "shutdown with consumer pending rejected",
+    "completion returns consumer lease",
+    "completed frame requeued",
+    "short payload rejected after dequeue",
+    "rejected payload buffer still returned to app",
+    "valid later frame gap measured",
+    "timeout cleanup closes replay",
+    "queue after close rejected",
+    "padding excluded from active pixels",
+    "active byte count",
+    "host C compile uapi",
+    "host C compile probe",
+    "host C compile client",
+    "shared UAPI 4103 boundary cases executed",
+    "real open reports controlled ENOENT"
+  ],
+  "environment": {
+    "machine": "x86_64",
+    "kernel": "6.18.57"
+  },
+  "observations": {
+    "archive_sha256": "74a007ae218cf0acc94e6b9deffd565b106eec8cb6328fd699e24c8fec02122e",
+    "replay": {
+      "valid_sequences": [
+        10,
+        13
+      ],
+      "gap_count": 2,
+      "short_payload": 19,
+      "timeout": "synthetic",
+      "closed": true
+    },
+    "uapi": "uapi_cases 4103 size 16",
+    "strace": {
+      "executed": false,
+      "reason": "strace: test_ptrace_get_syscall_info: PTRACE_TRACEME: Operation not permitted\nstrace: ptrace(PTRACE_TRACEME, ...): Operation not permitted\nstrace: PTRACE_SETOPTIONS: Operation not permitted\nstrace: cleanup: waitpid(-1, __WALL): No child processes\n"
+    }
+  },
+  "source_hashes": {
+    "driver/device_client.c": "a74a28e7a2e4605bb2aee6d91addc18d0698bce92c775468fd3367092acebe59",
+    "driver/fw_counter.c": "96a16f0a6aaa2a505d05111702977e81bd44f2330ea93209f4fa14c94a407c06",
+    "driver/fw_uapi.h": "da15f8e76e119db402ec9b9c8ac217c736d731caa8f5d9dcf2530a7cdc4da58d",
+    "driver/uapi_check.c": "a58fa1d23a8d2bc25b4aa41ceb6a75bebccd0ebfcba75900c50b6f02e9fa82d2",
+    "io_probe.c": "fc82eb51c60c84fb491b5b57e19a07f153bce37d3d4539fa551d0d1a7b8a1db5",
+    "verify.py": "bd7395276d81ab7f29eb7b87fccfdaa647b3ebec9696811cc30987e2bc186db7"
+  },
+  "not_executed": [
+    "kernel module build/load (matching build tree absent)",
+    "device_client execution",
+    "real DMA or V4L2 capture",
+    "full Yocto/Buildroot image",
+    "ARM board boot",
+    "perf/ftrace/eBPF/kernel sanitizers"
+  ]
+}

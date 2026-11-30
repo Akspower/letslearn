@@ -1,0 +1,45 @@
+{
+  "passed": 8,
+  "results": [
+    {
+      "name": "frame_ownership.cpp",
+      "passed": true,
+      "stdout": "acquire frame 7\ninspect frame 7\nconsume frame 7\nrelease frame 7\nsource empty: true\n",
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)"
+    },
+    {
+      "name": "camera_fov.cpp",
+      "passed": true,
+      "stdout": "horizontal FOV: 77.32 deg\nwidth on forward plane: 16.00 m\n",
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)"
+    },
+    {
+      "name": "pipeline_queue.cpp",
+      "passed": true,
+      "stdout": "completed: 136\ndropped: 44\np95 frame age: 153.00 ms\n",
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)"
+    },
+    {
+      "name": "tiny_network.cpp",
+      "passed": true,
+      "stdout": "pooled: 0.250000\nprediction: 0.125000\nloss: 0.382812\ndw: -0.218750\ndb: -0.875000\nafter one SGD step, w: 0.521875 b: 0.087500\n",
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)"
+    },
+    {
+      "name": "C++20 editable code with stdin",
+      "passed": true
+    },
+    {
+      "name": "real compiler diagnostic",
+      "passed": true
+    },
+    {
+      "name": "UTF-8 split across writes",
+      "passed": true
+    },
+    {
+      "name": "output limit",
+      "passed": true
+    }
+  ]
+}

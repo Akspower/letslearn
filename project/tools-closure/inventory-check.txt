@@ -1,0 +1,755 @@
+{
+  "summary": {
+    "accepted": 684,
+    "total": 968,
+    "percent": "70.7",
+    "content": {
+      "done": 668,
+      "total": 936
+    },
+    "features": {
+      "done": 16,
+      "total": 20
+    },
+    "release": {
+      "done": 0,
+      "total": 12
+    },
+    "checkedGroups": 167
+  },
+  "subjects": [
+    {
+      "id": "cpp",
+      "lessons": 40,
+      "topics": 34,
+      "accepted": 34
+    },
+    {
+      "id": "systems",
+      "lessons": 21,
+      "topics": 21,
+      "accepted": 21
+    },
+    {
+      "id": "math",
+      "lessons": 6,
+      "topics": 6,
+      "accepted": 6
+    },
+    {
+      "id": "camera",
+      "lessons": 15,
+      "topics": 14,
+      "accepted": 14
+    },
+    {
+      "id": "vision",
+      "lessons": 13,
+      "topics": 13,
+      "accepted": 13
+    },
+    {
+      "id": "ai",
+      "lessons": 70,
+      "topics": 36,
+      "accepted": 36
+    },
+    {
+      "id": "gpu",
+      "lessons": 2,
+      "topics": 24,
+      "accepted": 0
+    },
+    {
+      "id": "boards",
+      "lessons": 6,
+      "topics": 6,
+      "accepted": 6
+    },
+    {
+      "id": "robotics",
+      "lessons": 7,
+      "topics": 7,
+      "accepted": 7
+    },
+    {
+      "id": "protocols",
+      "lessons": 0,
+      "topics": 14,
+      "accepted": 0
+    },
+    {
+      "id": "video",
+      "lessons": 0,
+      "topics": 10,
+      "accepted": 0
+    },
+    {
+      "id": "testing",
+      "lessons": 0,
+      "topics": 19,
+      "accepted": 0
+    },
+    {
+      "id": "tools",
+      "lessons": 26,
+      "topics": 26,
+      "accepted": 26
+    },
+    {
+      "id": "design",
+      "lessons": 5,
+      "topics": 4,
+      "accepted": 4
+    }
+  ],
+  "ai": [
+    {
+      "id": "AI-01",
+      "scope": "Scalars/vectors/matrices/tensors; batch/channel/spatial/time axes; shape/rank/size; dtype/device; contiguous storage; strides; views/reshape/transpose; broadcasting; NCHW/NHWC",
+      "verification": "Inspect storage and shape changes; detect an incorrect broadcast and an unintended copy",
+      "status": "Checked",
+      "title": "Tensor shape and storage",
+      "subject": "ai",
+      "lessons": [
+        "tensor-layout"
+      ],
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "AI-02",
+      "scope": "Features/labels/parameters/hyperparameters; train/validation/test; epoch/batch/iteration; task versus architecture versus training method",
+      "verification": "Follow one sample through a complete miniature training/inference workflow",
+      "status": "Checked",
+      "title": "Learning tasks and terminology",
+      "subject": "ai",
+      "lessons": [
+        "ml-learning-setup",
+        "epoch-accumulation"
+      ],
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "AI-03",
+      "scope": "Probability, likelihood/log-likelihood, Bayes, expectation/variance/covariance, entropy/cross-entropy/KL, sampling distributions",
+      "verification": "Compute a tiny likelihood and loss numerically; declare dimensions and conventions",
+      "status": "Checked",
+      "title": "Probability for learning",
+      "subject": "ai",
+      "lessons": [
+        "probability-learning",
+        "probability-uncertainty"
+      ],
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "AI-04",
+      "scope": "Data collection, annotation formats, label ambiguity, imbalance, missing/corrupt data, dataset statistics, leakage, group/time splits, stratification, cross-validation",
+      "verification": "Detect duplicate scenes/subjects across splits and document a repaired split",
+      "status": "Checked",
+      "title": "Datasets and annotation",
+      "subject": "ai",
+      "lessons": [
+        "dataset-integrity",
+        "annotation-audit"
+      ],
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "AI-05",
+      "scope": "Dataset samplers, shuffling, weighting, replacement, mini-batches, collate, variable shapes, padding, loader workers and prefetch",
+      "verification": "Compare sampling frequencies and throughput without changing the declared evaluation set",
+      "status": "Checked",
+      "title": "Sampling and imbalance",
+      "subject": "ai",
+      "lessons": [
+        "sampling-batches",
+        "sampler-verification"
+      ],
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "AI-06",
+      "scope": "Standardization/normalization, color order/range, resize/letterbox, geometric and photometric augmentation, mixup/CutMix/mosaic concepts, augmentation-label consistency",
+      "verification": "Transform images and annotations together; demonstrate a coordinate mismatch",
+      "status": "Checked",
+      "title": "Preprocessing and augmentation",
+      "subject": "ai",
+      "lessons": [
+        "letterbox-alignment",
+        "augmentation-contracts"
+      ],
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "AI-07",
+      "scope": "Linear/logistic regression, kNN, SVM/kernels, decision trees, forests/boosting, k-means/DBSCAN, PCA, model assumptions and bias/variance",
+      "verification": "Compare appropriate baseline models on a small controlled problem",
+      "status": "Checked",
+      "title": "Classical machine learning",
+      "subject": "ai",
+      "lessons": [
+        "classical-baselines",
+        "classical-model-comparison"
+      ],
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "AI-08",
+      "scope": "Neuron, weights/bias, affine transform, linear/dense layers, nonlinear composition, forward graph and parameter sharing",
+      "verification": "Hand-calculate a tiny network and reproduce it in code",
+      "status": "Checked",
+      "title": "Neurons and network arithmetic",
+      "subject": "ai",
+      "lessons": [
+        "network",
+        "shared-parameter-network"
+      ],
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "AI-09",
+      "scope": "Derivative/partial derivative, gradient/Jacobian, chain rule, computational graphs, reverse-mode autodiff, gradient accumulation, leaf tensors, detach and no-grad contexts",
+      "verification": "Trace each derivative; compare finite differences away from nondifferentiable points",
+      "status": "Checked",
+      "title": "Gradients and autodiff",
+      "subject": "ai",
+      "lessons": [
+        "backprop",
+        "autodiff-paths"
+      ],
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "AI-10",
+      "scope": "Backpropagation through affine/activation/convolution/pooling/branches; vanishing/exploding gradients; zero gradients; nonfinite values; gradient clipping",
+      "verification": "Inspect layerwise gradient norms and debug a disconnected graph",
+      "status": "Checked",
+      "title": "Backpropagation and gradient failures",
+      "subject": "ai",
+      "lessons": [
+        "gradient-debugging",
+        "gradient-route-audit"
+      ],
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "AI-11",
+      "scope": "Sigmoid, tanh, ReLU, LeakyReLU, PReLU, ELU/SELU, GELU, SiLU/Swish, Mish, softplus, hard variants; softmax/log-softmax as appropriate output/normalization operations",
+      "verification": "Plot values/derivatives; show saturation and dead-unit behavior; compare deployment cost and supported operators",
+      "status": "Checked",
+      "title": "Activation functions",
+      "subject": "ai",
+      "lessons": [
+        "activations",
+        "activation-contracts"
+      ],
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "AI-12",
+      "scope": "MSE/MAE/Huber; BCE and logits variants; cross-entropy/NLL; class weights, label smoothing, focal; Dice; IoU-family losses; contrastive/triplet/angular-margin objectives",
+      "verification": "Match loss to target encoding and output; verify tiny numeric cases and avoid duplicated activation",
+      "status": "Checked",
+      "title": "Loss functions",
+      "subject": "ai",
+      "lessons": [
+        "classification-loss",
+        "regression-loss",
+        "loss-contract-audit"
+      ],
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "AI-13",
+      "scope": "Batch/stochastic/mini-batch gradient descent; momentum; Nesterov; Adagrad; RMSprop; Adam; AdamW; L-BFGS context; optimizer state, bias correction and epsilon",
+      "verification": "Step through several scalar/vector updates; compare parameter and state trajectories with the reference implementation",
+      "status": "Checked",
+      "title": "Optimization algorithms",
+      "subject": "ai",
+      "lessons": [
+        "optimizers",
+        "optimizer-state-audit"
+      ],
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "AI-14",
+      "scope": "Learning rate, parameter groups, weight decay versus loss regularization, warm-up, step/exponential/cosine schedules, plateau scheduling, OneCycle, restarts, EMA/SWA",
+      "verification": "Plot actual learning rates and updates; test checkpoint/resume including optimizer and scheduler state",
+      "status": "Checked",
+      "title": "Learning rates and schedules",
+      "subject": "ai",
+      "lessons": [
+        "learning-rate",
+        "scheduler-replay"
+      ],
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "AI-15",
+      "scope": "Initialization, symmetry breaking, Xavier/He concepts, distribution scale, seed control and reproducibility limits",
+      "verification": "Compare activation/gradient distributions across depth and initialization choices",
+      "status": "Checked",
+      "title": "Initialization and numerical stability",
+      "subject": "ai",
+      "lessons": [
+        "weight-init",
+        "initialization-depth"
+      ],
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "AI-16",
+      "scope": "BatchNorm, LayerNorm, GroupNorm, InstanceNorm, RMSNorm; normalization axes; running statistics; affine parameters; train/eval differences; folding where valid",
+      "verification": "Normalize a small tensor manually; demonstrate a wrong-axis and wrong-mode bug",
+      "status": "Checked",
+      "title": "Normalization layers",
+      "subject": "ai",
+      "lessons": [
+        "normalization",
+        "normalization-axes"
+      ],
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "AI-17",
+      "scope": "Overfit/underfit, capacity, L1/L2 concepts, dropout/drop-path, early stopping, augmentation and transfer learning/frozen layers",
+      "verification": "Overfit a tiny dataset deliberately, then investigate a realistic generalization gap",
+      "status": "Checked",
+      "title": "Regularization and generalization",
+      "subject": "ai",
+      "lessons": [
+        "regularization",
+        "generalization-experiment"
+      ],
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "AI-18",
+      "scope": "Convolution versus correlation; 1D/2D/3D; channels/filter banks; stride/padding/dilation; grouped/depthwise/pointwise/separable convolution; receptive field",
+      "verification": "Animate each multiply-accumulate; verify output dimensions and parameter/MAC counts",
+      "status": "Checked",
+      "title": "Convolution and receptive fields",
+      "subject": "ai",
+      "lessons": [
+        "convolution"
+      ],
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "AI-19",
+      "scope": "Max/average/global/adaptive pooling, min pooling as a comparison operation, indices/unpooling, Lp/stochastic pooling concepts; strided convolution comparison",
+      "verification": "Compute values and backward routing on a tiny grid; inspect ties/padding and information loss",
+      "status": "Checked",
+      "title": "Pooling and gradient routing",
+      "subject": "ai",
+      "lessons": [
+        "pooling"
+      ],
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "AI-20",
+      "scope": "Signal sampling/Nyquist/aliasing; image downsampling/upsampling; nearest/bilinear/bicubic/area; antialiasing; transposed convolution; resize-convolution; pixel shuffle; coordinate conventions",
+      "verification": "Resize a checkerboard and a known coordinate grid; inspect artifacts and alignment",
+      "status": "Checked",
+      "title": "Sampling and resizing",
+      "subject": "ai",
+      "lessons": [
+        "resampling",
+        "resize-contracts"
+      ],
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "AI-21",
+      "scope": "Residual/additive and concatenative skips; bottlenecks; inception branches; squeeze-excitation/channel/spatial attention; feature reuse; CSP-style blocks; SPP/SPPF concepts",
+      "verification": "Trace shapes and merge operations; compare ablations rather than attributing gains to names",
+      "status": "Checked",
+      "title": "Skip connections and feature fusion",
+      "subject": "ai",
+      "lessons": [
+        "residual-blocks",
+        "block-ablation"
+      ],
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "AI-22",
+      "scope": "Backbone, stem/stages, neck, head, encoder/decoder; resolution/semantic/detail tradeoffs; feature taps and multi-task heads",
+      "verification": "Color-code and inspect a small network graph with shapes, strides and activation sizes",
+      "status": "Checked",
+      "title": "Backbones, necks and heads",
+      "subject": "ai",
+      "lessons": [
+        "network-anatomy",
+        "tiny-perception-graph"
+      ],
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "AI-23",
+      "scope": "Image pyramids versus feature pyramids; FPN top-down/lateral construction; PAN/PANet bottom-up path augmentation; BiFPN-style weighted fusion; add versus concat; scale selection",
+      "verification": "Build small multi-scale tensors; verify resize alignment, channel matching and connection direction",
+      "status": "Checked",
+      "title": "Feature pyramids: FPN and PAN",
+      "subject": "ai",
+      "lessons": [
+        "feature-pyramids",
+        "pyramid-paths"
+      ],
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "AI-24",
+      "scope": "Coupled/decoupled detector heads; class/box/objectness/quality branches where applicable; anchor-based/free formulations; box parameterizations; target assignment; sample matching; distributional box regression",
+      "verification": "Decode a tiny declared detector head and map boxes back to original image coordinates",
+      "status": "Checked",
+      "title": "Detector head design",
+      "subject": "ai",
+      "lessons": [
+        "anchor-decode",
+        "detector-contracts"
+      ],
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "AI-25",
+      "scope": "One/two-stage detection; proposals; RoI pooling/align; NMS/soft-NMS; top-k; class-aware/agnostic processing; set prediction/matching; version-specific YOLO designs",
+      "verification": "Compare duplicate suppression and matching with edge cases; state which architecture needs which operation",
+      "status": "Checked",
+      "title": "Detection and postprocessing",
+      "subject": "ai",
+      "lessons": [
+        "nms-suppression",
+        "detection-operators"
+      ],
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "AI-26",
+      "scope": "Segmentation encoders/decoders, U-Net skip paths, FCN/DeepLab-style ideas, instance/panoptic outputs, depth/pose/keypoint heads, multi-task loss weighting",
+      "verification": "Verify mask sizes, interpolation, task labels and metric definitions",
+      "status": "Checked",
+      "title": "Segmentation architectures",
+      "subject": "ai",
+      "lessons": [
+        "segmentation-unet",
+        "dense-task-heads"
+      ],
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "AI-27",
+      "scope": "LeNet/AlexNet/VGG/Inception/ResNet/DenseNet; MobileNet/ShuffleNet/EfficientNet; ConvNeXt; FCN/U-Net/DeepLab; representative detector families",
+      "verification": "Architecture cards explain the actual block change, training setup, cost and failure conditions; no “best network” ranking",
+      "status": "Checked",
+      "title": "CNN architecture families",
+      "subject": "ai",
+      "lessons": [
+        "cnn-families",
+        "cnn-family-contracts"
+      ],
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "AI-28",
+      "scope": "Tokens/patch embedding, positional encodings, Q/K/V, scaled dot-product attention, softmax axis, multi-head attention, residual/MLP/norm order, masks, ViT/hierarchical-window designs",
+      "verification": "Calculate tiny attention matrices; test tensor layouts, masking and memory scaling",
+      "status": "Checked",
+      "title": "Attention and vision transformers",
+      "subject": "ai",
+      "lessons": [
+        "vision-attention",
+        "attention-contracts"
+      ],
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "AI-29",
+      "scope": "RNN/LSTM/GRU, temporal convolutions, temporal attention, frame sampling, state/reset, temporal leakage, DMS smoothing/hysteresis",
+      "verification": "Compare framewise and sequence decisions on an annotated miniature sequence",
+      "status": "Checked",
+      "title": "Temporal models",
+      "subject": "ai",
+      "lessons": [
+        "temporal-smoothing",
+        "sequence-state"
+      ],
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "AI-30",
+      "scope": "Training-loop order, zeroing versus accumulating gradients, mixed precision/loss scaling, gradient accumulation, validation, checkpoints, freezing/fine-tuning, distributed-training concepts",
+      "verification": "Train a tiny task, interrupt/resume correctly, inspect NaN failure and reproducibility limits",
+      "status": "Checked",
+      "title": "Training-loop engineering",
+      "subject": "ai",
+      "lessons": [
+        "training-resume",
+        "checkpoint-replay"
+      ],
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "AI-31",
+      "scope": "Accuracy/precision/recall/F1, confusion matrix, ROC/PR, AP/mAP, IoU/Dice, class/size/slice metrics, tracking IDs and metrics, calibration/reliability, uncertainty, confidence intervals",
+      "verification": "Calculate metrics by hand on a tiny dataset, then compare a reference evaluator and threshold sweeps",
+      "status": "Checked",
+      "title": "Metrics and calibration",
+      "subject": "ai",
+      "lessons": [
+        "precision-recall-map",
+        "reference-evaluation"
+      ],
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "AI-32",
+      "scope": "Semi/self-supervision, pseudo-labeling, consistency, contrastive/masked pretraining, active learning/domain adaptation; RL state/action/reward/policy/value and exploration",
+      "verification": "Compare labeled/unlabeled roles; identify pseudo-label feedback errors and simulation assumptions",
+      "status": "Checked",
+      "title": "Semi-supervised and self-supervised learning",
+      "subject": "ai",
+      "lessons": [
+        "learning-without-labels",
+        "learning-signal-lab"
+      ],
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "AI-33",
+      "scope": "Export/eval parity, ONNX/opsets, shape inference, graph partitioning, CPU fallback, layout conversion, constant folding, operator fusion, backend/plugin support",
+      "verification": "Compare intermediate tensors before/after export; localize the first divergence",
+      "status": "Checked",
+      "title": "Export and inference parity",
+      "subject": "ai",
+      "lessons": [
+        "onnx-export-parity",
+        "runtime-parity"
+      ],
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "AI-34",
+      "scope": "FP32/TF32/FP16/BF16/INT8 concepts as supported; quantization ranges, scales/zero points, symmetric/asymmetric, per-tensor/per-channel, PTQ/QAT, calibration, clipping/rounding",
+      "verification": "Quantize a small tensor, measure error and then evaluate task-level accuracy on representative data",
+      "status": "Checked",
+      "title": "Precision and quantization",
+      "subject": "ai",
+      "lessons": [
+        "quantization-int8",
+        "quantization-evidence"
+      ],
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "AI-35",
+      "scope": "Pruning, sparsity, distillation, low-rank ideas, compiler/kernel selection, memory planning, batch/dynamic shapes, latency versus throughput",
+      "verification": "Measure an optimization including conversion/postprocess overhead and any accuracy change",
+      "status": "Checked",
+      "title": "Compression and deployment",
+      "subject": "ai",
+      "lessons": [
+        "knowledge-distillation",
+        "compression-measurements"
+      ],
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "AI-36",
+      "scope": "Voice/ASR/TTS and LLM/VLM compact track: spectrogram/tokenization/embedding, encoder-decoder, prefill/decode/KV cache, sampling/temperature/top-k/top-p, RAG/fine-tuning and evaluation",
+      "verification": "Explain generation sampling separately from image/data sampling; inspect a bounded illustrative workflow",
+      "status": "Checked",
+      "title": "Voice and generative AI",
+      "subject": "ai",
+      "lessons": [
+        "voice-generative",
+        "voice-token-workflows"
+      ],
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ]
+    }
+  ],
+  "mismatches": []
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "case": "conflicting_deduction",
+    "standard": "c++17",
+    "rejected": true,
+    "diagnostic": "<temporary>/bad.cpp: In function \u2018int main()\u2019:\n<temporary>/bad.cpp:1:59: error: no matching function for call to \u2018same(int, double)\u2019\n    1 | template<class T> T same(T a,T){return a;} int main(){same(1,2.0);}\n      |                                                       ~~~~^~~~~~~\n<temporary>/bad.cpp:1:21: note: candidate: \u2018template<class T> T same(T, T)\u2019\n    1 | template<class T> T same(T a,T){return a;} int main(){same(1,2.0);}\n      |                     ^~~~\n<temporary>/bad.cpp:1:21: note:   template argument deduction/substitution failed:\n<temporary>/bad.cpp:1:59: note:   deduced conflicting types for parameter \u2018T\u2019 (\u2018int\u2019 and \u2018double\u2019)\n    1 | template<class T> T same(T a,T){return a;} int main(){same(1,2.0);}\n      |                                                       ~~~~^~~~~~~\n"
+  },
+  {
+    "case": "conflicting_deduction",
+    "standard": "c++20",
+    "rejected": true,
+    "diagnostic": "<temporary>/bad.cpp: In function \u2018int main()\u2019:\n<temporary>/bad.cpp:1:59: error: no matching function for call to \u2018same(int, double)\u2019\n    1 | template<class T> T same(T a,T){return a;} int main(){same(1,2.0);}\n      |                                                       ~~~~^~~~~~~\n<temporary>/bad.cpp:1:21: note: candidate: \u2018template<class T> T same(T, T)\u2019\n    1 | template<class T> T same(T a,T){return a;} int main(){same(1,2.0);}\n      |                     ^~~~\n<temporary>/bad.cpp:1:21: note:   template argument deduction/substitution failed:\n<temporary>/bad.cpp:1:59: note:   deduced conflicting types for parameter \u2018T\u2019 (\u2018int\u2019 and \u2018double\u2019)\n    1 | template<class T> T same(T a,T){return a;} int main(){same(1,2.0);}\n      |                                                       ~~~~^~~~~~~\n"
+  },
+  {
+    "case": "array_extent_lost",
+    "standard": "c++17",
+    "rejected": true,
+    "diagnostic": "<temporary>/bad.cpp: In function \u2018int main()\u2019:\n<temporary>/bad.cpp:1:94: error: no matching function for call to \u2018size(int*&)\u2019\n    1 | template<class T,unsigned long N> int size(T(&)[N]){return N;} int main(){int* p=nullptr;size(p);}\n      |                                                                                          ~~~~^~~\n<temporary>/bad.cpp:1:39: note: candidate: \u2018template<class T, long unsigned int N> int size(T (&)[N])\u2019\n    1 | template<class T,unsigned long N> int size(T(&)[N]){return N;} int main(){int* p=nullptr;size(p);}\n      |                                       ^~~~\n<temporary>/bad.cpp:1:39: note:   template argument deduction/substitution failed:\n<temporary>/bad.cpp:1:94: note:   mismatched types \u2018T [N]\u2019 and \u2018int*\u2019\n    1 | template<class T,unsigned long N> int size(T(&)[N]){return N;} int main(){int* p=nullptr;size(p);}\n      |                                                                                          ~~~~^~~\n"
+  },
+  {
+    "case": "array_extent_lost",
+    "standard": "c++20",
+    "rejected": true,
+    "diagnostic": "<temporary>/bad.cpp: In function \u2018int main()\u2019:\n<temporary>/bad.cpp:1:94: error: no matching function for call to \u2018size(int*&)\u2019\n    1 | template<class T,unsigned long N> int size(T(&)[N]){return N;} int main(){int* p=nullptr;size(p);}\n      |                                                                                          ~~~~^~~\n<temporary>/bad.cpp:1:39: note: candidate: \u2018template<class T, long unsigned int N> int size(T (&)[N])\u2019\n    1 | template<class T,unsigned long N> int size(T(&)[N]){return N;} int main(){int* p=nullptr;size(p);}\n      |                                       ^~~~\n<temporary>/bad.cpp:1:39: note:   template argument deduction/substitution failed:\n<temporary>/bad.cpp:1:94: note:   mismatched types \u2018T [N]\u2019 and \u2018int*\u2019\n    1 | template<class T,unsigned long N> int size(T(&)[N]){return N;} int main(){int* p=nullptr;size(p);}\n      |                                                                                          ~~~~^~~\n"
+  }
+]

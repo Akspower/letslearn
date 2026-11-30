@@ -1,0 +1,30 @@
+[
+  {
+    "id": "pixel-neighborhoods",
+    "file": "pixel_neighborhoods.cpp",
+    "standard": "c++17",
+    "output": "zero 1 2 2 2 -3\nreplicate 1 2 2 2 1\nreflect101 0 2 2 2 0\ndirect 101606400 separable 29030400\n",
+    "sha256": "f6930a0a8163cbef6bc0f0be1223a30ac37783c3be34db5dae9e9352ea1a9212"
+  },
+  {
+    "id": "edges-and-regions",
+    "file": "edges_and_regions.cpp",
+    "standard": "c++17",
+    "output": "diagonal 3 1\nbridge 2 1\nthreshold 0 0 1\n",
+    "sha256": "eeddbafbe6a1a2796284da200b81597ea2234ee8c2e51fead832a297aa7c5273"
+  },
+  {
+    "id": "features-and-consensus",
+    "file": "features_and_consensus.cpp",
+    "standard": "c++17",
+    "output": "Hamming 4\nratio 0.75 0\nratio 0.9 1\nduplicates 0\ntrials 72 2876\nHarris 0\nHarris -4\nHarris 84\n",
+    "sha256": "58cdcb7d2c5519fd926a8f4ba75d835ce50f1c917eec9a8b9fc43acb251051ed"
+  },
+  {
+    "id": "inverse-image-maps",
+    "file": "inverse_image_maps.cpp",
+    "standard": "c++17",
+    "output": "project 3.333333 1.666667\nroundtrip 2.000000 1.000000\nbilinear 12.500000\ninvalid 1\n",
+    "sha256": "425586022284d2f2b64cf228ebf05d92e43f43704fabd163d61b2195c9a0dd60"
+  }
+]

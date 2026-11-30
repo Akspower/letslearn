@@ -1,0 +1,8 @@
+PASS boot-to-userspace
+PASS reproducible-image-contracts
+PASS driver-lifetime-and-uapi
+PASS kernel-context-and-teardown
+PASS dma-sharing-and-completion
+PASS v4l2-buffer-lifecycle
+PASS linux-evidence-and-diagnostics
+PASS 7 shipped compiler checks

@@ -1,0 +1,13 @@
+PASS gl-images-and-framebuffers
+PASS gl-streaming-and-compute
+PASS gles-mobile-contracts
+PASS egl-images-and-ownership
+PASS vulkan-device-and-command-contract
+PASS vulkan-memory-and-image-contract
+PASS vulkan-shaders-and-bindings
+PASS vulkan-dependencies-and-visibility
+PASS vulkan-frames-and-presentation
+PASS vulkan-performance-and-portability
+PASS cross-api-memory-and-fences
+PASS hpc-scaling-and-efficiency
+PASS 12 shipped compiler checks

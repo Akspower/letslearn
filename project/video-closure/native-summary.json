@@ -1,0 +1,25 @@
+{
+  "passed": 37,
+  "native_api_checks": 35,
+  "tool_checks": 2,
+  "observations": [
+    "runtime GStreamer 1.26.2",
+    "factory nvvidconv available=0",
+    "factory nvv4l2decoder available=0",
+    "factory v4l2src available=1",
+    "queue leak=0 slow=40 fast=40",
+    "queue leak=2 slow=4 fast=40",
+    "sample_memory system allocator; not DMA-BUF",
+    "expected_plugin_error Cannot map GRAY8 frame",
+    "rtp_caps application/x-rtp, media=(string)video, clock-rate=(int)90000, encoding-name=(string)VP8, payload=(int)96, ssrc=(uint)3171821076, timestamp-offset=(uint)3739098454, seqnum-offset=(uint)7466, a-framerate=(string)30",
+    "rtp fault=0 decoded=8 application/x-rtp-jitterbuffer-stats, num-pushed=(guint64)8, num-lost=(guint64)0, num-late=(guint64)0, num-duplicates=(guint64)0, avg-jitter=(guint64)11412318, rtx-count=(guint64)0, rtx-success-count=(guint64)0, rtx-per-packet=(double)0, rtx-rtt=(guint64)0, rfc7273-active=(boolean)false;",
+    "rtp fault=1 decoded=7 application/x-rtp-jitterbuffer-stats, num-pushed=(guint64)7, num-lost=(guint64)1, num-late=(guint64)0, num-duplicates=(guint64)0, avg-jitter=(guint64)15180196, rtx-count=(guint64)0, rtx-success-count=(guint64)0, rtx-per-packet=(double)0, rtx-rtt=(guint64)0, rfc7273-active=(boolean)false;"
+  ],
+  "tracer": {
+    "attempted": true,
+    "completed": false,
+    "limit_seconds": 15,
+    "reason": "TimeoutExpired for three-buffer videotestsrc/identity/fakesink with latency and leaks enabled together; full streaming suite also exceeded20 seconds under this instrumentation",
+    "scope": "Native uninstrumented35-check run succeeded; no leak-free or tracer-latency result claimed"
+  }
+}

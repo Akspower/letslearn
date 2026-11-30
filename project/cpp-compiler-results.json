@@ -1,0 +1,62 @@
+{
+  "passed": 10,
+  "results": [
+    {
+      "name": "scope_lifetime",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "+ frame 1\n+ frame 2\nborrow 2\n- frame 1\nstill owned 2\n- frame 2\nowner empty true\n"
+    },
+    {
+      "name": "static_duration",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "1 1\n1 2\n1 3\n"
+    },
+    {
+      "name": "virtual_dispatch",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "object Camera\npointer Camera\nreference Camera\nnonvirtual generic\nqualified Sensor\nvalue Sensor\nreference Camera\n"
+    },
+    {
+      "name": "hidden_overload",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "Hidden double\nBase int\nExposed double\n"
+    },
+    {
+      "name": "virtual_defaults",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "Derived 1\nDerived 2\nDerived 7\n"
+    },
+    {
+      "name": "construction_dispatch",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "Base ctor: Base\nmember ctor\nDerived ctor: Derived\nbody: Derived\nDerived dtor: Derived\nmember dtor\nBase dtor: Base\n"
+    },
+    {
+      "name": "abstract_interface",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "Processor ctor\nDetector ctor\ndetect\nDetector dtor\nProcessor dtor\n"
+    },
+    {
+      "name": "wrong override",
+      "passed": true,
+      "phase": "compile"
+    },
+    {
+      "name": "abstract object",
+      "passed": true,
+      "phase": "compile"
+    },
+    {
+      "name": "missing pure destructor",
+      "passed": true,
+      "phase": "link"
+    }
+  ]
+}

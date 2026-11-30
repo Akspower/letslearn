@@ -1,0 +1,1157 @@
+{
+  "contract": "Host C++17 execution. No board, accelerator, ONNX or framework execution is implied. Numeric oracles are separate from example self-checks.",
+  "examples": 70,
+  "passed": 70,
+  "numeric_checks": 38,
+  "results": [
+    {
+      "id": "network",
+      "topic": "AI-08",
+      "file": "tiny_network.cpp",
+      "compiler": "g++ -std=c++17 -O0 -Wall -Wextra -pedantic",
+      "compile_exit": 0,
+      "diagnostics": "",
+      "exit": 0,
+      "stdout": "pooled: 0.250000\nprediction: 0.125000\nloss: 0.382812\ndw: -0.218750\ndb: -0.875000\nafter one SGD step, w: 0.521875 b: 0.087500\n",
+      "stderr": "",
+      "numeric_checks": [],
+      "pass": true
+    },
+    {
+      "id": "tensor-layout",
+      "topic": "AI-01",
+      "file": "tensor_layout.cpp",
+      "compiler": "g++ -std=c++17 -O0 -Wall -Wextra -pedantic",
+      "compile_exit": 0,
+      "diagnostics": "",
+      "exit": 0,
+      "stdout": "source 3 destination 1\ncorrect 25 reshape-only 80\nnormalized -1.608\ntranspose(2,1) 5\nalias changed storage[1] 99\nchannel mean 0.400 wrong trailing mean 0.300\npermutation preserved values true\n",
+      "stderr": "",
+      "numeric_checks": [],
+      "pass": true
+    },
+    {
+      "id": "convolution",
+      "topic": "AI-18",
+      "file": "convolution.cpp",
+      "compiler": "g++ -std=c++17 -O0 -Wall -Wextra -pedantic",
+      "compile_exit": 0,
+      "diagnostics": "",
+      "exit": 0,
+      "stdout": "output 4 3 3\nweights 72 dense MACs 648\nfirst channel -5 8 5 -5 0 -5 5 -10 9\nother group unchanged true\nbad group rejected true\n",
+      "stderr": "",
+      "numeric_checks": [],
+      "pass": true
+    },
+    {
+      "id": "pooling",
+      "topic": "AI-19",
+      "file": "pooling.cpp",
+      "compiler": "g++ -std=c++17 -O0 -Wall -Wextra -pedantic",
+      "compile_exit": 0,
+      "diagnostics": "",
+      "exit": 0,
+      "stdout": "max 6 6 2 4\nindices 5 6 9 10\naverage -0.75 -0.50 -4.75 2.00\ncorner avg exclude -4.00 include -1.00\ncorner max -4.00 wrong zero-pad max 0\nselected max gradient index 5 value 1.00\nunpool original[0] -4.00 reconstructed[0] 0.00\nadaptive intervals [0,2) [1,3) [2,4)\n",
+      "stderr": "",
+      "numeric_checks": [],
+      "pass": true
+    },
+    {
+      "id": "resampling",
+      "topic": "AI-20",
+      "file": "resampling.cpp",
+      "compiler": "g++ -std=c++17 -O0 -Wall -Wextra -pedantic",
+      "compile_exit": 0,
+      "diagnostics": "",
+      "exit": 0,
+      "stdout": "nearest mean 0.000 area mean 0.500\nhalf-pixel source x 0.500\nresized 640 480 padding 0 80\nmodel box 100.000 130.000 300.000 280.000\noriginal box 100.000 50.000 300.000 200.000\n",
+      "stderr": "",
+      "numeric_checks": [],
+      "pass": true
+    },
+    {
+      "id": "activations",
+      "topic": "AI-11",
+      "file": "activations.cpp",
+      "compiler": "g++ -std=c++17 -O0 -Wall -Wextra -pedantic",
+      "compile_exit": 0,
+      "diagnostics": "",
+      "exit": 0,
+      "stdout": "sigmoid 0.119203 derivative 0.104994\ntanh -0.964028 derivative 0.070651\nrelu 0.000000 backward convention 0\nsilu -0.238406 derivative -0.090784\nsilu upstream 3.000000 input gradient -0.272353\nsilu finite difference -0.090784\nleakyrelu -0.200000 derivative convention 0.100000\nelu -0.864665 derivative 0.135335\nsoftplus 0.126928 derivative 0.119203\ngelu tanh approximation -0.045402 derivative -0.086099\nmish -0.252501 derivative -0.108355\n",
+      "stderr": "",
+      "numeric_checks": [],
+      "pass": true
+    },
+    {
+      "id": "classification-loss",
+      "topic": "AI-12",
+      "file": "classification_loss.cpp",
+      "compiler": "g++ -std=c++17 -O0 -Wall -Wextra -pedantic",
+      "compile_exit": 0,
+      "diagnostics": "",
+      "exit": 0,
+      "stdout": "binary probability 0.880797 loss 0.126928 gradient -0.119203\ncategorical loss 0.241311\nclass 0 probability 0.039113 gradient 0.039113\nclass 1 probability 0.785597 gradient -0.214403\nclass 2 probability 0.175290 gradient 0.175290\nwrong extreme binary loss 1000.000000\n",
+      "stderr": "",
+      "numeric_checks": [],
+      "pass": true
+    },
+    {
+      "id": "optimizers",
+      "topic": "AI-13",
+      "file": "optimizer_steps.cpp",
+      "compiler": "g++ -std=c++17 -O0 -Wall -Wextra -pedantic",
+      "compile_exit": 0,
+      "diagnostics": "",
+      "exit": 0,
+      "stdout": "1 old 4.000000 g 3.000000 m 0.300000 v 0.009000 decay 0.080000 new 3.820000\n2 old 3.820000 g 2.820000 m 0.552000 v 0.016943 decay 0.076400 new 3.643809\n3 old 3.643809 g 2.643809 m 0.761181 v 0.023916 decay 0.072876 new 3.471503\n4 old 3.471503 g 2.471503 m 0.932213 v 0.030001 decay 0.069430 new 3.303167\n5 old 3.303167 g 2.303167 m 1.069309 v 0.035275 decay 0.066063 new 3.138894\n",
+      "stderr": "",
+      "numeric_checks": [],
+      "pass": true
+    },
+    {
+      "id": "regression-loss",
+      "topic": "AI-12",
+      "file": "regression_losses.cpp",
+      "compiler": "g++ -std=c++17 -O0 -Wall -Wextra -pedantic",
+      "compile_exit": 0,
+      "diagnostics": "",
+      "exit": 0,
+      "stdout": "residual 3.000000\nmse 9.000000 gradient 6.000000\nmae 3.000000 gradient convention 1.000000\nhuber 4.000000 gradient 2.000000\nsmoothl1 2.000000 gradient 1.000000\nhuber finite difference 2.000000\n",
+      "stderr": "",
+      "numeric_checks": [],
+      "pass": true
+    },
+    {
+      "id": "learning-rate",
+      "topic": "AI-14",
+      "file": "learning_rate.cpp",
+      "compiler": "g++ -std=c++17 -O0 -Wall -Wextra -pedantic",
+      "compile_exit": 0,
+      "diagnostics": "",
+      "exit": 0,
+      "stdout": "0 rate 0.066667 before 4.000000 after 3.800000\n1 rate 0.133333 before 3.800000 after 3.426667\n2 rate 0.200000 before 3.426667 after 2.941333\n3 rate 0.200000 before 2.941333 after 2.553067\n4 rate 0.198098 before 2.553067 after 2.245408\n5 rate 0.192464 before 2.245408 after 2.005711\n6 rate 0.183315 before 2.005711 after 1.821349\n7 rate 0.171004 before 1.821349 after 1.680895\n8 rate 0.156001 before 1.680895 after 1.574675\n9 rate 0.138886 before 1.574675 after 1.494861\n10 rate 0.120314 before 1.494861 after 1.435322\n11 rate 0.101000 before 1.435322 after 1.391354\n12 rate 0.081686 before 1.391354 after 1.359386\n13 rate 0.063114 before 1.359386 after 1.336704\n14 rate 0.045999 before 1.336704 after 1.321216\n15 rate 0.030996 before 1.321216 after 1.311259\n16 rate 0.018685 before 1.311259 after 1.305444\n17 rate 0.009536 before 1.305444 after 1.302531\n18 rate 0.003902 before 1.302531 after 1.301350\n19 rate 0.002000 before 1.301350 after 1.300748\n",
+      "stderr": "",
+      "numeric_checks": [],
+      "pass": true
+    },
+    {
+      "id": "backprop",
+      "topic": "AI-09",
+      "file": "backprop.cpp",
+      "compiler": "g++ -std=c++17 -O0 -Wall -Wextra -pedantic",
+      "compile_exit": 0,
+      "diagnostics": "",
+      "exit": 0,
+      "stdout": "forward z1 0.700000\nforward a1 (relu) 0.700000\nforward z2 0.660000\nloss 0.057800\ngrad dL/dz2 -0.340000\ngrad dL/dw2 -0.238000\ngrad dL/db2 -0.340000\ngrad dL/da1 -0.272000\ngrad dL/dz1 (thru relu) -0.272000\ngrad dL/dw1 -0.544000\ngrad dL/db1 -0.272000\ngrad dL/dx  -0.136000\nfinite-diff dL/dw1 -0.544000\nanalytic vs finite-diff error 0.000000\ngradient L2 norm 0.736318\nclip scale 1.000000\ndL/dw1 after clip -0.544000\ngradient after 10 sigmoid-slope multiplications 0.000001\n",
+      "stderr": "",
+      "numeric_checks": [],
+      "pass": true
+    },
+    {
+      "id": "normalization",
+      "topic": "AI-16",
+      "file": "normalization.cpp",
+      "compiler": "g++ -std=c++17 -O0 -Wall -Wextra -pedantic",
+      "compile_exit": 0,
+      "diagnostics": "",
+      "exit": 0,
+      "stdout": "=== BatchNorm ===\nchannel 0 mean 3.000000 var 4.000000\n  sample 0 normed -0.999999 out -0.999999\n  sample 1 normed 0.999999 out 0.999999\nchannel 1 mean 4.000000 var 4.000000\n  sample 0 normed -0.999999 out -0.999999\n  sample 1 normed 0.999999 out 0.999999\nchannel 2 mean 5.000000 var 4.000000\n  sample 0 normed -0.999999 out -0.999999\n  sample 1 normed 0.999999 out 0.999999\nchannel 3 mean 6.000000 var 4.000000\n  sample 0 normed -0.999999 out -0.999999\n  sample 1 normed 0.999999 out 0.999999\n=== LayerNorm ===\nsample 0 mean 2.500000 var 1.250000\n  channel 0 normed -1.341635 out -1.341635\n  channel 1 normed -0.447212 out -0.447212\n  channel 2 normed 0.447212 out 0.447212\n  channel 3 normed 1.341635 out 1.341635\nsample 1 mean 6.500000 var 1.250000\n  channel 0 normed -1.341635 out -1.341635\n  channel 1 normed -0.447212 out -0.447212\n  channel 2 normed 0.447212 out 0.447212\n  channel 3 normed 1.341635 out 1.341635\n=== GroupNorm (G=2) ===\nsample 0 group 0 mean 1.500000 var 0.250000\n  channel 0 normed -0.999980 out -0.999980\n  channel 1 normed 0.999980 out 0.999980\nsample 0 group 1 mean 3.500000 var 0.250000\n  channel 2 normed -0.999980 out -0.999980\n  channel 3 normed 0.999980 out 0.999980\nsample 1 group 0 mean 5.500000 var 0.250000\n  channel 0 normed -0.999980 out -0.999980\n  channel 1 normed 0.999980 out 0.999980\nsample 1 group 1 mean 7.500000 var 0.250000\n  channel 2 normed -0.999980 out -0.999980\n  channel 3 normed 0.999980 out 0.999980\n=== RMSNorm ===\nsample 0 rms 2.738615\n  channel 0 normed 0.365148 out 0.365148\n  channel 1 normed 0.730296 out 0.730296\n  channel 2 normed 1.095444 out 1.095444\n  channel 3 normed 1.460593 out 1.460593\nsample 1 rms 6.595454\n  channel 0 normed 0.758098 out 0.758098\n  channel 1 normed 0.909718 out 0.909718\n  channel 2 normed 1.061337 out 1.061337\n  channel 3 normed 1.212957 out 1.212957\n",
+      "stderr": "",
+      "numeric_checks": [],
+      "pass": true
+    },
+    {
+      "id": "regularization",
+      "topic": "AI-17",
+      "file": "regularization.cpp",
+      "compiler": "g++ -std=c++17 -O0 -Wall -Wextra -pedantic",
+      "compile_exit": 0,
+      "diagnostics": "",
+      "exit": 0,
+      "stdout": "=== L2 weight decay (adds lambda*w to gradient) ===\nw[0] 0.500000 data_grad 0.300000 reg_grad 0.305000 updated 0.496950\nw[1] -1.200000 data_grad -0.100000 reg_grad -0.112000 updated -1.198880\nw[2] 0.000000 data_grad 0.400000 reg_grad 0.400000 updated -0.004000\nw[3] 2.300000 data_grad -0.800000 reg_grad -0.777000 updated 2.307770\n=== L1 penalty (adds lambda*sign(w) to gradient) ===\nw[0] 0.500000 l1_grad 0.305000\nw[1] -1.200000 l1_grad -0.105000\nw[2] 0.000000 l1_grad 0.400000\nw[3] 2.300000 l1_grad -0.795000\n=== Dropout (p_drop=0.5, inverted scaling) ===\ntraining (mask and scale by 1/keep):\n  act[0] 1.000000 keep 1 out 2.000000\n  act[1] -0.500000 keep 0 out 0.000000\n  act[2] 2.300000 keep 1 out 4.600000\n  act[3] 0.000000 keep 0 out 0.000000\n  act[4] -1.100000 keep 1 out -2.200000\n  act[5] 0.800000 keep 0 out 0.000000\ninference (no dropout, identity):\n  act[0] 1.000000\n  act[1] -0.500000\n  act[2] 2.300000\n  act[3] 0.000000\n  act[4] -1.100000\n  act[5] 0.800000\n=== Overfitting indicator ===\nepoch 0 train 0.900000 val 0.950000\nepoch 1 train 0.600000 val 0.650000\nepoch 2 train 0.400000 val 0.500000\nepoch 3 train 0.250000 val 0.520000 [overfit!]\nepoch 4 train 0.150000 val 0.580000 [overfit!]\nepoch 5 train 0.080000 val 0.670000 [overfit!]\nbest epoch 2 val_loss 0.500000\n",
+      "stderr": "",
+      "numeric_checks": [],
+      "pass": true
+    },
+    {
+      "id": "ml-learning-setup",
+      "topic": "AI-02",
+      "file": "ml_workflow.cpp",
+      "compiler": "g++ -std=c++17 -O0 -Wall -Wextra -pedantic",
+      "compile_exit": 0,
+      "diagnostics": "",
+      "exit": 0,
+      "stdout": "Initial model: w = 0.500000, b = 0.000000\nEpoch 0 Batch MSE loss: 25.175000\nGradients: dL/dw = -27.350000, dL/db = -9.500000\nAfter update: w = 1.867500, b = 0.475000\nVal sample (x=2.5, y=6.0) pred: 5.143750, loss: 0.733164\n",
+      "stderr": "",
+      "numeric_checks": [],
+      "pass": true
+    },
+    {
+      "id": "weight-init",
+      "topic": "AI-15",
+      "file": "weight_init.cpp",
+      "compiler": "g++ -std=c++17 -O0 -Wall -Wextra -pedantic",
+      "compile_exit": 0,
+      "diagnostics": "",
+      "exit": 0,
+      "stdout": "Layer dimensions: fan_in = 512, fan_out = 256\nXavier / Glorot (tanh / sigmoid):\n  Normal std: 0.051031\n  Uniform limit: +/- 0.088388\nHe / Kaiming (ReLU):\n  Normal std: 0.062500\n  Uniform limit: +/- 0.108253\nVerification He std: 0.062500\n",
+      "stderr": "",
+      "numeric_checks": [],
+      "pass": true
+    },
+    {
+      "id": "residual-blocks",
+      "topic": "AI-21",
+      "file": "residual_blocks.cpp",
+      "compiler": "g++ -std=c++17 -O0 -Wall -Wextra -pedantic",
+      "compile_exit": 0,
+      "diagnostics": "",
+      "exit": 0,
+      "stdout": "Input x: 1.200000\nBranch F(x): 0.840000\nSum (F(x) + x): 2.040000\nOutput y: 2.040000\nGradient via branch: 0.700000\nGradient via identity skip: 1.000000\nTotal dL/dx: 1.700000\nZero-branch total grad highway: 1.000000\n",
+      "stderr": "",
+      "numeric_checks": [],
+      "pass": true
+    },
+    {
+      "id": "feature-pyramids",
+      "topic": "AI-23",
+      "file": "feature_pyramids.cpp",
+      "compiler": "g++ -std=c++17 -O0 -Wall -Wextra -pedantic",
+      "compile_exit": 0,
+      "diagnostics": "",
+      "exit": 0,
+      "stdout": "P5 (size 2, stride 32):\n  5.000000  10.000000\nP4 (size 4, stride 16):\n  5.500000  6.000000  11.500000  12.000000\nP3 (size 8, stride 8):\n  5.550000  5.600000  6.150000  6.200000  11.750000  11.800000  12.350000  12.400000\n",
+      "stderr": "",
+      "numeric_checks": [],
+      "pass": true
+    },
+    {
+      "id": "anchor-decode",
+      "topic": "AI-24",
+      "file": "anchor_decode.cpp",
+      "compiler": "g++ -std=c++17 -O0 -Wall -Wextra -pedantic",
+      "compile_exit": 0,
+      "diagnostics": "",
+      "exit": 0,
+      "stdout": "Grid cell: (4, 3), Stride: 16.000000\nDecoded corner coordinates (x1, y1, x2, y2):\n  x1: 40.000000, y1: 40.000000\n  x2: 104.000000, y2: 72.000000\nDecoded center: (72.000000, 56.000000)\nDecoded size: (64.000000, 32.000000)\n",
+      "stderr": "",
+      "numeric_checks": [],
+      "pass": true
+    },
+    {
+      "id": "nms-suppression",
+      "topic": "AI-25",
+      "file": "nms_suppression.cpp",
+      "compiler": "g++ -std=c++17 -O0 -Wall -Wextra -pedantic",
+      "compile_exit": 0,
+      "diagnostics": "",
+      "exit": 0,
+      "stdout": "IoU between Box 1 and duplicate Box 2: 0.8948\nIoU between Box 1 and separate Box 4: 0.0000\nInput proposals: 4\nKept detections after NMS (threshold 0.5000):\n  Box 1 (score: 0.9200) [100.0000, 100.0000, 200.0000, 200.0000]\n  Box 4 (score: 0.8800) [300.0000, 300.0000, 400.0000, 400.0000]\n",
+      "stderr": "",
+      "numeric_checks": [],
+      "pass": true
+    },
+    {
+      "id": "segmentation-unet",
+      "topic": "AI-26",
+      "file": "segmentation_unet.cpp",
+      "compiler": "g++ -std=c++17 -O0 -Wall -Wextra -pedantic",
+      "compile_exit": 0,
+      "diagnostics": "",
+      "exit": 0,
+      "stdout": "Pixel predictions vs targets:\n  Pixel 0: pred=0.900250 (target=1.000000)\n  Pixel 1: pred=0.689974 (target=1.000000)\n  Pixel 2: pred=0.182426 (target=0.000000)\n  Pixel 3: pred=0.047426 (target=0.000000)\nBCE loss: 0.181546\nDice coefficient: 0.832562 (Dice loss: 0.167438)\nCombined segmentation loss: 0.174492\n",
+      "stderr": "",
+      "numeric_checks": [],
+      "pass": true
+    },
+    {
+      "id": "vision-attention",
+      "topic": "AI-28",
+      "file": "vision_attention.cpp",
+      "compiler": "g++ -std=c++17 -O0 -Wall -Wextra -pedantic",
+      "compile_exit": 0,
+      "diagnostics": "",
+      "exit": 0,
+      "stdout": "Attention weights matrix A (rows sum to 1.0):\n  Token 0: [ 0.5065 0.1863 0.3072 ] (sum: 1.0000)\n  Token 1: [ 0.1863 0.5065 0.3072 ] (sum: 1.0000)\n  Token 2: [ 0.3333 0.3333 0.3333 ] (sum: 1.0000)\nContextualized output tokens (A * V):\n  Out 0: [ 5.0648 3.7265 9.2159 0.0000 ]\n  Out 1: [ 1.8632 10.1296 9.2159 0.0000 ]\n  Out 2: [ 3.3333 6.6667 10.0000 0.0000 ]\n",
+      "stderr": "",
+      "numeric_checks": [],
+      "pass": true
+    },
+    {
+      "id": "quantization-int8",
+      "topic": "AI-34",
+      "file": "quantization_int8.cpp",
+      "compiler": "g++ -std=c++17 -O0 -Wall -Wextra -pedantic",
+      "compile_exit": 0,
+      "diagnostics": "",
+      "exit": 0,
+      "stdout": "Dynamic range: [-3.500000, 7.800000]\nQuantization Scale: 0.044314, Zero-Point: -49\nQuantized values and recovery error:\n  Float: -3.500000 -> INT8: -128 -> Recovered: -3.500784 (Err: 0.000784)\n  Float:  0.000000 -> INT8:  -49 -> Recovered:  0.000000 (Err: 0.000000)\n  Float:  1.250000 -> INT8:  -21 -> Recovered:  1.240784 (Err: 0.009216)\n  Float:  7.800000 -> INT8:  127 -> Recovered:  7.799216 (Err: 0.000784)\nRoot Mean Squared Quantization Error: 0.004641\n",
+      "stderr": "",
+      "numeric_checks": [],
+      "pass": true
+    },
+    {
+      "id": "onnx-export-parity",
+      "topic": "AI-33",
+      "file": "onnx_parity.cpp",
+      "compiler": "g++ -std=c++17 -O0 -Wall -Wextra -pedantic",
+      "compile_exit": 0,
+      "diagnostics": "",
+      "exit": 0,
+      "stdout": "Unfused pipeline intermediate values:\n  Conv: 3.100000 -> BN: 0.599999 -> ReLU: 0.599999\nFused operator weights:\n  w_fused: 1.499995, b_fused: -2.999989\n  Fused result: 0.599999\nDiscrepancy (Parity check): 0.000000\n",
+      "stderr": "",
+      "numeric_checks": [],
+      "pass": true
+    },
+    {
+      "id": "letterbox-alignment",
+      "topic": "AI-06",
+      "file": "letterbox_alignment.cpp",
+      "compiler": "g++ -std=c++17 -O0 -Wall -Wextra -pedantic",
+      "compile_exit": 0,
+      "diagnostics": "",
+      "exit": 0,
+      "stdout": "scales 0.998440 0.997912\npadding 0 81 0 81\nmapped x1 y1 99.843994 130.895616\nroundtrip error 0.000000\n",
+      "stderr": "",
+      "numeric_checks": [
+        {
+          "label": "roundtrip error",
+          "expected": 0,
+          "actual": 0.0,
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "precision-recall-map",
+      "topic": "AI-31",
+      "file": "eval_metrics.cpp",
+      "compiler": "g++ -std=c++17 -O0 -Wall -Wextra -pedantic",
+      "compile_exit": 0,
+      "diagnostics": "",
+      "exit": 0,
+      "stdout": "Rank | Score  | Result | Precision | Recall\n-----|--------|--------|-----------|-------\n   1 | 0.9500 |   TP   |    1.0000 | 0.2500\n   2 | 0.8800 |   TP   |    1.0000 | 0.5000\n   3 | 0.7200 |   FP   |    0.6667 | 0.5000\n   4 | 0.6500 |   TP   |    0.7500 | 0.7500\n   5 | 0.4000 |   FP   |    0.6000 | 0.7500\nMonotonic envelope AP: 0.6875 (Max possible recall achieved: 0.7500)\n",
+      "stderr": "",
+      "numeric_checks": [],
+      "pass": true
+    },
+    {
+      "id": "temporal-smoothing",
+      "topic": "AI-29",
+      "file": "temporal_smoothing.cpp",
+      "compiler": "g++ -std=c++17 -O0 -Wall -Wextra -pedantic",
+      "compile_exit": 0,
+      "diagnostics": "",
+      "exit": 0,
+      "stdout": "Frame | Raw Score | Smoothed EMA | Alarm Active?\n------|-----------|--------------|--------------\n    0 |    0.1000 |       0.0350 |   Normal  \n    1 |    0.1200 |       0.0648 |   Normal  \n    2 |    0.0800 |       0.0701 |   Normal  \n    3 |    0.9500 |       0.3781 |   Normal  \n    4 |    0.1500 |       0.2982 |   Normal  \n    5 |    0.1000 |       0.2289 |   Normal  \n    6 |    0.8800 |       0.4568 |   Normal  \n    7 |    0.9200 |       0.6189 |   Normal  \n    8 |    0.9500 |       0.7348 |   ALARM!  \n    9 |    0.9300 |       0.8031 |   ALARM!  \n   10 |    0.9000 |       0.8370 |   ALARM!  \n   11 |    0.3000 |       0.6491 |   ALARM!  \n   12 |    0.2000 |       0.4919 |   ALARM!  \nSynthetic sequence policy check: YES\n",
+      "stderr": "",
+      "numeric_checks": [],
+      "pass": true
+    },
+    {
+      "id": "knowledge-distillation",
+      "topic": "AI-35",
+      "file": "distillation.cpp",
+      "compiler": "g++ -std=c++17 -O0 -Wall -Wextra -pedantic",
+      "compile_exit": 0,
+      "diagnostics": "",
+      "exit": 0,
+      "stdout": "Teacher soft probabilities (T=3.0):\n  Class 0: 0.652925\n  Class 1: 0.283760\n  Class 2: 0.063315\nStudent soft probabilities (T=3.0):\n  Class 0: 0.483397\n  Class 1: 0.313407\n  Class 2: 0.203196\nHard CE loss (T=1.0): 0.297735\nDistillation loss (T^2 * KL): 0.848321\nTotal blended loss: 0.683145\n",
+      "stderr": "",
+      "numeric_checks": [],
+      "pass": true
+    },
+    {
+      "id": "probability-learning",
+      "topic": "AI-03",
+      "file": "probability_learning.cpp",
+      "compiler": "g++ -std=c++17 -O0 -Wall -Wextra -pedantic",
+      "compile_exit": 0,
+      "diagnostics": "",
+      "exit": 0,
+      "stdout": "posterior 0.083333\nlikelihood 0.128000\nentropy 0.693147\ncross_entropy 0.916291\nKL 0.223144\n",
+      "stderr": "",
+      "numeric_checks": [
+        {
+          "label": "posterior",
+          "expected": 0.08333333333333333,
+          "actual": 0.083333,
+          "pass": true
+        },
+        {
+          "label": "likelihood",
+          "expected": 0.128,
+          "actual": 0.128,
+          "pass": true
+        },
+        {
+          "label": "entropy",
+          "expected": 0.6931471805599453,
+          "actual": 0.693147,
+          "pass": true
+        },
+        {
+          "label": "cross_entropy",
+          "expected": 0.916290731874155,
+          "actual": 0.916291,
+          "pass": true
+        },
+        {
+          "label": "KL",
+          "expected": 0.22314355131420976,
+          "actual": 0.223144,
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "dataset-integrity",
+      "topic": "AI-04",
+      "file": "dataset_integrity.cpp",
+      "compiler": "g++ -std=c++17 -O0 -Wall -Wextra -pedantic",
+      "compile_exit": 0,
+      "diagnostics": "",
+      "exit": 0,
+      "stdout": "leaked groups before 2\nafter 0\n",
+      "stderr": "",
+      "numeric_checks": [
+        {
+          "label": "leaked groups before",
+          "expected": 2,
+          "actual": 2.0,
+          "pass": true
+        },
+        {
+          "label": "after",
+          "expected": 0,
+          "actual": 0.0,
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "sampling-batches",
+      "topic": "AI-05",
+      "file": "sampling_batches.cpp",
+      "compiler": "g++ -std=c++17 -O0 -Wall -Wextra -pedantic",
+      "compile_exit": 0,
+      "diagnostics": "",
+      "exit": 0,
+      "stdout": "minority probability 0.500000\nuseful tokens 10\npadded slots 15\nutilization 0.666667\n",
+      "stderr": "",
+      "numeric_checks": [
+        {
+          "label": "minority probability",
+          "expected": 0.5,
+          "actual": 0.5,
+          "pass": true
+        },
+        {
+          "label": "useful tokens",
+          "expected": 10,
+          "actual": 10.0,
+          "pass": true
+        },
+        {
+          "label": "padded slots",
+          "expected": 15,
+          "actual": 15.0,
+          "pass": true
+        },
+        {
+          "label": "utilization",
+          "expected": 0.6666666666666666,
+          "actual": 0.666667,
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "classical-baselines",
+      "topic": "AI-07",
+      "file": "classical_baselines.cpp",
+      "compiler": "g++ -std=c++17 -O0 -Wall -Wextra -pedantic",
+      "compile_exit": 0,
+      "diagnostics": "",
+      "exit": 0,
+      "stdout": "slope 2.000000\nintercept 0.000000\nlinear 3.600000\n1NN 4.000000\n",
+      "stderr": "",
+      "numeric_checks": [
+        {
+          "label": "slope",
+          "expected": 2,
+          "actual": 2.0,
+          "pass": true
+        },
+        {
+          "label": "intercept",
+          "expected": 0,
+          "actual": 0.0,
+          "pass": true
+        },
+        {
+          "label": "linear",
+          "expected": 3.6,
+          "actual": 3.6,
+          "pass": true
+        },
+        {
+          "label": "1NN",
+          "expected": 4,
+          "actual": 4.0,
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "gradient-debugging",
+      "topic": "AI-10",
+      "file": "gradient_debugging.cpp",
+      "compiler": "g++ -std=c++17 -O0 -Wall -Wextra -pedantic",
+      "compile_exit": 0,
+      "diagnostics": "",
+      "exit": 0,
+      "stdout": "y 3.000000\ndx 4.500000\ndw 6.000000\nfinite dx 4.500000\nfinite dw 6.000000\nclipped joint norm 1.000000\n",
+      "stderr": "",
+      "numeric_checks": [
+        {
+          "label": "y",
+          "expected": 3,
+          "actual": 3.0,
+          "pass": true
+        },
+        {
+          "label": "dx",
+          "expected": 4.5,
+          "actual": 4.5,
+          "pass": true
+        },
+        {
+          "label": "dw",
+          "expected": 6,
+          "actual": 6.0,
+          "pass": true
+        },
+        {
+          "label": "finite dx",
+          "expected": 4.5,
+          "actual": 4.5,
+          "pass": true
+        },
+        {
+          "label": "finite dw",
+          "expected": 6,
+          "actual": 6.0,
+          "pass": true
+        },
+        {
+          "label": "clipped joint norm",
+          "expected": 1,
+          "actual": 1.0,
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "network-anatomy",
+      "topic": "AI-22",
+      "file": "network_anatomy.cpp",
+      "compiler": "g++ -std=c++17 -O0 -Wall -Wextra -pedantic",
+      "compile_exit": 0,
+      "diagnostics": "",
+      "exit": 0,
+      "stdout": "C3 shape 1 64 32 32 bytes 262144\nC4 shape 1 128 16 16 bytes 131072\nC5 shape 1 256 8 8 bytes 65536\ntap bytes 458752\nhead values 9408\n",
+      "stderr": "",
+      "numeric_checks": [
+        {
+          "label": "tap bytes",
+          "expected": 458752,
+          "actual": 458752.0,
+          "pass": true
+        },
+        {
+          "label": "head values",
+          "expected": 9408,
+          "actual": 9408.0,
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "cnn-families",
+      "topic": "AI-27",
+      "file": "cnn_families.cpp",
+      "compiler": "g++ -std=c++17 -O0 -Wall -Wextra -pedantic",
+      "compile_exit": 0,
+      "diagnostics": "",
+      "exit": 0,
+      "stdout": "dense parameters 4608\nseparable parameters 656\ndense MACs 4718592\nseparable MACs 671744\nMAC ratio 7.024390\n",
+      "stderr": "",
+      "numeric_checks": [
+        {
+          "label": "dense parameters",
+          "expected": 4608,
+          "actual": 4608.0,
+          "pass": true
+        },
+        {
+          "label": "separable parameters",
+          "expected": 656,
+          "actual": 656.0,
+          "pass": true
+        },
+        {
+          "label": "dense MACs",
+          "expected": 4718592,
+          "actual": 4718592.0,
+          "pass": true
+        },
+        {
+          "label": "separable MACs",
+          "expected": 671744,
+          "actual": 671744.0,
+          "pass": true
+        },
+        {
+          "label": "MAC ratio",
+          "expected": 7.024390243902439,
+          "actual": 7.02439,
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "training-resume",
+      "topic": "AI-30",
+      "file": "training_resume.cpp",
+      "compiler": "g++ -std=c++17 -O0 -Wall -Wextra -pedantic",
+      "compile_exit": 0,
+      "diagnostics": "",
+      "exit": 0,
+      "stdout": "full 3.106447\nresumed 3.106447\nreset momentum 1.897124\nsample mean 3.000000\nmean of batch means 2.500000\n",
+      "stderr": "",
+      "numeric_checks": [
+        {
+          "label": "full",
+          "expected": 3.1064470400000017,
+          "actual": 3.106447,
+          "pass": true
+        },
+        {
+          "label": "resumed",
+          "expected": 3.1064470400000017,
+          "actual": 3.106447,
+          "pass": true
+        },
+        {
+          "label": "sample mean",
+          "expected": 3,
+          "actual": 3.0,
+          "pass": true
+        },
+        {
+          "label": "mean of batch means",
+          "expected": 2.5,
+          "actual": 2.5,
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "learning-without-labels",
+      "topic": "AI-32",
+      "file": "learning_without_labels.cpp",
+      "compiler": "g++ -std=c++17 -O0 -Wall -Wextra -pedantic",
+      "compile_exit": 0,
+      "diagnostics": "",
+      "exit": 0,
+      "stdout": "pseudo label 1\npseudo label 0\naccepted 2\nQ target 4.700000\nQ updated 1.370000\n",
+      "stderr": "",
+      "numeric_checks": [
+        {
+          "label": "accepted",
+          "expected": 2,
+          "actual": 2.0,
+          "pass": true
+        },
+        {
+          "label": "Q target",
+          "expected": 4.7,
+          "actual": 4.7,
+          "pass": true
+        },
+        {
+          "label": "Q updated",
+          "expected": 1.37,
+          "actual": 1.37,
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "voice-generative",
+      "topic": "AI-36",
+      "file": "voice_generative.cpp",
+      "compiler": "g++ -std=c++17 -O0 -Wall -Wextra -pedantic",
+      "compile_exit": 0,
+      "diagnostics": "",
+      "exit": 0,
+      "stdout": "probability 0.665241\nprobability 0.244728\nprobability 0.090031\ntop-p count 2\nretained probability 0.731059\nretained probability 0.268941\nKV bytes 4096\n",
+      "stderr": "",
+      "numeric_checks": [
+        {
+          "label": "top-p count",
+          "expected": 2,
+          "actual": 2.0,
+          "pass": true
+        },
+        {
+          "label": "KV bytes",
+          "expected": 4096,
+          "actual": 4096.0,
+          "pass": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "epoch-accumulation",
+      "topic": "AI-02",
+      "file": "epoch_accumulation.cpp",
+      "compiler": "g++ -std=c++17 -O0 -Wall -Wextra -pedantic",
+      "compile_exit": 0,
+      "diagnostics": "",
+      "exit": 0,
+      "stdout": "seen 10 updates 2\nw 0.240882 b 0.029463\ninference_x11 2.679167\n",
+      "stderr": "",
+      "numeric_checks": [],
+      "pass": true
+    },
+    {
+      "id": "probability-uncertainty",
+      "topic": "AI-03",
+      "file": "probability_uncertainty.cpp",
+      "compiler": "g++ -std=c++17 -O0 -Wall -Wextra -pedantic",
+      "compile_exit": 0,
+      "diagnostics": "",
+      "exit": 0,
+      "stdout": "population_cov 1.333333 sample_cov 2.000000\nrow_variance 0.250000 session_variance 0.500000\nzero_mass_ce 0.000000 unsupported_is_infinite 1\n",
+      "stderr": "",
+      "numeric_checks": [],
+      "pass": true
+    },
+    {
+      "id": "annotation-audit",
+      "topic": "AI-04",
+      "file": "annotation_audit.cpp",
+      "compiler": "g++ -std=c++17 -O0 -Wall -Wextra -pedantic",
+      "compile_exit": 0,
+      "diagnostics": "",
+      "exit": 0,
+      "stdout": "xyxy 2 1 6 3\ninvalid_rejected 1 duplicate_pairs 1 repaired 1\n",
+      "stderr": "",
+      "numeric_checks": [],
+      "pass": true
+    },
+    {
+      "id": "sampler-verification",
+      "topic": "AI-05",
+      "file": "sampler_verification.cpp",
+      "compiler": "g++ -std=c++17 -O0 -Wall -Wextra -pedantic",
+      "compile_exit": 0,
+      "diagnostics": "",
+      "exit": 0,
+      "stdout": "minority_expected 0.500000\nvalid 10 allocated 15\nmasked_mean 5.500000 padded_mean 3.666667\n",
+      "stderr": "",
+      "numeric_checks": [],
+      "pass": true
+    },
+    {
+      "id": "augmentation-contracts",
+      "topic": "AI-06",
+      "file": "augmentation_contracts.cpp",
+      "compiler": "g++ -std=c++17 -O0 -Wall -Wextra -pedantic",
+      "compile_exit": 0,
+      "diagnostics": "",
+      "exit": 0,
+      "stdout": "flipped_box 2 1 5 3\nflipped_keypoint_x 4\ncropped_box 0 1 2 3\nmask_area 6 cropped_area 4\nmixup_target 0.250000 0.750000\ncutmix_source_weight 0.750000\n",
+      "stderr": "",
+      "numeric_checks": [],
+      "pass": true
+    },
+    {
+      "id": "classical-model-comparison",
+      "topic": "AI-07",
+      "file": "classical_model_comparison.cpp",
+      "compiler": "g++ -std=c++17 -O0 -Wall -Wextra -pedantic",
+      "compile_exit": 0,
+      "diagnostics": "",
+      "exit": 0,
+      "stdout": "nearest_raw 0 nearest_scaled 1\nregression_at_9 25\n",
+      "stderr": "",
+      "numeric_checks": [],
+      "pass": true
+    },
+    {
+      "id": "shared-parameter-network",
+      "topic": "AI-08",
+      "file": "shared_parameter_network.cpp",
+      "compiler": "g++ -std=c++17 -O0 -Wall -Wextra -pedantic",
+      "compile_exit": 0,
+      "diagnostics": "",
+      "exit": 0,
+      "stdout": "loss 0.021407\nw analytic -0.132847 finite_difference -0.132847\nb analytic -0.121215 finite_difference -0.121215\na analytic -0.086224 finite_difference -0.086224\nc analytic -0.163481 finite_difference -0.163481\nlast_only_is_wrong 1\n",
+      "stderr": "",
+      "numeric_checks": [],
+      "pass": true
+    },
+    {
+      "id": "autodiff-paths",
+      "topic": "AI-09",
+      "file": "autodiff_paths.cpp",
+      "compiler": "g++ -std=c++17 -O0 -Wall -Wextra -pedantic",
+      "compile_exit": 0,
+      "diagnostics": "",
+      "exit": 0,
+      "stdout": "J 7 2 / 3 3\nJv 5.000000 0.000000\nVJP 11.000000 1.000000\nfinite_difference 11.000000 1.000000\n",
+      "stderr": "",
+      "numeric_checks": [],
+      "pass": true
+    },
+    {
+      "id": "gradient-route-audit",
+      "topic": "AI-10",
+      "file": "gradient_route_audit.cpp",
+      "compiler": "g++ -std=c++17 -O0 -Wall -Wextra -pedantic",
+      "compile_exit": 0,
+      "diagnostics": "",
+      "exit": 0,
+      "stdout": "conv_dx 6 7 -5\nconv_dk 13 21\nmax_pool_dx 0 2 0\navg_pool_dx 0.5 1 0.5\n",
+      "stderr": "",
+      "numeric_checks": [],
+      "pass": true
+    },
+    {
+      "id": "activation-contracts",
+      "topic": "AI-11",
+      "file": "activation_contracts.cpp",
+      "compiler": "g++ -std=c++17 -O0 -Wall -Wextra -pedantic",
+      "compile_exit": 0,
+      "diagnostics": "",
+      "exit": 0,
+      "stdout": "hard_sigmoid 0.166667\nhard_swish -0.333333\nslope -0.166667 finite_difference -0.166667\nselu_at_minus1 -1.111331\nprelu_parameter_grad -2.000000\n",
+      "stderr": "",
+      "numeric_checks": [],
+      "pass": true
+    },
+    {
+      "id": "loss-contract-audit",
+      "topic": "AI-12",
+      "file": "loss_contract_audit.cpp",
+      "compiler": "g++ -std=c++17 -O0 -Wall -Wextra -pedantic",
+      "compile_exit": 0,
+      "diagnostics": "",
+      "exit": 0,
+      "stdout": "weighted_ce 0.693147 sample_mean 1.386294\nfocal 0.043322\nsoft_dice 0.200000\ndisjoint_giou_loss 1.333333\nangular_target_logit 12.237475\n",
+      "stderr": "",
+      "numeric_checks": [],
+      "pass": true
+    },
+    {
+      "id": "optimizer-state-audit",
+      "topic": "AI-13",
+      "file": "optimizer_state_audit.cpp",
+      "compiler": "g++ -std=c++17 -O0 -Wall -Wextra -pedantic",
+      "compile_exit": 0,
+      "diagnostics": "",
+      "exit": 0,
+      "stdout": "step 1 momentum 0.970000 nesterov 0.943000 adam 0.900000 adamw 0.890000\nstep 2 momentum 0.963000 nesterov 0.956700 adam 0.885548 adamw 0.866648\nstep 3 momentum 0.916700 nesterov 0.875030 adam 0.830604 adamw 0.803037\n",
+      "stderr": "",
+      "numeric_checks": [],
+      "pass": true
+    },
+    {
+      "id": "scheduler-replay",
+      "topic": "AI-14",
+      "file": "scheduler_replay.cpp",
+      "compiler": "g++ -std=c++17 -O0 -Wall -Wextra -pedantic",
+      "compile_exit": 0,
+      "diagnostics": "",
+      "exit": 0,
+      "stdout": "update 1 lr 0.100000 p 0.980000 q 2.001000\nupdate 2 lr 0.100000 p 0.941000 q 2.002900\nupdate 3 lr 0.100000 p 0.883900 q 2.005610\nupdate 4 lr 0.050000 p 0.846705 q 2.007329\nupdate 5 lr 0.050000 p 0.801229 q 2.009377\nupdate 6 lr 0.050000 p 0.747802 q 2.011720\nupdate 7 lr 0.025000 p 0.717259 q 2.013024\nupdate 8 lr 0.025000 p 0.683021 q 2.014448\nupdate 9 lr 0.025000 p 0.645206 q 2.015979\nupdate 10 lr 0.012500 p 0.624565 q 2.016794\nupdate 11 lr 0.012500 p 0.602237 q 2.017651\nupdate 12 lr 0.012500 p 0.578268 q 2.018548\nresume_error 0.000000\nSWA 3.000000 EMA 2.120000\n",
+      "stderr": "",
+      "numeric_checks": [],
+      "pass": true
+    },
+    {
+      "id": "initialization-depth",
+      "topic": "AI-15",
+      "file": "initialization_depth.cpp",
+      "compiler": "g++ -std=c++17 -O0 -Wall -Wextra -pedantic",
+      "compile_exit": 0,
+      "diagnostics": "",
+      "exit": 0,
+      "stdout": "xavier_variance 0.015625 he_variance 0.031250\nideal_layer 1 xavier_q 0.500000 he_q 1.000000\nideal_layer 2 xavier_q 0.250000 he_q 1.000000\nideal_layer 3 xavier_q 0.125000 he_q 1.000000\nideal_layer 4 xavier_q 0.062500 he_q 1.000000\nideal_layer 5 xavier_q 0.031250 he_q 1.000000\nideal_layer 6 xavier_q 0.015625 he_q 1.000000\nmean 1.000000 second_moment 2.500000 variance 1.500000\n",
+      "stderr": "",
+      "numeric_checks": [],
+      "pass": true
+    },
+    {
+      "id": "normalization-axes",
+      "topic": "AI-16",
+      "file": "normalization_axes.cpp",
+      "compiler": "g++ -std=c++17 -O0 -Wall -Wextra -pedantic",
+      "compile_exit": 0,
+      "diagnostics": "",
+      "exit": 0,
+      "stdout": "mean 2.375000 biased_var 4.078125 running_mean 0.237500 running_var 1.366071\nx 0.000000 train -0.676069 eval 0.296799\nx 0.250000 train -0.552272 eval 0.510695\nx 0.500000 train -0.428476 eval 0.724590\nx 0.750000 train -0.304679 eval 0.938486\nx 4.000000 train 1.304679 eval 3.719128\nx 4.250000 train 1.428476 eval 3.933023\nx 4.500000 train 1.552272 eval 4.146919\nx 4.750000 train 1.676069 eval 4.360814\n",
+      "stderr": "",
+      "numeric_checks": [],
+      "pass": true
+    },
+    {
+      "id": "generalization-experiment",
+      "topic": "AI-17",
+      "file": "generalization_experiment.cpp",
+      "compiler": "g++ -std=c++17 -O0 -Wall -Wextra -pedantic",
+      "compile_exit": 0,
+      "diagnostics": "",
+      "exit": 0,
+      "stdout": "best_epoch 2 stop_epoch 4\ndropout 2 0 6 0\noutput_mean 2.000000 input_mean 2.500000\nL1 0.500000 half_L2 0.650000\n",
+      "stderr": "",
+      "numeric_checks": [],
+      "pass": true
+    },
+    {
+      "id": "resize-contracts",
+      "topic": "AI-20",
+      "file": "resize_contracts.cpp",
+      "compiler": "g++ -std=c++17 -O0 -Wall -Wextra -pedantic",
+      "compile_exit": 0,
+      "diagnostics": "",
+      "exit": 0,
+      "stdout": "half_pixel\n0.000000 0.142857 0.571429 1.000000 0.571429 0.142857 0.000000\n0.100000 0.214286 0.557143 0.900000 0.557143 0.214286 0.100000\n0.500000 0.500000 0.500000 0.500000 0.500000 0.500000 0.500000\n0.900000 0.785714 0.442857 0.100000 0.442857 0.785714 0.900000\n1.000000 0.857143 0.428571 0.000000 0.428571 0.857143 1.000000\ncorners\n0.000000 0.333333 0.666667 1.000000 0.666667 0.333333 0.000000\n0.250000 0.416667 0.583333 0.750000 0.583333 0.416667 0.250000\n0.500000 0.500000 0.500000 0.500000 0.500000 0.500000 0.500000\n0.750000 0.583333 0.416667 0.250000 0.416667 0.583333 0.750000\n1.000000 0.666667 0.333333 0.000000 0.333333 0.666667 1.000000\n",
+      "stderr": "",
+      "numeric_checks": [],
+      "pass": true
+    },
+    {
+      "id": "block-ablation",
+      "topic": "AI-21",
+      "file": "block_ablation.cpp",
+      "compiler": "g++ -std=c++17 -O0 -Wall -Wextra -pedantic",
+      "compile_exit": 0,
+      "diagnostics": "",
+      "exit": 0,
+      "stdout": "add 1.500000 -1.000000 2.000000 -2.000000\nconcat_channels 8\nfixed_gate 0.500000 -1.000000 1.500000 -2.000000\nresidual_derivative 0.000000\nSPPF_windows 1 5 9 13\n",
+      "stderr": "",
+      "numeric_checks": [],
+      "pass": true
+    },
+    {
+      "id": "tiny-perception-graph",
+      "topic": "AI-22",
+      "file": "tiny_perception_graph.cpp",
+      "compiler": "g++ -std=c++17 -O0 -Wall -Wextra -pedantic",
+      "compile_exit": 0,
+      "diagnostics": "",
+      "exit": 0,
+      "stdout": "stage 1 C 4 H 16 W 20\nstage 2 C 8 H 8 W 10\nstage 3 C 16 H 4 W 5\nparameters 1745\nlocations 420 class_values 1260 distance_values 1680\ntap_float64_bytes 17920\n",
+      "stderr": "",
+      "numeric_checks": [],
+      "pass": true
+    },
+    {
+      "id": "pyramid-paths",
+      "topic": "AI-23",
+      "file": "pyramid_paths.cpp",
+      "compiler": "g++ -std=c++17 -O0 -Wall -Wextra -pedantic",
+      "compile_exit": 0,
+      "diagnostics": "",
+      "exit": 0,
+      "stdout": "weighted 2.333256\ninactive 0.000000\ndouble_size 10 12\ntarget_size 9 11\nadd_channels 4 concat_channels 8\n",
+      "stderr": "",
+      "numeric_checks": [],
+      "pass": true
+    },
+    {
+      "id": "detector-contracts",
+      "topic": "AI-24",
+      "file": "detector_contracts.cpp",
+      "compiler": "g++ -std=c++17 -O0 -Wall -Wextra -pedantic",
+      "compile_exit": 0,
+      "diagnostics": "",
+      "exit": 0,
+      "stdout": "distance_box 4.000000 8.000000 28.000000 24.000000\nexpected_bins 1.900000 pixels 15.200000\nDFL 1.436151\ncenterness 0.408248\nanchor_cxcywh 14.000000 8.000000 16.000000 8.000000\n",
+      "stderr": "",
+      "numeric_checks": [],
+      "pass": true
+    },
+    {
+      "id": "detection-operators",
+      "topic": "AI-25",
+      "file": "detection_operators.cpp",
+      "compiler": "g++ -std=c++17 -O0 -Wall -Wextra -pedantic",
+      "compile_exit": 0,
+      "diagnostics": "",
+      "exit": 0,
+      "stdout": "agnostic 0 3\naware 0 2 3\nIoU 0.680672\nmatching 3.100000\n",
+      "stderr": "",
+      "numeric_checks": [],
+      "pass": true
+    },
+    {
+      "id": "dense-task-heads",
+      "topic": "AI-26",
+      "file": "dense_task_heads.cpp",
+      "compiler": "g++ -std=c++17 -O0 -Wall -Wextra -pedantic",
+      "compile_exit": 0,
+      "diagnostics": "",
+      "exit": 0,
+      "stdout": "Dice 0.500000\nvalid_MAE 1.000000\ndown 4 5\nresize_target 7 9\n",
+      "stderr": "",
+      "numeric_checks": [],
+      "pass": true
+    },
+    {
+      "id": "cnn-family-contracts",
+      "topic": "AI-27",
+      "file": "cnn_family_contracts.cpp",
+      "compiler": "g++ -std=c++17 -O0 -Wall -Wextra -pedantic",
+      "compile_exit": 0,
+      "diagnostics": "",
+      "exit": 0,
+      "stdout": "dense_MAC 18874368\nseparable_MAC 2392064\nratio 7.890411\n",
+      "stderr": "",
+      "numeric_checks": [],
+      "pass": true
+    },
+    {
+      "id": "attention-contracts",
+      "topic": "AI-28",
+      "file": "attention_contracts.cpp",
+      "compiler": "g++ -std=c++17 -O0 -Wall -Wextra -pedantic",
+      "compile_exit": 0,
+      "diagnostics": "",
+      "exit": 0,
+      "stdout": "query 0 output 1.000000\nquery 1 output 1.500000\nquery 2 output 2.000000\nquery 3 output 2.500000\nglobal_pairs 256\nwindow_pairs 64\n",
+      "stderr": "",
+      "numeric_checks": [],
+      "pass": true
+    },
+    {
+      "id": "sequence-state",
+      "topic": "AI-29",
+      "file": "sequence_state.cpp",
+      "compiler": "g++ -std=c++17 -O0 -Wall -Wextra -pedantic",
+      "compile_exit": 0,
+      "diagnostics": "",
+      "exit": 0,
+      "stdout": "0.000000 0.000000 1\n0.100000 0.393469 0\n0.200000 0.632121 0\n1.200000 0.000000 1\n1.300000 0.393469 0\ncausal 0 3 6 11 16 22 28 34\n",
+      "stderr": "",
+      "numeric_checks": [],
+      "pass": true
+    },
+    {
+      "id": "checkpoint-replay",
+      "topic": "AI-30",
+      "file": "checkpoint_replay.cpp",
+      "compiler": "g++ -std=c++17 -O0 -Wall -Wextra -pedantic",
+      "compile_exit": 0,
+      "diagnostics": "",
+      "exit": 0,
+      "stdout": "full 3.106447\nresumed 3.106447\nmissing_momentum 1.897124\nweighted 1.400000\nworker_mean 1.250000\n",
+      "stderr": "",
+      "numeric_checks": [],
+      "pass": true
+    },
+    {
+      "id": "reference-evaluation",
+      "topic": "AI-31",
+      "file": "reference_evaluation.cpp",
+      "compiler": "g++ -std=c++17 -O0 -Wall -Wextra -pedantic",
+      "compile_exit": 0,
+      "diagnostics": "",
+      "exit": 0,
+      "stdout": "AP101 0.834983\nBrier 0.158125\nECE_two_bins 0.087500\nIDF1 0.666667\nMOTA 0.666667\n",
+      "stderr": "",
+      "numeric_checks": [],
+      "pass": true
+    },
+    {
+      "id": "learning-signal-lab",
+      "topic": "AI-32",
+      "file": "learning_signal_lab.cpp",
+      "compiler": "g++ -std=c++17 -O0 -Wall -Wextra -pedantic",
+      "compile_exit": 0,
+      "diagnostics": "",
+      "exit": 0,
+      "stdout": "accepted 0 2 3\naudited_precision 0.666667\nQ_nonterminal 1.370000\nQ_terminal 1.100000\n",
+      "stderr": "",
+      "numeric_checks": [],
+      "pass": true
+    },
+    {
+      "id": "runtime-parity",
+      "topic": "AI-33",
+      "file": "runtime_parity.cpp",
+      "compiler": "g++ -std=c++17 -O0 -Wall -Wextra -pedantic",
+      "compile_exit": 0,
+      "diagnostics": "",
+      "exit": 0,
+      "stdout": "roundtrip 1\nreshape_equal 0\nNHWC_pixel0 0 12\n",
+      "stderr": "",
+      "numeric_checks": [],
+      "pass": true
+    },
+    {
+      "id": "quantization-evidence",
+      "topic": "AI-34",
+      "file": "quantization_evidence.cpp",
+      "compiler": "g++ -std=c++17 -O0 -Wall -Wextra -pedantic",
+      "compile_exit": 0,
+      "diagnostics": "",
+      "exit": 0,
+      "stdout": "-2.000000 -8 -0.800000\n-0.200000 -2 -0.200000\n0.000000 0 0.000000\n0.200000 2 0.200000\n2.000000 7 0.700000\nrange -0.800000 0.700000\n",
+      "stderr": "",
+      "numeric_checks": [],
+      "pass": true
+    },
+    {
+      "id": "compression-measurements",
+      "topic": "AI-35",
+      "file": "compression_measurements.cpp",
+      "compiler": "g++ -std=c++17 -O0 -Wall -Wextra -pedantic",
+      "compile_exit": 0,
+      "diagnostics": "",
+      "exit": 0,
+      "stdout": "dense_weights 2048\nrank8_weights 768\ndense_FP32_bytes 8192\nzeroed_dense_FP32_bytes 8192\nmedian_ms 3\n",
+      "stderr": "",
+      "numeric_checks": [],
+      "pass": true
+    },
+    {
+      "id": "voice-token-workflows",
+      "topic": "AI-36",
+      "file": "voice_token_workflows.cpp",
+      "compiler": "g++ -std=c++17 -O0 -Wall -Wextra -pedantic",
+      "compile_exit": 0,
+      "diagnostics": "",
+      "exit": 0,
+      "stdout": "CTC 1\nCTC 1 1\nKV_bytes 640\ntop_p 0 1\n",
+      "stderr": "",
+      "numeric_checks": [],
+      "pass": true
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "passed": 10,
+  "results": [
+    {
+      "name": "vfy-drive-splits",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "t=0.4 TP FP FN TN: 2 1 0 1\nt=0.5 TP FP FN TN: 1 1 1 1\nt=0.7 TP FP FN TN: 1 0 1 2\nBrier mean squared error=0.185625\n"
+    },
+    {
+      "name": "vfy-backend-parity",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "pixel 120 center -8 ref -1 restored -1 flip 0\npixel 127 center -1 ref -0.125 restored 0 flip 0\npixel 128 center 0 ref 0 restored 0 flip 0\npixel 129 center 1 ref 0.125 restored 0 flip 1\npixel 140 center 12 ref 1.5 restored 1.5 flip 0\nchanged decisions=1\n"
+    },
+    {
+      "name": "vfy-gpu-oracles",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "groups=3 skipped over two passes=14\nlast=67 guard intact=1 oracle=1\n"
+    },
+    {
+      "name": "vfy-camera-recovery",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "seq 0: visible\nseq 1: black\nseq 3: gap time-regression short-plane\nseq 4: visible\n"
+    },
+    {
+      "name": "vfy-frame-age",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "p50 age=34 ms\np95 age=38 ms\np99 age=38 ms\noutput FPS=28.57\n"
+    },
+    {
+      "name": "vfy-bounded-stress",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "produced 150 served 65 dropped 81 drained 4\npeak 4 conserved 1 empty 1\n"
+    },
+    {
+      "name": "vfy-replay-boundaries",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "tick 0 arrival 1 healthy 1 transition\ntick 1 arrival 1 healthy 1\ntick 2 arrival 0 healthy 1\ntick 3 arrival 0 healthy 1\ntick 4 arrival 0 healthy 0 transition\ntick 5 arrival 1 healthy 1 transition\ntick 6 arrival 1 healthy 1\ntick 7 arrival 1 healthy 1\n"
+    },
+    {
+      "name": "vfy-safety-evidence",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "stale 0 monitor 0 stale used 0\nstale 0 monitor 1 stale used 0\nstale 1 monitor 0 stale used 1\nstale 1 monitor 1 stale used 0\nobserved detection fraction 18/20\nA fresh frame can still be obscured by glare.\n"
+    },
+    {
+      "name": "vfy-paired-statistics",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "mean saving 1.167 ms\nsample SD 1.169 ms\ndrives slower under B=1\n"
+    },
+    {
+      "name": "vfy-workbench-truth",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "after late A: Running\nafter current B: 42\nafter reset: Original source restored\n"
+    }
+  ]
+}

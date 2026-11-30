@@ -1,0 +1,100 @@
+[
+  {
+    "id": "net-wire-budget",
+    "file": "net_wire_budget.cpp",
+    "standard": "c++17",
+    "output": "IP bytes 1228\nMAC frame 1246 B, slot 1266 byte-times\nslot 101.28 us\npayload goodput 94.79 Mbit/s\nlast FCS arrives 802.88 us\n10 ms RTT BDP 125000.00 B\n",
+    "sha256": "48f5a5664520a256193546830b29fd98d39dd040f42c577665fd3b8950b2d41a"
+  },
+  {
+    "id": "net-next-hop",
+    "file": "net_next_hop.cpp",
+    "standard": "c++17",
+    "output": "IPv4 destination 192.0.2.200 source prefix /25\nARP target 192.0.2.1\nreply from gateway\nUDP frame for 192.0.2.200\n",
+    "sha256": "b4bcf0be95e7cc3bbdecac35ef8a485c1fe873ae4ccc64737098e2fa24d33500"
+  },
+  {
+    "id": "net-stream-framing",
+    "file": "net_stream_frames.cpp",
+    "standard": "c++17",
+    "output": "record CAM\nrecord OK\nreads 4\nEOF on boundary\n",
+    "sha256": "2b5139b99684a1e2c37b679f8d466b854d0db93a85405b668df3f16e31ea90c1"
+  },
+  {
+    "id": "net-socket-record",
+    "file": "net_record_crc.cpp",
+    "standard": "c++17",
+    "output": "wire 01 00 03 43 41 4D 82\naccepted\n",
+    "sha256": "f58dbe1c013510521b4956b356174c68cf1b8dbbe628e8bcd3627de3ed9f10f9"
+  },
+  {
+    "id": "net-telemetry-events",
+    "file": "net_telemetry_delivery.cpp",
+    "standard": "c++17",
+    "output": "40 new event age 10 ms\n41 new event age 10 ms\n41 duplicate age 40 ms\n42 stale age 160 ms\n43 new event age 30 ms\nevents 3\n",
+    "sha256": "1d84a11317a692fdf7f0b7dfa06e4356327d72bc159770c1ce0179519929eb25"
+  },
+  {
+    "id": "net-video-playout",
+    "file": "net_video_playout.cpp",
+    "standard": "c++17",
+    "output": "frame 0 capture 0 ms: ready 25, deadline 50, display age 50\nframe 1 capture 40 ms: ready 103, deadline 90, late\nframe 2 capture 80 ms: ready 118, deadline 130, display age 50\ndisplayed 2/3\n",
+    "sha256": "405bd0b559fa08476f4d4aabb3f17ed91b7b15c38bd6b818ee40f4bf42883881"
+  },
+  {
+    "id": "net-serial-traces",
+    "file": "net_serial_trace.cpp",
+    "standard": "c++17",
+    "output": "UART 0x53, parity ok, stop ok\n",
+    "sha256": "374e14951a177a054b38a1934ce96a8171f6df1aaedad53f5f5c016417d2dfbb"
+  },
+  {
+    "id": "net-can-filter",
+    "file": "net_can_filter.cpp",
+    "standard": "c++17",
+    "output": "0x120 wins at ID bit 3 (LSB is 0)\nspeed 46.60 km/h\nbudget 2.60% of 500 kbit/s\n",
+    "sha256": "a87e311e0ce20de8d9546ba0df88849c2bf274ef472b1655c4cf1b9ba7646584"
+  },
+  {
+    "id": "net-uds-reply",
+    "file": "net_uds_reply.cpp",
+    "standard": "c++17",
+    "output": "first frame 11 bytes; flow control CTS\npositive 62 F1 A0: SENSOR-7\n",
+    "sha256": "853e359fb94a01164591f2a2010a9504eab2f5ea8d65d45a57df8a82f428538a"
+  },
+  {
+    "id": "net-service-age",
+    "file": "net_service_age.cpp",
+    "standard": "c++17",
+    "output": "service offer observed\nDDS sample delivered at 72 ms\ncapture age 32 ms; accept\n",
+    "sha256": "8fe34bb682487a0767ad8b4fb86a484a2af9c48a374cb7d68522681b809762d2"
+  },
+  {
+    "id": "net-csi-counters",
+    "file": "net_csi_counters.cpp",
+    "standard": "c++17",
+    "output": "trigger/start 30/30 lock 1 VC0/VC1 30/0 CRC 0 dequeued 30\nframes delivered within skew budget\n",
+    "sha256": "f7318d727387c86342f040af9483c67e276cbcefb2562901f0b6d9ebcf34f6ab"
+  },
+  {
+    "id": "net-io-boundary",
+    "file": "net_io_boundary.cpp",
+    "standard": "c++17",
+    "output": "observed: USB descriptors\nobserved: UVC driver\nfirst unverified: isochronous bandwidth\n",
+    "sha256": "01b43a0f6f0fa9ae5cba43fe9de1995d2bd9920875568a460bd75dac3c7fed6f"
+  },
+  {
+    "id": "net-clock-pairs",
+    "file": "net_clock_pairs.cpp",
+    "standard": "c++17",
+    "output": "signed skew 300 us; pair\nsigned skew 300 us; pair\nadmitted 2/2\n",
+    "sha256": "7919204c22a2b870d4cf3ae876b45117267053d08a0c65b6a395e8b56a418698"
+  },
+  {
+    "id": "net-trace-diagnosis",
+    "file": "net_trace_diagnosis.cpp",
+    "standard": "c++17",
+    "output": "sent/NIC capture/app 6/6/4\ninspect receive queue overflow\n",
+    "sha256": "fa54fafa7d60d15d93c2717fef60ee1f4243d95eadf767b8003cdf267ed907bf"
+  }
+]

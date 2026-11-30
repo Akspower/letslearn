@@ -1,0 +1,121 @@
+{
+  "contract": "Human review of base and companion scope together; evidence does not certify production/accelerator behavior.",
+  "topics": [
+    {
+      "id": "AI-09",
+      "scope": "Derivative/partial derivative, gradient/Jacobian, chain rule, computational graphs, reverse-mode autodiff, gradient accumulation, leaf tensors, detach and no-grad contexts",
+      "lessons": [
+        "backprop",
+        "autodiff-paths"
+      ],
+      "review": "Shared-node full Jacobian/JVP/VJP, finite differences, leaf/retain/accumulation and actual detach/no-grad/disconnected-zero behavior.",
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "evidence": [
+        "native/ai-mechanics/verify.py",
+        "project/mechanics/native-results.json",
+        "project/ai-mechanics-fixtures.json",
+        "project/ai-mechanics-compiler-results.json",
+        "tests/ai-mechanics.test.cjs"
+      ],
+      "next": "Accepted for the declared teaching scope with CPU framework, numeric and compiler evidence. Retain regressions; target backend behavior is separate."
+    },
+    {
+      "id": "AI-10",
+      "scope": "Backpropagation through affine/activation/convolution/pooling/branches; vanishing/exploding gradients; zero gradients; nonfinite values; gradient clipping",
+      "lessons": [
+        "gradient-debugging",
+        "gradient-route-audit"
+      ],
+      "review": "Affine/activation/residual chain rules, real convolution input/kernel gradients, overlapping pooling, dead/disconnected/nonfinite failures and clipping.",
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "evidence": [
+        "native/ai-mechanics/verify.py",
+        "project/mechanics/native-results.json",
+        "project/ai-mechanics-fixtures.json",
+        "project/ai-mechanics-compiler-results.json",
+        "tests/ai-mechanics.test.cjs"
+      ],
+      "next": "Accepted for the declared teaching scope with CPU framework, numeric and compiler evidence. Retain regressions; target backend behavior is separate."
+    },
+    {
+      "id": "AI-11",
+      "scope": "Sigmoid, tanh, ReLU, LeakyReLU, PReLU, ELU/SELU, GELU, SiLU/Swish, Mish, softplus, hard variants; softmax/log-softmax as appropriate output/normalization operations",
+      "lessons": [
+        "activations",
+        "activation-contracts"
+      ],
+      "review": "All named families, learned PReLU, SELU assumptions, exact/tanh GELU and hard variants; 15 recorded curves, smooth-point gradient checks, coupled softmax and log-softmax. Backend cost/support limits stated.",
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "evidence": [
+        "native/ai-mechanics/verify.py",
+        "project/mechanics/native-results.json",
+        "project/ai-mechanics-fixtures.json",
+        "project/ai-mechanics-compiler-results.json",
+        "tests/ai-mechanics.test.cjs"
+      ],
+      "next": "Accepted for the declared teaching scope with CPU framework, numeric and compiler evidence. Retain regressions; target backend behavior is separate."
+    },
+    {
+      "id": "AI-12",
+      "scope": "MSE/MAE/Huber; BCE and logits variants; cross-entropy/NLL; class weights, label smoothing, focal; Dice; IoU-family losses; contrastive/triplet/angular-margin objectives",
+      "lessons": [
+        "classification-loss",
+        "regression-loss",
+        "loss-contract-audit"
+      ],
+      "review": "Base regression/classification plus weighted/smoothed reductions, focal/Dice empty policy, IoU-family formulas/gradients, contrastive/triplet/angular contracts and invalid/ignored cases.",
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "evidence": [
+        "native/ai-mechanics/verify.py",
+        "project/mechanics/native-results.json",
+        "project/ai-mechanics-fixtures.json",
+        "project/ai-mechanics-compiler-results.json",
+        "tests/ai-mechanics.test.cjs"
+      ],
+      "next": "Accepted for the declared teaching scope with CPU framework, numeric and compiler evidence. Retain regressions; target backend behavior is separate."
+    },
+    {
+      "id": "AI-13",
+      "scope": "Batch/stochastic/mini-batch gradient descent; momentum; Nesterov; Adagrad; RMSprop; Adam; AdamW; L-BFGS context; optimizer state, bias correction and epsilon",
+      "lessons": [
+        "optimizers",
+        "optimizer-state-audit"
+      ],
+      "review": "Estimator versus update rule, seven recurrences compared to framework, Nesterov state convention, bias correction/epsilon/decoupled decay, actual state restore and L-BFGS closure solve.",
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "evidence": [
+        "native/ai-mechanics/verify.py",
+        "project/mechanics/native-results.json",
+        "project/ai-mechanics-fixtures.json",
+        "project/ai-mechanics-compiler-results.json",
+        "tests/ai-mechanics.test.cjs"
+      ],
+      "next": "Accepted for the declared teaching scope with CPU framework, numeric and compiler evidence. Retain regressions; target backend behavior is separate."
+    }
+  ]
+}

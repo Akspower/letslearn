@@ -1,0 +1,9 @@
+File '/workspace/scratch/0bf0a362168c/current/Fieldwork_Engineering_Studio/native/testing-foundations/coverage.cpp'
+Lines executed:100.00% of 8
+Branches executed:100.00% of 34
+Taken at least once:64.71% of 34
+Calls executed:100.00% of 8
+Condition outcomes covered:61.76% of 34
+Creating 'coverage.cpp.gcov'
+
+Lines executed:100.00% of 8

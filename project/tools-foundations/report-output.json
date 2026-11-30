@@ -1,0 +1,26 @@
+{
+  "lessons": 198,
+  "tools": 13,
+  "native": 55,
+  "wasm": 13,
+  "tests": 198,
+  "remainingGroups": 80,
+  "summary": {
+    "accepted": 632,
+    "total": 968,
+    "percent": "65.3",
+    "content": {
+      "done": 616,
+      "total": 936
+    },
+    "features": {
+      "done": 16,
+      "total": 20
+    },
+    "release": {
+      "done": 0,
+      "total": 12
+    },
+    "checkedGroups": 154
+  }
+}

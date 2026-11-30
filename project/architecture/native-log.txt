@@ -1,0 +1,1 @@
+{"passed": 163, "environment": {"torch": "2.9.1+cpu", "python": "3.12.14", "device": "CPU", "dtype": "float64", "threads": 1, "seed": 23}}

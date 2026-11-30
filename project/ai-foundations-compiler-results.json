@@ -1,0 +1,47 @@
+{
+  "passed": 7,
+  "results": [
+    {
+      "name": "epoch-accumulation",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "seen 10 updates 2\nw 0.240882 b 0.029463\ninference_x11 2.679167\n"
+    },
+    {
+      "name": "probability-uncertainty",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "population_cov 1.333333 sample_cov 2.000000\nrow_variance 0.250000 session_variance 0.500000\nzero_mass_ce 0.000000 unsupported_is_infinite 1\n"
+    },
+    {
+      "name": "annotation-audit",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "xyxy 2 1 6 3\ninvalid_rejected 1 duplicate_pairs 1 repaired 1\n"
+    },
+    {
+      "name": "sampler-verification",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "minority_expected 0.500000\nvalid 10 allocated 15\nmasked_mean 5.500000 padded_mean 3.666667\n"
+    },
+    {
+      "name": "augmentation-contracts",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "flipped_box 2 1 5 3\nflipped_keypoint_x 4\ncropped_box 0 1 2 3\nmask_area 6 cropped_area 4\nmixup_target 0.250000 0.750000\ncutmix_source_weight 0.750000\n"
+    },
+    {
+      "name": "classical-model-comparison",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "nearest_raw 0 nearest_scaled 1\nregression_at_9 25\n"
+    },
+    {
+      "name": "shared-parameter-network",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "loss 0.021407\nw analytic -0.132847 finite_difference -0.132847\nb analytic -0.121215 finite_difference -0.121215\na analytic -0.086224 finite_difference -0.086224\nc analytic -0.163481 finite_difference -0.163481\nlast_only_is_wrong 1\n"
+    }
+  ]
+}

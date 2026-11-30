@@ -1,0 +1,13 @@
+{
+  "passed": 5,
+  "scope": "Five CTest executions of host fixtures, including an expected nonzero mutant exit; overlaps native checks, not five new independent requirements",
+  "source_hashes": {
+    "CMakeLists.txt": "85e48161b538bb79d24dc9a023c922aba397b1872157225cf3b447dcba991d0f",
+    "contract_tests.cpp": "aeef64fdb8471eab1a417910da773916ed1f831565c45b700b2500a67c9d7393",
+    "contracts.hpp": "abb58f3fbf046ef3fba6a5ada267385a062331f5ce4c7e31739a67b4e75d74f4",
+    "coverage.cpp": "6375bf4c2f5364aed3ed5fadc524a113d69e0d70adb71a0f720f65028b69cd0a",
+    "fuzz.cpp": "20e59fceb5e760b65a4a70cb1b9625ff5b132d3e8011c56441d688885bde6054",
+    "parser.hpp": "483afe4c189da059793f00a1dff416a58c74f155a3b7a94e44554827daecac41"
+  },
+  "log": "project/testing-foundations/ctest.txt"
+}

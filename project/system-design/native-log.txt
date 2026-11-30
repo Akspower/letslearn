@@ -1,0 +1,116 @@
+{
+  "scope": "Deterministic CPU contracts and real host thread/child-process exercise. No board/GPU completion, hard real-time, production incident, cloud deployment or browser validation claimed.",
+  "source_sha256": "dde17f2a1d4eafe72b8d7ce1a7b607a35cc2b5c758a0cb4e0f0155515a2480ac",
+  "worker_sha256": "baad5450908e2424a442e70693bed996a70d027e4c0217d277bb257afbb84a65",
+  "environment": {
+    "python": "3.12.14",
+    "platform": "Linux"
+  },
+  "passed": 48,
+  "checks": [
+    "acquire_generation",
+    "no_duplicate_acquire",
+    "submit_acquired",
+    "cancel_cannot_recycle_inflight",
+    "no_early_release",
+    "device_completion",
+    "release_complete",
+    "duplicate_release_rejected",
+    "generation_advances",
+    "stale_complete_rejected",
+    "cancel_before_submit_reclaims",
+    "active_pool_bytes",
+    "read_write_MB_s",
+    "critical_path_ms",
+    "energy_per_group_J",
+    "lease_active_during_call",
+    "lease_released_after_success",
+    "lease_released_after_exception",
+    "adapter_normalizes_vendor_score",
+    "strategy_changes_valid_decision",
+    "observer_capacity_is_bounded",
+    "native_cpp_exception_unwinds_lease",
+    "invalid_configuration_not_published",
+    "admitted_snapshot_preserved",
+    "old_revision_can_complete",
+    "wrong_revision_rejected",
+    "restart_rejects_old_result",
+    "thread_queue_rejects_overflow",
+    "thread_worker_joined",
+    "thread_transferred_payloads",
+    "thread_work_accounted",
+    "pipe_process_valid_exit",
+    "pipe_process_identity",
+    "pipe_process_score",
+    "pipe_schema_rejection",
+    "pipe_length_limit",
+    "pipe_malformed_rejection",
+    "child_exit_is_observable",
+    "child_timeout_kill_and_reap",
+    "on_time_valid_ratio",
+    "nearest_rank_p95",
+    "degrade_and_two_good_recovery",
+    "fresh_heartbeat_not_progress",
+    "capped_backoff",
+    "backoff_total",
+    "deadline_equality_is_good",
+    "negative_age_not_good",
+    "nan_age_not_good"
+  ],
+  "observations": {
+    "pipeline": {
+      "pool_bytes": 49766400,
+      "traffic_MB_s": 995.328,
+      "path_ms": 75,
+      "slack_ms": 25,
+      "energy_J_per_group": 0.5
+    },
+    "components": {
+      "score": 0.8,
+      "threshold_decisions": [
+        true,
+        false
+      ],
+      "active_after_exception": 0,
+      "observer_drops": 1,
+      "native_cpp_exception_stdout": "during 1\nafter_exception 0\n",
+      "native_cpp_exception_sha256": "0f48c052e35628656604dac717451c279e94138f57a811f72861a3bb5c95b7b1"
+    },
+    "concurrency": {
+      "old_revision": 1,
+      "current_revision": 2,
+      "thread_results": [
+        2,
+        4
+      ],
+      "pipe_result": {
+        "id": 10,
+        "epoch": 7,
+        "revision": 1,
+        "score": 0.8
+      },
+      "crash_exit": 17,
+      "timeout_observed": true,
+      "execution": "Actual host Python thread and pipe subprocesses; no real-time latency guarantee."
+    },
+    "reliability": {
+      "on_time_valid": 3,
+      "required": 5,
+      "p95_ms": 120,
+      "states": [
+        "ready",
+        "degraded",
+        "degraded",
+        "degraded",
+        "ready"
+      ],
+      "retry_waits_ms": [
+        100,
+        200,
+        400,
+        800
+      ],
+      "retry_total_ms": 1500
+    }
+  }
+}

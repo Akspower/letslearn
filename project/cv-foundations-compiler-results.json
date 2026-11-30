@@ -1,0 +1,29 @@
+{
+  "passed": 4,
+  "results": [
+    {
+      "name": "pixel-neighborhoods",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "zero 1 2 2 2 -3\nreplicate 1 2 2 2 1\nreflect101 0 2 2 2 0\ndirect 101606400 separable 29030400\n"
+    },
+    {
+      "name": "edges-and-regions",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "diagonal 3 1\nbridge 2 1\nthreshold 0 0 1\n"
+    },
+    {
+      "name": "features-and-consensus",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "Hamming 4\nratio 0.75 0\nratio 0.9 1\nduplicates 0\ntrials 72 2876\nHarris 0\nHarris -4\nHarris 84\n"
+    },
+    {
+      "name": "inverse-image-maps",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "project 3.333333 1.666667\nroundtrip 2.000000 1.000000\nbilinear 12.500000\ninvalid 1\n"
+    }
+  ]
+}

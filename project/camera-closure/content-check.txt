@@ -1,0 +1,20 @@
+✔ seven closure lessons retain editable C++ trace exercise and prerequisite contracts (2.777071ms)
+✔ recorded references bind to executed native source and explicit synthetic scope (1.068572ms)
+✔ supporting measurements preserve units hysteresis boundaries and missing validity (0.481662ms)
+✔ interface budget separates payload memory container and readiness assumptions (0.282038ms)
+✔ pair variance centers differences and cancels fixed pattern without claiming independence (0.348252ms)
+✔ message boundary faults never advance rejected sequence state (0.562664ms)
+✔ named RAW10 layout validates exact lengths bytes ranges and every low bit (7.554089ms)
+✔ color stages preserve linear matrix order sRGB toe roundtrip and clipping labels (0.806851ms)
+✔ HDR excludes saturated samples and refuses absent exposure-normalized evidence (0.85434ms)
+✔ image quality distinguishes overshoot transient lag steady variance and exact-match metric (0.615372ms)
+✔ seven live panels render and respond to real input callback contracts (5.917002ms)
+✔ camera has fourteen accepted topic groups fifteen lessons and no empty planned subtopic (1.580701ms)
+ℹ tests 12
+ℹ suites 0
+ℹ pass 12
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 237.076914

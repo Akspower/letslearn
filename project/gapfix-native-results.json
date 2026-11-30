@@ -1,0 +1,12 @@
+[
+  {
+    "standard": "c++17",
+    "regression_ubsan_passed": true,
+    "ambiguous_base_rejected": true
+  },
+  {
+    "standard": "c++20",
+    "regression_ubsan_passed": true,
+    "ambiguous_base_rejected": true
+  }
+]

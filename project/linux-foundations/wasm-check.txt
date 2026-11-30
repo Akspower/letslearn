@@ -1,0 +1,15 @@
+PASS bits-gates-and-datapaths
+PASS instructions-and-pipeline-hazards
+PASS cache-lines-and-access-patterns
+PASS addresses-translation-and-dma
+PASS arm-abi-and-ordering
+PASS soc-camera-to-accelerator
+PASS tasks-scheduling-and-inversion
+PASS process-memory-and-open-files
+PASS syscalls-readiness-and-partial-io
+PASS ipc-messages-and-shared-buffers
+PASS diagnostics-script-contracts
+PASS shell-words-and-expansion
+PASS pipelines-redirection-and-jobs
+PASS scripts-with-cleanup-and-bounds
+PASS 14 shipped compiler checks

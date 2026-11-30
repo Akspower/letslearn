@@ -1,0 +1,217 @@
+{
+  "contract": "Base and companion reviewed together; CPU teaching evidence is not a production/deployment claim.",
+  "topics": [
+    {
+      "id": "AI-14",
+      "scope": "Learning rate, parameter groups, weight decay versus loss regularization, warm-up, step/exponential/cosine schedules, plateau scheduling, OneCycle, restarts, EMA/SWA",
+      "lessons": [
+        "learning-rate",
+        "scheduler-replay"
+      ],
+      "review": "Seven framework schedulers, two parameter groups, used-rate formulas, plateau/OneCycle/restarts, exact optimizer+scheduler/momentum replay, actual EMA/SWA averages and buffer caveats.",
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "sources": [
+        [
+          "PyTorch optimizer and scheduler usage",
+          "https://docs.pytorch.org/docs/stable/optim.html"
+        ],
+        [
+          "CosineAnnealingLR reference",
+          "https://docs.pytorch.org/docs/2.15/generated/torch.optim.lr_scheduler.CosineAnnealingLR.html"
+        ],
+        [
+          "Scheduler order",
+          "https://docs.pytorch.org/docs/2.9/optim.html#how-to-adjust-learning-rate"
+        ],
+        [
+          "OneCycle",
+          "https://docs.pytorch.org/docs/2.9/generated/torch.optim.lr_scheduler.OneCycleLR.html"
+        ],
+        [
+          "Plateau",
+          "https://docs.pytorch.org/docs/2.9/generated/torch.optim.lr_scheduler.ReduceLROnPlateau.html"
+        ],
+        [
+          "AveragedModel",
+          "https://docs.pytorch.org/docs/2.9/generated/torch.optim.swa_utils.AveragedModel.html"
+        ]
+      ],
+      "evidence": [
+        "native/ai-stability/verify.py",
+        "project/stability/native-results.json",
+        "project/ai-stability-fixtures.json",
+        "project/ai-stability-compiler-results.json",
+        "tests/ai-stability.test.cjs"
+      ],
+      "next": "Accepted for the declared teaching scope using actual CPU experiments and compiler evidence. Preserve regressions; full training/deployment remains a separate contract."
+    },
+    {
+      "id": "AI-15",
+      "scope": "Initialization, symmetry breaking, Xavier/He concepts, distribution scale, seed control and reproducibility limits",
+      "lessons": [
+        "weight-init",
+        "initialization-depth"
+      ],
+      "review": "Symmetry and fan/scale assumptions, variance vs second moment; six initialization families, six layers, three seeds, measured activation/gradient distributions, empirical weight variance and same-environment seed replay.",
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "sources": [
+        [
+          "Glorot & Bengio (2010) Understanding the difficulty of training deep feedforward neural networks",
+          "http://proceedings.mlr.press/v9/glorot10a.html"
+        ],
+        [
+          "He et al. (2015) Delving Deep into Rectifiers",
+          "https://arxiv.org/abs/1502.01852"
+        ],
+        [
+          "Initialization API",
+          "https://docs.pytorch.org/docs/2.9/nn.init.html"
+        ],
+        [
+          "Glorot paper",
+          "https://proceedings.mlr.press/v9/glorot10a.html"
+        ],
+        [
+          "He paper",
+          "https://arxiv.org/abs/1502.01852"
+        ],
+        [
+          "Reproducibility",
+          "https://docs.pytorch.org/docs/2.9/notes/randomness.html"
+        ]
+      ],
+      "evidence": [
+        "native/ai-stability/verify.py",
+        "project/stability/native-results.json",
+        "project/ai-stability-fixtures.json",
+        "project/ai-stability-compiler-results.json",
+        "tests/ai-stability.test.cjs"
+      ],
+      "next": "Accepted for the declared teaching scope using actual CPU experiments and compiler evidence. Preserve regressions; full training/deployment remains a separate contract."
+    },
+    {
+      "id": "AI-16",
+      "scope": "BatchNorm, LayerNorm, GroupNorm, InstanceNorm, RMSNorm; normalization axes; running statistics; affine parameters; train/eval differences; folding where valid",
+      "lessons": [
+        "normalization",
+        "normalization-axes"
+      ],
+      "review": "Spatial axes and affine/epsilon conventions; manual BN train/running/eval parity, GN/LN/IN endpoints, RMSNorm, wrong axes/modes, degeneracy, frozen buffers and Conv-BN folding.",
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "sources": [
+        [
+          "PyTorch BatchNorm2d",
+          "https://docs.pytorch.org/docs/stable/generated/torch.nn.BatchNorm2d.html"
+        ],
+        [
+          "PyTorch LayerNorm",
+          "https://docs.pytorch.org/docs/stable/generated/torch.nn.LayerNorm.html"
+        ],
+        [
+          "Group Normalization (Wu and He, 2018)",
+          "https://arxiv.org/abs/1803.08494"
+        ],
+        [
+          "PyTorch GroupNorm axes and endpoints",
+          "https://docs.pytorch.org/docs/stable/generated/torch.nn.GroupNorm.html"
+        ],
+        [
+          "PyTorch BatchNorm2d statistical conventions",
+          "https://docs.pytorch.org/docs/stable/generated/torch.nn.BatchNorm2d.html"
+        ],
+        [
+          "BatchNorm2d",
+          "https://docs.pytorch.org/docs/2.9/generated/torch.nn.BatchNorm2d.html"
+        ],
+        [
+          "GroupNorm",
+          "https://docs.pytorch.org/docs/2.9/generated/torch.nn.GroupNorm.html"
+        ],
+        [
+          "LayerNorm",
+          "https://docs.pytorch.org/docs/2.9/generated/torch.nn.LayerNorm.html"
+        ],
+        [
+          "RMSNorm",
+          "https://docs.pytorch.org/docs/2.9/generated/torch.nn.RMSNorm.html"
+        ]
+      ],
+      "evidence": [
+        "native/ai-stability/verify.py",
+        "project/stability/native-results.json",
+        "project/ai-stability-fixtures.json",
+        "project/ai-stability-compiler-results.json",
+        "tests/ai-stability.test.cjs"
+      ],
+      "next": "Accepted for the declared teaching scope using actual CPU experiments and compiler evidence. Preserve regressions; full training/deployment remains a separate contract."
+    },
+    {
+      "id": "AI-17",
+      "scope": "Overfit/underfit, capacity, L1/L2 concepts, dropout/drop-path, early stopping, augmentation and transfer learning/frozen layers",
+      "lessons": [
+        "regularization",
+        "generalization-experiment"
+      ],
+      "review": "Actual controlled noisy-data overfit, four recipes/three seeds, comparable eval-mode curves, first-stop checkpoint policy and isolated test, L1/L2/dropout/drop-path arithmetic, augmentation/transfer contracts and frozen-backbone checks.",
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "sources": [
+        [
+          "PyTorch Dropout",
+          "https://docs.pytorch.org/docs/stable/generated/torch.nn.Dropout.html"
+        ],
+        [
+          "Dropout: A Simple Way to Prevent Neural Networks from Overfitting (Srivastava et al., 2014)",
+          "https://jmlr.org/papers/v15/srivastava14a.html"
+        ],
+        [
+          "Decoupled Weight Decay Regularization (Loshchilov and Hutter, 2017)",
+          "https://arxiv.org/abs/1711.05101"
+        ],
+        [
+          "Dropout API",
+          "https://docs.pytorch.org/docs/2.9/generated/torch.nn.Dropout.html"
+        ],
+        [
+          "Dropout paper",
+          "https://jmlr.org/papers/v15/srivastava14a.html"
+        ],
+        [
+          "Adam decay",
+          "https://docs.pytorch.org/docs/2.9/generated/torch.optim.Adam.html"
+        ],
+        [
+          "Stochastic depth",
+          "https://arxiv.org/abs/1603.09382"
+        ]
+      ],
+      "evidence": [
+        "native/ai-stability/verify.py",
+        "project/stability/native-results.json",
+        "project/ai-stability-fixtures.json",
+        "project/ai-stability-compiler-results.json",
+        "tests/ai-stability.test.cjs"
+      ],
+      "next": "Accepted for the declared teaching scope using actual CPU experiments and compiler evidence. Preserve regressions; full training/deployment remains a separate contract."
+    }
+  ]
+}

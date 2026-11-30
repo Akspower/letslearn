@@ -1,0 +1,29 @@
+{
+  "passed": 4,
+  "results": [
+    {
+      "name": "pipeline-contracts-and-budgets",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "cancel_reclaims_inflight 0\nreuse_before_completion 0\nstale_release 0 new_generation 2\ncancel_before_submit 1\nactive_pool_bytes 49766400\npath_ms 75 slack_ms 25\n"
+    },
+    {
+      "name": "components-with-testable-contracts",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "before_start not_running\ndecision accept\nactive 0 observer_drops 1\nfailure backend_error active 0\nstrict reject\n"
+    },
+    {
+      "name": "concurrency-and-service-contracts",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "invalid_publish 0 revision 1\nvalid_publish 1\nold_revision 1 new_revision 2\nold_completion accept\nwrong_revision request_mismatch\nafter_restart stale_epoch\n"
+    },
+    {
+      "name": "reliability-and-observable-recovery",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "ready\ndegraded\ndegraded\ndegraded\nready\non_time_valid 3/5 p95_ms 120\nheartbeat_fresh 1 progress_stalled 1\nretry_waits_ms 100 200 400 800 total 1500\n"
+    }
+  ]
+}

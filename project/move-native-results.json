@@ -1,0 +1,144 @@
+{
+  "passed": 21,
+  "results": [
+    {
+      "case": "value_categories",
+      "standard": "c++17",
+      "passed": true,
+      "observed_stdout": "frame: mutable lvalue\nfixed: const view\ntemporary: rvalue overload\nmove(frame): rvalue overload\nnamed Frame&&: mutable lvalue\nmove(named): rvalue overload\nmove(fixed): const view\nids unchanged 7 8 9\n",
+      "compiler_warnings": ""
+    },
+    {
+      "case": "sequencing_defined",
+      "standard": "c++17",
+      "passed": true,
+      "observed_stdout": "list 0 1 i 2\nshort circuit false i 2\ncomma 30 i 3\nassignment 9 0 9 index 1\n",
+      "compiler_warnings": ""
+    },
+    {
+      "case": "argument_order",
+      "standard": "c++17",
+      "passed": true,
+      "observed_stdout": "0 1\nafter 2\n",
+      "compiler_warnings": "/var/folders/hx/7_l1fqhs2sn_jxcydls523qr0000gn/T/tmpopqqet86/case.cpp:5:11: warning: multiple unsequenced modifications to 'i' [-Wunsequenced]\n    5 |     show(i++, i++);\n      |           ^    ~~\n1 warning generated.\n"
+    },
+    {
+      "case": "copy_move_trace",
+      "standard": "c++17",
+      "passed": true,
+      "observed_stdout": "construct 7\ncopy 7\nmove 7\nstate -1 7 7\ncopy assign 7\nmove assign 7\nconstruct 9\ncopy 9\nconst source 9 target 9\ndestroy 9\ndestroy 9\ndestroy 7\ndestroy -1\ndestroy -1\n",
+      "compiler_warnings": ""
+    },
+    {
+      "case": "elision_required",
+      "standard": "c++17",
+      "passed": true,
+      "observed_stdout": "construct 7\nready\ndestroy\n",
+      "compiler_warnings": ""
+    },
+    {
+      "case": "move_if_noexcept",
+      "standard": "c++17",
+      "passed": true,
+      "observed_stdout": "nothrow false true\nRisky copy\nSafe move\nRisky move\n",
+      "compiler_warnings": ""
+    },
+    {
+      "case": "value_categories",
+      "standard": "c++20",
+      "passed": true,
+      "observed_stdout": "frame: mutable lvalue\nfixed: const view\ntemporary: rvalue overload\nmove(frame): rvalue overload\nnamed Frame&&: mutable lvalue\nmove(named): rvalue overload\nmove(fixed): const view\nids unchanged 7 8 9\n",
+      "compiler_warnings": ""
+    },
+    {
+      "case": "sequencing_defined",
+      "standard": "c++20",
+      "passed": true,
+      "observed_stdout": "list 0 1 i 2\nshort circuit false i 2\ncomma 30 i 3\nassignment 9 0 9 index 1\n",
+      "compiler_warnings": ""
+    },
+    {
+      "case": "argument_order",
+      "standard": "c++20",
+      "passed": true,
+      "observed_stdout": "0 1\nafter 2\n",
+      "compiler_warnings": "/var/folders/hx/7_l1fqhs2sn_jxcydls523qr0000gn/T/tmpopqqet86/case.cpp:5:11: warning: multiple unsequenced modifications to 'i' [-Wunsequenced]\n    5 |     show(i++, i++);\n      |           ^    ~~\n1 warning generated.\n"
+    },
+    {
+      "case": "copy_move_trace",
+      "standard": "c++20",
+      "passed": true,
+      "observed_stdout": "construct 7\ncopy 7\nmove 7\nstate -1 7 7\ncopy assign 7\nmove assign 7\nconstruct 9\ncopy 9\nconst source 9 target 9\ndestroy 9\ndestroy 9\ndestroy 7\ndestroy -1\ndestroy -1\n",
+      "compiler_warnings": ""
+    },
+    {
+      "case": "elision_required",
+      "standard": "c++20",
+      "passed": true,
+      "observed_stdout": "construct 7\nready\ndestroy\n",
+      "compiler_warnings": ""
+    },
+    {
+      "case": "move_if_noexcept",
+      "standard": "c++20",
+      "passed": true,
+      "observed_stdout": "nothrow false true\nRisky copy\nSafe move\nRisky move\n",
+      "compiler_warnings": ""
+    },
+    {
+      "case": "named rvalue reference is lvalue",
+      "passed": true,
+      "expected": "compile rejection"
+    },
+    {
+      "case": "explicit deleted move wins",
+      "passed": true,
+      "expected": "compile rejection"
+    },
+    {
+      "case": "const move-only source",
+      "passed": true,
+      "expected": "compile rejection"
+    },
+    {
+      "case": "named return needs valid fallback",
+      "passed": true,
+      "expected": "compile rejection"
+    },
+    {
+      "case": "required direct construction with optional elision disabled",
+      "standard": "c++17",
+      "passed": true,
+      "observed_stdout": "construct 7\nready\ndestroy\n",
+      "compiler_warnings": ""
+    },
+    {
+      "case": "optional NRVO allowed set",
+      "standard": "c++17",
+      "passed": true,
+      "observed_stdout": "construct\n",
+      "compiler_warnings": ""
+    },
+    {
+      "case": "optional NRVO disabled",
+      "standard": "c++17",
+      "passed": true,
+      "observed_stdout": "construct\nmove\n",
+      "compiler_warnings": ""
+    },
+    {
+      "case": "mutable source enables move",
+      "standard": "c++17",
+      "passed": true,
+      "observed_stdout": "construct 7\ncopy 7\nmove 7\nstate -1 7 7\ncopy assign 7\nmove assign 7\nconstruct 9\nmove 9\nconst source -1 target 9\ndestroy 9\ndestroy -1\ndestroy 7\ndestroy -1\ndestroy -1\n",
+      "compiler_warnings": ""
+    },
+    {
+      "case": "noexcept contract changes helper selection",
+      "standard": "c++17",
+      "passed": true,
+      "observed_stdout": "nothrow true true\nRisky move\nSafe move\nRisky move\n",
+      "compiler_warnings": ""
+    }
+  ]
+}

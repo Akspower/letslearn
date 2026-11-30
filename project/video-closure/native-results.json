@@ -1,0 +1,89 @@
+{
+  "passed": 37,
+  "checks": [
+    "custom shared plugin loaded",
+    "blocking branch reaches EOS",
+    "blocking case fast branch retains all40",
+    "non-leaky slow branch preserves all40",
+    "leaky branch reaches EOS",
+    "leaky case fast branch retains all40",
+    "downstream leaking drops old waiting frames",
+    "pad probe drops exactly odd frame offsets",
+    "wrapped application frame enqueued",
+    "application sample pulled",
+    "bridge output video map",
+    "bridge preserves padded pixel rows",
+    "bridge preserves input PTS",
+    "actual sample is not DMA-BUF memory",
+    "bridge path EOS",
+    "retained sample keeps wrapped storage alive",
+    "last sample release invokes destroy callback",
+    "plugin input enqueued",
+    "plugin sample pulled",
+    "plugin output video map",
+    "plugin respects stride saturation and padding",
+    "plugin preserves input PTS",
+    "plugin path EOS",
+    "plugin input wrapper eventually released",
+    "plugin rejects unsupported RGB caps",
+    "plugin property roundtrip at upper bound",
+    "undersized plugin frame posts an error",
+    "software VP8 payloader reaches EOS",
+    "small all-keyframe fixture has eight RTP packets",
+    "baseline RTP replay reaches EOS",
+    "baseline RTP decodes eight frames",
+    "baseline jitter stats show no loss",
+    "impaired RTP replay reaches EOS",
+    "one dropped keyframe packet yields seven frames",
+    "jitter stats record one missing packet",
+    "tool: gst-inspect reads compiled custom plugin",
+    "tool: actual bridge and plugin DOT graphs"
+  ],
+  "native_api_checks": 35,
+  "tool_checks": 2,
+  "native_exit": 0,
+  "observations": [
+    "runtime GStreamer 1.26.2",
+    "factory nvvidconv available=0",
+    "factory nvv4l2decoder available=0",
+    "factory v4l2src available=1",
+    "queue leak=0 slow=40 fast=40",
+    "queue leak=2 slow=4 fast=40",
+    "sample_memory system allocator; not DMA-BUF",
+    "expected_plugin_error Cannot map GRAY8 frame",
+    "rtp_caps application/x-rtp, media=(string)video, clock-rate=(int)90000, encoding-name=(string)VP8, payload=(int)96, ssrc=(uint)3171821076, timestamp-offset=(uint)3739098454, seqnum-offset=(uint)7466, a-framerate=(string)30",
+    "rtp fault=0 decoded=8 application/x-rtp-jitterbuffer-stats, num-pushed=(guint64)8, num-lost=(guint64)0, num-late=(guint64)0, num-duplicates=(guint64)0, avg-jitter=(guint64)11412318, rtx-count=(guint64)0, rtx-success-count=(guint64)0, rtx-per-packet=(double)0, rtx-rtt=(guint64)0, rfc7273-active=(boolean)false;",
+    "rtp fault=1 decoded=7 application/x-rtp-jitterbuffer-stats, num-pushed=(guint64)7, num-lost=(guint64)1, num-late=(guint64)0, num-duplicates=(guint64)0, avg-jitter=(guint64)15180196, rtx-count=(guint64)0, rtx-success-count=(guint64)0, rtx-per-packet=(double)0, rtx-rtt=(guint64)0, rfc7273-active=(boolean)false;"
+  ],
+  "environment": {
+    "compiler": "c++ (Debian 14.2.0-19) 14.2.0",
+    "python": "3.12.14",
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41"
+  },
+  "source_hashes": {
+    "verify.py": "8dba31f74a945ae9118413a14be71c2573da275590b58e085428c36677beff5f",
+    "fieldwork_bias.cpp": "b56bbd07a383e38f62584572502bd46c88807da7f49d89ebe0fc218a7e66f871",
+    "README.md": "813870b3f9b2bd138329149665e2ea834502232bd22229f9f4ea49822474aaa0",
+    "opencv_bridge.hpp": "c247ddc26e8b97eb9ef894dc398c5fe4723506fedf7a78b25d4e6502f5bee6f6",
+    "stream_lab.cpp": "2a3369b0da46fb86b4d3ef6c8e3e78c34e4e64866dffc91cdd929f0546bbe4ac"
+  },
+  "tracer": {
+    "attempted": true,
+    "completed": false,
+    "limit_seconds": 15,
+    "reason": "TimeoutExpired for three-buffer videotestsrc/identity/fakesink with latency and leaks enabled together; full streaming suite also exceeded20 seconds under this instrumentation",
+    "scope": "Native uninstrumented35-check run succeeded; no leak-free or tracer-latency result claimed"
+  },
+  "dot_files": [
+    "fieldwork-bridge.dot",
+    "fieldwork-plugin.dot"
+  ],
+  "not_executed": [
+    "Completed latency/leak tracer run (instrumented attempt timed out)",
+    "Physical camera/GPU/hardware codecs/DMA-BUF import or vendor surfaces",
+    "OpenCV adapter build/execution",
+    "Real UDP network/RTSP session and uncontrolled network impairment",
+    "Hot-swapping arbitrary production branches under load",
+    "Broad browser/offline/release and long-run stress checks"
+  ]
+}

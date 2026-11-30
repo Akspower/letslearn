@@ -1,0 +1,50 @@
+[
+  {
+    "id": "c-linkage-c++17",
+    "file": "c_linkage.cpp",
+    "standard": "c++17",
+    "output": "C linkage result 42\n"
+  },
+  {
+    "id": "c-linkage-c++20",
+    "file": "c_linkage.cpp",
+    "standard": "c++20",
+    "output": "C linkage result 42\n"
+  },
+  {
+    "id": "build-targets-c++17",
+    "file": "build_target_model.cpp",
+    "standard": "c++17",
+    "output": "host adapter -> core: 100\n"
+  },
+  {
+    "id": "build-targets-c++20",
+    "file": "build_target_model.cpp",
+    "standard": "c++20",
+    "output": "host adapter -> core: 100\n"
+  },
+  {
+    "id": "optimizer-contract-c++17",
+    "file": "optimizer_contract.cpp",
+    "standard": "c++17",
+    "output": "checked 1001 bounded sums\n"
+  },
+  {
+    "id": "optimizer-contract-c++20",
+    "file": "optimizer_contract.cpp",
+    "standard": "c++20",
+    "output": "checked 1001 bounded sums\n"
+  },
+  {
+    "id": "contention-reclamation-c++17",
+    "file": "contention_model.cpp",
+    "standard": "c++17",
+    "output": "result 4000 shared updates 4000 merge inputs 4\n"
+  },
+  {
+    "id": "contention-reclamation-c++20",
+    "file": "contention_model.cpp",
+    "standard": "c++20",
+    "output": "result 4000 shared updates 4000 merge inputs 4\n"
+  }
+]

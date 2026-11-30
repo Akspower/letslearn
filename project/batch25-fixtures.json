@@ -1,0 +1,38 @@
+[
+  {
+    "id": "sensor-bits-c++17",
+    "file": "sensor_bits.cpp",
+    "standard": "c++17",
+    "output": "raw 3996 signed -100\nchecked 4096 signed fields\n"
+  },
+  {
+    "id": "sensor-bits-c++20",
+    "file": "sensor_bits.cpp",
+    "standard": "c++20",
+    "output": "raw 3996 signed -100\nchecked 4096 signed fields\n"
+  },
+  {
+    "id": "initialization-types-c++17",
+    "file": "initialization_types.cpp",
+    "standard": "c++17",
+    "output": "source 9 copy 8\nparen size 3 brace size 2\nzero 0\n"
+  },
+  {
+    "id": "initialization-types-c++20",
+    "file": "initialization_types.cpp",
+    "standard": "c++20",
+    "output": "source 9 copy 8\nparen size 3 brace size 2\nzero 0\n"
+  },
+  {
+    "id": "constexpr-traits-c++17",
+    "file": "constexpr_traits.cpp",
+    "standard": "c++17",
+    "output": "constant 49 runtime 9\nzero 1 text 0\n"
+  },
+  {
+    "id": "constexpr-traits-c++20",
+    "file": "constexpr_traits.cpp",
+    "standard": "c++20",
+    "output": "constant 49 runtime 9\nzero 1 text 0\n"
+  }
+]

@@ -1,0 +1,47 @@
+OBS runtime GStreamer 1.26.2
+PASS custom shared plugin loaded
+OBS factory nvvidconv available=0
+OBS factory nvv4l2decoder available=0
+OBS factory v4l2src available=1
+PASS blocking branch reaches EOS
+PASS blocking case fast branch retains all40
+PASS non-leaky slow branch preserves all40
+OBS queue leak=0 slow=40 fast=40
+PASS leaky branch reaches EOS
+PASS leaky case fast branch retains all40
+PASS downstream leaking drops old waiting frames
+OBS queue leak=2 slow=4 fast=40
+PASS pad probe drops exactly odd frame offsets
+PASS wrapped application frame enqueued
+PASS application sample pulled
+PASS bridge output video map
+PASS bridge preserves padded pixel rows
+PASS bridge preserves input PTS
+PASS actual sample is not DMA-BUF memory
+OBS sample_memory system allocator; not DMA-BUF
+PASS bridge path EOS
+PASS retained sample keeps wrapped storage alive
+PASS last sample release invokes destroy callback
+PASS plugin input enqueued
+PASS plugin sample pulled
+PASS plugin output video map
+PASS plugin respects stride saturation and padding
+PASS plugin preserves input PTS
+PASS plugin path EOS
+PASS plugin input wrapper eventually released
+PASS plugin rejects unsupported RGB caps
+PASS plugin property roundtrip at upper bound
+PASS undersized plugin frame posts an error
+OBS expected_plugin_error Cannot map GRAY8 frame
+PASS software VP8 payloader reaches EOS
+PASS small all-keyframe fixture has eight RTP packets
+OBS rtp_caps application/x-rtp, media=(string)video, clock-rate=(int)90000, encoding-name=(string)VP8, payload=(int)96, ssrc=(uint)3171821076, timestamp-offset=(uint)3739098454, seqnum-offset=(uint)7466, a-framerate=(string)30
+PASS baseline RTP replay reaches EOS
+PASS baseline RTP decodes eight frames
+PASS baseline jitter stats show no loss
+OBS rtp fault=0 decoded=8 application/x-rtp-jitterbuffer-stats, num-pushed=(guint64)8, num-lost=(guint64)0, num-late=(guint64)0, num-duplicates=(guint64)0, avg-jitter=(guint64)11412318, rtx-count=(guint64)0, rtx-success-count=(guint64)0, rtx-per-packet=(double)0, rtx-rtt=(guint64)0, rfc7273-active=(boolean)false;
+PASS impaired RTP replay reaches EOS
+PASS one dropped keyframe packet yields seven frames
+PASS jitter stats record one missing packet
+OBS rtp fault=1 decoded=7 application/x-rtp-jitterbuffer-stats, num-pushed=(guint64)7, num-lost=(guint64)1, num-late=(guint64)0, num-duplicates=(guint64)0, avg-jitter=(guint64)15180196, rtx-count=(guint64)0, rtx-success-count=(guint64)0, rtx-per-packet=(double)0, rtx-rtt=(guint64)0, rfc7273-active=(boolean)false;
+DONE native streaming contracts

@@ -1,0 +1,50 @@
+[
+  {
+    "case": "ambiguous",
+    "standard": "c++17",
+    "rejected": true,
+    "diagnostic": "<temporary>/ambiguous.cpp: In function \u2018int main()\u2019:\n<temporary>/ambiguous.cpp:1:43: error: call of overloaded \u2018f(int)\u2019 is ambiguous\n    1 | void f(long); void f(double); int main(){f(1);}\n      |                                          ~^~~\n<temporary>/ambiguous.cpp:1:6: note: candidate: \u2018void f(long int)\u2019\n    1 | void f(long); void f(double); int main(){f(1);}\n      |      ^\n<temporary>/ambiguous.cpp:1:20: note: candidate: \u2018void f(double)\u2019\n    1 | void f(long); void f(double); int main(){f(1);}\n      |                    ^\n"
+  },
+  {
+    "case": "deleted_best",
+    "standard": "c++17",
+    "rejected": true,
+    "diagnostic": "<temporary>/deleted_best.cpp: In function \u2018int main()\u2019:\n<temporary>/deleted_best.cpp:1:49: error: use of deleted function \u2018void f(int)\u2019\n    1 | void f(int)=delete; void f(double); int main(){f(1);}\n      |                                                ~^~~\n<temporary>/deleted_best.cpp:1:6: note: declared here\n    1 | void f(int)=delete; void f(double); int main(){f(1);}\n      |      ^\n"
+  },
+  {
+    "case": "return_type_only",
+    "standard": "c++17",
+    "rejected": true,
+    "diagnostic": "<temporary>/return_type_only.cpp:1:17: error: ambiguating new declaration of \u2018double f()\u2019\n    1 | int f(); double f(); int main(){}\n      |                 ^\n<temporary>/return_type_only.cpp:1:5: note: old declaration \u2018int f()\u2019\n    1 | int f(); double f(); int main(){}\n      |     ^\n"
+  },
+  {
+    "case": "move_only_std_function",
+    "standard": "c++17",
+    "rejected": true,
+    "diagnostic": "In file included from /usr/include/c++/13/functional:59,\n                 from <temporary>/move_only_std_function.cpp:1:\n/usr/include/c++/13/bits/std_function.h: In instantiation of \u2018std::function<_Res(_ArgTypes ...)>::function(_Functor&&) [with _Functor = main()::<lambda()>; _Constraints = void; _Res = int; _ArgTypes = {}]\u2019:\n<temporary>/move_only_std_function.cpp:4:97:   required from here\n/usr/include/c++/13/bits/std_function.h:439:69: error: static assertion failed: std::function target must be copy-constructible\n  439 |           static_assert(is_copy_constructible<__decay_t<_Functor>>::value,\n      |                                                                     ^~~~~\n/usr/include/c++/13/bits/std_function.h:439:69: note: \u2018std::integral_constant<bool, false>::value\u2019 evaluates to false\n"
+  },
+  {
+    "case": "ambiguous",
+    "standard": "c++20",
+    "rejected": true,
+    "diagnostic": "<temporary>/ambiguous.cpp: In function \u2018int main()\u2019:\n<temporary>/ambiguous.cpp:1:43: error: call of overloaded \u2018f(int)\u2019 is ambiguous\n    1 | void f(long); void f(double); int main(){f(1);}\n      |                                          ~^~~\n<temporary>/ambiguous.cpp:1:6: note: candidate: \u2018void f(long int)\u2019\n    1 | void f(long); void f(double); int main(){f(1);}\n      |      ^\n<temporary>/ambiguous.cpp:1:20: note: candidate: \u2018void f(double)\u2019\n    1 | void f(long); void f(double); int main(){f(1);}\n      |                    ^\n"
+  },
+  {
+    "case": "deleted_best",
+    "standard": "c++20",
+    "rejected": true,
+    "diagnostic": "<temporary>/deleted_best.cpp: In function \u2018int main()\u2019:\n<temporary>/deleted_best.cpp:1:49: error: use of deleted function \u2018void f(int)\u2019\n    1 | void f(int)=delete; void f(double); int main(){f(1);}\n      |                                                ~^~~\n<temporary>/deleted_best.cpp:1:6: note: declared here\n    1 | void f(int)=delete; void f(double); int main(){f(1);}\n      |      ^\n"
+  },
+  {
+    "case": "return_type_only",
+    "standard": "c++20",
+    "rejected": true,
+    "diagnostic": "<temporary>/return_type_only.cpp:1:17: error: ambiguating new declaration of \u2018double f()\u2019\n    1 | int f(); double f(); int main(){}\n      |                 ^\n<temporary>/return_type_only.cpp:1:5: note: old declaration \u2018int f()\u2019\n    1 | int f(); double f(); int main(){}\n      |     ^\n"
+  },
+  {
+    "case": "move_only_std_function",
+    "standard": "c++20",
+    "rejected": true,
+    "diagnostic": "In file included from /usr/include/c++/13/functional:59,\n                 from <temporary>/move_only_std_function.cpp:1:\n/usr/include/c++/13/bits/std_function.h: In instantiation of \u2018std::function<_Res(_ArgTypes ...)>::function(_Functor&&) [with _Functor = main()::<lambda()>; _Constraints = void; _Res = int; _ArgTypes = {}]\u2019:\n<temporary>/move_only_std_function.cpp:4:97:   required from here\n/usr/include/c++/13/bits/std_function.h:439:69: error: static assertion failed: std::function target must be copy-constructible\n  439 |           static_assert(is_copy_constructible<__decay_t<_Functor>>::value,\n      |                                                                     ^~~~~\n/usr/include/c++/13/bits/std_function.h:439:69: note: \u2018std::integral_constant<bool, false>::value\u2019 evaluates to false\n"
+  }
+]

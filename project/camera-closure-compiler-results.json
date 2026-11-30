@@ -1,0 +1,47 @@
+{
+  "passed": 7,
+  "results": [
+    {
+      "name": "supporting-sensors-and-health",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "current_A 5.000 shunt_W 0.250\nRTD_temperature_C 50.000\nnormal\nhot\nhot\nhot\nnormal\ninvalid_shunt 1\n"
+    },
+    {
+      "name": "sensor-links-and-bringup",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "premature_start 0\nready_start 1\nactive_payload_Gbps 2.986\nwrite_16bit_MB_s 497.664 one_read_write_MB_s 995.328\nillustrative_20percent_Gbps 3.583\n"
+    },
+    {
+      "name": "characterize-before-tuning",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "temporal_estimate_DN2 2\nfixed_pattern_cancels 2\nshape_rejected 1\nsignal_DN 200 shot_variance_DN2 400\n"
+    },
+    {
+      "name": "sensor-message-contracts",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "accept last 10\nsequence last 10\ncontract last 10\naccept last 11\ntime last 11\n"
+    },
+    {
+      "name": "raw-packing-and-corrections",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "bytes 0 0 128 255 196\nsamples 0 1 512 1023\ncorrected 200 wrong_order 264\ntruncated_rejected 1 overflow_rejected 1\n"
+    },
+    {
+      "name": "color-tone-and-hdr",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "linear 0.20000 0.20000 0.09000\nencoded 0.48453 0.48453 0.33183\nHDR_radiance 0.80000 all_clipped_unknown 1\n"
+    },
+    {
+      "name": "image-quality-and-temporal-tradeoffs",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "unclipped 0.000000 -0.333333 1.333333 1.000000\ntemporal_step 0.250000 0.437500 0.578125\nvariance_factor 0.142857\nPSNR_peak1_dB 20.000000\n"
+    }
+  ]
+}

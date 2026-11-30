@@ -1,0 +1,44 @@
+{
+  "passed": 55,
+  "versions": {
+    "cmake": "cmake version 3.31.6",
+    "ninja": "1.11.1.git.kitware.jobserver-1",
+    "g++": "g++ (Debian 14.2.0-19) 14.2.0",
+    "numpy": "2.3.5",
+    "opencv": "4.11.0",
+    "ffmpeg": "ffmpeg version 7.1.5-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers",
+    "ffprobe": "ffprobe version 7.1.5-0+deb13u1 Copyright (c) 2007-2026 the FFmpeg developers"
+  },
+  "profile": {
+    "csv": "9.31012,0.534816,3222705606\n10.4567,0.175895,3222705606\n10.1882,0.164458,3222705606\n10.2141,0.226781,3222705606\n9.54714,0.149886,3222705606\n",
+    "naive_median_ms": 10.1882,
+    "sliding_median_ms": 0.175895,
+    "scope": "actual host wall timings, no perf/GPU counter capture; scheduling/order can affect results"
+  },
+  "video": {
+    "frames": 8,
+    "shape": [
+      6,
+      8,
+      3
+    ],
+    "codec": "FFV1",
+    "container": "Matroska",
+    "rgb_sha256": "2c4ca0d1d42154ba9967adca3f2b7b9610ebca40a26f6e3f907439e8cc93c35a",
+    "roundtrip": "byte-identical",
+    "camera_capture": false,
+    "ffprobe_executed": true,
+    "ffprobe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "ffv1",
+          "width": 8,
+          "height": 6,
+          "nb_read_frames": "8"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "passed": 12,
+  "results": [
+    {
+      "name": "gl-images-and-framebuffers",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "useful=15 stride4=16 allocation=48\nlinear half encoded=0.735357\n"
+    },
+    {
+      "name": "gl-streaming-and-compute",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "frame2 before completion=blocked\nslot0 owner=2 slot1 owner=1\n"
+    },
+    {
+      "name": "gles-mobile-contracts",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "bits=10 bound_px=2.0000 observed_px=1.1968\nbits=12 bound_px=0.5000 observed_px=0.1968\n"
+    },
+    {
+      "name": "egl-images-and-ownership",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "linear NV12 valid=1\nY offset=0 UV offset=322560 allocation=483840\nproducer FD ownership retained; completion tracked separately\n"
+    },
+    {
+      "name": "vulkan-device-and-command-contract",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "family=0 compatible=1\nfamily=1 compatible=0\nfamily=2 compatible=0\nreset while pending=0\nafter completion reset=1\n"
+    },
+    {
+      "name": "vulkan-memory-and-image-contract",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "flush [64,192) bytes=128\nbind offset=64 end=164\n"
+    },
+    {
+      "name": "vulkan-shaders-and-bindings",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "host type=1 compatible=1\nhost type=2 compatible=0\ngroups=16 guarded=21\n"
+    },
+    {
+      "name": "vulkan-dependencies-and-visibility",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "wrong consumer scopes=0\nvertex consumer scopes=1\ncross-family ownership valid=0\ncross-family ownership valid=1\n"
+    },
+    {
+      "name": "vulkan-frames-and-presentation",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "out-of-date retains signaled fence=1\nticks=16 elapsed_ns=32\nframe0 owns present semaphore for image=2\n"
+    },
+    {
+      "name": "vulkan-performance-and-portability",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "frames=10 baseline_ms=22.0 candidate_ms=37.0\nframes=40 baseline_ms=88.0 candidate_ms=88.0\nframes=100 baseline_ms=220.0 candidate_ms=190.0\nillustrative median_ms=2.2 max_ms=8.0\n"
+    },
+    {
+      "name": "cross-api-memory-and-fences",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "handoff=0\nhandoff=0\nhandoff=1\nframe_bytes=8294400 copy_bytes_per_s=497664000\n"
+    },
+    {
+      "name": "hpc-scaling-and-efficiency",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "amdahl=4.705882 gustafson=7.300000\nroofline_Gops_s=200.000000\nJ_per_result_A=0.400000 B=0.333333\n"
+    }
+  ]
+}

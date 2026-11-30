@@ -1,0 +1,35 @@
+{
+  "passed": 5,
+  "results": [
+    {
+      "name": "gst-objects-pads-and-ownership",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "parent=1 lookup=1 pad=1 request=1\nafter application cleanup child_alive=1\nafter NULL and parent release child_alive=0\n"
+    },
+    {
+      "name": "gst-caps-and-negotiation",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "direct common formats=0\nafter supported conversion=RGB\ncapsfilter alone converts=0; allocation still separate\n"
+    },
+    {
+      "name": "gst-states-bus-and-shutdown",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "bounded wait or bus\nlive: continue PLAYING path\ninspect bus error\nEOS resources_open=1\nafter NULL resources_open=0\n"
+    },
+    {
+      "name": "gst-buffers-memory-and-pools",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "shared users=2\nedited=99 original=10\nfree pool slots=0\nafter release=1\n"
+    },
+    {
+      "name": "gst-clocks-segments-and-latency",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "running_ns=2100000000 due_ns=2150000000\narrival=2120000000 lateness_ms=-30\narrival=2180000000 lateness_ms=30\nmodel: rate1 offset0 known timestamps; not camera-to-display measurement\n"
+    }
+  ]
+}

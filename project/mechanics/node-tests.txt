@@ -1,0 +1,74 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm.
+
+> fieldwork-engineering-studio@0.1.4-dev test
+> node --test tests/engine.test.cjs tests/gpu-engine.test.cjs tests/curriculum.test.cjs tests/vision-engine.test.cjs tests/training-engine.test.cjs tests/optimization-engine.test.cjs tests/ai-review-engine.test.cjs tests/ai-content.test.cjs tests/ai-foundations.test.cjs tests/ai-mechanics.test.cjs
+
+✔ all 36 AI topics now have real lessons; availability does not imply full acceptance (1.351021ms)
+✔ prerequisite graph has no missing targets or cycles (0.776884ms)
+✔ reviewed traces have current source hashes, actual outputs and matched frames (2.114093ms)
+✔ important technical corrections survive in revision cards and quizzes too (0.418362ms)
+✔ seven companions synchronize source, output, traces and prerequisites (3.487227ms)
+✔ native evidence covers all seven topics and declares execution boundary (0.384711ms)
+✔ model explorer uses actual fitted grids and accessible semantics (14.807278ms)
+✔ uncertainty has independent covariance and grouped-resampling oracles (0.665415ms)
+✔ C++ results agree with independent numeric and Python gradient oracles (0.58883ms)
+✔ loader reports bounded actual work, without assumed acceleration (0.26462ms)
+✔ five mechanics companions synchronize source, output and traces (2.430672ms)
+✔ actual PyTorch evidence covers five topics and failure contracts (0.228225ms)
+✔ Jacobian and overlap examples match independent exact numbers (1.01282ms)
+✔ activation plots preserve all recorded samples with JSON zero normalization (22.448816ms)
+✔ loss outputs match independent formulas and explicit CIoU convention (0.366764ms)
+✔ C++ optimizer outputs agree with independently checked PyTorch trajectories (0.578164ms)
+✔ Bayesian base rates change precision while conditional detector rates stay fixed (1.445233ms)
+✔ group axes include correct endpoints and reject indivisible groups (1.218841ms)
+✔ gradient branch agrees with finite differences away from the corner (0.201965ms)
+✔ spatial memory scales quadratically and separable cost is not always lower (0.274485ms)
+✔ sampling and generation probabilities remain normalized with distinct controls (0.293113ms)
+✔ decoder, saturation, EMA and distillation have independent reference limits (0.27785ms)
+✔ each supported bounded model remains finite; invalid contracts fail visibly (0.610482ms)
+✔ baseline preserves all mapped topics and has no duplicate identities (2.295888ms)
+✔ lesson navigation, quizzes and source files have valid targets (4.821232ms)
+✔ progress counts gates, not lesson cards or available examples (1.962184ms)
+✔ advanced scope companions and runnable scenarios are integrated (1.007572ms)
+✔ all 34 C++ topic acceptances have scope, lesson and evidence mappings (3.347666ms)
+✔ camera reference geometry and limits (2.691075ms)
+✔ queue conservation, timestamps and overload across supported settings (26.930109ms)
+✔ forward fixture and one head update (1.119631ms)
+✔ head gradients and activation derivatives match central differences at smooth points (5.20984ms)
+✔ AdamW first step uses bias correction and decoupled weight decay (0.498473ms)
+✔ byte addressing: known pitched RGB value and in-allocation semantic error (1.079911ms)
+✔ byte addressing stays inside its allocation and packed layouts agree (33.301054ms)
+✔ uneven launch enumerates each valid element exactly once, including offset origin (30.590605ms)
+✔ known image and volume tails use logical dimensions, not rounded strides (0.341055ms)
+✔ completion is not dependency correctness; reuse boundaries differ per resource (1.433475ms)
+✔ invalid model inputs fail explicitly instead of silently generating a diagram (0.874751ms)
+✔ regression derivatives and Huber/SmoothL1 scaling (2.940091ms)
+✔ SGD closed form on quadratic and explicit momentum convention (0.692236ms)
+✔ Adam bias correction and decoupled decay have independent arithmetic (0.305251ms)
+✔ accumulators, zero learning rate, deterministic replay and finite supported trajectories (5.246685ms)
+✔ reject malformed optimizer and loss contracts (0.676412ms)
+✔ schedule boundaries, warmup and replay use documented rates (1.139602ms)
+✔ activation gradients agree with central differences away from corners (1.577223ms)
+✔ stable losses withstand extreme logits (0.262206ms)
+✔ softmax cross entropy gradients and shift invariance (0.421897ms)
+✔ BCE gradient and input rejection (0.389248ms)
+✔ extended activation constants and stable tails (0.219621ms)
+Convolution configurations: 522
+✔ all bounded pixel addresses point to visible samples, never padding (6.464225ms)
+✔ color contracts preserve neutral black/white and distinguish range/matrix (0.580827ms)
+✔ tensor permutation maps every coordinate uniquely; normalization follows output channel (1.255546ms)
+✔ broadcast detects mismatch but also exposes legal wrong-axis normalization (0.462288ms)
+✔ convolution agrees with independent scatter reference across group/shape/tail matrix (11.687044ms)
+✔ pooling values, negative borders, ties, and adaptive overlaps are explicit (0.75455ms)
+✔ pooling gradients match finite differences away from ties, including padded denominators (5.688754ms)
+✔ resampling exposes phase aliasing and bounded interpolated values (0.660588ms)
+✔ letterbox actual scales and asymmetric integer padding round-trip coordinates (0.408577ms)
+✔ invalid contracts fail visibly rather than returning plausible numbers (0.457251ms)
+ℹ tests 60
+ℹ suites 0
+ℹ pass 60
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 371.687629

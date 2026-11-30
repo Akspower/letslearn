@@ -1,0 +1,44 @@
+[
+  {
+    "id": "gpu-residency-and-latency",
+    "file": "gpu_residency_and_latency.cpp",
+    "standard": "c++17",
+    "output": "resident_blocks=4 warps=32 occupancy_model=50%\n",
+    "sha256": "5f1c1601f728d5790f14d74e300ff61b8c5ad4b8f618f501a3bb0cfc03349925"
+  },
+  {
+    "id": "cuda-domains-and-build-contract",
+    "file": "cuda_domains_and_build_contract.cpp",
+    "standard": "c++17",
+    "output": "grid=2x2 launched=32 covered=15 inactive=17\n",
+    "sha256": "45a58f19092159d31997a27d4b5329cf5ba2a6d1d589293d3c422869d907cd21"
+  },
+  {
+    "id": "cuda-memory-paths-and-pitch",
+    "file": "cuda_memory_paths_and_pitch.cpp",
+    "standard": "c++17",
+    "output": "active=60 allocation=96 extent=84\nrow0 starts=0\nrow1 starts=32\nrow2 starts=64\n",
+    "sha256": "50a65805e7746e519785edda3892f675dbce62997fff3ea6b927feae057fe3c5"
+  },
+  {
+    "id": "cuda-access-and-collectives",
+    "file": "cuda_access_and_collectives.cpp",
+    "standard": "c++17",
+    "output": "stride=4 partial=6\nstride=2 partial=16\nstride=1 partial=36\nsum=36\n",
+    "sha256": "acb4c30378b0ba8bd9b1a8eec015350d41982e7c7fa77ff7f83a8d4f355266b0"
+  },
+  {
+    "id": "cuda-stream-dependency-timeline",
+    "file": "cuda_stream_dependency_timeline.cpp",
+    "standard": "c++17",
+    "output": "frame=0 complete_ms=12\nframe=1 complete_ms=19\nframe=2 complete_ms=26\nserial_ms=36\n",
+    "sha256": "8cf4272808bea9d627ceabcb1a48529bbe3a871149da5280ae3eac45cdfa0824"
+  },
+  {
+    "id": "cuda-libraries-and-roofline",
+    "file": "cuda_libraries_and_roofline.cpp",
+    "standard": "c++17",
+    "output": "intensity=0.167 bound_GFLOPs=33.333\nintensity=0.250 bound_GFLOPs=50.000\nintensity=100.000 bound_GFLOPs=10000.000\n",
+    "sha256": "9cbf61303703adaf00482dbb795bfc710f33a50a79e0502e7c53f4912072db87"
+  }
+]

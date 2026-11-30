@@ -1,0 +1,63 @@
+OBS runtime GStreamer 1.26.2
+PASS get-by-name returns source
+PASS bin parent is pipeline
+PASS static source pad is linked
+PASS child survives lookup reference release
+PASS constructed pipeline reaches EOS
+PASS child finalized after parent shutdown
+PASS tee factory exists
+PASS request pad created
+PASS released request pad detached
+PASS sometimes pad callback links raw video
+PASS incompatible raw formats have empty intersection
+PASS memory features are part of compatibility
+PASS negotiated GRAY8 sample 0
+OBS negotiated_caps video/x-raw, width=(int)8, height=(int)4, framerate=(fraction)30/1, multiview-mode=(string)mono, pixel-aspect-ratio=(fraction)1/1, interlace-mode=(string)progressive, format=(string)GRAY8
+PASS map converted system-memory frame
+PASS converted frame shape and black pixels
+PASS valid synthetic PTS and duration 0
+PASS negotiated GRAY8 sample 1
+PASS valid synthetic PTS and duration 1
+PASS monotonic synthetic timestamp 1
+PASS negotiated GRAY8 sample 2
+PASS valid synthetic PTS and duration 2
+PASS monotonic synthetic timestamp 2
+PASS three converted samples then EOS
+PASS fault pipeline accepts state request
+OBS push_before_async_error ok
+PASS runtime caps mismatch posts ERROR
+OBS negotiation_error Internal data stream error. | ../libs/gst/base/gstbasesrc.c(3187): gst_base_src_loop (): /GstPipeline:pipeline3/GstAppSrc:input:
+streaming stopped, reason not-negotiated (-4)
+PASS actual not-negotiated diagnostic
+PASS non-live preroll reaches PAUSED
+PASS pause and resume settle
+PASS resumed stream reaches EOS
+PASS explicit NULL cleanup
+PASS live source returns NO_PREROLL
+PASS live pipeline answers latency query
+PASS latency query marks live
+OBS latency_query min_ns=53333333 max_ns=18446744073709551615
+PASS pipeline clock and base yield running time
+OBS running_time_ns 654269
+PASS live synthetic pipeline EOS
+PASS main-loop bus watch handles EOS
+PASS retained buffer not metadata writable
+PASS make_writable returns distinct wrapper
+PASS writable map succeeds
+PASS mapped write preserves original shared data
+PASS reference timestamp meta attached
+PASS reference timestamp meta lookup
+PASS pool config accepted
+PASS pool activated
+PASS pool first acquisition
+PASS pool second acquisition
+PASS finite pool reports no free buffer
+PASS pool acquisition after last-reference release
+PASS reacquired buffer has configured size
+PASS allocation query proposal roundtrip
+PASS pool deactivated after releases
+PASS segment maps media PTS to running time
+PASS timestamp before segment rejected
+PASS rate2 changes running-time interval
+PASS QoS event timing fields roundtrip
+DONE native GStreamer contracts

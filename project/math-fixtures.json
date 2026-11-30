@@ -1,0 +1,37 @@
+[
+  {
+    "id": "matrices-and-poses",
+    "file": "matrices_and_poses.cpp",
+    "standard": "c++17",
+    "output": "translate_rotate 0 2\nrotate_translate 1 1\nroundtrip 1 0\nquaternion_sign_error 0 zero_rejected 1\n",
+    "sha256": "fe8f5c0b99f5fae7a0b369d6161b5e74a213fa1a02fc3ededf7dcd2e6704ff6d"
+  },
+  {
+    "id": "derivatives-and-solvers",
+    "file": "derivatives_and_solvers.cpp",
+    "standard": "c++17",
+    "output": "slope 2 intercept 1\nrank_rejected 1\nalpha 0.25 after4 2.8125\nalpha 0.5 after4 3\nalpha 1 after4 0\nconstrained 2 gradient -2\n",
+    "sha256": "3cac972c9d154c3ef0071cb1c6f38213b09417e907794daaafc2438279194e32"
+  },
+  {
+    "id": "probability-and-estimation",
+    "file": "probability_and_estimation.cpp",
+    "standard": "c++17",
+    "output": "posterior 0.153846\npositive_event_impossible 1\nsum_variance 19.000000\ninvalid_covariance 1\nindependent_mean_variance 0.400000\n",
+    "sha256": "0e60e0c0be322626a264a3eb4ae3dd063445e397b3b971c78541aa3e488eca84"
+  },
+  {
+    "id": "sampling-and-numerics",
+    "file": "sampling_and_numerics.cpp",
+    "standard": "c++17",
+    "output": "alias_agrees 1\nFIR_DC_gain 1\nEuler_dt 0.25 after4 0.0625\nEuler_dt 1.1 after4 2.0736\nh 0.100000 derivative -0.840069 error 0.001402\nh 0.010000 derivative -0.841457 error 0.000014\nh 0.001000 derivative -0.841471 error 0.000000\nsmall_increment_lost 1\n",
+    "sha256": "06eb887d4054fce326f2b3ff54177217fa3297ea5f7dbd7dc2aa8d363f60623c"
+  },
+  {
+    "id": "projective-geometry-and-fitting",
+    "file": "projective_geometry_and_fitting.cpp",
+    "standard": "c++17",
+    "output": "left 20 10 right 0 10\ndepth 2 row_residual 0\ntrials 17 no_inliers_rejected 1\nbehind_camera_rejected 1\n",
+    "sha256": "d5c036d620885839e0eb254b808f9e3ced8ab93fc61747210e23ddc0fda95aee"
+  }
+]

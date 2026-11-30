@@ -1,0 +1,6 @@
+PASS gst-objects-pads-and-ownership
+PASS gst-caps-and-negotiation
+PASS gst-states-bus-and-shutdown
+PASS gst-buffers-memory-and-pools
+PASS gst-clocks-segments-and-latency
+PASS 5 shipped compiler checks

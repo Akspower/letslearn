@@ -1,0 +1,1 @@
+{"contract": "Host C++17 execution. No board, accelerator, ONNX or framework execution is implied. Numeric oracles are separate from example self-checks.", "examples": 53, "passed": 53, "numeric_checks": 38}

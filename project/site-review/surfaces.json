@@ -1,0 +1,142 @@
+{
+  "issues": [],
+  "browser": "158.0.8127.0",
+  "cards": {
+    "count": 1158,
+    "bad": []
+  },
+  "lesson_markup": {
+    "unknownElements": [],
+    "missingAnchors": [],
+    "localImages": [
+      "project/gpu-openapi/gl-identity.png",
+      "project/gpu-openapi/gl-translated.png"
+    ],
+    "defaultDiagrams": 181,
+    "clippedDiagramText": []
+  },
+  "images": [
+    [
+      "project/gpu-openapi/gl-identity.png",
+      64,
+      64
+    ],
+    [
+      "project/gpu-openapi/gl-translated.png",
+      64,
+      64
+    ]
+  ],
+  "paths": [
+    {
+      "name": "Understand the machine",
+      "starters": 2,
+      "topicLinks": 41
+    },
+    {
+      "name": "Write robust C++",
+      "starters": 4,
+      "topicLinks": 34
+    },
+    {
+      "name": "Understand sensors & images",
+      "starters": 4,
+      "topicLinks": 38
+    },
+    {
+      "name": "Build perception & AI",
+      "starters": 4,
+      "topicLinks": 55
+    },
+    {
+      "name": "Accelerate & deploy",
+      "starters": 2,
+      "topicLinks": 30
+    },
+    {
+      "name": "Engineer the complete system",
+      "starters": 4,
+      "topicLinks": 60
+    }
+  ],
+  "zoom": [
+    {
+      "nominal_width": 1440,
+      "scale": 1.25,
+      "effective_css_width": 1152,
+      "reading_font": 21,
+      "layouts": 536,
+      "overflow": []
+    },
+    {
+      "nominal_width": 1440,
+      "scale": 1.5,
+      "effective_css_width": 960,
+      "reading_font": 21,
+      "layouts": 536,
+      "overflow": []
+    },
+    {
+      "nominal_width": 1440,
+      "scale": 2,
+      "effective_css_width": 720,
+      "reading_font": 21,
+      "layouts": 536,
+      "overflow": []
+    },
+    {
+      "nominal_width": 1024,
+      "scale": 1.25,
+      "effective_css_width": 819,
+      "reading_font": 21,
+      "layouts": 536,
+      "overflow": []
+    },
+    {
+      "nominal_width": 768,
+      "scale": 1,
+      "effective_css_width": 768,
+      "reading_font": 21,
+      "layouts": 536,
+      "overflow": []
+    },
+    {
+      "nominal_width": 320,
+      "scale": 1,
+      "effective_css_width": 320,
+      "reading_font": 21,
+      "layouts": 536,
+      "overflow": []
+    }
+  ],
+  "subpath": {
+    "prefix": "/courses/fieldwork/",
+    "lesson_deep_links": 14,
+    "resource_requests": 437,
+    "outside_prefix": [],
+    "failed": [],
+    "page_errors": [],
+    "edited_compiler_result": "subpath-ok",
+    "video_ended": true,
+    "guide_return": true
+  },
+  "video": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "vp8",
+        "width": 160,
+        "height": 96,
+        "r_frame_rate": "15/1",
+        "nb_read_frames": "30"
+      }
+    ],
+    "format": {
+      "duration": "2.000000",
+      "size": "9830"
+    },
+    "sha256": "03f7a4c5ec4e0d71d9e555d20bb9134cecbc8a18e0c9877a55d4f8e4be70c458",
+    "full_decode": true
+  }
+}

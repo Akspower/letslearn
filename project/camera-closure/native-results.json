@@ -1,0 +1,190 @@
+{
+  "scope": "Seeded synthetic CPU teaching checks, not physical-device characterization, a full EMVA test, road validation or browser QA.",
+  "source_sha256": "c5cbf7c894540ef0664de05b3348ab7c8191ce4eb8cc966c76512cb6ea8170ec",
+  "environment": {
+    "python": "3.14.7",
+    "numpy": "2.5.2"
+  },
+  "seed": 1414,
+  "passed": 67,
+  "checks": [
+    "shunt_current_A",
+    "shunt_power_W",
+    "linear_RTD_C",
+    "hysteresis_history",
+    "audio_RMS",
+    "audio_dBFS",
+    "three_consecutive_debounce",
+    "active_payload_Gbps",
+    "16bit_write_MB_s",
+    "read_write_MB_s",
+    "illustrative_margin_Gbps",
+    "bringup_dependency_0",
+    "bringup_dependency_1",
+    "bringup_dependency_2",
+    "bringup_dependency_3",
+    "all_dependencies_ready",
+    "tiny_pair_variance",
+    "fixed_pattern_cancellation",
+    "pair_shape_rejected",
+    "pair_nan_rejected",
+    "seeded_temporal_variance",
+    "photon_transfer_gain_DN_per_e",
+    "flat_gain_corrects_uniform_target",
+    "sync_offset_estimate",
+    "valid_message",
+    "reject_valid_False",
+    "reject_unit_cm",
+    "reject_clock_other",
+    "reject_frame_sensor",
+    "reject_calibration_old",
+    "reject_value_nan",
+    "reject_variance_-0.1",
+    "reject_timeMs_900",
+    "reject_timeMs_1001",
+    "reject_sequence_9",
+    "rejected_sequence_does_not_poison_state",
+    "named_RAW10_bytes",
+    "RAW10_roundtrip",
+    "1000_random_RAW10_roundtrips",
+    "truncated_RAW10_rejected",
+    "overflow_RAW10_rejected",
+    "row_pitch_not_active_bytes",
+    "black_then_shading",
+    "wrong_correction_order_differs",
+    "same_CFA_defect_interpolation",
+    "odd_crop_changes_phase",
+    "bilinear_all_four_CFA_parities",
+    "white_balance_then_CCM",
+    "matrix_order_not_commutative",
+    "sRGB_toe",
+    "sRGB_roundtrip",
+    "encoded_average_differs_from_linear_average",
+    "HDR_exposure_normalization",
+    "HDR_excludes_clipped",
+    "HDR_all_clipped_unknown",
+    "HDR_bad_exposure_rejected",
+    "HDR_zero_weights_unknown",
+    "unsharp_signed_overshoot",
+    "border_preserved",
+    "EMA_step_response",
+    "EMA_variance_factor",
+    "EMA_stationary_noise_variance",
+    "spatial_box_noise_variance",
+    "median_rejects_isolated_impulse",
+    "step_reset_removes_this_lag",
+    "PSNR_peak1_20dB",
+    "exact_match_MSE_zero"
+  ],
+  "observations": {
+    "supporting": {
+      "current_A": 5.0,
+      "power_W": 0.25,
+      "rtd_C": 49.99999999999997,
+      "hot_states": [
+        false,
+        true,
+        true,
+        true,
+        false
+      ],
+      "audio_rms": 0.3535533905932736,
+      "audio_dBFS": -9.03089986991944
+    },
+    "bringup": {
+      "payload_Gbps": 2.985984,
+      "write_MB_s": 497.664,
+      "read_write_MB_s": 995.328,
+      "margin_Gbps": 3.5831808
+    },
+    "characterize": {
+      "pair_variance_DN2": 9.031289208154616,
+      "ptc_slope_DN_per_e": 1.9931753327333483,
+      "ptc_intercept_DN2": 5.61868291834165,
+      "means_DN": [
+        49.98509262510704,
+        199.98678223087194,
+        799.9560710048473,
+        1799.9834043386018
+      ],
+      "variances_DN2": [
+        103.95170566437484,
+        405.48872312084177,
+        1600.3213298145824,
+        3593.0859767678585
+      ],
+      "sync_offset_ms": 1.9987222340406359
+    },
+    "contracts": {
+      "replay": [
+        [
+          "accept",
+          10
+        ],
+        [
+          "sequence",
+          10
+        ],
+        [
+          "contract",
+          10
+        ],
+        [
+          "accept",
+          11
+        ],
+        [
+          "time",
+          11
+        ]
+      ]
+    },
+    "raw": {
+      "packed": [
+        0,
+        0,
+        128,
+        255,
+        196
+      ],
+      "decoded": [
+        0,
+        1,
+        512,
+        1023
+      ],
+      "corrected_DN": 200,
+      "wrong_order_DN": 264
+    },
+    "color": {
+      "linear": [
+        0.20000000000000004,
+        0.2,
+        0.09000000000000001
+      ],
+      "encoded": [
+        0.48452920448170694,
+        0.48452920448170694,
+        0.3318300215095819
+      ],
+      "hdr_radiance": 0.8,
+      "bilinear_interior_pixels": 16
+    },
+    "quality": {
+      "unsharp": [
+        0.0,
+        -0.3333333333333333,
+        1.3333333333333335,
+        1.0
+      ],
+      "ema_step": [
+        0.25,
+        0.4375,
+        0.578125
+      ],
+      "variance_factor": 0.14285714285714285,
+      "measured_ema_variance": 0.14307275932884989,
+      "psnr_dB": 20
+    }
+  }
+}

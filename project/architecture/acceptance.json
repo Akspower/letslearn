@@ -1,0 +1,258 @@
+{
+  "contract": "Review base and companion together. Teaching acceptance does not certify production detectors.",
+  "topics": [
+    {
+      "id": "AI-20",
+      "scope": "Signal sampling/Nyquist/aliasing; image downsampling/upsampling; nearest/bilinear/bicubic/area; antialiasing; transposed convolution; resize-convolution; pixel shuffle; coordinate conventions",
+      "lessons": [
+        "resampling",
+        "resize-contracts"
+      ],
+      "review": "Independent coordinate/interpolation formulas, aliasing/antialias examples, bicubic/area, transposed scatter/shape, resize-convolution and pixel shuffle.",
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "sources": [
+        [
+          "ONNX: Resize coordinate and filtering modes",
+          "https://onnx.ai/onnx/operators/onnx__Resize.html"
+        ],
+        [
+          "Dumoulin & Visin: transposed convolution arithmetic",
+          "https://arxiv.org/abs/1603.07285"
+        ],
+        [
+          "Shi et al.: sub-pixel convolution research",
+          "https://arxiv.org/abs/1609.05158"
+        ],
+        [
+          "Interpolation",
+          "https://docs.pytorch.org/docs/2.9/generated/torch.nn.functional.interpolate.html"
+        ],
+        [
+          "Transposed convolution",
+          "https://docs.pytorch.org/docs/2.9/generated/torch.nn.ConvTranspose2d.html"
+        ],
+        [
+          "Pixel shuffle",
+          "https://docs.pytorch.org/docs/2.9/generated/torch.nn.PixelShuffle.html"
+        ],
+        [
+          "Sub-pixel convolution",
+          "https://arxiv.org/abs/1609.05158"
+        ]
+      ],
+      "evidence": [
+        "native/ai-architecture/verify.py",
+        "project/architecture/native-results.json",
+        "project/ai-architecture-fixtures.json",
+        "project/ai-architecture-compiler-results.json",
+        "tests/ai-architecture.test.cjs"
+      ],
+      "next": "Accepted for the declared teaching scope. Minimal recipes are explicitly bounded; trained accuracy, full paper reproduction and target-device timing require separate evidence."
+    },
+    {
+      "id": "AI-21",
+      "scope": "Residual/additive and concatenative skips; bottlenecks; inception branches; squeeze-excitation/channel/spatial attention; feature reuse; CSP-style blocks; SPP/SPPF concepts",
+      "lessons": [
+        "residual-blocks",
+        "block-ablation"
+      ],
+      "review": "Actual block shape/value/gradient ablations, residual identity, concat, SE/spatial gates, CSP/Inception-style paths and SPPF equivalence.",
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "sources": [
+        [
+          "He et al. (2015) Deep Residual Learning for Image Recognition",
+          "https://arxiv.org/abs/1512.03385"
+        ],
+        [
+          "Wang et al. (2020) CSPNet: A New Backbone that can Enhance Learning Capability",
+          "https://arxiv.org/abs/1911.11929"
+        ],
+        [
+          "Residual learning",
+          "https://arxiv.org/abs/1512.03385"
+        ],
+        [
+          "SE",
+          "https://arxiv.org/abs/1709.01507"
+        ],
+        [
+          "CSPNet",
+          "https://arxiv.org/abs/1911.11929"
+        ],
+        [
+          "Inception",
+          "https://arxiv.org/abs/1409.4842"
+        ]
+      ],
+      "evidence": [
+        "native/ai-architecture/verify.py",
+        "project/architecture/native-results.json",
+        "project/ai-architecture-fixtures.json",
+        "project/ai-architecture-compiler-results.json",
+        "tests/ai-architecture.test.cjs"
+      ],
+      "next": "Accepted for the declared teaching scope. Minimal recipes are explicitly bounded; trained accuracy, full paper reproduction and target-device timing require separate evidence."
+    },
+    {
+      "id": "AI-22",
+      "scope": "Backbone, stem/stages, neck, head, encoder/decoder; resolution/semantic/detail tradeoffs; feature taps and multi-task heads",
+      "lessons": [
+        "network-anatomy",
+        "tiny-perception-graph"
+      ],
+      "review": "Complete multi-scale two-task graph, odd/even/singleton shapes and gradients, exact parameter/tap counts and explicit lifetime model.",
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "sources": [
+        [
+          "FPN original research",
+          "https://arxiv.org/abs/1612.03144"
+        ],
+        [
+          "FCOS original research",
+          "https://arxiv.org/abs/1904.01355"
+        ],
+        [
+          "U-Net original research",
+          "https://arxiv.org/abs/1505.04597"
+        ],
+        [
+          "Convolution",
+          "https://docs.pytorch.org/docs/2.9/generated/torch.nn.Conv2d.html"
+        ],
+        [
+          "FPN",
+          "https://arxiv.org/abs/1612.03144"
+        ],
+        [
+          "Interpolation",
+          "https://docs.pytorch.org/docs/2.9/generated/torch.nn.functional.interpolate.html"
+        ],
+        [
+          "Autograd",
+          "https://docs.pytorch.org/docs/2.9/notes/autograd.html"
+        ]
+      ],
+      "evidence": [
+        "native/ai-architecture/verify.py",
+        "project/architecture/native-results.json",
+        "project/ai-architecture-fixtures.json",
+        "project/ai-architecture-compiler-results.json",
+        "tests/ai-architecture.test.cjs"
+      ],
+      "next": "Accepted for the declared teaching scope. Minimal recipes are explicitly bounded; trained accuracy, full paper reproduction and target-device timing require separate evidence."
+    },
+    {
+      "id": "AI-23",
+      "scope": "Image pyramids versus feature pyramids; FPN top-down/lateral construction; PAN/PANet bottom-up path augmentation; BiFPN-style weighted fusion; add versus concat; scale selection",
+      "lessons": [
+        "feature-pyramids",
+        "pyramid-paths"
+      ],
+      "review": "Actual 2D top-down/bottom-up/weighted fusion, nonnegative weight arithmetic, odd shapes, channel rejection and coordinate mismatch.",
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "sources": [
+        [
+          "Lin et al. (2017) Feature Pyramid Networks for Object Detection",
+          "https://arxiv.org/abs/1612.03144"
+        ],
+        [
+          "Liu et al. (2018) Path Aggregation Network for Instance Segmentation",
+          "https://arxiv.org/abs/1803.01534"
+        ],
+        [
+          "FPN",
+          "https://arxiv.org/abs/1612.03144"
+        ],
+        [
+          "PANet",
+          "https://arxiv.org/abs/1803.01534"
+        ],
+        [
+          "EfficientDet",
+          "https://arxiv.org/abs/1911.09070"
+        ],
+        [
+          "Interpolation",
+          "https://docs.pytorch.org/docs/2.9/generated/torch.nn.functional.interpolate.html"
+        ]
+      ],
+      "evidence": [
+        "native/ai-architecture/verify.py",
+        "project/architecture/native-results.json",
+        "project/ai-architecture-fixtures.json",
+        "project/ai-architecture-compiler-results.json",
+        "tests/ai-architecture.test.cjs"
+      ],
+      "next": "Accepted for the declared teaching scope. Minimal recipes are explicitly bounded; trained accuracy, full paper reproduction and target-device timing require separate evidence."
+    },
+    {
+      "id": "AI-24",
+      "scope": "Coupled/decoupled detector heads; class/box/objectness/quality branches where applicable; anchor-based/free formulations; box parameterizations; target assignment; sample matching; distributional box regression",
+      "lessons": [
+        "anchor-decode",
+        "detector-contracts"
+      ],
+      "review": "Declared anchor/point decoding, minimum-area assignment with ties/empty/boundary/rejection, per-side expectation, interior DFL gradient and score semantics.",
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "sources": [
+        [
+          "Redmon & Farhadi (2018) YOLOv3: An Incremental Improvement",
+          "https://arxiv.org/abs/1804.02767"
+        ],
+        [
+          "Tian et al. (2019) FCOS: Fully Convolutional One-Stage Object Detection",
+          "https://arxiv.org/abs/1904.01355"
+        ],
+        [
+          "FCOS",
+          "https://arxiv.org/abs/1904.01355"
+        ],
+        [
+          "Generalized focal loss",
+          "https://arxiv.org/abs/2006.04388"
+        ],
+        [
+          "Faster R-CNN",
+          "https://arxiv.org/abs/1506.01497"
+        ],
+        [
+          "DETR",
+          "https://arxiv.org/abs/2005.12872"
+        ]
+      ],
+      "evidence": [
+        "native/ai-architecture/verify.py",
+        "project/architecture/native-results.json",
+        "project/ai-architecture-fixtures.json",
+        "project/ai-architecture-compiler-results.json",
+        "tests/ai-architecture.test.cjs"
+      ],
+      "next": "Accepted for the declared teaching scope. Minimal recipes are explicitly bounded; trained accuracy, full paper reproduction and target-device timing require separate evidence."
+    }
+  ]
+}

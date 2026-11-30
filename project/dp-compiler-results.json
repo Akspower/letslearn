@@ -1,0 +1,29 @@
+{
+  "passed": 4,
+  "results": [
+    {
+      "name": "dp-paths-c++17",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "paths around center 2\nchecked 512 obstacle grids\n"
+    },
+    {
+      "name": "dp-paths-c++20",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "paths around center 2\nchecked 512 obstacle grids\n"
+    },
+    {
+      "name": "dependency-order-c++17",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "0 1 2 3 \ncycle accepted 0\nchecked 4096 dependency graphs\n"
+    },
+    {
+      "name": "dependency-order-c++20",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "0 1 2 3 \ncycle accepted 0\nchecked 4096 dependency graphs\n"
+    }
+  ]
+}

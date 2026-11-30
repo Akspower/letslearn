@@ -1,0 +1,6 @@
+PASS matrices-and-poses
+PASS derivatives-and-solvers
+PASS probability-and-estimation
+PASS sampling-and-numerics
+PASS projective-geometry-and-fitting
+PASS 5 shipped compiler checks

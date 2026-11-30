@@ -1,0 +1,18 @@
+✔ resistive supply distinguishes voltage regulation from current limiting (1.50613ms)
+✔ sampling density increases while fixed record duration decreases (0.187082ms)
+✔ camera RMS convention and memory budget preserve units (0.157498ms)
+✔ deadline jitter and transitive rebuild teaching model (0.353173ms)
+✔ checked access rejects negative fractional and one-past-end inputs (0.172601ms)
+✔ Amdahl endpoints and ideal engine overlap handle both bottlenecks (0.23227ms)
+✔ padded RGB bounds distinguish active bytes allocation and extent (0.175254ms)
+✔ thirteen controls change their actual rendered explanation and visual (3.059723ms)
+✔ real host evidence records build diagnostics timings and codec equality without device claims (2.776506ms)
+✔ first thirteen tools groups are mapped with exact source fixtures and remaining scope retained (43.478523ms)
+ℹ tests 10
+ℹ suites 0
+ℹ pass 10
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 137.833834

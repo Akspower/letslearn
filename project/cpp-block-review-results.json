@@ -1,0 +1,408 @@
+[
+  {
+    "lesson": "ownership",
+    "file": "frame_ownership.cpp",
+    "standard": "c++17",
+    "passed": true,
+    "output": "acquire frame 7\ninspect frame 7\nconsume frame 7\nrelease frame 7\nsource empty: true\n",
+    "expected": null,
+    "warnings": ""
+  },
+  {
+    "lesson": "ownership",
+    "file": "frame_ownership.cpp",
+    "standard": "c++20",
+    "passed": true,
+    "output": "acquire frame 7\ninspect frame 7\nconsume frame 7\nrelease frame 7\nsource empty: true\n",
+    "expected": null,
+    "warnings": ""
+  },
+  {
+    "lesson": "lifetime",
+    "file": "scope_lifetime.cpp",
+    "standard": "c++17",
+    "passed": true,
+    "output": "+ frame 1\n+ frame 2\nborrow 2\n- frame 1\nstill owned 2\n- frame 2\nowner empty true\n",
+    "expected": "+ frame 1\n+ frame 2\nborrow 2\n- frame 1\nstill owned 2\n- frame 2\nowner empty true\n",
+    "warnings": ""
+  },
+  {
+    "lesson": "lifetime",
+    "file": "scope_lifetime.cpp",
+    "standard": "c++20",
+    "passed": true,
+    "output": "+ frame 1\n+ frame 2\nborrow 2\n- frame 1\nstill owned 2\n- frame 2\nowner empty true\n",
+    "expected": "+ frame 1\n+ frame 2\nborrow 2\n- frame 1\nstill owned 2\n- frame 2\nowner empty true\n",
+    "warnings": ""
+  },
+  {
+    "lesson": "lifetime",
+    "file": "static_duration.cpp",
+    "standard": "c++17",
+    "passed": true,
+    "output": "1 1\n1 2\n1 3\n",
+    "expected": "1 1\n1 2\n1 3\n",
+    "warnings": ""
+  },
+  {
+    "lesson": "lifetime",
+    "file": "static_duration.cpp",
+    "standard": "c++20",
+    "passed": true,
+    "output": "1 1\n1 2\n1 3\n",
+    "expected": "1 1\n1 2\n1 3\n",
+    "warnings": ""
+  },
+  {
+    "lesson": "dispatch",
+    "file": "virtual_dispatch.cpp",
+    "standard": "c++17",
+    "passed": true,
+    "output": "object Camera\npointer Camera\nreference Camera\nnonvirtual generic\nqualified Sensor\nvalue Sensor\nreference Camera\n",
+    "expected": "object Camera\npointer Camera\nreference Camera\nnonvirtual generic\nqualified Sensor\nvalue Sensor\nreference Camera\n",
+    "warnings": ""
+  },
+  {
+    "lesson": "dispatch",
+    "file": "virtual_dispatch.cpp",
+    "standard": "c++20",
+    "passed": true,
+    "output": "object Camera\npointer Camera\nreference Camera\nnonvirtual generic\nqualified Sensor\nvalue Sensor\nreference Camera\n",
+    "expected": "object Camera\npointer Camera\nreference Camera\nnonvirtual generic\nqualified Sensor\nvalue Sensor\nreference Camera\n",
+    "warnings": ""
+  },
+  {
+    "lesson": "dispatch",
+    "file": "hidden_overload.cpp",
+    "standard": "c++17",
+    "passed": true,
+    "output": "Hidden double\nBase int\nExposed double\n",
+    "expected": "Hidden double\nBase int\nExposed double\n",
+    "warnings": ""
+  },
+  {
+    "lesson": "dispatch",
+    "file": "hidden_overload.cpp",
+    "standard": "c++20",
+    "passed": true,
+    "output": "Hidden double\nBase int\nExposed double\n",
+    "expected": "Hidden double\nBase int\nExposed double\n",
+    "warnings": ""
+  },
+  {
+    "lesson": "dispatch",
+    "file": "virtual_defaults.cpp",
+    "standard": "c++17",
+    "passed": true,
+    "output": "Derived 1\nDerived 2\nDerived 7\n",
+    "expected": "Derived 1\nDerived 2\nDerived 7\n",
+    "warnings": ""
+  },
+  {
+    "lesson": "dispatch",
+    "file": "virtual_defaults.cpp",
+    "standard": "c++20",
+    "passed": true,
+    "output": "Derived 1\nDerived 2\nDerived 7\n",
+    "expected": "Derived 1\nDerived 2\nDerived 7\n",
+    "warnings": ""
+  },
+  {
+    "lesson": "construction",
+    "file": "construction_dispatch.cpp",
+    "standard": "c++17",
+    "passed": true,
+    "output": "Base ctor: Base\nmember ctor\nDerived ctor: Derived\nbody: Derived\nDerived dtor: Derived\nmember dtor\nBase dtor: Base\n",
+    "expected": "Base ctor: Base\nmember ctor\nDerived ctor: Derived\nbody: Derived\nDerived dtor: Derived\nmember dtor\nBase dtor: Base\n",
+    "warnings": ""
+  },
+  {
+    "lesson": "construction",
+    "file": "construction_dispatch.cpp",
+    "standard": "c++20",
+    "passed": true,
+    "output": "Base ctor: Base\nmember ctor\nDerived ctor: Derived\nbody: Derived\nDerived dtor: Derived\nmember dtor\nBase dtor: Base\n",
+    "expected": "Base ctor: Base\nmember ctor\nDerived ctor: Derived\nbody: Derived\nDerived dtor: Derived\nmember dtor\nBase dtor: Base\n",
+    "warnings": ""
+  },
+  {
+    "lesson": "construction",
+    "file": "abstract_interface.cpp",
+    "standard": "c++17",
+    "passed": true,
+    "output": "Processor ctor\nDetector ctor\ndetect\nDetector dtor\nProcessor dtor\n",
+    "expected": "Processor ctor\nDetector ctor\ndetect\nDetector dtor\nProcessor dtor\n",
+    "warnings": ""
+  },
+  {
+    "lesson": "construction",
+    "file": "abstract_interface.cpp",
+    "standard": "c++20",
+    "passed": true,
+    "output": "Processor ctor\nDetector ctor\ndetect\nDetector dtor\nProcessor dtor\n",
+    "expected": "Processor ctor\nDetector ctor\ndetect\nDetector dtor\nProcessor dtor\n",
+    "warnings": ""
+  },
+  {
+    "lesson": "buffer-layout",
+    "file": "buffer_layout.cpp",
+    "standard": "c++17",
+    "passed": true,
+    "output": "alias 11 pointer 20\nconst views 11 11\narray extent 3\nsum 62\ndistance 3\nspan needs C++20\npitch 18 allocation 54\ncorrect byte 25 value 61\npacked byte 22 value 56\npadding intact true\n",
+    "expected": null,
+    "warnings": ""
+  },
+  {
+    "lesson": "buffer-layout",
+    "file": "buffer_layout.cpp",
+    "standard": "c++20",
+    "passed": true,
+    "output": "alias 11 pointer 20\nconst views 11 11\narray extent 3\nsum 62\ndistance 3\nspan tail 2 20\npitch 18 allocation 54\ncorrect byte 25 value 61\npacked byte 22 value 56\npadding intact true\n",
+    "expected": null,
+    "warnings": ""
+  },
+  {
+    "lesson": "value-categories",
+    "file": "value_categories.cpp",
+    "standard": "c++17",
+    "passed": true,
+    "output": "frame: mutable lvalue\nfixed: const view\ntemporary: rvalue overload\nmove(frame): rvalue overload\nnamed Frame&&: mutable lvalue\nmove(named): rvalue overload\nmove(fixed): const view\nids unchanged 7 8 9\n",
+    "expected": "frame: mutable lvalue\nfixed: const view\ntemporary: rvalue overload\nmove(frame): rvalue overload\nnamed Frame&&: mutable lvalue\nmove(named): rvalue overload\nmove(fixed): const view\nids unchanged 7 8 9\n",
+    "warnings": ""
+  },
+  {
+    "lesson": "value-categories",
+    "file": "value_categories.cpp",
+    "standard": "c++20",
+    "passed": true,
+    "output": "frame: mutable lvalue\nfixed: const view\ntemporary: rvalue overload\nmove(frame): rvalue overload\nnamed Frame&&: mutable lvalue\nmove(named): rvalue overload\nmove(fixed): const view\nids unchanged 7 8 9\n",
+    "expected": "frame: mutable lvalue\nfixed: const view\ntemporary: rvalue overload\nmove(frame): rvalue overload\nnamed Frame&&: mutable lvalue\nmove(named): rvalue overload\nmove(fixed): const view\nids unchanged 7 8 9\n",
+    "warnings": ""
+  },
+  {
+    "lesson": "value-categories",
+    "file": "sequencing_defined.cpp",
+    "standard": "c++17",
+    "passed": true,
+    "output": "list 0 1 i 2\nshort circuit false i 2\ncomma 30 i 3\nassignment 9 0 9 index 1\n",
+    "expected": "list 0 1 i 2\nshort circuit false i 2\ncomma 30 i 3\nassignment 9 0 9 index 1\n",
+    "warnings": "studio/examples/sequencing_defined.cpp: In function \u2018int main()\u2019:\nstudio/examples/sequencing_defined.cpp:12:25: warning: operation on \u2018index\u2019 may be undefined [-Wsequence-point]\n   12 |     slots[index] = index++; // C++17+: right operand sequenced before left.\n      |                    ~~~~~^~\n"
+  },
+  {
+    "lesson": "value-categories",
+    "file": "sequencing_defined.cpp",
+    "standard": "c++20",
+    "passed": true,
+    "output": "list 0 1 i 2\nshort circuit false i 2\ncomma 30 i 3\nassignment 9 0 9 index 1\n",
+    "expected": "list 0 1 i 2\nshort circuit false i 2\ncomma 30 i 3\nassignment 9 0 9 index 1\n",
+    "warnings": "studio/examples/sequencing_defined.cpp: In function \u2018int main()\u2019:\nstudio/examples/sequencing_defined.cpp:12:25: warning: operation on \u2018index\u2019 may be undefined [-Wsequence-point]\n   12 |     slots[index] = index++; // C++17+: right operand sequenced before left.\n      |                    ~~~~~^~\n"
+  },
+  {
+    "lesson": "value-categories",
+    "file": "argument_order.cpp",
+    "standard": "c++17",
+    "passed": true,
+    "output": "1 0\nafter 2\n",
+    "expected": "Permitted output A:\n0 1\nafter 2\n\nPermitted output B:\n1 0\nafter 2\n",
+    "warnings": "studio/examples/argument_order.cpp: In function \u2018int main()\u2019:\nstudio/examples/argument_order.cpp:5:16: warning: operation on \u2018i\u2019 may be undefined [-Wsequence-point]\n    5 |     show(i++, i++);\n      |               ~^~\nstudio/examples/argument_order.cpp:5:16: warning: operation on \u2018i\u2019 may be undefined [-Wsequence-point]\n",
+    "allowed_outputs": [
+      "0 1\nafter 2\n",
+      "1 0\nafter 2\n"
+    ],
+    "comparison": "permitted output set, not explanatory display text"
+  },
+  {
+    "lesson": "value-categories",
+    "file": "argument_order.cpp",
+    "standard": "c++20",
+    "passed": true,
+    "output": "1 0\nafter 2\n",
+    "expected": "Permitted output A:\n0 1\nafter 2\n\nPermitted output B:\n1 0\nafter 2\n",
+    "warnings": "studio/examples/argument_order.cpp: In function \u2018int main()\u2019:\nstudio/examples/argument_order.cpp:5:16: warning: operation on \u2018i\u2019 may be undefined [-Wsequence-point]\n    5 |     show(i++, i++);\n      |               ~^~\nstudio/examples/argument_order.cpp:5:16: warning: operation on \u2018i\u2019 may be undefined [-Wsequence-point]\n",
+    "allowed_outputs": [
+      "0 1\nafter 2\n",
+      "1 0\nafter 2\n"
+    ],
+    "comparison": "permitted output set, not explanatory display text"
+  },
+  {
+    "lesson": "copy-move",
+    "file": "copy_move_trace.cpp",
+    "standard": "c++17",
+    "passed": true,
+    "output": "construct 7\ncopy 7\nmove 7\nstate -1 7 7\ncopy assign 7\nmove assign 7\nconstruct 9\ncopy 9\nconst source 9 target 9\ndestroy 9\ndestroy 9\ndestroy 7\ndestroy -1\ndestroy -1\n",
+    "expected": "construct 7\ncopy 7\nmove 7\nstate -1 7 7\ncopy assign 7\nmove assign 7\nconstruct 9\ncopy 9\nconst source 9 target 9\ndestroy 9\ndestroy 9\ndestroy 7\ndestroy -1\ndestroy -1\n",
+    "warnings": ""
+  },
+  {
+    "lesson": "copy-move",
+    "file": "copy_move_trace.cpp",
+    "standard": "c++20",
+    "passed": true,
+    "output": "construct 7\ncopy 7\nmove 7\nstate -1 7 7\ncopy assign 7\nmove assign 7\nconstruct 9\ncopy 9\nconst source 9 target 9\ndestroy 9\ndestroy 9\ndestroy 7\ndestroy -1\ndestroy -1\n",
+    "expected": "construct 7\ncopy 7\nmove 7\nstate -1 7 7\ncopy assign 7\nmove assign 7\nconstruct 9\ncopy 9\nconst source 9 target 9\ndestroy 9\ndestroy 9\ndestroy 7\ndestroy -1\ndestroy -1\n",
+    "warnings": ""
+  },
+  {
+    "lesson": "copy-move",
+    "file": "elision_required.cpp",
+    "standard": "c++17",
+    "passed": true,
+    "output": "construct 7\nready\ndestroy\n",
+    "expected": "construct 7\nready\ndestroy\n",
+    "warnings": ""
+  },
+  {
+    "lesson": "copy-move",
+    "file": "elision_required.cpp",
+    "standard": "c++20",
+    "passed": true,
+    "output": "construct 7\nready\ndestroy\n",
+    "expected": "construct 7\nready\ndestroy\n",
+    "warnings": ""
+  },
+  {
+    "lesson": "copy-move",
+    "file": "move_if_noexcept.cpp",
+    "standard": "c++17",
+    "passed": true,
+    "output": "nothrow false true\nRisky copy\nSafe move\nRisky move\n",
+    "expected": "nothrow false true\nRisky copy\nSafe move\nRisky move\n",
+    "warnings": ""
+  },
+  {
+    "lesson": "copy-move",
+    "file": "move_if_noexcept.cpp",
+    "standard": "c++20",
+    "passed": true,
+    "output": "nothrow false true\nRisky copy\nSafe move\nRisky move\n",
+    "expected": "nothrow false true\nRisky copy\nSafe move\nRisky move\n",
+    "warnings": ""
+  },
+  {
+    "lesson": "ownership-handles",
+    "file": "ownership_handles.cpp",
+    "standard": "c++17",
+    "passed": true,
+    "output": "acquire 7\nsource empty 1 borrow 7\nreturn 7\ndestroy 7\nacquire 8\nowners 2\nlocked 8\ndestroy 8\nexpired 1\nnode destroyed\nnode destroyed\n",
+    "expected": "acquire 7\nsource empty 1 borrow 7\nreturn 7\ndestroy 7\nacquire 8\nowners 2\nlocked 8\ndestroy 8\nexpired 1\nnode destroyed\nnode destroyed\n",
+    "warnings": ""
+  },
+  {
+    "lesson": "ownership-handles",
+    "file": "ownership_handles.cpp",
+    "standard": "c++20",
+    "passed": true,
+    "output": "acquire 7\nsource empty 1 borrow 7\nreturn 7\ndestroy 7\nacquire 8\nowners 2\nlocked 8\ndestroy 8\nexpired 1\nnode destroyed\nnode destroyed\n",
+    "expected": "acquire 7\nsource empty 1 borrow 7\nreturn 7\ndestroy 7\nacquire 8\nowners 2\nlocked 8\ndestroy 8\nexpired 1\nnode destroyed\nnode destroyed\n",
+    "warnings": ""
+  },
+  {
+    "lesson": "ownership-handles",
+    "file": "frame_pool.cpp",
+    "standard": "c++17",
+    "passed": true,
+    "output": "slots 0 1 full -1\nreturns 3 all free\n",
+    "expected": "slots 0 1 full -1\nreturns 3 all free\n",
+    "warnings": ""
+  },
+  {
+    "lesson": "ownership-handles",
+    "file": "frame_pool.cpp",
+    "standard": "c++20",
+    "passed": true,
+    "output": "slots 0 1 full -1\nreturns 3 all free\n",
+    "expected": "slots 0 1 full -1\nreturns 3 all free\n",
+    "warnings": ""
+  },
+  {
+    "lesson": "member-construction",
+    "file": "member_construction.cpp",
+    "standard": "c++17",
+    "passed": true,
+    "output": "construct input\nconstruct output\nbody width 640\ndelegating body\ndevice body\ndestroy output\ndestroy input\n",
+    "expected": "construct input\nconstruct output\nbody width 640\ndelegating body\ndevice body\ndestroy output\ndestroy input\n",
+    "warnings": ""
+  },
+  {
+    "lesson": "member-construction",
+    "file": "member_construction.cpp",
+    "standard": "c++20",
+    "passed": true,
+    "output": "construct input\nconstruct output\nbody width 640\ndelegating body\ndevice body\ndestroy output\ndestroy input\n",
+    "expected": "construct input\nconstruct output\nbody width 640\ndelegating body\ndevice body\ndestroy output\ndestroy input\n",
+    "warnings": ""
+  },
+  {
+    "lesson": "member-construction",
+    "file": "image_invariant.cpp",
+    "standard": "c++17",
+    "passed": true,
+    "output": "extent 44 last pixel 41\ninvalid dimensions, pitch, allocation and overflow rejected\n",
+    "expected": "extent 44 last pixel 41\ninvalid dimensions, pitch, allocation and overflow rejected\n",
+    "warnings": ""
+  },
+  {
+    "lesson": "member-construction",
+    "file": "image_invariant.cpp",
+    "standard": "c++20",
+    "passed": true,
+    "output": "extent 44 last pixel 41\ninvalid dimensions, pitch, allocation and overflow rejected\n",
+    "expected": "extent 44 last pixel 41\ninvalid dimensions, pitch, allocation and overflow rejected\n",
+    "warnings": ""
+  },
+  {
+    "lesson": "function-choices",
+    "file": "function_choices.cpp",
+    "standard": "c++17",
+    "passed": true,
+    "output": "int\ndouble\ntext\nrepeat 7 times 2\nsnapshot 5 live 9\ncounter 1\ncounter 2\nsource empty 1 task 42\n",
+    "expected": "int\ndouble\ntext\nrepeat 7 times 2\nsnapshot 5 live 9\ncounter 1\ncounter 2\nsource empty 1 task 42\n",
+    "warnings": ""
+  },
+  {
+    "lesson": "function-choices",
+    "file": "function_choices.cpp",
+    "standard": "c++20",
+    "passed": true,
+    "output": "int\ndouble\ntext\nrepeat 7 times 2\nsnapshot 5 live 9\ncounter 1\ncounter 2\nsource empty 1 task 42\n",
+    "expected": "int\ndouble\ntext\nrepeat 7 times 2\nsnapshot 5 live 9\ncounter 1\ncounter 2\nsource empty 1 task 42\n",
+    "warnings": ""
+  },
+  {
+    "lesson": "vector-lifetime",
+    "file": "vector_lifetime.cpp",
+    "standard": "c++17",
+    "passed": true,
+    "output": "reserved, size 0\nstable first 10\nreacquired 10\n10 20 7 7 \nafter erase 20\ncleared size 0\n",
+    "expected": "reserved, size 0\nstable first 10\nreacquired 10\n10 20 7 7 \nafter erase 20\ncleared size 0\n",
+    "warnings": ""
+  },
+  {
+    "lesson": "vector-lifetime",
+    "file": "vector_lifetime.cpp",
+    "standard": "c++20",
+    "passed": true,
+    "output": "reserved, size 0\nstable first 10\nreacquired 10\n10 20 7 7 \nafter erase 20\ncleared size 0\n",
+    "expected": "reserved, size 0\nstable first 10\nreacquired 10\n10 20 7 7 \nafter erase 20\ncleared size 0\n",
+    "warnings": ""
+  },
+  {
+    "lesson": "search-boundary",
+    "file": "search_boundary.cpp",
+    "standard": "c++17",
+    "passed": true,
+    "output": "5 -> 0 value 10\n20 -> 1 value 20\n21 -> 3 value 40\n80 -> 5 end\nchecked 420 cases\n",
+    "expected": "5 -> 0 value 10\n20 -> 1 value 20\n21 -> 3 value 40\n80 -> 5 end\nchecked 420 cases\n",
+    "warnings": ""
+  },
+  {
+    "lesson": "search-boundary",
+    "file": "search_boundary.cpp",
+    "standard": "c++20",
+    "passed": true,
+    "output": "5 -> 0 value 10\n20 -> 1 value 20\n21 -> 3 value 40\n80 -> 5 end\nchecked 420 cases\n",
+    "expected": "5 -> 0 value 10\n20 -> 1 value 20\n21 -> 3 value 40\n80 -> 5 end\nchecked 420 cases\n",
+    "warnings": ""
+  }
+]

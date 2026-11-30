@@ -1,0 +1,27 @@
+{
+  "lessons": 185,
+  "boards": 6,
+  "robotics": 7,
+  "native": 50,
+  "wasm": 13,
+  "tests": 188,
+  "remainingGroups": 93,
+  "summary": {
+    "accepted": 580,
+    "total": 968,
+    "percent": "59.9",
+    "content": {
+      "done": 564,
+      "total": 936
+    },
+    "features": {
+      "done": 16,
+      "total": 20
+    },
+    "release": {
+      "done": 0,
+      "total": 12
+    },
+    "checkedGroups": 141
+  }
+}

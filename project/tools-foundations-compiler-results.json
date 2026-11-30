@@ -1,0 +1,83 @@
+{
+  "passed": 13,
+  "results": [
+    {
+      "name": "measure-power-before-blame",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "load 2 A 4 V 8 W\ncable drop 0.60 V, loss 1.80 W\n"
+    },
+    {
+      "name": "sample-trigger-decode",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "samples/bit 8.681, capture ms 100.000\nsamples/bit 17.361, capture ms 50.000\nLSB-first payload 165\n"
+    },
+    {
+      "name": "console-debug-recovery",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "console available does not imply debug access\nmissing recovery: 0\nall preflight fields: 1 (still follow target procedure)\n"
+    },
+    {
+      "name": "repeatable-camera-bench",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "RMS per 2D point 0.7906 pixels\n"
+    },
+    {
+      "name": "choose-the-execution-host",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "Linux artifact on Mac native=0\nsame basic target=1 (libraries still unchecked)\n"
+    },
+    {
+      "name": "compute-target-capability-matrix",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "required 7 GiB, free 6, budget fits=0\nrequired 7 GiB, free 8, budget fits=1\n"
+    },
+    {
+      "name": "sil-pil-hil-boundaries",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "serial loop 9 ms, 10ms deadline met=1\nserial loop 11 ms, 10ms deadline met=0\ncommand -1\ncommand 1\ncommand 1\n"
+    },
+    {
+      "name": "robot-bench-observation-contract",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "queue 40 ms, compute 5 ms, transport 15 ms\ncapture-to-application 60 ms\n"
+    },
+    {
+      "name": "build-targets-and-artifacts",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "A rebuild=1\nB rebuild=1\nC rebuild=1\nD rebuild=0\n"
+    },
+    {
+      "name": "debug-with-evidence",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "index -1: reject\nindex 0: 10\nindex 3: 40\nindex 4: reject\n"
+    },
+    {
+      "name": "profile-the-bottleneck",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "ideal overall speedup 1.6667\nsample share 60 percent (not wall-time proof)\nsample share 25 percent (not wall-time proof)\nsample share 15 percent (not wall-time proof)\n"
+    },
+    {
+      "name": "gpu-tools-by-question",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "frame 0 compute [3,10] ms\nframe 1 compute [10,17] ms\nframe 2 compute [17,24] ms\nserial 30 ms, ideal overlap 24 ms\n"
+    },
+    {
+      "name": "camera-video-toolchain",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "active 18, allocated 24, required extent 21 bytes\nbytesused 20 valid=0\nbytesused 21 valid=1\nbytesused 24 valid=1\nbytesused 25 valid=0\n"
+    }
+  ]
+}

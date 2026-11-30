@@ -1,0 +1,94 @@
+{
+  "passed": 18,
+  "results": [
+    {
+      "case": "scope_lifetime",
+      "standard": "c++17",
+      "passed": true
+    },
+    {
+      "case": "static_duration",
+      "standard": "c++17",
+      "passed": true
+    },
+    {
+      "case": "virtual_dispatch",
+      "standard": "c++17",
+      "passed": true
+    },
+    {
+      "case": "hidden_overload",
+      "standard": "c++17",
+      "passed": true
+    },
+    {
+      "case": "virtual_defaults",
+      "standard": "c++17",
+      "passed": true
+    },
+    {
+      "case": "construction_dispatch",
+      "standard": "c++17",
+      "passed": true
+    },
+    {
+      "case": "abstract_interface",
+      "standard": "c++17",
+      "passed": true
+    },
+    {
+      "case": "scope_lifetime",
+      "standard": "c++20",
+      "passed": true
+    },
+    {
+      "case": "static_duration",
+      "standard": "c++20",
+      "passed": true
+    },
+    {
+      "case": "virtual_dispatch",
+      "standard": "c++20",
+      "passed": true
+    },
+    {
+      "case": "hidden_overload",
+      "standard": "c++20",
+      "passed": true
+    },
+    {
+      "case": "virtual_defaults",
+      "standard": "c++20",
+      "passed": true
+    },
+    {
+      "case": "construction_dispatch",
+      "standard": "c++20",
+      "passed": true
+    },
+    {
+      "case": "abstract_interface",
+      "standard": "c++20",
+      "passed": true
+    },
+    {
+      "case": "wrong_override",
+      "expected": "rejected",
+      "passed": true
+    },
+    {
+      "case": "abstract_object",
+      "expected": "rejected",
+      "passed": true
+    },
+    {
+      "case": "missing_pure_destructor",
+      "expected": "rejected",
+      "passed": true
+    },
+    {
+      "case": "external_linkage_two_translation_units",
+      "passed": true
+    }
+  ]
+}

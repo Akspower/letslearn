@@ -1,0 +1,2 @@
+error: /home/agent/.cache/pocl/kcache/tempfile_8XCc6y.cl:1:63: expected expression
+Device pthread-AMD EPYC 9V74 80-Core Processor failed to build the program

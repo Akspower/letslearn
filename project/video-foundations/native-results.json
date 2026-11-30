@@ -1,0 +1,117 @@
+{
+  "passed": 58,
+  "checks": [
+    "get-by-name returns source",
+    "bin parent is pipeline",
+    "static source pad is linked",
+    "child survives lookup reference release",
+    "constructed pipeline reaches EOS",
+    "child finalized after parent shutdown",
+    "tee factory exists",
+    "request pad created",
+    "released request pad detached",
+    "sometimes pad callback links raw video",
+    "incompatible raw formats have empty intersection",
+    "memory features are part of compatibility",
+    "negotiated GRAY8 sample 0",
+    "map converted system-memory frame",
+    "converted frame shape and black pixels",
+    "valid synthetic PTS and duration 0",
+    "negotiated GRAY8 sample 1",
+    "valid synthetic PTS and duration 1",
+    "monotonic synthetic timestamp 1",
+    "negotiated GRAY8 sample 2",
+    "valid synthetic PTS and duration 2",
+    "monotonic synthetic timestamp 2",
+    "three converted samples then EOS",
+    "fault pipeline accepts state request",
+    "runtime caps mismatch posts ERROR",
+    "actual not-negotiated diagnostic",
+    "non-live preroll reaches PAUSED",
+    "pause and resume settle",
+    "resumed stream reaches EOS",
+    "explicit NULL cleanup",
+    "live source returns NO_PREROLL",
+    "live pipeline answers latency query",
+    "latency query marks live",
+    "pipeline clock and base yield running time",
+    "live synthetic pipeline EOS",
+    "main-loop bus watch handles EOS",
+    "retained buffer not metadata writable",
+    "make_writable returns distinct wrapper",
+    "writable map succeeds",
+    "mapped write preserves original shared data",
+    "reference timestamp meta attached",
+    "reference timestamp meta lookup",
+    "pool config accepted",
+    "pool activated",
+    "pool first acquisition",
+    "pool second acquisition",
+    "finite pool reports no free buffer",
+    "pool acquisition after last-reference release",
+    "reacquired buffer has configured size",
+    "allocation query proposal roundtrip",
+    "pool deactivated after releases",
+    "segment maps media PTS to running time",
+    "timestamp before segment rejected",
+    "rate2 changes running-time interval",
+    "QoS event timing fields roundtrip",
+    "media: actual VP8 160x96",
+    "media: 15fps and two-second duration",
+    "media: thirty decoded frames"
+  ],
+  "native_api_checks": 55,
+  "media_checks": 3,
+  "observations": [
+    "runtime GStreamer 1.26.2",
+    "negotiated_caps video/x-raw, width=(int)8, height=(int)4, framerate=(fraction)30/1, multiview-mode=(string)mono, pixel-aspect-ratio=(fraction)1/1, interlace-mode=(string)progressive, format=(string)GRAY8",
+    "push_before_async_error ok",
+    "negotiation_error Internal data stream error. | ../libs/gst/base/gstbasesrc.c(3187): gst_base_src_loop (): /GstPipeline:pipeline3/GstAppSrc:input: streaming stopped, reason not-negotiated (-4)",
+    "latency_query min_ns=53333333 max_ns=18446744073709551615",
+    "running_time_ns 654269"
+  ],
+  "environment": {
+    "compiler": "c++ (Debian 14.2.0-19) 14.2.0",
+    "python": "3.12.14",
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "sdk_route": "isolated Debian headers with installed runtime libraries"
+  },
+  "compiler_flags": [
+    "-std=c++17",
+    "-O2",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-pedantic"
+  ],
+  "native_exit": 0,
+  "stderr_empty": true,
+  "media": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "vp8",
+        "width": 160,
+        "height": 96,
+        "avg_frame_rate": "15/1",
+        "nb_read_frames": "30"
+      }
+    ],
+    "format": {
+      "duration": "2.000000"
+    }
+  },
+  "media_sha256": "03f7a4c5ec4e0d71d9e555d20bb9134cecbc8a18e0c9877a55d4f8e4be70c458",
+  "not_executed": [
+    "Physical camera and capture/display latency",
+    "DMA-BUF/vendor allocator/GPU completion or hardware codec paths",
+    "Exhaustive leak/sanitizer and long-run stress testing",
+    "Broad browser/mobile/offline/release checks"
+  ],
+  "source_hashes": {
+    "contract_lab.cpp": "c1abea4009d8ffcc0235135518a17f4d6deb4cb181cdf0dabf2767bdbcf70dde",
+    "verify.py": "c0b36825f5e11b535c656bf40facdb74878bf26462a71d52f815cbeee32ca4a8",
+    "README.md": "62c003be9a074489f961a5067dd14cc154d05dfbd45acd8ba906c8bc058830eb"
+  }
+}

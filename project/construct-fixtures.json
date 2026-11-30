@@ -1,0 +1,26 @@
+[
+  {
+    "id": "members-c++17",
+    "file": "member_construction.cpp",
+    "standard": "c++17",
+    "output": "construct input\nconstruct output\nbody width 640\ndelegating body\ndevice body\ndestroy output\ndestroy input\n"
+  },
+  {
+    "id": "members-c++20",
+    "file": "member_construction.cpp",
+    "standard": "c++20",
+    "output": "construct input\nconstruct output\nbody width 640\ndelegating body\ndevice body\ndestroy output\ndestroy input\n"
+  },
+  {
+    "id": "invariant-c++17",
+    "file": "image_invariant.cpp",
+    "standard": "c++17",
+    "output": "extent 44 last pixel 41\ninvalid dimensions, pitch, allocation and overflow rejected\n"
+  },
+  {
+    "id": "invariant-c++20",
+    "file": "image_invariant.cpp",
+    "standard": "c++20",
+    "output": "extent 44 last pixel 41\ninvalid dimensions, pitch, allocation and overflow rejected\n"
+  }
+]

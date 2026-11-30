@@ -1,0 +1,30 @@
+[
+  {
+    "id": "fusion-with-uncertainty",
+    "file": "fusion_with_uncertainty.cpp",
+    "standard": "c++17",
+    "output": "independent 11.600 variance 0.800\ndropout 10.000 variance 4.000\nall_missing 1\ninvalid_variance 1\npropagated 11.000\nshared_variance 4.000\n",
+    "sha256": "c2b8e61b6f08713cfa363931c526a5680a57a602cdaa47326a961c568feeb5b8"
+  },
+  {
+    "id": "driver-state-over-time",
+    "file": "driver_state_over_time.cpp",
+    "standard": "c++17",
+    "output": "EAR 0.500\ncoverage 0.833 closed_fraction 0.800\nlongest_known_closure 0.200\ndegenerate_rejected 1\n",
+    "sha256": "da240ee2e1d8f01810f04c130343e18c806be1e8ba6916b39f4afba5d9ba4989"
+  },
+  {
+    "id": "scene-labels-and-space",
+    "file": "scene_labels_and_space.cpp",
+    "standard": "c++17",
+    "output": "class 0 IoU 0.333\nclass 1 IoU 0.667\nclass 2 IoU 0.500\nmIoU 0.500\noccupancy 0.500\nPQ_given_matches 0.467\n",
+    "sha256": "d2362dfebe40c923da627284db77ce098b0e76d7001f3e6253805cbf0863f3ce"
+  },
+  {
+    "id": "vectors-and-frames",
+    "file": "vectors_and_frames.cpp",
+    "standard": "c++17",
+    "output": "norm 5.000 unit 0.600 0.800\ncross_z 2.000 zero_rejected 1\ndirection 3.000 -1.000 -2.000\npoint 3.500 -1.000 -1.000\n",
+    "sha256": "7e5819b59568f38959f832adb0cff871720b0cfe05dcf61ee3913de8863d51c5"
+  }
+]

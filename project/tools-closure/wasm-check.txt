@@ -1,0 +1,14 @@
+PASS python-contracts-not-glue
+PASS numpy-layout-before-speed
+PASS bounded-python-automation
+PASS datasets-you-can-replay
+PASS local-object-store-contract
+PASS services-observable-by-contract
+PASS inspect-models-before-deploying
+PASS vendor-inference-evidence-chain
+PASS protocol-tools-by-layer
+PASS requirements-to-test-evidence
+PASS simulation-tools-one-scenario
+PASS reproducible-environment-artifacts
+PASS board-update-recovery-evidence
+PASS 13 shipped compiler checks

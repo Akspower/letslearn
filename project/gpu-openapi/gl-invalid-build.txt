@@ -1,0 +1,7 @@
+GLSL Compiler failed
+
+vertex_shader
+=============
+0:6(26): error: `broken' undeclared
+0:6(26): error: operands to arithmetic operators must be numeric
+

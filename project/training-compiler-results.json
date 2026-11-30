@@ -1,0 +1,29 @@
+{
+  "passed": 4,
+  "results": [
+    {
+      "name": "activations-c++17",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "sigmoid 0.119203 derivative 0.104994\ntanh -0.964028 derivative 0.070651\nrelu 0.000000 backward convention 0\nsilu -0.238406 derivative -0.090784\nsilu upstream 3.000000 input gradient -0.272353\nsilu finite difference -0.090784\nleakyrelu -0.200000 derivative convention 0.100000\nelu -0.864665 derivative 0.135335\nsoftplus 0.126928 derivative 0.119203\ngelu tanh approximation -0.045402 derivative -0.086099\nmish -0.252501 derivative -0.108355\n"
+    },
+    {
+      "name": "activations-c++20",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "sigmoid 0.119203 derivative 0.104994\ntanh -0.964028 derivative 0.070651\nrelu 0.000000 backward convention 0\nsilu -0.238406 derivative -0.090784\nsilu upstream 3.000000 input gradient -0.272353\nsilu finite difference -0.090784\nleakyrelu -0.200000 derivative convention 0.100000\nelu -0.864665 derivative 0.135335\nsoftplus 0.126928 derivative 0.119203\ngelu tanh approximation -0.045402 derivative -0.086099\nmish -0.252501 derivative -0.108355\n"
+    },
+    {
+      "name": "classification_loss-c++17",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "binary probability 0.880797 loss 0.126928 gradient -0.119203\ncategorical loss 0.241311\nclass 0 probability 0.039113 gradient 0.039113\nclass 1 probability 0.785597 gradient -0.214403\nclass 2 probability 0.175290 gradient 0.175290\nwrong extreme binary loss 1000.000000\n"
+    },
+    {
+      "name": "classification_loss-c++20",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "binary probability 0.880797 loss 0.126928 gradient -0.119203\ncategorical loss 0.241311\nclass 0 probability 0.039113 gradient 0.039113\nclass 1 probability 0.785597 gradient -0.214403\nclass 2 probability 0.175290 gradient 0.175290\nwrong extreme binary loss 1000.000000\n"
+    }
+  ]
+}

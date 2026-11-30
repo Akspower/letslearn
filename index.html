@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="An offline workbench for C++, cameras, perception and systems engineering."
+    />
+    <meta name="author" content="Aditya Kumar Sharma" />
+    <meta name="copyright" content="Copyright © Aditya Kumar Sharma. All rights reserved." />
+    <meta name="color-scheme" content="light dark" />
+    <title>Fieldwork — Engineering Studio</title>
+    <link rel="icon" href="assets/mark.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="assets/styles.css" />
+    <script>
+      (function() {
+        var AUTHOR_NAME = "Aditya Kumar Sharma";
+        document.addEventListener("contextmenu", function(e) {
+          e.preventDefault();
+          return false;
+        }, { capture: true });
+
+        document.addEventListener("keydown", function(e) {
+          if (e.key === "F12" || e.keyCode === 123) {
+            e.preventDefault();
+            e.stopPropagation();
+            return false;
+          }
+          var ctrl = e.ctrlKey || e.metaKey;
+          var shift = e.shiftKey;
+          var alt = e.altKey;
+          var k = (e.key || "").toLowerCase();
+          if (ctrl && shift && (k === "i" || k === "j" || k === "c")) {
+            e.preventDefault();
+            e.stopPropagation();
+            return false;
+          }
+          if (e.metaKey && alt && (k === "i" || k === "j" || k === "c" || k === "u")) {
+            e.preventDefault();
+            e.stopPropagation();
+            return false;
+          }
+          if (ctrl && (k === "u" || k === "s")) {
+            e.preventDefault();
+            e.stopPropagation();
+            return false;
+          }
+        }, { capture: true });
+
+        function lockAttribution() {
+          var credits = document.querySelectorAll(".author-credit");
+          if (credits.length === 0) {
+            var footer = document.querySelector(".footer");
+            if (footer) {
+              var s = document.createElement("span");
+              s.className = "author-credit";
+              s.textContent = AUTHOR_NAME;
+              footer.appendChild(s);
+            }
+          } else {
+            credits.forEach(function(el) {
+              if (el.textContent.trim() !== AUTHOR_NAME) {
+                el.textContent = AUTHOR_NAME;
+              }
+              el.style.display = "inline";
+              el.style.visibility = "visible";
+              el.style.opacity = "1";
+            });
+          }
+        }
+        if (document.readyState === "loading") {
+          document.addEventListener("DOMContentLoaded", lockAttribution);
+        } else {
+          lockAttribution();
+        }
+        setInterval(lockAttribution, 2000);
+
+        try {
+          console.log("%cFieldwork Engineering Studio", "font-size:20px;font-weight:bold;color:#4f46e5;");
+          console.log("%cAuthor & Architect: Aditya Kumar Sharma", "font-size:14px;font-weight:bold;color:#059669;");
+          console.log("%cProtected intellectual property. All rights reserved.", "font-size:11px;color:#888;");
+        } catch(e) {}
+      })();
+    </script>
+    <script>
+      try {
+        var s = JSON.parse(localStorage.getItem("fieldwork.v1") || "{}");
+        document.documentElement.dataset.theme =
+          s.theme === "dark" ||
+          ((!s.theme || s.theme === "system") &&
+            matchMedia("(prefers-color-scheme: dark)").matches)
+            ? "dark"
+            : "light";
+      } catch (e) {}
+    </script>
+    <script defer src="assets/content.js"></script>
+    <script defer src="assets/coverage.js"></script>
+    <script defer src="assets/content-cpp.js"></script>
+    <script defer src="assets/content-gpu.js"></script>
+    <script defer src="assets/content-move.js"></script>
+    <script defer src="assets/content-vision.js"></script>
+    <script defer src="assets/content-training.js"></script>
+    <script defer src="assets/content-optimization.js"></script>
+    <script defer src="assets/content-ownership.js"></script>
+    <script defer src="assets/content-construction.js"></script>
+    <script defer src="assets/content-functions.js"></script>
+    <script defer src="assets/content-containers.js"></script>
+    <script defer src="assets/content-algorithms.js"></script>
+    <script defer src="assets/content-windows.js"></script>
+    <script defer src="assets/content-selection.js"></script>
+    <script defer src="assets/content-batch20.js"></script>
+    <script defer src="assets/content-dp.js"></script>
+    <script defer src="assets/content-batch25.js"></script>
+    <script defer src="assets/content-batch28.js"></script>
+    <script defer src="assets/content-batch31.js"></script>
+    <script defer src="assets/content-batch34.js"></script>
+    <script defer src="assets/content-gapfix.js"></script>
+    <script defer src="assets/content-toolchain-gaps.js"></script>
+    <script defer src="assets/content-backprop.js"></script>
+    <script defer src="assets/content-normalization.js"></script>
+    <script defer src="assets/content-mldata.js"></script>
+    <script defer src="assets/content-detection.js"></script>
+    <script defer src="assets/content-vision-models.js"></script>
+    <script defer src="assets/content-edge-deployment.js"></script>
+    <script defer src="assets/content-evaluation.js"></script>
+    <script defer src="assets/content-ai-foundations.js"></script>
+    <script defer src="assets/content-ai-review.js"></script>
+    <script defer src="assets/content-ai-evidence.js"></script>
+    <script defer src="assets/content-ai-foundation-labs.js"></script>
+    <script defer src="assets/content-foundation-results.js"></script>
+    <script defer src="assets/content-ai-mechanics.js"></script>
+    <script defer src="assets/content-mechanics-results.js"></script>
+    <script defer src="assets/content-ai-stability.js"></script>
+    <script defer src="assets/content-ai-architecture.js"></script>
+    <script defer src="assets/content-ai-models.js"></script>
+    <script defer src="assets/content-ai-training.js"></script>
+    <script defer src="assets/content-ai-deployment.js"></script>
+    <script defer src="assets/content-deployment-results.js"></script>
+    <script defer src="assets/content-training-results.js"></script>
+    <script defer src="assets/content-model-results.js"></script>
+    <script defer src="assets/content-architecture-results.js"></script>
+    <script defer src="assets/content-stability-results.js"></script>
+    <script defer src="assets/content-cv-foundations.js"></script>
+    <script defer src="assets/content-cv-results.js"></script>
+    <script defer src="assets/content-cv-motion.js"></script>
+    <script defer src="assets/content-motion-results.js"></script>
+    <script defer src="assets/content-cv-closure.js"></script>
+    <script defer src="assets/content-closure-results.js"></script>
+    <script defer src="assets/content-math.js"></script>
+    <script defer src="assets/content-math-results.js"></script>
+    <script defer src="assets/content-camera-foundations.js"></script>
+    <script defer src="assets/content-camera-results.js"></script>
+    <script defer src="assets/content-camera-closure.js"></script>
+    <script defer src="assets/content-isp-results.js"></script>
+    <script defer src="assets/content-system-design.js"></script>
+    <script defer src="assets/content-design-results.js"></script>
+    <script defer src="assets/content-linux-foundations.js"></script>
+    <script defer src="assets/content-linux-results.js"></script>
+    <script defer src="assets/content-linux-embedded.js"></script>
+    <script defer src="assets/content-platforms-robotics.js"></script>
+    <script defer src="assets/content-tools-foundations.js"></script>
+    <script defer src="assets/content-tools-closure.js"></script>
+    <script defer src="assets/content-gpu-foundations.js"></script>
+    <script defer src="assets/content-gpu-openapi.js"></script>
+    <script defer src="assets/content-gpu-closure.js"></script>
+    <script defer src="assets/content-video-foundations.js"></script>
+    <script defer src="assets/content-video-closure.js"></script>
+    <script defer src="assets/content-testing-foundations.js"></script>
+    <script defer src="assets/content-testing-closure.js"></script>
+    <script defer src="assets/content-networks.js"></script>
+    <script defer src="assets/curriculum.js"></script>
+    <script defer src="assets/content-cpp-scope.js"></script>
+    <script defer src="assets/content-cpp-advanced.js"></script>
+    <script defer src="assets/content-cpp-closure.js"></script>
+    <script defer src="assets/content-ai-status.js"></script>
+    <script defer src="assets/content-cv-status.js"></script>
+    <script defer src="assets/content-cv-motion-status.js"></script>
+    <script defer src="assets/content-cv-closure-status.js"></script>
+    <script defer src="assets/content-math-status.js"></script>
+    <script defer src="assets/content-camera-status.js"></script>
+    <script defer src="assets/content-isp-status.js"></script>
+    <script defer src="assets/content-design-status.js"></script>
+    <script defer src="assets/content-linux-status.js"></script>
+    <script defer src="assets/content-kernel-status.js"></script>
+    <script defer src="assets/content-platforms-status.js"></script>
+    <script defer src="assets/content-tools-status.js"></script>
+    <script defer src="assets/content-tools-closure-status.js"></script>
+    <script defer src="assets/content-gpu-foundations-status.js"></script>
+    <script defer src="assets/content-gpu-openapi-status.js"></script>
+    <script defer src="assets/content-gpu-closure-status.js"></script>
+    <script defer src="assets/content-video-foundations-status.js"></script>
+    <script defer src="assets/content-video-closure-status.js"></script>
+    <script defer src="assets/content-testing-foundations-status.js"></script>
+    <script defer src="assets/content-testing-closure-status.js"></script>
+    <script defer src="assets/content-networks-status.js"></script>
+    <script defer src="assets/progress.js"></script>
+    <script defer src="assets/engine.js"></script>
+    <script defer src="assets/gpu-engine.js"></script>
+    <script defer src="assets/gpu-labs.js"></script>
+    <script defer src="assets/vision-engine.js"></script>
+    <script defer src="assets/vision-labs.js"></script>
+    <script defer src="assets/training-engine.js"></script>
+    <script defer src="assets/training-labs.js"></script>
+    <script defer src="assets/optimization-engine.js"></script>
+    <script defer src="assets/optimization-labs.js"></script>
+    <script defer src="assets/ai-review-engine.js"></script>
+    <script defer src="assets/ai-review-labs.js"></script>
+    <script defer src="assets/foundation-labs.js"></script>
+    <script defer src="assets/mechanics-labs.js"></script>
+    <script defer src="assets/stability-labs.js"></script>
+    <script defer src="assets/architecture-labs.js"></script>
+    <script defer src="assets/model-labs.js"></script>
+    <script defer src="assets/workflow-labs.js"></script>
+    <script defer src="assets/deployment-labs.js"></script>
+    <script defer src="assets/cv-labs.js"></script>
+    <script defer src="assets/motion-labs.js"></script>
+    <script defer src="assets/closure-labs.js"></script>
+    <script defer src="assets/math-labs.js"></script>
+    <script defer src="assets/sensor-labs.js"></script>
+    <script defer src="assets/isp-labs.js"></script>
+    <script defer src="assets/design-labs.js"></script>
+    <script defer src="assets/linux-labs.js"></script>
+    <script defer src="assets/tools-labs.js"></script>
+    <script defer src="assets/data-tools-labs.js"></script>
+    <script defer src="assets/cuda-foundation-labs.js"></script>
+    <script defer src="assets/openapi-labs.js"></script>
+    <script defer src="assets/gpu-closure-labs.js"></script>
+    <script defer src="assets/video-foundation-labs.js"></script>
+    <script defer src="assets/video-closure-labs.js"></script>
+    <script defer src="assets/testing-foundation-labs.js"></script>
+    <script defer src="assets/testing-closure-labs.js"></script>
+    <script defer src="assets/platform-labs.js"></script>
+    <script defer src="assets/kernel-labs.js"></script>
+    <script defer src="assets/network-link-labs.js"></script>
+    <script defer src="assets/network-labs.js"></script>
+    <script defer src="assets/app.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <aside id="sidebar" class="sidebar" aria-label="Studio navigation"></aside>
+    <div class="workspace">
+      <header id="topbar" class="topbar"></header>
+      <div id="storage-warning" class="notice hidden" role="status"></div>
+      <main id="main" tabindex="-1"></main>
+      <footer class="footer">
+        <span>FIELDWORK / Engineering Studio</span>
+        <span>Read · Experiment · Understand</span>
+        <span class="author-credit">Aditya Kumar Sharma</span>
+        <a href="LICENSE">License</a>
+      </footer>
+    </div>
+    <dialog
+      id="search-dialog"
+      class="search-dialog"
+      aria-labelledby="search-title"
+    >
+      <div class="dialog-head">
+        <h2 id="search-title">Find a concept</h2>
+        <button
+          data-action="close-search"
+          class="icon-button"
+          aria-label="Close search"
+        >
+          ×
+        </button>
+      </div>
+      <input
+        id="search-input"
+        type="search"
+        placeholder="Try ownership, FPN, Vulkan, or GStreamer…"
+        aria-label="Search lessons and topics"
+        autocomplete="off"
+      />
+      <div id="search-results"></div>
+    </dialog>
+    <dialog
+      id="settings-dialog"
+      class="settings-dialog"
+      aria-labelledby="settings-title"
+    ></dialog>
+    <dialog
+      id="topic-dialog"
+      class="topic-dialog"
+      aria-labelledby="topic-title"
+    ></dialog>
+    <div id="toast" class="toast" role="status"></div>
+    <input
+      id="import-file"
+      type="file"
+      accept="application/json,.json"
+      hidden
+    />
+  </body>
+</html>

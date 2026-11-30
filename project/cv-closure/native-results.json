@@ -1,0 +1,194 @@
+{
+  "passed": 37,
+  "checks": [
+    "independent weighted least squares",
+    "covariance rotates",
+    "covariance spectrum preserved",
+    "time aligned position",
+    "propagation grows position variance",
+    "stale motion error",
+    "shared estimate CI preserves variance",
+    "naive independent duplicate is overconfident",
+    "correlated weights sum to one",
+    "correlated formula parity",
+    "EAR known geometry",
+    "EAR scale translation invariance",
+    "EAR degenerate rejected",
+    "duration weighted coverage",
+    "duration weighted closure",
+    "unknown interrupts closure",
+    "all unknown not open",
+    "continuous intervals accumulate",
+    "duplicate events count false positives",
+    "onset latency",
+    "class IoUs",
+    "macro IoU",
+    "ignore pixels excluded",
+    "absent classes excluded",
+    "all ignored remains undefined",
+    "PQ matched fixture",
+    "opposite occupancy evidence",
+    "masked task loss",
+    "vector norm",
+    "unit norm",
+    "dot perpendicular",
+    "cross orientation",
+    "optical body orthonormal",
+    "right handed conversion",
+    "point direction distinction",
+    "inverse round trip",
+    "cross rotation equivariance"
+  ],
+  "environment": {
+    "python": "3.14.7",
+    "numpy": "2.5.2",
+    "device": "CPU"
+  },
+  "source_sha256": "b6947a804b08fda1dbc34d4a47678844f230fcd1ac522165de2a0f4c5eb54bd4",
+  "observations": {
+    "fusion": {
+      "x": 11.6,
+      "variance": 0.8,
+      "rotated_covariance": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          4.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          9.0
+        ]
+      ],
+      "aligned_position": 11.0,
+      "ci_variance": 4.0,
+      "correlated_weights": [
+        0.125,
+        0.875
+      ]
+    },
+    "driver": {
+      "eye": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0
+        ],
+        [
+          3.0,
+          1.0
+        ],
+        [
+          4.0,
+          0.0
+        ],
+        [
+          3.0,
+          -1.0
+        ],
+        [
+          1.0,
+          -1.0
+        ]
+      ],
+      "ear": 0.5,
+      "durations": [
+        0.1,
+        0.2,
+        0.1,
+        0.2
+      ],
+      "labels": [
+        0,
+        1,
+        -1,
+        1
+      ],
+      "coverage": 0.8333333333333333,
+      "fraction": 0.8,
+      "longest": 0.2,
+      "events": {
+        "tp": 1,
+        "fp": 2,
+        "fn": 1,
+        "delays": [
+          0.19999999999999996
+        ]
+      }
+    },
+    "scene": {
+      "confusion": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "ious": [
+        0.3333333333333333,
+        0.6666666666666666,
+        0.5
+      ],
+      "miou": 0.5,
+      "pq_given_matches": 0.4666666666666666,
+      "occupancy": 0.5,
+      "masked_mean_loss": 5
+    },
+    "vectors": {
+      "norm": 5,
+      "unit": [
+        0.6,
+        0.8,
+        0.0
+      ],
+      "point": [
+        3.5,
+        -1.0,
+        -1.0
+      ],
+      "direction": [
+        3.0,
+        -1.0,
+        -2.0
+      ],
+      "rotation": [
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          -1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      ],
+      "determinant": 1.0
+    }
+  },
+  "limits": "Synthetic equations and event/metric contracts only; no learned detector, physical rig, clinical DMS validation, road benchmark or target device."
+}

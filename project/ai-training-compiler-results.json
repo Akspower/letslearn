@@ -1,0 +1,23 @@
+{
+  "passed": 3,
+  "results": [
+    {
+      "name": "checkpoint-replay",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "full 3.106447\nresumed 3.106447\nmissing_momentum 1.897124\nweighted 1.400000\nworker_mean 1.250000\n"
+    },
+    {
+      "name": "reference-evaluation",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "AP101 0.834983\nBrier 0.158125\nECE_two_bins 0.087500\nIDF1 0.666667\nMOTA 0.666667\n"
+    },
+    {
+      "name": "learning-signal-lab",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "accepted 0 2 3\naudited_precision 0.666667\nQ_nonterminal 1.370000\nQ_terminal 1.100000\n"
+    }
+  ]
+}

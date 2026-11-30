@@ -1,0 +1,1 @@
+{"lessons": 7, "host_cpp": 7, "files": ["boot_to_userspace.cpp", "reproducible_image_contracts.cpp", "driver_lifetime_and_uapi.cpp", "kernel_context_and_teardown.cpp", "dma_sharing_and_completion.cpp", "v4l2_buffer_lifecycle.cpp", "linux_evidence_and_diagnostics.cpp"]}

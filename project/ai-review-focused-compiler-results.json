@@ -1,0 +1,11 @@
+{
+  "passed": 1,
+  "results": [
+    {
+      "name": "voice-generative",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "probability 0.665241\nprobability 0.244728\nprobability 0.090031\ntop-p count 2\nretained probability 0.731059\nretained probability 0.268941\nKV bytes 4096\n"
+    }
+  ]
+}

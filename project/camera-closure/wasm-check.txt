@@ -1,0 +1,8 @@
+PASS supporting-sensors-and-health
+PASS sensor-links-and-bringup
+PASS characterize-before-tuning
+PASS sensor-message-contracts
+PASS raw-packing-and-corrections
+PASS color-tone-and-hdr
+PASS image-quality-and-temporal-tradeoffs
+PASS 7 shipped compiler checks

@@ -1,0 +1,6 @@
+kind,a_ref_us,b_local_us,arrival_a_us,arrival_b_us
+anchor,0,5000,,
+anchor,1000000,1005100,,
+capture,1000000,1005400,1012000,1006000
+capture,20000000,20007300,20010000,20010300
+

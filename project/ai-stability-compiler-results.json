@@ -1,0 +1,29 @@
+{
+  "passed": 4,
+  "results": [
+    {
+      "name": "scheduler-replay",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "update 1 lr 0.100000 p 0.980000 q 2.001000\nupdate 2 lr 0.100000 p 0.941000 q 2.002900\nupdate 3 lr 0.100000 p 0.883900 q 2.005610\nupdate 4 lr 0.050000 p 0.846705 q 2.007329\nupdate 5 lr 0.050000 p 0.801229 q 2.009377\nupdate 6 lr 0.050000 p 0.747802 q 2.011720\nupdate 7 lr 0.025000 p 0.717259 q 2.013024\nupdate 8 lr 0.025000 p 0.683021 q 2.014448\nupdate 9 lr 0.025000 p 0.645206 q 2.015979\nupdate 10 lr 0.012500 p 0.624565 q 2.016794\nupdate 11 lr 0.012500 p 0.602237 q 2.017651\nupdate 12 lr 0.012500 p 0.578268 q 2.018548\nresume_error 0.000000\nSWA 3.000000 EMA 2.120000\n"
+    },
+    {
+      "name": "initialization-depth",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "xavier_variance 0.015625 he_variance 0.031250\nideal_layer 1 xavier_q 0.500000 he_q 1.000000\nideal_layer 2 xavier_q 0.250000 he_q 1.000000\nideal_layer 3 xavier_q 0.125000 he_q 1.000000\nideal_layer 4 xavier_q 0.062500 he_q 1.000000\nideal_layer 5 xavier_q 0.031250 he_q 1.000000\nideal_layer 6 xavier_q 0.015625 he_q 1.000000\nmean 1.000000 second_moment 2.500000 variance 1.500000\n"
+    },
+    {
+      "name": "normalization-axes",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "mean 2.375000 biased_var 4.078125 running_mean 0.237500 running_var 1.366071\nx 0.000000 train -0.676069 eval 0.296799\nx 0.250000 train -0.552272 eval 0.510695\nx 0.500000 train -0.428476 eval 0.724590\nx 0.750000 train -0.304679 eval 0.938486\nx 4.000000 train 1.304679 eval 3.719128\nx 4.250000 train 1.428476 eval 3.933023\nx 4.500000 train 1.552272 eval 4.146919\nx 4.750000 train 1.676069 eval 4.360814\n"
+    },
+    {
+      "name": "generalization-experiment",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "best_epoch 2 stop_epoch 4\ndropout 2 0 6 0\noutput_mean 2.000000 input_mean 2.500000\nL1 0.500000 half_L2 0.650000\n"
+    }
+  ]
+}

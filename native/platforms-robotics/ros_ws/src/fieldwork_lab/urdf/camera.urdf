@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<robot name="fieldwork_fixed_camera">
+  <link name="base_link"/>
+  <link name="camera_link"/>
+  <link name="camera_optical"/>
+  <joint name="camera_mount" type="fixed">
+    <parent link="base_link"/><child link="camera_link"/>
+    <origin xyz="1 0 1" rpy="0 0 0"/>
+  </joint>
+  <joint name="optical_convention" type="fixed">
+    <parent link="camera_link"/><child link="camera_optical"/>
+    <origin xyz="0 0 0" rpy="-1.5707963267948966 0 -1.5707963267948966"/>
+  </joint>
+</robot>

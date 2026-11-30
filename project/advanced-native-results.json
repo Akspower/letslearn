@@ -1,0 +1,71 @@
+[
+  {
+    "file": "advanced_contracts.cpp",
+    "standard": "c++20",
+    "passed": true,
+    "stdout": "SPSC: 500000 ordered transfers; full, empty and wrap checked\nstop-aware wait; paired-lock invariant 2000 -2000\npool: 100 results drained; exception and closed rejection checked\ncoroutine: sum 6; exhausted, exception, move and early destruction checked\n",
+    "stderr": "",
+    "command": [
+      "c++",
+      "-std=c++20",
+      "-O1",
+      "-g",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-pedantic",
+      "-pthread",
+      "-fsanitize=undefined",
+      "-fno-sanitize-recover=all",
+      "/workspace/scratch/0bf0a362168c/studio/native/advanced/advanced_contracts.cpp",
+      "-o",
+      "/tmp/tmpnfrxxuyt/test"
+    ]
+  },
+  {
+    "file": "expected.cpp",
+    "standard": "c++23",
+    "passed": true,
+    "stdout": "4 / negative dimension\n",
+    "stderr": "",
+    "command": [
+      "c++",
+      "-std=c++23",
+      "-O1",
+      "-g",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-pedantic",
+      "-pthread",
+      "-fsanitize=undefined",
+      "-fno-sanitize-recover=all",
+      "/workspace/scratch/0bf0a362168c/studio/native/advanced/expected.cpp",
+      "-o",
+      "/tmp/tmpnfrxxuyt/test"
+    ]
+  },
+  {
+    "file": "spatial_index.cpp",
+    "standard": "c++17",
+    "passed": true,
+    "stdout": "KD tree: 600 oracle comparisons; tie and duplicate passed\n",
+    "stderr": "",
+    "command": [
+      "c++",
+      "-std=c++17",
+      "-O1",
+      "-g",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-pedantic",
+      "-pthread",
+      "-fsanitize=undefined",
+      "-fno-sanitize-recover=all",
+      "/workspace/scratch/0bf0a362168c/studio/native/advanced/spatial_index.cpp",
+      "-o",
+      "/tmp/tmpnfrxxuyt/test"
+    ]
+  }
+]

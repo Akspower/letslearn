@@ -1,0 +1,61 @@
+{
+  "passed": 10,
+  "results": [
+    {
+      "name": "value_categories",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "frame: mutable lvalue\nfixed: const view\ntemporary: rvalue overload\nmove(frame): rvalue overload\nnamed Frame&&: mutable lvalue\nmove(named): rvalue overload\nmove(fixed): const view\nids unchanged 7 8 9\n"
+    },
+    {
+      "name": "sequencing_defined",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "list 0 1 i 2\nshort circuit false i 2\ncomma 30 i 3\nassignment 9 0 9 index 1\n"
+    },
+    {
+      "name": "argument_order",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "0 1\nafter 2\n"
+    },
+    {
+      "name": "copy_move_trace",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "construct 7\ncopy 7\nmove 7\nstate -1 7 7\ncopy assign 7\nmove assign 7\nconstruct 9\ncopy 9\nconst source 9 target 9\ndestroy 9\ndestroy 9\ndestroy 7\ndestroy -1\ndestroy -1\n"
+    },
+    {
+      "name": "elision_required",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "construct 7\nready\ndestroy\n"
+    },
+    {
+      "name": "move_if_noexcept",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "nothrow false true\nRisky copy\nSafe move\nRisky move\n"
+    },
+    {
+      "name": "named rvalue reference is lvalue",
+      "passed": true,
+      "phase": "compile"
+    },
+    {
+      "name": "explicit deleted move wins",
+      "passed": true,
+      "phase": "compile"
+    },
+    {
+      "name": "const move-only source",
+      "passed": true,
+      "phase": "compile"
+    },
+    {
+      "name": "named return needs valid fallback",
+      "passed": true,
+      "phase": "compile"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+[
+  {
+    "id": "scope_lifetime",
+    "file": "scope_lifetime.cpp",
+    "output": "+ frame 1\n+ frame 2\nborrow 2\n- frame 1\nstill owned 2\n- frame 2\nowner empty true\n"
+  },
+  {
+    "id": "static_duration",
+    "file": "static_duration.cpp",
+    "output": "1 1\n1 2\n1 3\n"
+  },
+  {
+    "id": "virtual_dispatch",
+    "file": "virtual_dispatch.cpp",
+    "output": "object Camera\npointer Camera\nreference Camera\nnonvirtual generic\nqualified Sensor\nvalue Sensor\nreference Camera\n"
+  },
+  {
+    "id": "hidden_overload",
+    "file": "hidden_overload.cpp",
+    "output": "Hidden double\nBase int\nExposed double\n"
+  },
+  {
+    "id": "virtual_defaults",
+    "file": "virtual_defaults.cpp",
+    "output": "Derived 1\nDerived 2\nDerived 7\n"
+  },
+  {
+    "id": "construction_dispatch",
+    "file": "construction_dispatch.cpp",
+    "output": "Base ctor: Base\nmember ctor\nDerived ctor: Derived\nbody: Derived\nDerived dtor: Derived\nmember dtor\nBase dtor: Base\n"
+  },
+  {
+    "id": "abstract_interface",
+    "file": "abstract_interface.cpp",
+    "output": "Processor ctor\nDetector ctor\ndetect\nDetector dtor\nProcessor dtor\n"
+  }
+]

@@ -1,0 +1,18 @@
+✔ four design companions bind source output and learning contracts without removing queue lesson (2.036441ms)
+✔ native evidence binds both verifier and actual host worker with observable failure cases (2.341191ms)
+✔ budget separates critical path memory traffic and overload limits (0.219101ms)
+✔ ownership rejects premature reuse duplicate completion and stale generations (0.436398ms)
+✔ component contracts separate valid negative error state cleanup and observer overflow (0.299451ms)
+✔ configuration publication preserves admitted revisions and validates stream restart (0.164578ms)
+✔ health denominator and recovery hysteresis retain invalid and stale service (0.31876ms)
+✔ watchdog limits and retry waits are explicit and bounded (0.249095ms)
+✔ four live design panels render and respond through input event contracts (24.364522ms)
+✔ all four planned design groups are accepted and earlier accepted subjects remain intact (1.592332ms)
+ℹ tests 10
+ℹ suites 0
+ℹ pass 10
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 178.415911

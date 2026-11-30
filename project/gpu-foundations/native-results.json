@@ -1,0 +1,151 @@
+{
+  "passed": 38,
+  "checks": [
+    "residency minimum resource limits",
+    "register reduction alone does not remove shared limit",
+    "both reduced resources permit full model residency",
+    "uneven exactly-once coverage (1003,)",
+    "uneven exactly-once coverage (5, 3)",
+    "uneven exactly-once coverage (5, 3, 2)",
+    "uneven exactly-once coverage (1, 1)",
+    "pitched active pixels roundtrip",
+    "row padding remains untouched",
+    "packed-copy interpretation rejected by oracle",
+    "aligned contiguous warp32-byte sector model",
+    "misaligned contiguous warp model",
+    "strided warp sector model",
+    "tile bank padding model",
+    "reduction independent sum 1",
+    "scan independent prefix 1",
+    "stencil zero-border reference 1",
+    "reduction independent sum 7",
+    "scan independent prefix 7",
+    "stencil zero-border reference 7",
+    "reduction independent sum 37",
+    "scan independent prefix 37",
+    "stencil zero-border reference 37",
+    "reduction independent sum 256",
+    "scan independent prefix 256",
+    "stencil zero-border reference 256",
+    "missing reduction combine caught",
+    "in-place scan hazard caught",
+    "ideal three-engine makespan",
+    "every modeled frame dependency ordered",
+    "roofline bandwidth-bound units",
+    "roofline compute ceiling",
+    "host SAXPY scalar oracle equals NumPy",
+    "FP16 rounding fixture distinguishes precision",
+    "invalid model inputs residency",
+    "invalid model inputs coverage",
+    "invalid model inputs timeline",
+    "invalid model inputs roofline"
+  ],
+  "observations": {
+    "indexing": {
+      "shape": [
+        5,
+        3
+      ],
+      "block": [
+        4,
+        2
+      ],
+      "grid": [
+        2,
+        2
+      ],
+      "launched": 32,
+      "active": 15
+    },
+    "memory": {
+      "active_bytes": 60,
+      "allocation_bytes": 96,
+      "last_active_extent": 84,
+      "coherency_tested": false
+    },
+    "timeline": {
+      "kind": "ideal analytical, not GPU trace",
+      "rows": [
+        {
+          "frame": 0,
+          "h": [
+            0,
+            3
+          ],
+          "k": [
+            3,
+            10
+          ],
+          "d": [
+            10,
+            12
+          ]
+        },
+        {
+          "frame": 1,
+          "h": [
+            3,
+            6
+          ],
+          "k": [
+            10,
+            17
+          ],
+          "d": [
+            17,
+            19
+          ]
+        },
+        {
+          "frame": 2,
+          "h": [
+            6,
+            9
+          ],
+          "k": [
+            17,
+            24
+          ],
+          "d": [
+            24,
+            26
+          ]
+        }
+      ],
+      "serial_ms": 36
+    },
+    "saxpy": {
+      "elements": 1003,
+      "max_abs": 0.0,
+      "backend": "CPU NumPy, not CUDA/cuBLAS",
+      "numpy": "2.5.2"
+    },
+    "precision": {
+      "half_large_plus_small": 2048.0,
+      "float32_large_plus_small": 2049.0
+    }
+  },
+  "environment": {
+    "python": "3.14.7",
+    "platform": "macOS-15.6.1-arm64-arm-64bit-Mach-O",
+    "nvcc": null,
+    "nvidia_smi": null,
+    "nvidia_device_nodes": []
+  },
+  "source_hashes": {
+    "CMakeLists.txt": "2eed7f894823944a42208f08c270462c4d2b0ad3e2c0a4684d7000389ed09ad8",
+    "README.md": "e589781801aa8658a26753543ef13c692e34ad54dc244c27551176388a5eb62b",
+    "kernels.cuh": "e9a5b2c7f14eaab1f6551810582ba86ace116b80377bf0b271e8040d07a71bef",
+    "main.cu": "410c0bddff2fb98560268ff35bfeb1211f64e54e86192b29437afa9fd24000d9",
+    "models.py": "8ca63dc3a4fdde752aeef743d0877b1c3abfa3527f3dffd0162089228302aa57",
+    "verify.py": "79ca50d9b8e4f981903284985b33a4fe5f69ce44d731f348654125880db46bd2"
+  },
+  "not_executed": [
+    "CUDA source compilation/linking and CTest on device",
+    "CUDA kernels, pitched/pinned/device allocations, cuBLAS and graph runtime",
+    "Actual stream timeline, GPU event times and end-to-end target measurements",
+    "Mapped/managed memory, Tegra coherency and camera DMA-BUF interoperability",
+    "GPU Compute Sanitizer/profilers and deliberate GPU fault injection",
+    "Broad browser/offline/release checks deferred"
+  ]
+}

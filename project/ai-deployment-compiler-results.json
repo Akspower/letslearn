@@ -1,0 +1,29 @@
+{
+  "passed": 4,
+  "results": [
+    {
+      "name": "runtime-parity",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "roundtrip 1\nreshape_equal 0\nNHWC_pixel0 0 12\n"
+    },
+    {
+      "name": "quantization-evidence",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "-2.000000 -8 -0.800000\n-0.200000 -2 -0.200000\n0.000000 0 0.000000\n0.200000 2 0.200000\n2.000000 7 0.700000\nrange -0.800000 0.700000\n"
+    },
+    {
+      "name": "compression-measurements",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "dense_weights 2048\nrank8_weights 768\ndense_FP32_bytes 8192\nzeroed_dense_FP32_bytes 8192\nmedian_ms 3\n"
+    },
+    {
+      "name": "voice-token-workflows",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "CTC 1\nCTC 1 1\nKV_bytes 640\ntop_p 0 1\n"
+    }
+  ]
+}

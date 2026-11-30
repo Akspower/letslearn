@@ -1,0 +1,7 @@
+PASS motion-and-flow
+PASS stereo-and-depth
+PASS calibration-and-surround
+PASS clouds-and-registration
+PASS detection-pipeline-contract
+PASS tracking-and-association
+PASS 6 shipped compiler checks

@@ -1,0 +1,41 @@
+{
+  "passed": 6,
+  "results": [
+    {
+      "name": "gpu-residency-and-latency",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "resident_blocks=4 warps=32 occupancy_model=50%\n"
+    },
+    {
+      "name": "cuda-domains-and-build-contract",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "grid=2x2 launched=32 covered=15 inactive=17\n"
+    },
+    {
+      "name": "cuda-memory-paths-and-pitch",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "active=60 allocation=96 extent=84\nrow0 starts=0\nrow1 starts=32\nrow2 starts=64\n"
+    },
+    {
+      "name": "cuda-access-and-collectives",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "stride=4 partial=6\nstride=2 partial=16\nstride=1 partial=36\nsum=36\n"
+    },
+    {
+      "name": "cuda-stream-dependency-timeline",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "frame=0 complete_ms=12\nframe=1 complete_ms=19\nframe=2 complete_ms=26\nserial_ms=36\n"
+    },
+    {
+      "name": "cuda-libraries-and-roofline",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "intensity=0.167 bound_GFLOPs=33.333\nintensity=0.250 bound_GFLOPs=50.000\nintensity=100.000 bound_GFLOPs=10000.000\n"
+    }
+  ]
+}

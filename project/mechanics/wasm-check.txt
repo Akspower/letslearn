@@ -1,0 +1,6 @@
+PASS autodiff-paths
+PASS gradient-route-audit
+PASS activation-contracts
+PASS loss-contract-audit
+PASS optimizer-state-audit
+PASS 5 shipped compiler checks

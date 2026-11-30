@@ -1,0 +1,153 @@
+[
+  {
+    "command": [
+      "c++",
+      "--version"
+    ],
+    "stdout": "c++ (Debian 14.2.0-19) 14.2.0\nCopyright (C) 2024 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "c++",
+      "-dumpmachine"
+    ],
+    "stdout": "x86_64-linux-gnu\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "c++",
+      "/tmp/tmpz4n182t6/kernel.cpp",
+      "-E",
+      "-o",
+      "/tmp/tmpz4n182t6/preprocessed.cpp"
+    ],
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "c++",
+      "/tmp/tmpz4n182t6/kernel.cpp",
+      "-O2",
+      "-S",
+      "-o",
+      "/tmp/tmpz4n182t6/kernel.s"
+    ],
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "c++",
+      "/tmp/tmpz4n182t6/kernel.cpp",
+      "-O2",
+      "-c",
+      "-o",
+      "/tmp/tmpz4n182t6/kernel.o"
+    ],
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "nm",
+      "/tmp/tmpz4n182t6/kernel.o"
+    ],
+    "stdout": "0000000000000000 r .LC0\n0000000000000000 r .LC2\n                 U _ZNSo9_M_insertImEERSoT_\n                 U _ZSt16__ostream_insertIcSt11char_traitsIcEERSt13basic_ostreamIT_T0_ES6_PKS3_l\n                 U _ZSt21ios_base_library_initv\n                 U _ZSt4cout\n0000000000000000 T main\n0000000000000000 T sum\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "c++",
+      "/tmp/tmpz4n182t6/kernel.cpp",
+      "-o",
+      "/tmp/tmpz4n182t6/app",
+      "-O2"
+    ],
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "/tmp/tmpz4n182t6/app"
+    ],
+    "stdout": "499500\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "c++",
+      "/tmp/tmpz4n182t6/kernel.cpp",
+      "-o",
+      "/tmp/tmpz4n182t6/app",
+      "-O2",
+      "-flto"
+    ],
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "/tmp/tmpz4n182t6/app"
+    ],
+    "stdout": "499500\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "c++",
+      "/tmp/tmpz4n182t6/kernel.cpp",
+      "-o",
+      "/tmp/tmpz4n182t6/app",
+      "-O2",
+      "-fprofile-generate=/tmp/tmpz4n182t6/profiles"
+    ],
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "/tmp/tmpz4n182t6/app"
+    ],
+    "stdout": "499500\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "c++",
+      "/tmp/tmpz4n182t6/kernel.cpp",
+      "-o",
+      "/tmp/tmpz4n182t6/app",
+      "-O2",
+      "-fprofile-use=/tmp/tmpz4n182t6/profiles",
+      "-Werror=missing-profile"
+    ],
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "/tmp/tmpz4n182t6/app"
+    ],
+    "stdout": "499500\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "c++",
+      "/tmp/tmpz4n182t6/kernel.cpp",
+      "-O3",
+      "-fopt-info-vec-all=/tmp/tmpz4n182t6/vector.txt",
+      "-c",
+      "-o",
+      "/tmp/tmpz4n182t6/vector.o"
+    ],
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "vectorization_report": "/tmp/tmpz4n182t6/kernel.cpp:2:86: optimized: loop vectorized using 16 byte vectors\n/tmp/tmpz4n182t6/kernel.cpp:2:21: note: vectorized 1 loops in function.\n/tmp/tmpz4n182t6/kernel.cpp:2:94: note: ***** Analysis failed with vector mode V4SI\n/tmp/tmpz4n182t6/kernel.cpp:2:94: note: ***** The result for vector mode V16QI would be the same\n/tmp/tmpz4n182t6/kernel.cpp:2:94: note: ***** Re-trying analysis with vector mode V8QI\n/tmp/tmpz4n182t6/kernel.cpp:2:94: note: ***** Analysis failed with vector mode V8QI\n/tmp/tmpz4n182t6/kernel.cpp:2:94: note: ***** Re-trying analysis with vector mode V4QI\n/tmp/tmpz4n182t6/kernel.cpp:2:94: note: ***** Analysis failed with vector mode V4QI\n/tmp/tmpz4n182t6/kernel.cpp:2:86: optimized: loop vectorized using 16 byte vectors\n/tmp/tmpz4n182t6/kernel.cpp:3:47: optimized: loop vectorized using 16 byte vectors\n/tmp/tmpz4n182t6/kernel.cpp:3:5: note: vectorized 2 loops in function.\n/usr/include/c++/14/ostream:204:18: missed: statement clobbers memory: _9 = std::basic_ostream<char>::_M_insert<long unsigned int> (&cout, _4);\n/usr/include/c++/14/ostream:676:18: missed: statement clobbers memory: std::__ostream_insert<char, std::char_traits<char> > (_9, \"\\n\", 1);\n/tmp/tmpz4n182t6/kernel.cpp:3:93: note: ***** Analysis failed with vector mode VOID\n"
+  }
+]

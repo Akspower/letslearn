@@ -1,0 +1,284 @@
+{
+  "passed": 50,
+  "checks": [
+    "rigid inverse equals general solve",
+    "non axis point round trip",
+    "composition noncommutes",
+    "rightmost operation first",
+    "quaternion matches known rotation",
+    "double cover",
+    "normalized scale",
+    "proper rotation determinant",
+    "polynomial Jacobian finite difference",
+    "projection Jacobian finite difference",
+    "independent line fit",
+    "least squares residual orthogonal",
+    "line design full rank",
+    "repeated x loses rank",
+    "contracting quadratic step",
+    "exact quadratic step",
+    "boundary oscillation",
+    "unstable step diverges",
+    "constrained optimum has nonzero gradient",
+    "Bayes counts versus formula",
+    "base rate changes posterior",
+    "valid covariance positive definite",
+    "correlated sum variance",
+    "independent sum differs",
+    "Monte Carlo variance within declared tolerance",
+    "sample mean estimator",
+    "independent mean variance",
+    "alias cosine pair",
+    "direct DFT versus FFT",
+    "inverse FFT round trip",
+    "frequency bins 2 and 6",
+    "FIR DC gain",
+    "constant interior preserved",
+    "Euler stable contraction",
+    "Euler unstable growth",
+    "central truncation decreases initially",
+    "tiny difference loses accuracy",
+    "near dependent matrix ill conditioned",
+    "SVD triangulation known point",
+    "positive depth in both cameras",
+    "epipolar residual",
+    "fundamental rank2",
+    "DLT zero centroid",
+    "DLT mean radius sqrt2",
+    "normalized homography recovery",
+    "homography transfer error",
+    "collinear homography rejected",
+    "RANSAC recovers consensus",
+    "consensus refit recovers line",
+    "RANSAC budget"
+  ],
+  "source_sha256": "e91c75542f3d126bf050e313b699a0516c0ad710bd61c0c9be86cedb854245b9",
+  "environment": {
+    "python": "3.14.7",
+    "numpy": "2.5.2",
+    "device": "CPU",
+    "seed": 3406
+  },
+  "observations": {
+    "transforms": {
+      "T": [
+        [
+          0.0,
+          -1.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "inverse": [
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "point": [
+        -1.0,
+        1.0,
+        3.0,
+        1.0
+      ],
+      "quaternion": [
+        0.7071067811865476,
+        0.0,
+        0.0,
+        0.7071067811865476
+      ]
+    },
+    "calculus": {
+      "jacobian": [
+        [
+          4.0,
+          1.0
+        ],
+        [
+          3.0,
+          2.0
+        ]
+      ],
+      "projection_jacobian": [
+        [
+          100.0,
+          0.0,
+          -10.0
+        ],
+        [
+          0.0,
+          100.0,
+          -5.0
+        ]
+      ],
+      "line": [
+        2.0000000000000004,
+        0.9999999999999992
+      ],
+      "trajectories": {
+        "0.25": [
+          0.0,
+          1.5,
+          2.25,
+          2.625,
+          2.8125
+        ],
+        "0.5": [
+          0.0,
+          3.0,
+          3.0,
+          3.0,
+          3.0
+        ],
+        "1.0": [
+          0.0,
+          6.0,
+          0.0,
+          6.0,
+          0.0
+        ],
+        "1.1": [
+          0.0,
+          6.6000000000000005,
+          -1.3200000000000012,
+          8.184000000000001,
+          -3.2208000000000023
+        ]
+      }
+    },
+    "probability": {
+      "posterior": 0.15384615384615385,
+      "covariance": [
+        [
+          4.0,
+          3.0
+        ],
+        [
+          3.0,
+          9.0
+        ]
+      ],
+      "sum_variance": 19,
+      "empirical_variance": 18.982768579680485,
+      "draws": 100000
+    },
+    "signals": {
+      "samples": [
+        1.0,
+        -1.8369701987210297e-16,
+        -1.0,
+        5.51091059616309e-16,
+        1.0,
+        -2.6948419387607653e-15,
+        -1.0,
+        -4.904777002955296e-16
+      ],
+      "spectrum_magnitude": [
+        2.8179255993120893e-15,
+        2.879327341789488e-15,
+        4.0,
+        3.2047028609341806e-15,
+        2.8601864010033142e-15,
+        2.3303588784450823e-15,
+        4.0,
+        2.5638694152509545e-15
+      ],
+      "steps": [
+        0.1,
+        0.01,
+        0.001,
+        1e-05,
+        1e-08,
+        1e-12,
+        1e-16
+      ],
+      "errors": [
+        0.0014017505824611698,
+        1.4024446293614545e-05,
+        1.4024518812938425e-07,
+        1.086408740746947e-11,
+        2.5259956348833157e-09,
+        2.255670674089494e-05,
+        0.8414709848078965
+      ],
+      "condition": 400000006.23500437
+    },
+    "geometry": {
+      "left": [
+        20.0,
+        10.0
+      ],
+      "right": [
+        0.0,
+        10.0
+      ],
+      "triangulated": [
+        0.2,
+        0.10000000000000014,
+        2.000000000000001
+      ],
+      "homography": [
+        [
+          1.0999999999999905,
+          0.09999999999999666,
+          30.000000000009347
+        ],
+        [
+          -0.050000000000002404,
+          0.8999999999999901,
+          20.000000000012744
+        ],
+        [
+          9.999999999999801e-05,
+          -5.000000000000172e-05,
+          1.0
+        ]
+      ],
+      "inliers": 9,
+      "line": [
+        2.0000000000000004,
+        0.9999999999999986
+      ],
+      "trials": 17
+    }
+  },
+  "limits": "Synthetic mathematics only; no physical rig, target-device performance or road benchmark."
+}

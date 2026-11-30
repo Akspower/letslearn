@@ -1,0 +1,41 @@
+{
+  "passed": 6,
+  "results": [
+    {
+      "name": "sensor-bits-c++17",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "raw 3996 signed -100\nchecked 4096 signed fields\n"
+    },
+    {
+      "name": "sensor-bits-c++20",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "raw 3996 signed -100\nchecked 4096 signed fields\n"
+    },
+    {
+      "name": "initialization-types-c++17",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "source 9 copy 8\nparen size 3 brace size 2\nzero 0\n"
+    },
+    {
+      "name": "initialization-types-c++20",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "source 9 copy 8\nparen size 3 brace size 2\nzero 0\n"
+    },
+    {
+      "name": "constexpr-traits-c++17",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "constant 49 runtime 9\nzero 1 text 0\n"
+    },
+    {
+      "name": "constexpr-traits-c++20",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "constant 49 runtime 9\nzero 1 text 0\n"
+    }
+  ]
+}

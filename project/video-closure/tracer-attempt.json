@@ -1,0 +1,7 @@
+{
+  "attempted": true,
+  "completed": false,
+  "limit_seconds": 15,
+  "reason": "TimeoutExpired for three-buffer videotestsrc/identity/fakesink with latency and leaks enabled together; full streaming suite also exceeded20 seconds under this instrumentation",
+  "scope": "Native uninstrumented35-check run succeeded; no leak-free or tracer-latency result claimed"
+}

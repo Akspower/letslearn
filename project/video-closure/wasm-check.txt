@@ -1,0 +1,6 @@
+PASS gst-queues-backpressure-and-probes
+PASS gst-appsrc-appsink-cpp-bridge
+PASS gst-hardware-memory-paths
+PASS gst-codecs-rtp-and-jitter
+PASS gst-debugging-and-custom-transform
+PASS 5 shipped compiler checks

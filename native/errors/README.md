@@ -1,0 +1,1 @@
+Native-only exercise: build unwind.cpp with c++ -std=c++17 -Wall -Wextra -Werror unwind.cpp -o unwind, then run ./unwind. Repeat with c++20. Keep assertions enabled. The test verifies injected failure before commit, unchanged vector state, guard destruction and successful commit. Browser WASI exception execution is not supported.

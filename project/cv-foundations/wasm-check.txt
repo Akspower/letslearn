@@ -1,0 +1,5 @@
+PASS pixel-neighborhoods
+PASS edges-and-regions
+PASS features-and-consensus
+PASS inverse-image-maps
+PASS 4 shipped compiler checks

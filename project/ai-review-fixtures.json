@@ -1,0 +1,191 @@
+[
+  {
+    "id": "backprop",
+    "file": "backprop.cpp",
+    "standard": "c++17",
+    "output": "forward z1 0.700000\nforward a1 (relu) 0.700000\nforward z2 0.660000\nloss 0.057800\ngrad dL/dz2 -0.340000\ngrad dL/dw2 -0.238000\ngrad dL/db2 -0.340000\ngrad dL/da1 -0.272000\ngrad dL/dz1 (thru relu) -0.272000\ngrad dL/dw1 -0.544000\ngrad dL/db1 -0.272000\ngrad dL/dx  -0.136000\nfinite-diff dL/dw1 -0.544000\nanalytic vs finite-diff error 0.000000\ngradient L2 norm 0.736318\nclip scale 1.000000\ndL/dw1 after clip -0.544000\ngradient after 10 sigmoid-slope multiplications 0.000001\n",
+    "sha256": "d8af3b99b97a9d60019cf9d148a2cae511078566638e14fdcb7c55ed51c57f3e"
+  },
+  {
+    "id": "normalization",
+    "file": "normalization.cpp",
+    "standard": "c++17",
+    "output": "=== BatchNorm ===\nchannel 0 mean 3.000000 var 4.000000\n  sample 0 normed -0.999999 out -0.999999\n  sample 1 normed 0.999999 out 0.999999\nchannel 1 mean 4.000000 var 4.000000\n  sample 0 normed -0.999999 out -0.999999\n  sample 1 normed 0.999999 out 0.999999\nchannel 2 mean 5.000000 var 4.000000\n  sample 0 normed -0.999999 out -0.999999\n  sample 1 normed 0.999999 out 0.999999\nchannel 3 mean 6.000000 var 4.000000\n  sample 0 normed -0.999999 out -0.999999\n  sample 1 normed 0.999999 out 0.999999\n=== LayerNorm ===\nsample 0 mean 2.500000 var 1.250000\n  channel 0 normed -1.341635 out -1.341635\n  channel 1 normed -0.447212 out -0.447212\n  channel 2 normed 0.447212 out 0.447212\n  channel 3 normed 1.341635 out 1.341635\nsample 1 mean 6.500000 var 1.250000\n  channel 0 normed -1.341635 out -1.341635\n  channel 1 normed -0.447212 out -0.447212\n  channel 2 normed 0.447212 out 0.447212\n  channel 3 normed 1.341635 out 1.341635\n=== GroupNorm (G=2) ===\nsample 0 group 0 mean 1.500000 var 0.250000\n  channel 0 normed -0.999980 out -0.999980\n  channel 1 normed 0.999980 out 0.999980\nsample 0 group 1 mean 3.500000 var 0.250000\n  channel 2 normed -0.999980 out -0.999980\n  channel 3 normed 0.999980 out 0.999980\nsample 1 group 0 mean 5.500000 var 0.250000\n  channel 0 normed -0.999980 out -0.999980\n  channel 1 normed 0.999980 out 0.999980\nsample 1 group 1 mean 7.500000 var 0.250000\n  channel 2 normed -0.999980 out -0.999980\n  channel 3 normed 0.999980 out 0.999980\n=== RMSNorm ===\nsample 0 rms 2.738615\n  channel 0 normed 0.365148 out 0.365148\n  channel 1 normed 0.730296 out 0.730296\n  channel 2 normed 1.095444 out 1.095444\n  channel 3 normed 1.460593 out 1.460593\nsample 1 rms 6.595454\n  channel 0 normed 0.758098 out 0.758098\n  channel 1 normed 0.909718 out 0.909718\n  channel 2 normed 1.061337 out 1.061337\n  channel 3 normed 1.212957 out 1.212957\n",
+    "sha256": "d15f3a9d68e7998157f6fb90f500aa51714dd4fec5f9ded2970ca8d621cd0034"
+  },
+  {
+    "id": "regularization",
+    "file": "regularization.cpp",
+    "standard": "c++17",
+    "output": "=== L2 weight decay (adds lambda*w to gradient) ===\nw[0] 0.500000 data_grad 0.300000 reg_grad 0.305000 updated 0.496950\nw[1] -1.200000 data_grad -0.100000 reg_grad -0.112000 updated -1.198880\nw[2] 0.000000 data_grad 0.400000 reg_grad 0.400000 updated -0.004000\nw[3] 2.300000 data_grad -0.800000 reg_grad -0.777000 updated 2.307770\n=== L1 penalty (adds lambda*sign(w) to gradient) ===\nw[0] 0.500000 l1_grad 0.305000\nw[1] -1.200000 l1_grad -0.105000\nw[2] 0.000000 l1_grad 0.400000\nw[3] 2.300000 l1_grad -0.795000\n=== Dropout (p_drop=0.5, inverted scaling) ===\ntraining (mask and scale by 1/keep):\n  act[0] 1.000000 keep 1 out 2.000000\n  act[1] -0.500000 keep 0 out 0.000000\n  act[2] 2.300000 keep 1 out 4.600000\n  act[3] 0.000000 keep 0 out 0.000000\n  act[4] -1.100000 keep 1 out -2.200000\n  act[5] 0.800000 keep 0 out 0.000000\ninference (no dropout, identity):\n  act[0] 1.000000\n  act[1] -0.500000\n  act[2] 2.300000\n  act[3] 0.000000\n  act[4] -1.100000\n  act[5] 0.800000\n=== Overfitting indicator ===\nepoch 0 train 0.900000 val 0.950000\nepoch 1 train 0.600000 val 0.650000\nepoch 2 train 0.400000 val 0.500000\nepoch 3 train 0.250000 val 0.520000 [overfit!]\nepoch 4 train 0.150000 val 0.580000 [overfit!]\nepoch 5 train 0.080000 val 0.670000 [overfit!]\nbest epoch 2 val_loss 0.500000\n",
+    "sha256": "c6c4cf0a422a7cd265f852d9e0a77915390b3766abee1e9c7dacce6c8594fda1"
+  },
+  {
+    "id": "ml-learning-setup",
+    "file": "ml_workflow.cpp",
+    "standard": "c++17",
+    "output": "Initial model: w = 0.500000, b = 0.000000\nEpoch 0 Batch MSE loss: 25.175000\nGradients: dL/dw = -27.350000, dL/db = -9.500000\nAfter update: w = 1.867500, b = 0.475000\nVal sample (x=2.5, y=6.0) pred: 5.143750, loss: 0.733164\n",
+    "sha256": "9e226b2d1ecff2f4277301a72080d89a00dd733a2c0ecf7abfaf55b24c5ab36d"
+  },
+  {
+    "id": "weight-init",
+    "file": "weight_init.cpp",
+    "standard": "c++17",
+    "output": "Layer dimensions: fan_in = 512, fan_out = 256\nXavier / Glorot (tanh / sigmoid):\n  Normal std: 0.051031\n  Uniform limit: +/- 0.088388\nHe / Kaiming (ReLU):\n  Normal std: 0.062500\n  Uniform limit: +/- 0.108253\nVerification He std: 0.062500\n",
+    "sha256": "20d8eaf1ed9e2bfcf130e046c4a80b4ada597a669b581ca48a309f39d1de4853"
+  },
+  {
+    "id": "residual-blocks",
+    "file": "residual_blocks.cpp",
+    "standard": "c++17",
+    "output": "Input x: 1.200000\nBranch F(x): 0.840000\nSum (F(x) + x): 2.040000\nOutput y: 2.040000\nGradient via branch: 0.700000\nGradient via identity skip: 1.000000\nTotal dL/dx: 1.700000\nZero-branch total grad highway: 1.000000\n",
+    "sha256": "7df35bcea262ab36369b28323f3a96871038424a99d714796d9be73894f68cef"
+  },
+  {
+    "id": "feature-pyramids",
+    "file": "feature_pyramids.cpp",
+    "standard": "c++17",
+    "output": "P5 (size 2, stride 32):\n  5.000000  10.000000\nP4 (size 4, stride 16):\n  5.500000  6.000000  11.500000  12.000000\nP3 (size 8, stride 8):\n  5.550000  5.600000  6.150000  6.200000  11.750000  11.800000  12.350000  12.400000\n",
+    "sha256": "73bb4d0e8ce92b12b80f3534d50faf6f21b45b15760f6428dbacbafae24f88e4"
+  },
+  {
+    "id": "anchor-decode",
+    "file": "anchor_decode.cpp",
+    "standard": "c++17",
+    "output": "Grid cell: (4, 3), Stride: 16.000000\nDecoded corner coordinates (x1, y1, x2, y2):\n  x1: 40.000000, y1: 40.000000\n  x2: 104.000000, y2: 72.000000\nDecoded center: (72.000000, 56.000000)\nDecoded size: (64.000000, 32.000000)\n",
+    "sha256": "e2f59159c516054ea8adf70d729dcb11a266b986bf23b6da42ad7c833fd1dab8"
+  },
+  {
+    "id": "nms-suppression",
+    "file": "nms_suppression.cpp",
+    "standard": "c++17",
+    "output": "IoU between Box 1 and duplicate Box 2: 0.8948\nIoU between Box 1 and separate Box 4: 0.0000\nInput proposals: 4\nKept detections after NMS (threshold 0.5000):\n  Box 1 (score: 0.9200) [100.0000, 100.0000, 200.0000, 200.0000]\n  Box 4 (score: 0.8800) [300.0000, 300.0000, 400.0000, 400.0000]\n",
+    "sha256": "4893232445df37d1228ca3149921a1146a89622726a92f7988591f761e6c077c"
+  },
+  {
+    "id": "segmentation-unet",
+    "file": "segmentation_unet.cpp",
+    "standard": "c++17",
+    "output": "Pixel predictions vs targets:\n  Pixel 0: pred=0.900250 (target=1.000000)\n  Pixel 1: pred=0.689974 (target=1.000000)\n  Pixel 2: pred=0.182426 (target=0.000000)\n  Pixel 3: pred=0.047426 (target=0.000000)\nBCE loss: 0.181546\nDice coefficient: 0.832562 (Dice loss: 0.167438)\nCombined segmentation loss: 0.174492\n",
+    "sha256": "163d40619e9144107455474d46814ef3ff39d073870d0bec44a3bbdbc32ece51"
+  },
+  {
+    "id": "vision-attention",
+    "file": "vision_attention.cpp",
+    "standard": "c++17",
+    "output": "Attention weights matrix A (rows sum to 1.0):\n  Token 0: [ 0.5065 0.1863 0.3072 ] (sum: 1.0000)\n  Token 1: [ 0.1863 0.5065 0.3072 ] (sum: 1.0000)\n  Token 2: [ 0.3333 0.3333 0.3333 ] (sum: 1.0000)\nContextualized output tokens (A * V):\n  Out 0: [ 5.0648 3.7265 9.2159 0.0000 ]\n  Out 1: [ 1.8632 10.1296 9.2159 0.0000 ]\n  Out 2: [ 3.3333 6.6667 10.0000 0.0000 ]\n",
+    "sha256": "0eeb534ae7f5be56dc7bcbe113161ea9bb24457892aa0b75ef8aa76543027198"
+  },
+  {
+    "id": "quantization-int8",
+    "file": "quantization_int8.cpp",
+    "standard": "c++17",
+    "output": "Dynamic range: [-3.500000, 7.800000]\nQuantization Scale: 0.044314, Zero-Point: -49\nQuantized values and recovery error:\n  Float: -3.500000 -> INT8: -128 -> Recovered: -3.500784 (Err: 0.000784)\n  Float:  0.000000 -> INT8:  -49 -> Recovered:  0.000000 (Err: 0.000000)\n  Float:  1.250000 -> INT8:  -21 -> Recovered:  1.240784 (Err: 0.009216)\n  Float:  7.800000 -> INT8:  127 -> Recovered:  7.799216 (Err: 0.000784)\nRoot Mean Squared Quantization Error: 0.004641\n",
+    "sha256": "2e207df193e92ea6467f9117175fbec0541e814368e9813a6a04e28252bed883"
+  },
+  {
+    "id": "onnx-export-parity",
+    "file": "onnx_parity.cpp",
+    "standard": "c++17",
+    "output": "Unfused pipeline intermediate values:\n  Conv: 3.100000 -> BN: 0.599999 -> ReLU: 0.599999\nFused operator weights:\n  w_fused: 1.499995, b_fused: -2.999989\n  Fused result: 0.599999\nDiscrepancy (Parity check): 0.000000\n",
+    "sha256": "45f3bba1b8fbe1b1e76929255b6250a4bb842bd14fc6646cfc90eb535363a92d"
+  },
+  {
+    "id": "letterbox-alignment",
+    "file": "letterbox_alignment.cpp",
+    "standard": "c++17",
+    "output": "scales 0.998440 0.997912\npadding 0 81 0 81\nmapped x1 y1 99.843994 130.895616\nroundtrip error 0.000000\n",
+    "sha256": "65d234068ef1f960ca7f2fa476a63079832372caf1af66cb9ae2946300793cd8"
+  },
+  {
+    "id": "precision-recall-map",
+    "file": "eval_metrics.cpp",
+    "standard": "c++17",
+    "output": "Rank | Score  | Result | Precision | Recall\n-----|--------|--------|-----------|-------\n   1 | 0.9500 |   TP   |    1.0000 | 0.2500\n   2 | 0.8800 |   TP   |    1.0000 | 0.5000\n   3 | 0.7200 |   FP   |    0.6667 | 0.5000\n   4 | 0.6500 |   TP   |    0.7500 | 0.7500\n   5 | 0.4000 |   FP   |    0.6000 | 0.7500\nMonotonic envelope AP: 0.6875 (Max possible recall achieved: 0.7500)\n",
+    "sha256": "e2123e1e9c5b88944b44773ac4d0adaf04d8273433d4e6c26e32ad8aa0d45620"
+  },
+  {
+    "id": "temporal-smoothing",
+    "file": "temporal_smoothing.cpp",
+    "standard": "c++17",
+    "output": "Frame | Raw Score | Smoothed EMA | Alarm Active?\n------|-----------|--------------|--------------\n    0 |    0.1000 |       0.0350 |   Normal  \n    1 |    0.1200 |       0.0648 |   Normal  \n    2 |    0.0800 |       0.0701 |   Normal  \n    3 |    0.9500 |       0.3781 |   Normal  \n    4 |    0.1500 |       0.2982 |   Normal  \n    5 |    0.1000 |       0.2289 |   Normal  \n    6 |    0.8800 |       0.4568 |   Normal  \n    7 |    0.9200 |       0.6189 |   Normal  \n    8 |    0.9500 |       0.7348 |   ALARM!  \n    9 |    0.9300 |       0.8031 |   ALARM!  \n   10 |    0.9000 |       0.8370 |   ALARM!  \n   11 |    0.3000 |       0.6491 |   ALARM!  \n   12 |    0.2000 |       0.4919 |   ALARM!  \nSynthetic sequence policy check: YES\n",
+    "sha256": "750475376bb55b40ae26ce4fc3003bae80670f05f4d305763aaee0d5d7680f1e"
+  },
+  {
+    "id": "knowledge-distillation",
+    "file": "distillation.cpp",
+    "standard": "c++17",
+    "output": "Teacher soft probabilities (T=3.0):\n  Class 0: 0.652925\n  Class 1: 0.283760\n  Class 2: 0.063315\nStudent soft probabilities (T=3.0):\n  Class 0: 0.483397\n  Class 1: 0.313407\n  Class 2: 0.203196\nHard CE loss (T=1.0): 0.297735\nDistillation loss (T^2 * KL): 0.848321\nTotal blended loss: 0.683145\n",
+    "sha256": "7db686a2d90e418f9d791e78d56944bbe353e55f2683e4169e9b79e9428002bc"
+  },
+  {
+    "id": "probability-learning",
+    "file": "probability_learning.cpp",
+    "standard": "c++17",
+    "output": "posterior 0.083333\nlikelihood 0.128000\nentropy 0.693147\ncross_entropy 0.916291\nKL 0.223144\n",
+    "sha256": "6c38e9767e8612f7bc3b8e751a7e9da25909dc6ea74b3af701640352b2e15865"
+  },
+  {
+    "id": "dataset-integrity",
+    "file": "dataset_integrity.cpp",
+    "standard": "c++17",
+    "output": "leaked groups before 2\nafter 0\n",
+    "sha256": "95b4816f87c2c56dc045f13ed1900ace6c8d4f32c3660cb23ca63db0b3328e90"
+  },
+  {
+    "id": "sampling-batches",
+    "file": "sampling_batches.cpp",
+    "standard": "c++17",
+    "output": "minority probability 0.500000\nuseful tokens 10\npadded slots 15\nutilization 0.666667\n",
+    "sha256": "650ed0f9a6baf3a491727907a7f1c8eea57ccb46754f694d3dc4cb757c6c5878"
+  },
+  {
+    "id": "classical-baselines",
+    "file": "classical_baselines.cpp",
+    "standard": "c++17",
+    "output": "slope 2.000000\nintercept 0.000000\nlinear 3.600000\n1NN 4.000000\n",
+    "sha256": "c102f45c7a82867ea91cd0e5851c6579dbca779bdecda9879da7f83a8f55f723"
+  },
+  {
+    "id": "gradient-debugging",
+    "file": "gradient_debugging.cpp",
+    "standard": "c++17",
+    "output": "y 3.000000\ndx 4.500000\ndw 6.000000\nfinite dx 4.500000\nfinite dw 6.000000\nclipped joint norm 1.000000\n",
+    "sha256": "dd15451acf20baf040c0d5c802c88a9a9809eb59119b2d2b9907332b8674cb1e"
+  },
+  {
+    "id": "network-anatomy",
+    "file": "network_anatomy.cpp",
+    "standard": "c++17",
+    "output": "C3 shape 1 64 32 32 bytes 262144\nC4 shape 1 128 16 16 bytes 131072\nC5 shape 1 256 8 8 bytes 65536\ntap bytes 458752\nhead values 9408\n",
+    "sha256": "d1012e7f1200b33a3026ed26b07cc8aa74156b64048d9238e7640105f056412b"
+  },
+  {
+    "id": "cnn-families",
+    "file": "cnn_families.cpp",
+    "standard": "c++17",
+    "output": "dense parameters 4608\nseparable parameters 656\ndense MACs 4718592\nseparable MACs 671744\nMAC ratio 7.024390\n",
+    "sha256": "d7987f90fb307343424a0750ea15074d26a9a527d88d57892a37ed9e759bd60c"
+  },
+  {
+    "id": "training-resume",
+    "file": "training_resume.cpp",
+    "standard": "c++17",
+    "output": "full 3.106447\nresumed 3.106447\nreset momentum 1.897124\nsample mean 3.000000\nmean of batch means 2.500000\n",
+    "sha256": "1b735df556d56e81af8413eb2a6e6ac2ad41de4aaf8b1e1964be0009a540fcbd"
+  },
+  {
+    "id": "learning-without-labels",
+    "file": "learning_without_labels.cpp",
+    "standard": "c++17",
+    "output": "pseudo label 1\npseudo label 0\naccepted 2\nQ target 4.700000\nQ updated 1.370000\n",
+    "sha256": "c8bc42b88c7f49217067403fa9edc7c017202a17d903df3457e7a097d68e5c99"
+  },
+  {
+    "id": "voice-generative",
+    "file": "voice_generative.cpp",
+    "standard": "c++17",
+    "output": "probability 0.665241\nprobability 0.244728\nprobability 0.090031\ntop-p count 2\nretained probability 0.731059\nretained probability 0.268941\nKV bytes 4096\n",
+    "sha256": "b185a55dbf2b75a3c8ab0358353bbad99910a828b76116be3b753897aad0cf74"
+  }
+]

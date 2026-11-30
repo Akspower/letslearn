@@ -1,0 +1,19 @@
+✔ camera oracle distinguishes equality stale skew clock and future (0.952962ms)
+✔ image oracle excludes padding and distinguishes missing (0.13966ms)
+✔ diagnostic model does not call absent execution clean (0.245599ms)
+✔ boundary assertion distinguishes a surviving mutant (0.644869ms)
+✔ parser model validates resource length then checksum (0.201994ms)
+✔ derivative model separates smooth comparison and ReLU kink (0.175554ms)
+✔ momentum zero None and gradient are distinct states (0.27929ms)
+✔ tiny training learns only when update path and rate are active (0.456956ms)
+✔ all nine visuals change through actual listeners and reject invalid input (4.124238ms)
+✔ host diagnostics native integration and AI evidence bind actual sources (1.282728ms)
+✔ nine accepted Testing groups keep all remaining scopes and prior subjects intact (54.834823ms)
+ℹ tests 11
+ℹ suites 0
+ℹ pass 11
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 148.893489

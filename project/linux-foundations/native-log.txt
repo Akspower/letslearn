@@ -1,0 +1,149 @@
+{
+  "scope": "Actual x86 Linux host C++ benchmark, pipe example, process/mapping/readiness/IPC and Bash exercises plus deterministic CPU models. No AArch64 execution, board capture, device DMA or hard real-time validation.",
+  "environment": {
+    "python": "3.12.14",
+    "machine": "x86_64",
+    "kernel": "6.18.57",
+    "bash": "5.2.37(1)-release"
+  },
+  "source_hashes": {
+    "verify.py": "54f842d49b70c27126ffc7c5e5d30fd2a2159f0d8c78fc6c164b0c8e7a7e5664",
+    "access_benchmark.cpp": "c3deae3f3b346784f61b879e4219329c10d939e522bde0350305a65152206922",
+    "pipe_io.cpp": "e26331342fa90947bcb60360910967ece7dfbdb0dc2bad0830f6efd15bdc003c",
+    "diagnose.sh": "51d94ea0396f89a1b77f6ecf83b0c9cf661c33cc5f6c2d15bb5e358bc71ed673"
+  },
+  "passed": 56,
+  "checks": [
+    "all_signed12_codes_roundtrip",
+    "full_adder_truth_table",
+    "byte_order_examples",
+    "pipeline_cycle_reference",
+    "direct_map_conflict",
+    "two_way_reuse",
+    "same_line_locality",
+    "page_offset_preserved",
+    "distinct_DMA_address",
+    "ABI_scalar_reference",
+    "w_register_zero_extension",
+    "soc_bottleneck_reference",
+    "RR_completion",
+    "RR_waiting",
+    "finite_cpu_work_reference",
+    "host_timing_nonnegative",
+    "host_compile_access_benchmark.cpp",
+    "host_run_access_benchmark.cpp",
+    "access_checksum",
+    "access_timing_nonnegative",
+    "host_compile_pipe_io.cpp",
+    "host_run_pipe_io.cpp",
+    "cpp_partial_read_payload",
+    "dup_shares_offset",
+    "independent_open_offset",
+    "private_mapping_changed",
+    "private_mapping_preserves_file",
+    "shared_mapping_visible",
+    "SCM_RIGHTS_shared_open_offset",
+    "fork_private_write",
+    "child_reaped",
+    "exec_exit_observed",
+    "nonblocking_EAGAIN",
+    "empty_pipe_not_readable",
+    "poll_readiness",
+    "epoll_readiness",
+    "short_reads_reassemble",
+    "pipe_EOF",
+    "eventfd_counter",
+    "pipe_payload_match",
+    "socket_payload_match",
+    "shared_payload_match",
+    "quoted_arguments_preserved",
+    "export_boundary",
+    "default_pipeline_status",
+    "pipefail_status",
+    "subshell_variable_boundary",
+    "wait_retains_child_status",
+    "redirection_old_stdout",
+    "redirection_both_file",
+    "diagnostic_success",
+    "diagnostic_original_failure",
+    "failure_preserves_previous_output",
+    "temporary_cleanup",
+    "missing_input_rejected",
+    "unknown_option_rejected"
+  ],
+  "observations": {
+    "scheduling": {
+      "timeline": [
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          0,
+          5,
+          6
+        ]
+      ],
+      "completion": [
+        6,
+        4,
+        5
+      ],
+      "host_cpu_s": 0.009136586999999995,
+      "host_elapsed_s": 0.009144760000026508,
+      "scope": "Finite host workload, not a scheduler-policy or hard-deadline test."
+    },
+    "cache": {
+      "linear_best_ms": 0.771874,
+      "strided_best_ms": 1.52028,
+      "array_bytes": 8388608,
+      "repetitions": 3,
+      "checksum": 549755289602,
+      "scope": "Actual x86 host timings; address arithmetic, prefetch/TLB and noise confound isolated cache attribution."
+    },
+    "ipc": {
+      "payload": "frame-contract",
+      "timings": {
+        "pipe_ns": 5187,
+        "unix_socket_ns": 26540,
+        "shared_mapping_ns": 25338
+      },
+      "scope": "Single-process paired endpoints/mapping, setup excluded; not a cross-process throughput ranking. Fork and fd passing are separately executed."
+    },
+    "shell": {
+      "quoted_argv": [
+        "two words",
+        "*.log",
+        ""
+      ],
+      "default_pipe_status": 0,
+      "pipefail_status": 1,
+      "diagnostic_success": true,
+      "injected_exit": 7,
+      "previous_output_preserved": true,
+      "temp_cleanup": true
+    },
+    "models": {
+      "signed_min": -2048,
+      "signed_max": 2047,
+      "little_endian": 4660,
+      "pipeline_cycles": 17,
+      "cache_one_way_misses": 4,
+      "cache_two_way_misses": 2,
+      "virtual": 4660,
+      "physical": 37428,
+      "dma": 41524
+    }
+  }
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "validate-commit-c++17",
+    "file": "validate_commit.cpp",
+    "standard": "c++17",
+    "output": "invalid accepted 0 width 640\nvalid accepted 1 width 1280\nchecked 25 updates\n"
+  },
+  {
+    "id": "validate-commit-c++20",
+    "file": "validate_commit.cpp",
+    "standard": "c++20",
+    "output": "invalid accepted 0 width 640\nvalid accepted 1 width 1280\nchecked 25 updates\n"
+  },
+  {
+    "id": "aligned-lifetime-c++17",
+    "file": "aligned_lifetime.cpp",
+    "standard": "c++17",
+    "output": "construct 7\ndestroy 7\nconstruct 9\ndestroy 9\ntwo lifetimes, one storage region\n"
+  },
+  {
+    "id": "aligned-lifetime-c++20",
+    "file": "aligned_lifetime.cpp",
+    "standard": "c++20",
+    "output": "construct 7\ndestroy 7\nconstruct 9\ndestroy 9\ntwo lifetimes, one storage region\n"
+  },
+  {
+    "id": "build-boundary-c++17",
+    "file": "build_boundary.cpp",
+    "standard": "c++17",
+    "output": "80\n"
+  },
+  {
+    "id": "build-boundary-c++20",
+    "file": "build_boundary.cpp",
+    "standard": "c++20",
+    "output": "80\n"
+  }
+]

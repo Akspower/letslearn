@@ -1,0 +1,45 @@
+{
+  "passed": 8,
+  "results": [
+    {
+      "name": "buffer_cpp17",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)"
+    },
+    {
+      "name": "buffer_cpp20",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)"
+    },
+    {
+      "name": "gpu_index_model",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)"
+    },
+    {
+      "name": "handoff_model",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)"
+    },
+    {
+      "name": "write through const pointee",
+      "passed": true,
+      "phase": "compile"
+    },
+    {
+      "name": "reseat const pointer",
+      "passed": true,
+      "phase": "compile"
+    },
+    {
+      "name": "matrix is not int double pointer",
+      "passed": true,
+      "phase": "compile"
+    },
+    {
+      "name": "span needs C++20",
+      "passed": true,
+      "phase": "compile"
+    }
+  ]
+}

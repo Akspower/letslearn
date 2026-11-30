@@ -1,0 +1,114 @@
+[
+  {
+    "id": "net-wire-budget",
+    "file": "net_wire_budget.cpp",
+    "sha256": "48f5a5664520a256193546830b29fd98d39dd040f42c577665fd3b8950b2d41a",
+    "stdin": "1473 0",
+    "stdout": "IP bytes 1501\nexceeds MTU with DF set\n",
+    "matched": true
+  },
+  {
+    "id": "net-next-hop",
+    "file": "net_next_hop.cpp",
+    "sha256": "b4bcf0be95e7cc3bbdecac35ef8a485c1fe873ae4ccc64737098e2fa24d33500",
+    "stdin": "1",
+    "stdout": "IPv4 destination 192.0.2.200 source prefix /24\nARP target 192.0.2.200\nno reply on camera LAN\n",
+    "matched": true
+  },
+  {
+    "id": "net-stream-framing",
+    "file": "net_stream_frames.cpp",
+    "sha256": "2b5139b99684a1e2c37b679f8d466b854d0db93a85405b668df3f16e31ea90c1",
+    "stdin": "2 1",
+    "stdout": "record CAM\nreads 3\nEOF inside record\n",
+    "matched": true
+  },
+  {
+    "id": "net-socket-record",
+    "file": "net_record_crc.cpp",
+    "sha256": "f58dbe1c013510521b4956b356174c68cf1b8dbbe628e8bcd3627de3ed9f10f9",
+    "stdin": "4",
+    "stdout": "wire 01 03 00 43 41 4D 82\nlength exceeds 8\n",
+    "matched": true
+  },
+  {
+    "id": "net-telemetry-events",
+    "file": "net_telemetry_delivery.cpp",
+    "sha256": "1d84a11317a692fdf7f0b7dfa06e4356327d72bc159770c1ce0179519929eb25",
+    "stdin": "0 160",
+    "stdout": "40 new event age 10 ms\n41 new event age 10 ms\n41 duplicate age 40 ms\n42 new event age 160 ms\n43 new event age 30 ms\nevents 4\n",
+    "matched": true
+  },
+  {
+    "id": "net-video-playout",
+    "file": "net_video_playout.cpp",
+    "sha256": "405bd0b559fa08476f4d4aabb3f17ed91b7b15c38bd6b818ee40f4bf42883881",
+    "stdin": "50 1",
+    "stdout": "frame 0 capture 0 ms: ready 25, deadline 50, display age 50\nframe 1 capture 40 ms: ready 103, deadline 90, late\nframe 2 capture 80 ms: missing packet\ndisplayed 1/3\n",
+    "matched": true
+  },
+  {
+    "id": "net-serial-traces",
+    "file": "net_serial_trace.cpp",
+    "sha256": "374e14951a177a054b38a1934ce96a8171f6df1aaedad53f5f5c016417d2dfbb",
+    "stdin": "6",
+    "stdout": "I2C address 0x48 write NACK, extra SCL low 0 us\n",
+    "matched": true
+  },
+  {
+    "id": "net-can-filter",
+    "file": "net_can_filter.cpp",
+    "sha256": "a87e311e0ce20de8d9546ba0df88849c2bf274ef472b1655c4cf1b9ba7646584",
+    "stdin": "2 200",
+    "stdout": "0x120 wins at ID bit 3 (LSB is 0)\nspeed 46.60 km/h\ntemperature 40 C\nbudget 5.20% of 500 kbit/s\n",
+    "matched": true
+  },
+  {
+    "id": "net-uds-reply",
+    "file": "net_uds_reply.cpp",
+    "sha256": "853e359fb94a01164591f2a2010a9504eab2f5ea8d65d45a57df8a82f428538a",
+    "stdin": "4",
+    "stdout": "first frame 11 bytes; flow control CTS\nsequence error; discard assembly\n",
+    "matched": true
+  },
+  {
+    "id": "net-service-age",
+    "file": "net_service_age.cpp",
+    "sha256": "8fe34bb682487a0767ad8b4fb86a484a2af9c48a374cb7d68522681b809762d2",
+    "stdin": "3 60",
+    "stdout": "service offer observed\nDDS sample delivered at 125 ms\ncapture age 85 ms; stale\n",
+    "matched": true
+  },
+  {
+    "id": "net-csi-counters",
+    "file": "net_csi_counters.cpp",
+    "sha256": "f7318d727387c86342f040af9483c67e276cbcefb2562901f0b6d9ebcf34f6ab",
+    "stdin": "3",
+    "stdout": "trigger/start 30/30 lock 1 VC0/VC1 0/30 CRC 0 dequeued 0\ncheck VC routing to the receiver\n",
+    "matched": true
+  },
+  {
+    "id": "net-io-boundary",
+    "file": "net_io_boundary.cpp",
+    "sha256": "01b43a0f6f0fa9ae5cba43fe9de1995d2bd9920875568a460bd75dac3c7fed6f",
+    "stdin": "4",
+    "stdout": "required BCLK 3072000 Hz, measured 1536000 Hz\nobserved: I2S word select\nfirst unverified: bit clock matches slot format\n",
+    "matched": true
+  },
+  {
+    "id": "net-clock-pairs",
+    "file": "net_clock_pairs.cpp",
+    "sha256": "7919204c22a2b870d4cf3ae876b45117267053d08a0c65b6a395e8b56a418698",
+    "stdin": "1 2300",
+    "stdout": "signed skew 400 us; pair\nsigned skew 2300 us; pair\nadmitted 2/2\n",
+    "matched": true
+  },
+  {
+    "id": "net-trace-diagnosis",
+    "file": "net_trace_diagnosis.cpp",
+    "sha256": "fa54fafa7d60d15d93c2717fef60ee1f4243d95eadf767b8003cdf267ed907bf",
+    "stdin": "2",
+    "stdout": "sent/NIC capture/app 6/4/6\ncapture observer missed packets\n",
+    "matched": true
+  }
+]

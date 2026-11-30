@@ -1,0 +1,38 @@
+[
+  {
+    "id": "optimizer_steps.cpp-c++17",
+    "file": "optimizer_steps.cpp",
+    "standard": "c++17",
+    "output": "1 old 4.000000 g 3.000000 m 0.300000 v 0.009000 decay 0.080000 new 3.820000\n2 old 3.820000 g 2.820000 m 0.552000 v 0.016943 decay 0.076400 new 3.643809\n3 old 3.643809 g 2.643809 m 0.761181 v 0.023916 decay 0.072876 new 3.471503\n4 old 3.471503 g 2.471503 m 0.932213 v 0.030001 decay 0.069430 new 3.303167\n5 old 3.303167 g 2.303167 m 1.069309 v 0.035275 decay 0.066063 new 3.138894\n"
+  },
+  {
+    "id": "optimizer_steps.cpp-c++20",
+    "file": "optimizer_steps.cpp",
+    "standard": "c++20",
+    "output": "1 old 4.000000 g 3.000000 m 0.300000 v 0.009000 decay 0.080000 new 3.820000\n2 old 3.820000 g 2.820000 m 0.552000 v 0.016943 decay 0.076400 new 3.643809\n3 old 3.643809 g 2.643809 m 0.761181 v 0.023916 decay 0.072876 new 3.471503\n4 old 3.471503 g 2.471503 m 0.932213 v 0.030001 decay 0.069430 new 3.303167\n5 old 3.303167 g 2.303167 m 1.069309 v 0.035275 decay 0.066063 new 3.138894\n"
+  },
+  {
+    "id": "regression_losses.cpp-c++17",
+    "file": "regression_losses.cpp",
+    "standard": "c++17",
+    "output": "residual 3.000000\nmse 9.000000 gradient 6.000000\nmae 3.000000 gradient convention 1.000000\nhuber 4.000000 gradient 2.000000\nsmoothl1 2.000000 gradient 1.000000\nhuber finite difference 2.000000\n"
+  },
+  {
+    "id": "regression_losses.cpp-c++20",
+    "file": "regression_losses.cpp",
+    "standard": "c++20",
+    "output": "residual 3.000000\nmse 9.000000 gradient 6.000000\nmae 3.000000 gradient convention 1.000000\nhuber 4.000000 gradient 2.000000\nsmoothl1 2.000000 gradient 1.000000\nhuber finite difference 2.000000\n"
+  },
+  {
+    "id": "learning_rate.cpp-c++17",
+    "file": "learning_rate.cpp",
+    "standard": "c++17",
+    "output": "0 rate 0.066667 before 4.000000 after 3.800000\n1 rate 0.133333 before 3.800000 after 3.426667\n2 rate 0.200000 before 3.426667 after 2.941333\n3 rate 0.200000 before 2.941333 after 2.553067\n4 rate 0.198098 before 2.553067 after 2.245408\n5 rate 0.192464 before 2.245408 after 2.005711\n6 rate 0.183315 before 2.005711 after 1.821349\n7 rate 0.171004 before 1.821349 after 1.680895\n8 rate 0.156001 before 1.680895 after 1.574675\n9 rate 0.138886 before 1.574675 after 1.494861\n10 rate 0.120314 before 1.494861 after 1.435322\n11 rate 0.101000 before 1.435322 after 1.391354\n12 rate 0.081686 before 1.391354 after 1.359386\n13 rate 0.063114 before 1.359386 after 1.336704\n14 rate 0.045999 before 1.336704 after 1.321216\n15 rate 0.030996 before 1.321216 after 1.311259\n16 rate 0.018685 before 1.311259 after 1.305444\n17 rate 0.009536 before 1.305444 after 1.302531\n18 rate 0.003902 before 1.302531 after 1.301350\n19 rate 0.002000 before 1.301350 after 1.300748\n"
+  },
+  {
+    "id": "learning_rate.cpp-c++20",
+    "file": "learning_rate.cpp",
+    "standard": "c++20",
+    "output": "0 rate 0.066667 before 4.000000 after 3.800000\n1 rate 0.133333 before 3.800000 after 3.426667\n2 rate 0.200000 before 3.426667 after 2.941333\n3 rate 0.200000 before 2.941333 after 2.553067\n4 rate 0.198098 before 2.553067 after 2.245408\n5 rate 0.192464 before 2.245408 after 2.005711\n6 rate 0.183315 before 2.005711 after 1.821349\n7 rate 0.171004 before 1.821349 after 1.680895\n8 rate 0.156001 before 1.680895 after 1.574675\n9 rate 0.138886 before 1.574675 after 1.494861\n10 rate 0.120314 before 1.494861 after 1.435322\n11 rate 0.101000 before 1.435322 after 1.391354\n12 rate 0.081686 before 1.391354 after 1.359386\n13 rate 0.063114 before 1.359386 after 1.336704\n14 rate 0.045999 before 1.336704 after 1.321216\n15 rate 0.030996 before 1.321216 after 1.311259\n16 rate 0.018685 before 1.311259 after 1.305444\n17 rate 0.009536 before 1.305444 after 1.302531\n18 rate 0.003902 before 1.302531 after 1.301350\n19 rate 0.002000 before 1.301350 after 1.300748\n"
+  }
+]

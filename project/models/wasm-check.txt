@@ -1,0 +1,6 @@
+PASS detection-operators
+PASS dense-task-heads
+PASS cnn-family-contracts
+PASS attention-contracts
+PASS sequence-state
+PASS 5 shipped compiler checks

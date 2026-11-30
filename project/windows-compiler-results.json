@@ -1,0 +1,29 @@
+{
+  "passed": 4,
+  "results": [
+    {
+      "name": "timestamp-window-c++17",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "1 2 3 3 2 \nchecked 5465 windows\n"
+    },
+    {
+      "name": "timestamp-window-c++20",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "1 2 3 3 2 \nchecked 5465 windows\n"
+    },
+    {
+      "name": "bounded-ring-c++17",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "full accepts 0\npop 10\n20 30 40 \nchecked 49152 queue operations\n"
+    },
+    {
+      "name": "bounded-ring-c++20",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "full accepts 0\npop 10\n20 30 40 \nchecked 49152 queue operations\n"
+    }
+  ]
+}

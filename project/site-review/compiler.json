@@ -1,0 +1,3510 @@
+{
+  "total": 292,
+  "checked": 292,
+  "results": [
+    {
+      "file": "camera_fov.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "camera"
+      ],
+      "sha256": "ca325715fbf84d073edbdcb740e65d97a81c692ac46acae2172b0a2ae54622f6",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "horizontal FOV: 77.32 deg\nwidth on forward plane: 16.00 m\n"
+    },
+    {
+      "file": "frame_ownership.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "ownership"
+      ],
+      "sha256": "4dd574e4dfb80c6c6c9f5e1e65775cbe4ae8f662ab01178107d88604d6935546",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "acquire frame 7\ninspect frame 7\nconsume frame 7\nrelease frame 7\nsource empty: true\n"
+    },
+    {
+      "file": "pipeline_queue.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "pipeline"
+      ],
+      "sha256": "29e37ba5f27a3d455a42ec20e572a6ad3c0aefda1f433e91976f56bad08c45c4",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "completed: 136\ndropped: 44\np95 frame age: 153.00 ms\n"
+    },
+    {
+      "file": "tiny_network.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "network"
+      ],
+      "sha256": "b6d2e132045b0aeb394ef596f77eded88854bf6aa3c0ef89930cbfbc1f4ed227",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "pooled: 0.250000\nprediction: 0.125000\nloss: 0.382812\ndw: -0.218750\ndb: -0.875000\nafter one SGD step, w: 0.521875 b: 0.087500\n"
+    },
+    {
+      "file": "static_duration.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "lifetime"
+      ],
+      "sha256": "0e98bad921a5ee266aa150eece1666579a26bfb51d11e9b91e19d179993d42cd",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "1 1\n1 2\n1 3\n"
+    },
+    {
+      "file": "scope_lifetime.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "lifetime"
+      ],
+      "sha256": "785d4e522eb87f1e1dd5d07d57ad76b9a7feba479e211cc2018fa921eda75375",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "+ frame 1\n+ frame 2\nborrow 2\n- frame 1\nstill owned 2\n- frame 2\nowner empty true\n"
+    },
+    {
+      "file": "virtual_defaults.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "dispatch"
+      ],
+      "sha256": "2fe5cc3777c4659a4c193ba917e3e403de2e4013235b55476a2f528d19ed53f9",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "Derived 1\nDerived 2\nDerived 7\n"
+    },
+    {
+      "file": "virtual_dispatch.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "dispatch"
+      ],
+      "sha256": "88936377de011e1bc3ffcf1dec3d44d7abb93c24c7eeb858e6844d3ebaf9562a",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "object Camera\npointer Camera\nreference Camera\nnonvirtual generic\nqualified Sensor\nvalue Sensor\nreference Camera\n"
+    },
+    {
+      "file": "hidden_overload.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "dispatch"
+      ],
+      "sha256": "9efeb048233d5a89336ef5034d4e3193c4db728085cca08dddf9823735a46c28",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "Hidden double\nBase int\nExposed double\n"
+    },
+    {
+      "file": "construction_dispatch.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "construction"
+      ],
+      "sha256": "dd919efae0cb7e0b0670cac3c56325d7f1644362e43aeb84c322a7df728fbe25",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "Base ctor: Base\nmember ctor\nDerived ctor: Derived\nbody: Derived\nDerived dtor: Derived\nmember dtor\nBase dtor: Base\n"
+    },
+    {
+      "file": "abstract_interface.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "construction"
+      ],
+      "sha256": "3efb1058f6885887d27aba9aeb113ab5a55f8e615d2ec9bd7126817fc48d4d79",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "Processor ctor\nDetector ctor\ndetect\nDetector dtor\nProcessor dtor\n"
+    },
+    {
+      "file": "buffer_layout.cpp",
+      "standard": "c++20",
+      "lessons": [
+        "buffer-layout"
+      ],
+      "sha256": "beb0f8ebe86925fc001aff80adf25c9797989f1e03549b47725b775fe379e6d8",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "alias 11 pointer 20\nconst views 11 11\narray extent 3\nsum 62\ndistance 3\nspan tail 2 20\npitch 18 allocation 54\ncorrect byte 25 value 61\npacked byte 22 value 56\npadding intact true\n"
+    },
+    {
+      "file": "gpu_index_model.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "gpu-indexing"
+      ],
+      "sha256": "e8ed1e77e66a46690c012342f5a351b43dfc7b8d70e76f5078679cc06905dfcc",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "groups 4 3 1\nactive 91 padded 53\ncovered once true\n"
+    },
+    {
+      "file": "handoff_model.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "gpu-handoff"
+      ],
+      "sha256": "59451d8c147b28a89d05997188812ef1ad137d28867dc0077eb208cbbb781062",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "missing kernel 0-4 result complete 6 dependencies false\nwaited kernel 3-7 result complete 9 dependencies true\nat 2 host input reusable false device input reusable false host output ready false\nat 3 host input reusable true device input reusable false host output ready false\nat 7 host input reusable true device input reusable true host output ready false\nat 9 host input reusable true device input reusable true host output ready true\n"
+    },
+    {
+      "file": "value_categories.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "value-categories"
+      ],
+      "sha256": "9b19749dbe4b154a46ba3c686cb019501af5f495ef82878aa81ce4fc7f47e7a6",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "frame: mutable lvalue\nfixed: const view\ntemporary: rvalue overload\nmove(frame): rvalue overload\nnamed Frame&&: mutable lvalue\nmove(named): rvalue overload\nmove(fixed): const view\nids unchanged 7 8 9\n"
+    },
+    {
+      "file": "argument_order.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "value-categories"
+      ],
+      "sha256": "d22317086098cdfadf225cb88749df8553be4b9cf9eb7c1eda8b58b8642e4212",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "0 1\nafter 2\n"
+    },
+    {
+      "file": "copy_move_trace.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "copy-move"
+      ],
+      "sha256": "baabc26a32f96257037aef7775aa8c0c81a8074cdef0103dcd43eaa9bca72db4",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "construct 7\ncopy 7\nmove 7\nstate -1 7 7\ncopy assign 7\nmove assign 7\nconstruct 9\ncopy 9\nconst source 9 target 9\ndestroy 9\ndestroy 9\ndestroy 7\ndestroy -1\ndestroy -1\n"
+    },
+    {
+      "file": "sequencing_defined.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "value-categories"
+      ],
+      "sha256": "dd7b17bdd64a2a8cb746f6b8e1ef1032bf4133607ccea398ad2bac579ff5d20f",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "list 0 1 i 2\nshort circuit false i 2\ncomma 30 i 3\nassignment 9 0 9 index 1\n"
+    },
+    {
+      "file": "elision_required.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "copy-move"
+      ],
+      "sha256": "517751ae419d6b306edc2e4dd865fb68825948449551bc41553dce3ae49942fd",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "construct 7\nready\ndestroy\n"
+    },
+    {
+      "file": "move_if_noexcept.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "copy-move"
+      ],
+      "sha256": "944b2591d1cd3d9a0e78fa2f0a79e73dceb13be836ec015c11a6cbe940eb6c8c",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "nothrow false true\nRisky copy\nSafe move\nRisky move\n"
+    },
+    {
+      "file": "pixel_formats.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "pixel-formats"
+      ],
+      "sha256": "8bf6ff6697a2c503832283365126c642a22ef6c53d1d5dbb2b4f1cd852898464",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "NV12 offsets 8 26 27\nYUV 100 90 180\nRGB 181 70 21\nshared chroma true\nUYVY luma 100 120\nbad plane rejected true\nbad coordinate rejected true\npadding unchanged true\n"
+    },
+    {
+      "file": "convolution.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "convolution"
+      ],
+      "sha256": "50b68aed64471ba887ba5355a6e057f82044cf0434e41e6fc9c01221d448be87",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "output 4 3 3\nweights 72 dense MACs 648\nfirst channel -5 8 5 -5 0 -5 5 -10 9\nother group unchanged true\nbad group rejected true\n"
+    },
+    {
+      "file": "pooling.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "pooling"
+      ],
+      "sha256": "e2f9ca03a371c74726def5ad44877888da7911c491034dcc8217387c29f97c06",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "max 6 6 2 4\nindices 5 6 9 10\naverage -0.75 -0.50 -4.75 2.00\ncorner avg exclude -4.00 include -1.00\ncorner max -4.00 wrong zero-pad max 0\nselected max gradient index 5 value 1.00\nunpool original[0] -4.00 reconstructed[0] 0.00\nadaptive intervals [0,2) [1,3) [2,4)\n"
+    },
+    {
+      "file": "tensor_layout.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "tensor-layout"
+      ],
+      "sha256": "49778bf6addd6ca5fdf5243a00862c4a608bfb198bf1686970cc0b5032c3d04d",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "source 3 destination 1\ncorrect 25 reshape-only 80\nnormalized -1.608\ntranspose(2,1) 5\nalias changed storage[1] 99\nchannel mean 0.400 wrong trailing mean 0.300\npermutation preserved values true\n"
+    },
+    {
+      "file": "resampling.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "resampling"
+      ],
+      "sha256": "b88d25936451fb7dc255296ca0920bb2c5bbeea080a5c7fc2878b3f1b604d7cd",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "nearest mean 0.000 area mean 0.500\nhalf-pixel source x 0.500\nresized 640 480 padding 0 80\nmodel box 100.000 130.000 300.000 280.000\noriginal box 100.000 50.000 300.000 200.000\n"
+    },
+    {
+      "file": "classification_loss.cpp",
+      "standard": "c++20",
+      "lessons": [
+        "classification-loss"
+      ],
+      "sha256": "1955ebece27a53ca60a934f01ef7a32dfd4caea0e904a60730bbacd045b3dd8d",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "binary probability 0.880797 loss 0.126928 gradient -0.119203\ncategorical loss 0.241311\nclass 0 probability 0.039113 gradient 0.039113\nclass 1 probability 0.785597 gradient -0.214403\nclass 2 probability 0.175290 gradient 0.175290\nwrong extreme binary loss 1000.000000\n"
+    },
+    {
+      "file": "activations.cpp",
+      "standard": "c++20",
+      "lessons": [
+        "activations"
+      ],
+      "sha256": "4b3b7dd9b57ce7af30f79de2b03d8d449a12fe940d85b1f7ad99f936502fd274",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "sigmoid 0.119203 derivative 0.104994\ntanh -0.964028 derivative 0.070651\nrelu 0.000000 backward convention 0\nsilu -0.238406 derivative -0.090784\nsilu upstream 3.000000 input gradient -0.272353\nsilu finite difference -0.090784\nleakyrelu -0.200000 derivative convention 0.100000\nelu -0.864665 derivative 0.135335\nsoftplus 0.126928 derivative 0.119203\ngelu tanh approximation -0.045402 derivative -0.086099\nmish -0.252501 derivative -0.108355\n"
+    },
+    {
+      "file": "optimizer_steps.cpp",
+      "standard": "c++20",
+      "lessons": [
+        "optimizers"
+      ],
+      "sha256": "d785995aaf934210d7109109703ce21a672e23e59a4169f70b9cebf010a92ced",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "1 old 4.000000 g 3.000000 m 0.300000 v 0.009000 decay 0.080000 new 3.820000\n2 old 3.820000 g 2.820000 m 0.552000 v 0.016943 decay 0.076400 new 3.643809\n3 old 3.643809 g 2.643809 m 0.761181 v 0.023916 decay 0.072876 new 3.471503\n4 old 3.471503 g 2.471503 m 0.932213 v 0.030001 decay 0.069430 new 3.303167\n5 old 3.303167 g 2.303167 m 1.069309 v 0.035275 decay 0.066063 new 3.138894\n"
+    },
+    {
+      "file": "regression_losses.cpp",
+      "standard": "c++20",
+      "lessons": [
+        "regression-loss"
+      ],
+      "sha256": "046fc6d599db545d5062372b6e588b180074228b529a1e29dbc6105426d7efab",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "residual 3.000000\nmse 9.000000 gradient 6.000000\nmae 3.000000 gradient convention 1.000000\nhuber 4.000000 gradient 2.000000\nsmoothl1 2.000000 gradient 1.000000\nhuber finite difference 2.000000\n"
+    },
+    {
+      "file": "learning_rate.cpp",
+      "standard": "c++20",
+      "lessons": [
+        "learning-rate"
+      ],
+      "sha256": "d10a60a871ce38be2b510f0ee9970dec9454f1e93a7c5d15d69ab2218a47e300",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "0 rate 0.066667 before 4.000000 after 3.800000\n1 rate 0.133333 before 3.800000 after 3.426667\n2 rate 0.200000 before 3.426667 after 2.941333\n3 rate 0.200000 before 2.941333 after 2.553067\n4 rate 0.198098 before 2.553067 after 2.245408\n5 rate 0.192464 before 2.245408 after 2.005711\n6 rate 0.183315 before 2.005711 after 1.821349\n7 rate 0.171004 before 1.821349 after 1.680895\n8 rate 0.156001 before 1.680895 after 1.574675\n9 rate 0.138886 before 1.574675 after 1.494861\n10 rate 0.120314 before 1.494861 after 1.435322\n11 rate 0.101000 before 1.435322 after 1.391354\n12 rate 0.081686 before 1.391354 after 1.359386\n13 rate 0.063114 before 1.359386 after 1.336704\n14 rate 0.045999 before 1.336704 after 1.321216\n15 rate 0.030996 before 1.321216 after 1.311259\n16 rate 0.018685 before 1.311259 after 1.305444\n17 rate 0.009536 before 1.305444 after 1.302531\n18 rate 0.003902 before 1.302531 after 1.301350\n19 rate 0.002000 before 1.301350 after 1.300748\n"
+    },
+    {
+      "file": "ownership_handles.cpp",
+      "standard": "c++20",
+      "lessons": [
+        "ownership-handles"
+      ],
+      "sha256": "d6e57731bb53ea2eeea4a36e8b61dce84af19b4dc8ae1e8d0b24e39e68e25d86",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "acquire 7\nsource empty 1 borrow 7\nreturn 7\ndestroy 7\nacquire 8\nowners 2\nlocked 8\ndestroy 8\nexpired 1\nnode destroyed\nnode destroyed\n"
+    },
+    {
+      "file": "member_construction.cpp",
+      "standard": "c++20",
+      "lessons": [
+        "member-construction"
+      ],
+      "sha256": "45bddcbac1c0b8ad70520be3bb435be13be93a49bab286ce7b6f5e85aa607682",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "construct input\nconstruct output\nbody width 640\ndelegating body\ndevice body\ndestroy output\ndestroy input\n"
+    },
+    {
+      "file": "frame_pool.cpp",
+      "standard": "c++20",
+      "lessons": [
+        "ownership-handles"
+      ],
+      "sha256": "5573364422ff4f4eff838f2d63faea318cc62fecc13b1e5b58e018d7dc95e161",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "slots 0 1 full -1\nreturns 3 all free\n"
+    },
+    {
+      "file": "function_choices.cpp",
+      "standard": "c++20",
+      "lessons": [
+        "function-choices"
+      ],
+      "sha256": "7abb26cc233f1bd6532719e80288a4568628d64631fd30a0f038316529d0b6f5",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "int\ndouble\ntext\nrepeat 7 times 2\nsnapshot 5 live 9\ncounter 1\ncounter 2\nsource empty 1 task 42\n"
+    },
+    {
+      "file": "vector_lifetime.cpp",
+      "standard": "c++20",
+      "lessons": [
+        "vector-lifetime"
+      ],
+      "sha256": "3a70bcef47d39be61b61197890b529fe2153daa9d8061c430a8da20965760b67",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "reserved, size 0\nstable first 10\nreacquired 10\n10 20 7 7 \nafter erase 20\ncleared size 0\n"
+    },
+    {
+      "file": "image_invariant.cpp",
+      "standard": "c++20",
+      "lessons": [
+        "member-construction"
+      ],
+      "sha256": "481d0c82e21d74a56b22a1ee576371c7237407ea904b145133e4902dd76d2979",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "extent 44 last pixel 41\ninvalid dimensions, pitch, allocation and overflow rejected\n"
+    },
+    {
+      "file": "search_boundary.cpp",
+      "standard": "c++20",
+      "lessons": [
+        "search-boundary"
+      ],
+      "sha256": "14194498e1a77f8beb4ff49227a34ec942503e44eef500208fd12ce0c7a6273c",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "5 -> 0 value 10\n20 -> 1 value 20\n21 -> 3 value 40\n80 -> 5 end\nchecked 420 cases\n"
+    },
+    {
+      "file": "equal_range_count.cpp",
+      "standard": "c++20",
+      "lessons": [
+        "search-boundary"
+      ],
+      "sha256": "e7f11d06bc870c4aee9e3eeac3a333f3712a68b0baf78fb504319cca3d3ddfc2",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "5 range [0,0) count 0\n20 range [1,4) count 3\n30 range [4,4) count 0\n50 range [5,5) count 0\nchecked 420 ranges\n"
+    },
+    {
+      "file": "window_counts.cpp",
+      "standard": "c++20",
+      "lessons": [
+        "timestamp-window"
+      ],
+      "sha256": "b700b38d3a9f23fb01a6300d3a7291dc8b2fdee195c1c97713d9e2707a67462e",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "1 2 3 3 2 \nchecked 5465 windows\n"
+    },
+    {
+      "file": "top_k.cpp",
+      "standard": "c++20",
+      "lessons": [
+        "top-k-selection"
+      ],
+      "sha256": "251bc00e7ced270e0feb80219cc7b21142fdbc32bc5fa4a78152ef15392872b2",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "9 9 8 \nchecked 8201 selections\n"
+    },
+    {
+      "file": "bounded_ring.cpp",
+      "standard": "c++20",
+      "lessons": [
+        "bounded-ring"
+      ],
+      "sha256": "acb7d908695bff34f3438899699549b6da0403bdffef0029385cfbe0c8669ccf",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "full accepts 0\npop 10\n20 30 40 \nchecked 49152 queue operations\n"
+    },
+    {
+      "file": "detection_reduce.cpp",
+      "standard": "c++20",
+      "lessons": [
+        "detection-reduce"
+      ],
+      "sha256": "4d0b58b09fc88c1a252ecba6b911735d98af8376724aa07420e038e19162bfa8",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "1 90 1\n2 95 2\nchecked 1365 reductions\n"
+    },
+    {
+      "file": "optional_view.cpp",
+      "standard": "c++20",
+      "lessons": [
+        "optional-view"
+      ],
+      "sha256": "f3dfd4ee0bed04844807e95f6e40d0faec719b48357b96b543009a9906e8c72d",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "[0] 0\n[255] 255\n[256] invalid\n[12x] invalid\n[] invalid\nCam\nchecked 1000 numbers\n"
+    },
+    {
+      "file": "template_forward.cpp",
+      "standard": "c++20",
+      "lessons": [
+        "template-forward"
+      ],
+      "sha256": "7bbf978547ca070724ffb18928f773f182ffb24578e1e939932581d6c4e3064d",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "mutable lvalue\nconst lvalue\nrvalue\nextent 3\n"
+    },
+    {
+      "file": "template_contracts.cpp",
+      "standard": "c++20",
+      "lessons": [
+        "template-forward"
+      ],
+      "sha256": "8e28bec0dcd47c707370f9f2363ecf971f5835028ba02abf533e051024127e83",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "dependent 7 sfinae 1 2\ncapacity 4 square 25 generic 6\n"
+    },
+    {
+      "file": "timestamp_matching.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "merge-intervals"
+      ],
+      "sha256": "804b46d842b64a7ec9c4d02eae6aa3b63c5399f8cffbab86d2cf3ba5eef15d2b",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "0 -> 4\n5 -> 6\n256 oracle comparisons; duplicates checked\n"
+    },
+    {
+      "file": "merge_intervals.cpp",
+      "standard": "c++20",
+      "lessons": [
+        "merge-intervals"
+      ],
+      "sha256": "7d35c620eec9882624801b6223cf79aa483aeff276a33e6b9c493237e83862f9",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "[1,8) [10,12) \nchecked 3375 interval sets\n"
+    },
+    {
+      "file": "bfs_distances.cpp",
+      "standard": "c++20",
+      "lessons": [
+        "bfs-distances"
+      ],
+      "sha256": "08aed88500b64d0c2af0ada97ea67bb62737aead8c54bf1636b41a5e3e1ccdc5",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "0 1 1 2 -1 \nchecked 16384 graph sources\n"
+    },
+    {
+      "file": "sensor_bits.cpp",
+      "standard": "c++20",
+      "lessons": [
+        "sensor-bits"
+      ],
+      "sha256": "ae9665ea2aae1a85fdea0df665c74da629de692d0f7f504d5a5122f55ff5b53f",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "raw 3996 signed -100\nchecked 4096 signed fields\n"
+    },
+    {
+      "file": "dp_paths.cpp",
+      "standard": "c++20",
+      "lessons": [
+        "dp-paths"
+      ],
+      "sha256": "588fdeea51153a18520748970dd9d59d1c314edd0ff3c491f2dd16dc8aee52ac",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "paths around center 2\nchecked 512 obstacle grids\n"
+    },
+    {
+      "file": "dependency_order.cpp",
+      "standard": "c++20",
+      "lessons": [
+        "dependency-order"
+      ],
+      "sha256": "dbde35e2e5c2e91e33e9111164fed506cab469d7952ab82f31755400bc88c117",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "0 1 2 3 \ncycle accepted 0\nchecked 4096 dependency graphs\n"
+    },
+    {
+      "file": "initialization_types.cpp",
+      "standard": "c++20",
+      "lessons": [
+        "initialization-types"
+      ],
+      "sha256": "e48e00d2814cd249a628cd22dc5a90a09d77ce356eb19acfab9ac33b5ae6d066",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "source 9 copy 8\nparen size 3 brace size 2\nzero 0\n"
+    },
+    {
+      "file": "constexpr_traits.cpp",
+      "standard": "c++20",
+      "lessons": [
+        "constexpr-traits"
+      ],
+      "sha256": "f8362edd88b072784ca83b9cf65d765d01a559240be3649f507c2fc95a33adcd",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "constant 49 runtime 9\nzero 1 text 0\n"
+    },
+    {
+      "file": "iterator_erase.cpp",
+      "standard": "c++20",
+      "lessons": [
+        "iterator-erase"
+      ],
+      "sha256": "c861d0e0ce3a52aa68903bfb34ba77039c9994994dba5154cc3f8757180b8dc9",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "size before erase 5 retained 3\n3 0 5 \nchecked 1093 filters\n"
+    },
+    {
+      "file": "strategy_pipeline.cpp",
+      "standard": "c++20",
+      "lessons": [
+        "strategy-pipeline"
+      ],
+      "sha256": "f965af4e26f4b9d54f30f2ed00d9f94493c8eaed19cab67815711099c7ec7a64",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "accepted 1\nfake calls 1 frame 42\nchecked 5 thresholds\n"
+    },
+    {
+      "file": "layout_compare.cpp",
+      "standard": "c++20",
+      "lessons": [
+        "layout-compare"
+      ],
+      "sha256": "e2e0fd25a2d4e48f4b644ac0d5d7c4805088a689bc153d771d921dc4100b4a1a",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "AoS 6 SoA 6\nchecked 257 sizes\n"
+    },
+    {
+      "file": "library_contracts.cpp",
+      "standard": "c++20",
+      "lessons": [
+        "iterator-erase"
+      ],
+      "sha256": "06975f4c0b4b2c3cb76a1fe4f728cf0745bf5844a5a9b1f2a046d442a81d6d26",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "result missing\nfiltered squares 20 span 20 view 42\nlist 7 first key 1 saved 10\nmilliseconds 1\n"
+    },
+    {
+      "file": "validate_commit.cpp",
+      "standard": "c++20",
+      "lessons": [
+        "validate-commit"
+      ],
+      "sha256": "ee6fcae297b4511bb13da184c6f0db00a84043da41d1886e5cc21732cb62008a",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "invalid accepted 0 width 640\nvalid accepted 1 width 1280\nchecked 25 updates\n"
+    },
+    {
+      "file": "aligned_lifetime.cpp",
+      "standard": "c++20",
+      "lessons": [
+        "aligned-lifetime"
+      ],
+      "sha256": "81dc6022d4772bd20289760e65adb6ef17ec27a00d19789af1ece74076ecbe04",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "construct 7\ndestroy 7\nconstruct 9\ndestroy 9\ntwo lifetimes, one storage region\n"
+    },
+    {
+      "file": "build_boundary.cpp",
+      "standard": "c++20",
+      "lessons": [
+        "build-boundary"
+      ],
+      "sha256": "04add0edc3198b8e7959a8dd0d244c205cad8302e275eb8f02f64aa7a467daf7",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "80\n"
+    },
+    {
+      "file": "queue_shutdown_model.cpp",
+      "standard": "c++20",
+      "lessons": [
+        "queue-shutdown"
+      ],
+      "sha256": "5eb5bd57857ca339d7be3f149a64ada61159bcd136c0992201871db39c90d1af",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "7 8 drained 1\n"
+    },
+    {
+      "file": "publication_model.cpp",
+      "standard": "c++20",
+      "lessons": [
+        "atomic-publication"
+      ],
+      "sha256": "6ec9af88a55fabaef8dbbac41b336d91ea08869f0d42c740b448e89fabbb63fc",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "write -> release -> observing acquire -> read\nlegal proof orderings 1\n"
+    },
+    {
+      "file": "async_owner_model.cpp",
+      "standard": "c++20",
+      "lessons": [
+        "async-ownership"
+      ],
+      "sha256": "e9b29aeee5aa50fd4781345c55d0c70c9a8992119675f9421c4be7d9983f35af",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "caller empty 1\ntask result 42\n"
+    },
+    {
+      "file": "multiple_inheritance.cpp",
+      "standard": "c++20",
+      "lessons": [
+        "multiple-inheritance"
+      ],
+      "sha256": "ed5f290cbbca9d97149eb8ac9c12011af931178dfaab76afecce873575370c40",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "rig shared base 1\nfailed pointer cast is null\n"
+    },
+    {
+      "file": "review_regression.cpp",
+      "standard": "c++20",
+      "lessons": [
+        "review-regression"
+      ],
+      "sha256": "8b58ed6b09c56bbfb04512eb515765a9fe4375b499e108a657f41cff29216cf4",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "wrong packed offset 6 fixed 8\nchecked 1120 coordinates\n"
+    },
+    {
+      "file": "c_linkage.cpp",
+      "standard": "c++20",
+      "lessons": [
+        "c-linkage"
+      ],
+      "sha256": "2c45e3173c7f3a37c96cb38649a89927cd51013b8e4a20b46c91807ecf234611",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "C linkage result 42\n"
+    },
+    {
+      "file": "optimizer_contract.cpp",
+      "standard": "c++20",
+      "lessons": [
+        "optimizer-contract"
+      ],
+      "sha256": "da67a20e112e1be51071f7b75a86f333f7fe49548dbf8f983fe90d95db04deb8",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "checked 1001 bounded sums\n"
+    },
+    {
+      "file": "build_target_model.cpp",
+      "standard": "c++20",
+      "lessons": [
+        "build-targets"
+      ],
+      "sha256": "11f882c76581428a250aa5b592358805675d728f52659a1db1702b1e97ce3e77",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "host adapter -> core: 100\n"
+    },
+    {
+      "file": "contention_model.cpp",
+      "standard": "c++20",
+      "lessons": [
+        "contention-reclamation"
+      ],
+      "sha256": "4fe7c4b065d461cc2dadad61b384b2357cfd9b95f03863b50618c3f770fe5111",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "result 4000 shared updates 4000 merge inputs 4\n"
+    },
+    {
+      "file": "backprop.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "backprop"
+      ],
+      "sha256": "d8af3b99b97a9d60019cf9d148a2cae511078566638e14fdcb7c55ed51c57f3e",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "forward z1 0.700000\nforward a1 (relu) 0.700000\nforward z2 0.660000\nloss 0.057800\ngrad dL/dz2 -0.340000\ngrad dL/dw2 -0.238000\ngrad dL/db2 -0.340000\ngrad dL/da1 -0.272000\ngrad dL/dz1 (thru relu) -0.272000\ngrad dL/dw1 -0.544000\ngrad dL/db1 -0.272000\ngrad dL/dx  -0.136000\nfinite-diff dL/dw1 -0.544000\nanalytic vs finite-diff error 0.000000\ngradient L2 norm 0.736318\nclip scale 1.000000\ndL/dw1 after clip -0.544000\ngradient after 10 sigmoid-slope multiplications 0.000001\n"
+    },
+    {
+      "file": "normalization.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "normalization"
+      ],
+      "sha256": "d15f3a9d68e7998157f6fb90f500aa51714dd4fec5f9ded2970ca8d621cd0034",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "=== BatchNorm ===\nchannel 0 mean 3.000000 var 4.000000\n  sample 0 normed -0.999999 out -0.999999\n  sample 1 normed 0.999999 out 0.999999\nchannel 1 mean 4.000000 var 4.000000\n  sample 0 normed -0.999999 out -0.999999\n  sample 1 normed 0.999999 out 0.999999\nchannel 2 mean 5.000000 var 4.000000\n  sample 0 normed -0.999999 out -0.999999\n  sample 1 normed 0.999999 out 0.999999\nchannel 3 mean 6.000000 var 4.000000\n  sample 0 normed -0.999999 out -0.999999\n  sample 1 normed 0.999999 out 0.999999\n=== LayerNorm ===\nsample 0 mean 2.500000 var 1.250000\n  channel 0 normed -1.341635 out -1.341635\n  channel 1 normed -0.447212 out -0.447212\n  channel 2 normed 0.447212 out 0.447212\n  channel 3 normed 1.341635 out 1.341635\nsample 1 mean 6.500000 var 1.250000\n  channel 0 normed -1.341635 out -1.341635\n  channel 1 normed -0.447212 out -0.447212\n  channel 2 normed 0.447212 out 0.447212\n  channel 3 normed 1.341635 out 1.341635\n=== GroupNorm (G=2) ===\nsample 0 group 0 mean 1.500000 var 0.250000\n  channel 0 normed -0.999980 out -0.999980\n  channel 1 normed 0.999980 out 0.999980\nsample 0 group 1 mean 3.500000 var 0.250000\n  channel 2 normed -0.999980 out -0.999980\n  channel 3 normed 0.999980 out 0.999980\nsample 1 group 0 mean 5.500000 var 0.250000\n  channel 0 normed -0.999980 out -0.999980\n  channel 1 normed 0.999980 out 0.999980\nsample 1 group 1 mean 7.500000 var 0.250000\n  channel 2 normed -0.999980 out -0.999980\n  channel 3 normed 0.999980 out 0.999980\n=== RMSNorm ===\nsample 0 rms 2.738615\n  channel 0 normed 0.365148 out 0.365148\n  channel 1 normed 0.730296 out 0.730296\n  channel 2 normed 1.095444 out 1.095444\n  channel 3 normed 1.460593 out 1.460593\nsample 1 rms 6.595454\n  channel 0 normed 0.758098 out 0.758098\n  channel 1 normed 0.909718 out 0.909718\n  channel 2 normed 1.061337 out 1.061337\n  channel 3 normed 1.212957 out 1.212957\n"
+    },
+    {
+      "file": "regularization.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "regularization"
+      ],
+      "sha256": "c6c4cf0a422a7cd265f852d9e0a77915390b3766abee1e9c7dacce6c8594fda1",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "=== L2 weight decay (adds lambda*w to gradient) ===\nw[0] 0.500000 data_grad 0.300000 reg_grad 0.305000 updated 0.496950\nw[1] -1.200000 data_grad -0.100000 reg_grad -0.112000 updated -1.198880\nw[2] 0.000000 data_grad 0.400000 reg_grad 0.400000 updated -0.004000\nw[3] 2.300000 data_grad -0.800000 reg_grad -0.777000 updated 2.307770\n=== L1 penalty (adds lambda*sign(w) to gradient) ===\nw[0] 0.500000 l1_grad 0.305000\nw[1] -1.200000 l1_grad -0.105000\nw[2] 0.000000 l1_grad 0.400000\nw[3] 2.300000 l1_grad -0.795000\n=== Dropout (p_drop=0.5, inverted scaling) ===\ntraining (mask and scale by 1/keep):\n  act[0] 1.000000 keep 1 out 2.000000\n  act[1] -0.500000 keep 0 out 0.000000\n  act[2] 2.300000 keep 1 out 4.600000\n  act[3] 0.000000 keep 0 out 0.000000\n  act[4] -1.100000 keep 1 out -2.200000\n  act[5] 0.800000 keep 0 out 0.000000\ninference (no dropout, identity):\n  act[0] 1.000000\n  act[1] -0.500000\n  act[2] 2.300000\n  act[3] 0.000000\n  act[4] -1.100000\n  act[5] 0.800000\n=== Overfitting indicator ===\nepoch 0 train 0.900000 val 0.950000\nepoch 1 train 0.600000 val 0.650000\nepoch 2 train 0.400000 val 0.500000\nepoch 3 train 0.250000 val 0.520000 [overfit!]\nepoch 4 train 0.150000 val 0.580000 [overfit!]\nepoch 5 train 0.080000 val 0.670000 [overfit!]\nbest epoch 2 val_loss 0.500000\n"
+    },
+    {
+      "file": "ml_workflow.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "ml-learning-setup"
+      ],
+      "sha256": "9e226b2d1ecff2f4277301a72080d89a00dd733a2c0ecf7abfaf55b24c5ab36d",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "Initial model: w = 0.500000, b = 0.000000\nEpoch 0 Batch MSE loss: 25.175000\nGradients: dL/dw = -27.350000, dL/db = -9.500000\nAfter update: w = 1.867500, b = 0.475000\nVal sample (x=2.5, y=6.0) pred: 5.143750, loss: 0.733164\n"
+    },
+    {
+      "file": "weight_init.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "weight-init"
+      ],
+      "sha256": "20d8eaf1ed9e2bfcf130e046c4a80b4ada597a669b581ca48a309f39d1de4853",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "Layer dimensions: fan_in = 512, fan_out = 256\nXavier / Glorot (tanh / sigmoid):\n  Normal std: 0.051031\n  Uniform limit: +/- 0.088388\nHe / Kaiming (ReLU):\n  Normal std: 0.062500\n  Uniform limit: +/- 0.108253\nVerification He std: 0.062500\n"
+    },
+    {
+      "file": "residual_blocks.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "residual-blocks"
+      ],
+      "sha256": "7df35bcea262ab36369b28323f3a96871038424a99d714796d9be73894f68cef",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "Input x: 1.200000\nBranch F(x): 0.840000\nSum (F(x) + x): 2.040000\nOutput y: 2.040000\nGradient via branch: 0.700000\nGradient via identity skip: 1.000000\nTotal dL/dx: 1.700000\nZero-branch total grad highway: 1.000000\n"
+    },
+    {
+      "file": "feature_pyramids.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "feature-pyramids"
+      ],
+      "sha256": "73bb4d0e8ce92b12b80f3534d50faf6f21b45b15760f6428dbacbafae24f88e4",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "P5 (size 2, stride 32):\n  5.000000  10.000000\nP4 (size 4, stride 16):\n  5.500000  6.000000  11.500000  12.000000\nP3 (size 8, stride 8):\n  5.550000  5.600000  6.150000  6.200000  11.750000  11.800000  12.350000  12.400000\n"
+    },
+    {
+      "file": "anchor_decode.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "anchor-decode"
+      ],
+      "sha256": "e2f59159c516054ea8adf70d729dcb11a266b986bf23b6da42ad7c833fd1dab8",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "Grid cell: (4, 3), Stride: 16.000000\nDecoded corner coordinates (x1, y1, x2, y2):\n  x1: 40.000000, y1: 40.000000\n  x2: 104.000000, y2: 72.000000\nDecoded center: (72.000000, 56.000000)\nDecoded size: (64.000000, 32.000000)\n"
+    },
+    {
+      "file": "nms_suppression.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "nms-suppression"
+      ],
+      "sha256": "4893232445df37d1228ca3149921a1146a89622726a92f7988591f761e6c077c",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "IoU between Box 1 and duplicate Box 2: 0.8948\nIoU between Box 1 and separate Box 4: 0.0000\nInput proposals: 4\nKept detections after NMS (threshold 0.5000):\n  Box 1 (score: 0.9200) [100.0000, 100.0000, 200.0000, 200.0000]\n  Box 4 (score: 0.8800) [300.0000, 300.0000, 400.0000, 400.0000]\n"
+    },
+    {
+      "file": "segmentation_unet.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "segmentation-unet"
+      ],
+      "sha256": "163d40619e9144107455474d46814ef3ff39d073870d0bec44a3bbdbc32ece51",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "Pixel predictions vs targets:\n  Pixel 0: pred=0.900250 (target=1.000000)\n  Pixel 1: pred=0.689974 (target=1.000000)\n  Pixel 2: pred=0.182426 (target=0.000000)\n  Pixel 3: pred=0.047426 (target=0.000000)\nBCE loss: 0.181546\nDice coefficient: 0.832562 (Dice loss: 0.167438)\nCombined segmentation loss: 0.174492\n"
+    },
+    {
+      "file": "vision_attention.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "vision-attention"
+      ],
+      "sha256": "0eeb534ae7f5be56dc7bcbe113161ea9bb24457892aa0b75ef8aa76543027198",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "Attention weights matrix A (rows sum to 1.0):\n  Token 0: [ 0.5065 0.1863 0.3072 ] (sum: 1.0000)\n  Token 1: [ 0.1863 0.5065 0.3072 ] (sum: 1.0000)\n  Token 2: [ 0.3333 0.3333 0.3333 ] (sum: 1.0000)\nContextualized output tokens (A * V):\n  Out 0: [ 5.0648 3.7265 9.2159 0.0000 ]\n  Out 1: [ 1.8632 10.1296 9.2159 0.0000 ]\n  Out 2: [ 3.3333 6.6667 10.0000 0.0000 ]\n"
+    },
+    {
+      "file": "quantization_int8.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "quantization-int8"
+      ],
+      "sha256": "2e207df193e92ea6467f9117175fbec0541e814368e9813a6a04e28252bed883",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "Dynamic range: [-3.500000, 7.800000]\nQuantization Scale: 0.044314, Zero-Point: -49\nQuantized values and recovery error:\n  Float: -3.500000 -> INT8: -128 -> Recovered: -3.500784 (Err: 0.000784)\n  Float:  0.000000 -> INT8:  -49 -> Recovered:  0.000000 (Err: 0.000000)\n  Float:  1.250000 -> INT8:  -21 -> Recovered:  1.240784 (Err: 0.009216)\n  Float:  7.800000 -> INT8:  127 -> Recovered:  7.799216 (Err: 0.000784)\nRoot Mean Squared Quantization Error: 0.004641\n"
+    },
+    {
+      "file": "onnx_parity.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "onnx-export-parity"
+      ],
+      "sha256": "45f3bba1b8fbe1b1e76929255b6250a4bb842bd14fc6646cfc90eb535363a92d",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "Unfused pipeline intermediate values:\n  Conv: 3.100000 -> BN: 0.599999 -> ReLU: 0.599999\nFused operator weights:\n  w_fused: 1.499995, b_fused: -2.999989\n  Fused result: 0.599999\nDiscrepancy (Parity check): 0.000000\n"
+    },
+    {
+      "file": "letterbox_alignment.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "letterbox-alignment"
+      ],
+      "sha256": "65d234068ef1f960ca7f2fa476a63079832372caf1af66cb9ae2946300793cd8",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "scales 0.998440 0.997912\npadding 0 81 0 81\nmapped x1 y1 99.843994 130.895616\nroundtrip error 0.000000\n"
+    },
+    {
+      "file": "eval_metrics.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "precision-recall-map"
+      ],
+      "sha256": "e2123e1e9c5b88944b44773ac4d0adaf04d8273433d4e6c26e32ad8aa0d45620",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "Rank | Score  | Result | Precision | Recall\n-----|--------|--------|-----------|-------\n   1 | 0.9500 |   TP   |    1.0000 | 0.2500\n   2 | 0.8800 |   TP   |    1.0000 | 0.5000\n   3 | 0.7200 |   FP   |    0.6667 | 0.5000\n   4 | 0.6500 |   TP   |    0.7500 | 0.7500\n   5 | 0.4000 |   FP   |    0.6000 | 0.7500\nMonotonic envelope AP: 0.6875 (Max possible recall achieved: 0.7500)\n"
+    },
+    {
+      "file": "temporal_smoothing.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "temporal-smoothing"
+      ],
+      "sha256": "750475376bb55b40ae26ce4fc3003bae80670f05f4d305763aaee0d5d7680f1e",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "Frame | Raw Score | Smoothed EMA | Alarm Active?\n------|-----------|--------------|--------------\n    0 |    0.1000 |       0.0350 |   Normal  \n    1 |    0.1200 |       0.0648 |   Normal  \n    2 |    0.0800 |       0.0701 |   Normal  \n    3 |    0.9500 |       0.3781 |   Normal  \n    4 |    0.1500 |       0.2982 |   Normal  \n    5 |    0.1000 |       0.2289 |   Normal  \n    6 |    0.8800 |       0.4568 |   Normal  \n    7 |    0.9200 |       0.6189 |   Normal  \n    8 |    0.9500 |       0.7348 |   ALARM!  \n    9 |    0.9300 |       0.8031 |   ALARM!  \n   10 |    0.9000 |       0.8370 |   ALARM!  \n   11 |    0.3000 |       0.6491 |   ALARM!  \n   12 |    0.2000 |       0.4919 |   ALARM!  \nSynthetic sequence policy check: YES\n"
+    },
+    {
+      "file": "distillation.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "knowledge-distillation"
+      ],
+      "sha256": "7db686a2d90e418f9d791e78d56944bbe353e55f2683e4169e9b79e9428002bc",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "Teacher soft probabilities (T=3.0):\n  Class 0: 0.652925\n  Class 1: 0.283760\n  Class 2: 0.063315\nStudent soft probabilities (T=3.0):\n  Class 0: 0.483397\n  Class 1: 0.313407\n  Class 2: 0.203196\nHard CE loss (T=1.0): 0.297735\nDistillation loss (T^2 * KL): 0.848321\nTotal blended loss: 0.683145\n"
+    },
+    {
+      "file": "probability_learning.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "probability-learning"
+      ],
+      "sha256": "6c38e9767e8612f7bc3b8e751a7e9da25909dc6ea74b3af701640352b2e15865",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "posterior 0.083333\nlikelihood 0.128000\nentropy 0.693147\ncross_entropy 0.916291\nKL 0.223144\n"
+    },
+    {
+      "file": "sampling_batches.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "sampling-batches"
+      ],
+      "sha256": "650ed0f9a6baf3a491727907a7f1c8eea57ccb46754f694d3dc4cb757c6c5878",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "minority probability 0.500000\nuseful tokens 10\npadded slots 15\nutilization 0.666667\n"
+    },
+    {
+      "file": "dataset_integrity.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "dataset-integrity"
+      ],
+      "sha256": "95b4816f87c2c56dc045f13ed1900ace6c8d4f32c3660cb23ca63db0b3328e90",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "leaked groups before 2\nafter 0\n"
+    },
+    {
+      "file": "classical_baselines.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "classical-baselines"
+      ],
+      "sha256": "c102f45c7a82867ea91cd0e5851c6579dbca779bdecda9879da7f83a8f55f723",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "slope 2.000000\nintercept 0.000000\nlinear 3.600000\n1NN 4.000000\n"
+    },
+    {
+      "file": "gradient_debugging.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "gradient-debugging"
+      ],
+      "sha256": "dd15451acf20baf040c0d5c802c88a9a9809eb59119b2d2b9907332b8674cb1e",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "y 3.000000\ndx 4.500000\ndw 6.000000\nfinite dx 4.500000\nfinite dw 6.000000\nclipped joint norm 1.000000\n"
+    },
+    {
+      "file": "network_anatomy.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "network-anatomy"
+      ],
+      "sha256": "d1012e7f1200b33a3026ed26b07cc8aa74156b64048d9238e7640105f056412b",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "C3 shape 1 64 32 32 bytes 262144\nC4 shape 1 128 16 16 bytes 131072\nC5 shape 1 256 8 8 bytes 65536\ntap bytes 458752\nhead values 9408\n"
+    },
+    {
+      "file": "cnn_families.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "cnn-families"
+      ],
+      "sha256": "d7987f90fb307343424a0750ea15074d26a9a527d88d57892a37ed9e759bd60c",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "dense parameters 4608\nseparable parameters 656\ndense MACs 4718592\nseparable MACs 671744\nMAC ratio 7.024390\n"
+    },
+    {
+      "file": "training_resume.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "training-resume"
+      ],
+      "sha256": "1b735df556d56e81af8413eb2a6e6ac2ad41de4aaf8b1e1964be0009a540fcbd",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "full 3.106447\nresumed 3.106447\nreset momentum 1.897124\nsample mean 3.000000\nmean of batch means 2.500000\n"
+    },
+    {
+      "file": "learning_without_labels.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "learning-without-labels"
+      ],
+      "sha256": "c8bc42b88c7f49217067403fa9edc7c017202a17d903df3457e7a097d68e5c99",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "pseudo label 1\npseudo label 0\naccepted 2\nQ target 4.700000\nQ updated 1.370000\n"
+    },
+    {
+      "file": "voice_generative.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "voice-generative"
+      ],
+      "sha256": "b185a55dbf2b75a3c8ab0358353bbad99910a828b76116be3b753897aad0cf74",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "probability 0.665241\nprobability 0.244728\nprobability 0.090031\ntop-p count 2\nretained probability 0.731059\nretained probability 0.268941\nKV bytes 4096\n"
+    },
+    {
+      "file": "probability_uncertainty.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "probability-uncertainty"
+      ],
+      "sha256": "4c0d4845986102a908edcec24610a894c5890d2aa75a064316691f47a5742a21",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "population_cov 1.333333 sample_cov 2.000000\nrow_variance 0.250000 session_variance 0.500000\nzero_mass_ce 0.000000 unsupported_is_infinite 1\n"
+    },
+    {
+      "file": "epoch_accumulation.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "epoch-accumulation"
+      ],
+      "sha256": "a9fc51b0126501e5219b18e2adf1918ef63241c7793465afb29f952f2d0c1970",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "seen 10 updates 2\nw 0.240882 b 0.029463\ninference_x11 2.679167\n"
+    },
+    {
+      "file": "annotation_audit.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "annotation-audit"
+      ],
+      "sha256": "5b6ce6f924fcfe2c7122052716578cc8c01b7f8b6a03a5f0a857d5424223804b",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "xyxy 2 1 6 3\ninvalid_rejected 1 duplicate_pairs 1 repaired 1\n"
+    },
+    {
+      "file": "augmentation_contracts.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "augmentation-contracts"
+      ],
+      "sha256": "7c4f26fc36d12ad251fb52adab2ef8c75e8d8103f01be936c3ef6996aa7c1b56",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "flipped_box 2 1 5 3\nflipped_keypoint_x 4\ncropped_box 0 1 2 3\nmask_area 6 cropped_area 4\nmixup_target 0.250000 0.750000\ncutmix_source_weight 0.750000\n"
+    },
+    {
+      "file": "sampler_verification.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "sampler-verification"
+      ],
+      "sha256": "f325cceb41482ad281e84824ddbeb7beee971a33109c9421bb2b92768b6ea7ed",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "minority_expected 0.500000\nvalid 10 allocated 15\nmasked_mean 5.500000 padded_mean 3.666667\n"
+    },
+    {
+      "file": "classical_model_comparison.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "classical-model-comparison"
+      ],
+      "sha256": "eb6145d19e1cc15aef1a528b251f5b7b0d669a0552aea34b4a7e2c1bf7c0982b",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "nearest_raw 0 nearest_scaled 1\nregression_at_9 25\n"
+    },
+    {
+      "file": "shared_parameter_network.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "shared-parameter-network"
+      ],
+      "sha256": "376782ec37ee96537dd0c8c170760b8723be424e48d0708038dba228bfda4ddf",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "loss 0.021407\nw analytic -0.132847 finite_difference -0.132847\nb analytic -0.121215 finite_difference -0.121215\na analytic -0.086224 finite_difference -0.086224\nc analytic -0.163481 finite_difference -0.163481\nlast_only_is_wrong 1\n"
+    },
+    {
+      "file": "autodiff_paths.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "autodiff-paths"
+      ],
+      "sha256": "bc0d8ce030778d4e4daaab1649ed7fa3c640dc37201afa27a8eb7f99f66956a2",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "J 7 2 / 3 3\nJv 5.000000 0.000000\nVJP 11.000000 1.000000\nfinite_difference 11.000000 1.000000\n"
+    },
+    {
+      "file": "gradient_route_audit.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "gradient-route-audit"
+      ],
+      "sha256": "22f62e138798924bb3c4d14da1f181d03fc46977355d3df1065b82995586273c",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "conv_dx 6 7 -5\nconv_dk 13 21\nmax_pool_dx 0 2 0\navg_pool_dx 0.5 1 0.5\n"
+    },
+    {
+      "file": "activation_contracts.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "activation-contracts"
+      ],
+      "sha256": "3c20adf307d6b7e0d93fe9da099897fd15ef02f520371551d3a394d9bc00ed59",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "hard_sigmoid 0.166667\nhard_swish -0.333333\nslope -0.166667 finite_difference -0.166667\nselu_at_minus1 -1.111331\nprelu_parameter_grad -2.000000\n"
+    },
+    {
+      "file": "loss_contract_audit.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "loss-contract-audit"
+      ],
+      "sha256": "8a1654d1d7c2c480f4f7ea3708f78f97e12207fa4505f0a46e8af6dc9b4778c1",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "weighted_ce 0.693147 sample_mean 1.386294\nfocal 0.043322\nsoft_dice 0.200000\ndisjoint_giou_loss 1.333333\nangular_target_logit 12.237475\n"
+    },
+    {
+      "file": "optimizer_state_audit.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "optimizer-state-audit"
+      ],
+      "sha256": "4ace2eb61e332215c49265f56c31a90af9f070cf1aedd0b14b4aa6664d7b8dec",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "step 1 momentum 0.970000 nesterov 0.943000 adam 0.900000 adamw 0.890000\nstep 2 momentum 0.963000 nesterov 0.956700 adam 0.885548 adamw 0.866648\nstep 3 momentum 0.916700 nesterov 0.875030 adam 0.830604 adamw 0.803037\n"
+    },
+    {
+      "file": "scheduler_replay.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "scheduler-replay"
+      ],
+      "sha256": "b514beaf3227bf58c85dd7099c663f4c0ddb0055be2e2e86ab09a3a763532c0f",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "update 1 lr 0.100000 p 0.980000 q 2.001000\nupdate 2 lr 0.100000 p 0.941000 q 2.002900\nupdate 3 lr 0.100000 p 0.883900 q 2.005610\nupdate 4 lr 0.050000 p 0.846705 q 2.007329\nupdate 5 lr 0.050000 p 0.801229 q 2.009377\nupdate 6 lr 0.050000 p 0.747802 q 2.011720\nupdate 7 lr 0.025000 p 0.717259 q 2.013024\nupdate 8 lr 0.025000 p 0.683021 q 2.014448\nupdate 9 lr 0.025000 p 0.645206 q 2.015979\nupdate 10 lr 0.012500 p 0.624565 q 2.016794\nupdate 11 lr 0.012500 p 0.602237 q 2.017651\nupdate 12 lr 0.012500 p 0.578268 q 2.018548\nresume_error 0.000000\nSWA 3.000000 EMA 2.120000\n"
+    },
+    {
+      "file": "initialization_depth.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "initialization-depth"
+      ],
+      "sha256": "b6e54bac9db1a16c80281b1de8c5301f56a36d7708256dc1c13cb22884933ad5",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "xavier_variance 0.015625 he_variance 0.031250\nideal_layer 1 xavier_q 0.500000 he_q 1.000000\nideal_layer 2 xavier_q 0.250000 he_q 1.000000\nideal_layer 3 xavier_q 0.125000 he_q 1.000000\nideal_layer 4 xavier_q 0.062500 he_q 1.000000\nideal_layer 5 xavier_q 0.031250 he_q 1.000000\nideal_layer 6 xavier_q 0.015625 he_q 1.000000\nmean 1.000000 second_moment 2.500000 variance 1.500000\n"
+    },
+    {
+      "file": "normalization_axes.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "normalization-axes"
+      ],
+      "sha256": "7af64828a3a857d3789dd9bb7277e957a5ae4e78a7c8d26329aeeba9255bbe60",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "mean 2.375000 biased_var 4.078125 running_mean 0.237500 running_var 1.366071\nx 0.000000 train -0.676069 eval 0.296799\nx 0.250000 train -0.552272 eval 0.510695\nx 0.500000 train -0.428476 eval 0.724590\nx 0.750000 train -0.304679 eval 0.938486\nx 4.000000 train 1.304679 eval 3.719128\nx 4.250000 train 1.428476 eval 3.933023\nx 4.500000 train 1.552272 eval 4.146919\nx 4.750000 train 1.676069 eval 4.360814\n"
+    },
+    {
+      "file": "generalization_experiment.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "generalization-experiment"
+      ],
+      "sha256": "5654cabadeee11b09ab14a54620884ca5aeaed38549e48da491e195fffad2633",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "best_epoch 2 stop_epoch 4\ndropout 2 0 6 0\noutput_mean 2.000000 input_mean 2.500000\nL1 0.500000 half_L2 0.650000\n"
+    },
+    {
+      "file": "resize_contracts.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "resize-contracts"
+      ],
+      "sha256": "3d0ee98d2f06d1e5c9f15ab5516d1233ff6cc1d6ecfebadabe4db7bc197188a3",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "half_pixel\n0.000000 0.142857 0.571429 1.000000 0.571429 0.142857 0.000000\n0.100000 0.214286 0.557143 0.900000 0.557143 0.214286 0.100000\n0.500000 0.500000 0.500000 0.500000 0.500000 0.500000 0.500000\n0.900000 0.785714 0.442857 0.100000 0.442857 0.785714 0.900000\n1.000000 0.857143 0.428571 0.000000 0.428571 0.857143 1.000000\ncorners\n0.000000 0.333333 0.666667 1.000000 0.666667 0.333333 0.000000\n0.250000 0.416667 0.583333 0.750000 0.583333 0.416667 0.250000\n0.500000 0.500000 0.500000 0.500000 0.500000 0.500000 0.500000\n0.750000 0.583333 0.416667 0.250000 0.416667 0.583333 0.750000\n1.000000 0.666667 0.333333 0.000000 0.333333 0.666667 1.000000\n"
+    },
+    {
+      "file": "block_ablation.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "block-ablation"
+      ],
+      "sha256": "faded3d2291efcbf735be163dacc4e8b625b74a2ecff0313634d27b79be06152",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "add 1.500000 -1.000000 2.000000 -2.000000\nconcat_channels 8\nfixed_gate 0.500000 -1.000000 1.500000 -2.000000\nresidual_derivative 0.000000\nSPPF_windows 1 5 9 13\n"
+    },
+    {
+      "file": "tiny_perception_graph.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "tiny-perception-graph"
+      ],
+      "sha256": "ffaba61432911e43bb59e59e7a3daeb4b17cac7415442548b0d7e84e8c9e90e6",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "stage 1 C 4 H 16 W 20\nstage 2 C 8 H 8 W 10\nstage 3 C 16 H 4 W 5\nparameters 1745\nlocations 420 class_values 1260 distance_values 1680\ntap_float64_bytes 17920\n"
+    },
+    {
+      "file": "pyramid_paths.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "pyramid-paths"
+      ],
+      "sha256": "f0b0f491155f74fe9a9cdca250e0b1c501926446790fefb4fc5828eb46b65a60",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "weighted 2.333256\ninactive 0.000000\ndouble_size 10 12\ntarget_size 9 11\nadd_channels 4 concat_channels 8\n"
+    },
+    {
+      "file": "detector_contracts.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "detector-contracts"
+      ],
+      "sha256": "aaed2570971092b589d5c1f2055a0be0abf193717e94c7fb9ff3238895ad08de",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "distance_box 4.000000 8.000000 28.000000 24.000000\nexpected_bins 1.900000 pixels 15.200000\nDFL 1.436151\ncenterness 0.408248\nanchor_cxcywh 14.000000 8.000000 16.000000 8.000000\n"
+    },
+    {
+      "file": "detection_operators.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "detection-operators"
+      ],
+      "sha256": "597fa69f2ae2370395ab1e2dc14e3350fbff0065df0deec65b583b64b83c19e6",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "agnostic 0 3\naware 0 2 3\nIoU 0.680672\nmatching 3.100000\n"
+    },
+    {
+      "file": "dense_task_heads.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "dense-task-heads"
+      ],
+      "sha256": "5c13932cd1ec945382729a13a8765cae172555ad884f942325e46678160d190d",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "Dice 0.500000\nvalid_MAE 1.000000\ndown 4 5\nresize_target 7 9\n"
+    },
+    {
+      "file": "cnn_family_contracts.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "cnn-family-contracts"
+      ],
+      "sha256": "9a742a3d4b30ce97cca3e4c335fe0a4d16db99cb3312fd1054ad360a14cae448",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "dense_MAC 18874368\nseparable_MAC 2392064\nratio 7.890411\n"
+    },
+    {
+      "file": "attention_contracts.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "attention-contracts"
+      ],
+      "sha256": "8933d2910f9a057e0909e820be93ab51572e36151a371e5e0166f64790afb124",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "query 0 output 1.000000\nquery 1 output 1.500000\nquery 2 output 2.000000\nquery 3 output 2.500000\nglobal_pairs 256\nwindow_pairs 64\n"
+    },
+    {
+      "file": "sequence_state.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "sequence-state"
+      ],
+      "sha256": "4067994766aaceb473af03c8ca3369cd9fdf3b77f11cfd225512a4f89713fd4f",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "0.000000 0.000000 1\n0.100000 0.393469 0\n0.200000 0.632121 0\n1.200000 0.000000 1\n1.300000 0.393469 0\ncausal 0 3 6 11 16 22 28 34\n"
+    },
+    {
+      "file": "checkpoint_replay.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "checkpoint-replay"
+      ],
+      "sha256": "356b7d174b9bc358b9f2156f53351a1ef412246bd28a9c9a533d36c9123d6d19",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "full 3.106447\nresumed 3.106447\nmissing_momentum 1.897124\nweighted 1.400000\nworker_mean 1.250000\n"
+    },
+    {
+      "file": "reference_evaluation.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "reference-evaluation"
+      ],
+      "sha256": "e2e74a3cf3dfcafae8e5f66bceb4c257b1f2ac979eb499f779b7be82746bb27b",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "AP101 0.834983\nBrier 0.158125\nECE_two_bins 0.087500\nIDF1 0.666667\nMOTA 0.666667\n"
+    },
+    {
+      "file": "learning_signal_lab.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "learning-signal-lab"
+      ],
+      "sha256": "a2d04dc2cb892852a06afa52b2a3c988f2fb14d874a1217e2854d9426288ac41",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "accepted 0 2 3\naudited_precision 0.666667\nQ_nonterminal 1.370000\nQ_terminal 1.100000\n"
+    },
+    {
+      "file": "runtime_parity.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "runtime-parity"
+      ],
+      "sha256": "0a269823edc73177144df4fc8daaf87f4d3050ce305535a42d709078000b3cdf",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "roundtrip 1\nreshape_equal 0\nNHWC_pixel0 0 12\n"
+    },
+    {
+      "file": "quantization_evidence.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "quantization-evidence"
+      ],
+      "sha256": "e53150461525fb997c10b04fb11c11da3b83d8405032c7f2db74f5d8470faf8e",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "-2.000000 -8 -0.800000\n-0.200000 -2 -0.200000\n0.000000 0 0.000000\n0.200000 2 0.200000\n2.000000 7 0.700000\nrange -0.800000 0.700000\n"
+    },
+    {
+      "file": "compression_measurements.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "compression-measurements"
+      ],
+      "sha256": "b5fc45a8e601d962096df5270a0ebbb4249184250fa1c2b60b599a56826420d6",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "dense_weights 2048\nrank8_weights 768\ndense_FP32_bytes 8192\nzeroed_dense_FP32_bytes 8192\nmedian_ms 3\n"
+    },
+    {
+      "file": "voice_token_workflows.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "voice-token-workflows"
+      ],
+      "sha256": "45bf316fbdb6336aa9495bb5d6ed622b37a8aa24cc4573b975ffec460d0012e6",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "CTC 1\nCTC 1 1\nKV_bytes 640\ntop_p 0 1\n"
+    },
+    {
+      "file": "pixel_neighborhoods.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "pixel-neighborhoods"
+      ],
+      "sha256": "f6930a0a8163cbef6bc0f0be1223a30ac37783c3be34db5dae9e9352ea1a9212",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "zero 1 2 2 2 -3\nreplicate 1 2 2 2 1\nreflect101 0 2 2 2 0\ndirect 101606400 separable 29030400\n"
+    },
+    {
+      "file": "edges_and_regions.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "edges-and-regions"
+      ],
+      "sha256": "eeddbafbe6a1a2796284da200b81597ea2234ee8c2e51fead832a297aa7c5273",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "diagonal 3 1\nbridge 2 1\nthreshold 0 0 1\n"
+    },
+    {
+      "file": "features_and_consensus.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "features-and-consensus"
+      ],
+      "sha256": "58cdcb7d2c5519fd926a8f4ba75d835ce50f1c917eec9a8b9fc43acb251051ed",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "Hamming 4\nratio 0.75 0\nratio 0.9 1\nduplicates 0\ntrials 72 2876\nHarris 0\nHarris -4\nHarris 84\n"
+    },
+    {
+      "file": "inverse_image_maps.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "inverse-image-maps"
+      ],
+      "sha256": "425586022284d2f2b64cf228ebf05d92e43f43704fabd163d61b2195c9a0dd60",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "project 3.333333 1.666667\nroundtrip 2.000000 1.000000\nbilinear 12.500000\ninvalid 1\n"
+    },
+    {
+      "file": "motion_and_flow.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "motion-and-flow"
+      ],
+      "sha256": "df995f37be462c3e309ac12a9cea943c2c4d7bed15a5f7f7fb166bb510c6c34f",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "flow 3 2\nedge_underconstrained 1\npixels_per_second 300\n"
+    },
+    {
+      "file": "stereo_and_depth.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "stereo-and-depth"
+      ],
+      "sha256": "f76cb88e5a4394b39f4c89b0d27b4136267809fe29dad64d3f119c5ab2bbb31d",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "disparity 20.000 depth 2.000 sigma 0.050\ndisparity 5.000 depth 8.000 sigma 0.800\nraw320_pixels 20.000\ninvalid_zero 1\n"
+    },
+    {
+      "file": "calibration_and_surround.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "calibration-and-surround"
+      ],
+      "sha256": "9b1dbfec4778b36862a688de4ad3ea70c4fb096b8781be4de59f68ac70af31e7",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "curvature 0.000 u 720.000\ncurvature 0.100 u 781.538\nblend 130.000\ncorrected 100.000\nempty_overlap 1\n"
+    },
+    {
+      "file": "clouds_and_registration.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "clouds-and-registration"
+      ],
+      "sha256": "375d3f4c726694c23a1a32df2dbfacf6a69ebe8860fcfb91be73deff3c2a75fe",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "voxel_indices -1 0 1 2\ntranslation 0.4 -0.2 0.1\nAABB_extent 1 2 3\n"
+    },
+    {
+      "file": "detection_pipeline_contract.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "detection-pipeline-contract"
+      ],
+      "sha256": "43396c62804ab18847b93a7be41ffab3a5647872d42b991ff4ce74610121d88a",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "original 100 50 500 250\nagnostic 0 2\nclass_aware 0 1 2\n"
+    },
+    {
+      "file": "tracking_and_association.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "tracking-and-association"
+      ],
+      "sha256": "bf180ae0c71e3332bb5f89083df6f497b2e6ae6df5513a60b7d6ffb5f09463b9",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "gain 0.800 posterior 11.600 variance 0.800\nassignment cross cost 3.100\ntentative\nconfirmed\ncoasting\nconfirmed\ncoasting\ncoasting\ndeleted\n"
+    },
+    {
+      "file": "fusion_with_uncertainty.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "fusion-with-uncertainty"
+      ],
+      "sha256": "c2b8e61b6f08713cfa363931c526a5680a57a602cdaa47326a961c568feeb5b8",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "independent 11.600 variance 0.800\ndropout 10.000 variance 4.000\nall_missing 1\ninvalid_variance 1\npropagated 11.000\nshared_variance 4.000\n"
+    },
+    {
+      "file": "vectors_and_frames.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "vectors-and-frames"
+      ],
+      "sha256": "7e5819b59568f38959f832adb0cff871720b0cfe05dcf61ee3913de8863d51c5",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "norm 5.000 unit 0.600 0.800\ncross_z 2.000 zero_rejected 1\ndirection 3.000 -1.000 -2.000\npoint 3.500 -1.000 -1.000\n"
+    },
+    {
+      "file": "scene_labels_and_space.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "scene-labels-and-space"
+      ],
+      "sha256": "d2362dfebe40c923da627284db77ce098b0e76d7001f3e6253805cbf0863f3ce",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "class 0 IoU 0.333\nclass 1 IoU 0.667\nclass 2 IoU 0.500\nmIoU 0.500\noccupancy 0.500\nPQ_given_matches 0.467\n"
+    },
+    {
+      "file": "driver_state_over_time.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "driver-state-over-time"
+      ],
+      "sha256": "da240ee2e1d8f01810f04c130343e18c806be1e8ba6916b39f4afba5d9ba4989",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "EAR 0.500\ncoverage 0.833 closed_fraction 0.800\nlongest_known_closure 0.200\ndegenerate_rejected 1\n"
+    },
+    {
+      "file": "probability_and_estimation.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "probability-and-estimation"
+      ],
+      "sha256": "0e60e0c0be322626a264a3eb4ae3dd063445e397b3b971c78541aa3e488eca84",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "posterior 0.153846\npositive_event_impossible 1\nsum_variance 19.000000\ninvalid_covariance 1\nindependent_mean_variance 0.400000\n"
+    },
+    {
+      "file": "matrices_and_poses.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "matrices-and-poses"
+      ],
+      "sha256": "fe8f5c0b99f5fae7a0b369d6161b5e74a213fa1a02fc3ededf7dcd2e6704ff6d",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "translate_rotate 0 2\nrotate_translate 1 1\nroundtrip 1 0\nquaternion_sign_error 0 zero_rejected 1\n"
+    },
+    {
+      "file": "derivatives_and_solvers.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "derivatives-and-solvers"
+      ],
+      "sha256": "3cac972c9d154c3ef0071cb1c6f38213b09417e907794daaafc2438279194e32",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "slope 2 intercept 1\nrank_rejected 1\nalpha 0.25 after4 2.8125\nalpha 0.5 after4 3\nalpha 1 after4 0\nconstrained 2 gradient -2\n"
+    },
+    {
+      "file": "measurements_and_datasheets.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "measurements-and-datasheets"
+      ],
+      "sha256": "fa1daa6845ca81ea2551a3fad6d3b6bcf6fc6927393df59f353faea2bd4ac0c5",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "pressure_kPa 50.00000 sigma_kPa 0.27386\noutside_range 1\nstep_at_tau 0.63212 bandwidth_Hz 7.95775\n"
+    },
+    {
+      "file": "sampling_and_numerics.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "sampling-and-numerics"
+      ],
+      "sha256": "06eb887d4054fce326f2b3ff54177217fa3297ea5f7dbd7dc2aa8d363f60623c",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "alias_agrees 1\nFIR_DC_gain 1\nEuler_dt 0.25 after4 0.0625\nEuler_dt 1.1 after4 2.0736\nh 0.100000 derivative -0.840069 error 0.001402\nh 0.010000 derivative -0.841457 error 0.000014\nh 0.001000 derivative -0.841471 error 0.000000\nsmall_increment_lost 1\n"
+    },
+    {
+      "file": "projective_geometry_and_fitting.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "projective-geometry-and-fitting"
+      ],
+      "sha256": "d5c036d620885839e0eb254b808f9e3ced8ab93fc61747210e23ddc0fda95aee",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "left 20 10 right 0 10\ndepth 2 row_residual 0\ntrials 17 no_inliers_rejected 1\nbehind_camera_rejected 1\n"
+    },
+    {
+      "file": "photons_shutters_and_spectrum.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "photons-shutters-and-spectrum"
+      ],
+      "sha256": "1b946ad9df2296d2f5c5a8199bc7106894c43f77d2063c716ab98237927dac3f",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "signal_e 100.000 SNR 8.944\nsignal_e 400.000 SNR 19.403\nrow_skew_ms 9.990 motion_skew_px 9.990\nexposure_blur_px 2.000\nsaturated 1 stored_charge 500.000\ninvalid_noise 1\n"
+    },
+    {
+      "file": "optics_focus_and_calibration.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "optics-focus-and-calibration"
+      ],
+      "sha256": "595cd782dc81065141d30e6630c7ca3fe1c3986e6dba63df98b54798c3ba905d",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "FOV_deg 77.32\nhyper_mm 3208.00 near_mm 763.81 far_mm 1447.65\nfar_infinite 1 invalid_aperture 1\nprojection_u 380.00 cx_shift_error 5.00\n"
+    },
+    {
+      "file": "conversion_and_sensor_clocks.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "conversion-and-sensor-clocks"
+      ],
+      "sha256": "c10cd75893a28e666e36a8f40b5ebed2124c70b39925ba04b1308a527d76a7eb",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "LSB_mV 0.805664\ncode 2048 reconstructed_V 1.650403\noverrange_clipped 1 invalid_bits 1\nclock_drift_ms 1.200000 motion_m 0.040000\n"
+    },
+    {
+      "file": "range_return_and_doppler.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "range-return-and-doppler"
+      ],
+      "sha256": "799bdc2c0694a1efe9fd5016344197fe210c24e410390d8797a4d3808af562cc",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "optical_range_m 15.000\nultrasound_m 1.715 radar_resolution_m 0.150\nradial_doppler_Hz 5133.333\nphase_period_m 7.500\ntrue_m 2.000 wrapped_m 2.000\ntrue_m 9.500 wrapped_m 2.000\nnegative_time_rejected 1\n"
+    },
+    {
+      "file": "supporting_sensors_and_health.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "supporting-sensors-and-health"
+      ],
+      "sha256": "349bca93707ef8acf0c0d2225713bc8f904c502b6b826a96fa2fbd7965b4c99f",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "current_A 5.000 shunt_W 0.250\nRTD_temperature_C 50.000\nnormal\nhot\nhot\nhot\nnormal\ninvalid_shunt 1\n"
+    },
+    {
+      "file": "inertial_motion_and_drift.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "inertial-motion-and-drift"
+      ],
+      "sha256": "e269b9c09fd4e163914b1a3d4109e29fc0537c8c1f4f8d1da54ae4a46c01a946",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "velocity_error 0.20000 position_error 1.00000\ngyro_angle_error_deg 1.00000\ngravity_leak_m_s2 0.17115\nwheel_distance_m 0.94248 invalid_CPR 1\ndiff_drive_distance 1.10000 turn_rad 0.40000\n"
+    },
+    {
+      "file": "sensor_links_and_bringup.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "sensor-links-and-bringup"
+      ],
+      "sha256": "fadf3f26a8abe0b9e4ac3fc0c8728018e8faf2f41a029ce7f861d451bf45db72",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "premature_start 0\nready_start 1\nactive_payload_Gbps 2.986\nwrite_16bit_MB_s 497.664 one_read_write_MB_s 995.328\nillustrative_20percent_Gbps 3.583\n"
+    },
+    {
+      "file": "characterize_before_tuning.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "characterize-before-tuning"
+      ],
+      "sha256": "1ae1868270a51d36be72f95c9c314c847b85394f2d6c6500ba2429a5dbe85ca5",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "temporal_estimate_DN2 2\nfixed_pattern_cancels 2\nshape_rejected 1\nsignal_DN 200 shot_variance_DN2 400\n"
+    },
+    {
+      "file": "sensor_message_contracts.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "sensor-message-contracts"
+      ],
+      "sha256": "20bee47809bff172bbf1651c76b962aa46e7edf6a85512fdfbba67aa33d49619",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "accept last 10\nsequence last 10\ncontract last 10\naccept last 11\ntime last 11\n"
+    },
+    {
+      "file": "raw_packing_and_corrections.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "raw-packing-and-corrections"
+      ],
+      "sha256": "3cbb3903f8f9fbc15a67ef9269c601e900e0d9e4d5f28cc652951caee22e1153",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "bytes 0 0 128 255 196\nsamples 0 1 512 1023\ncorrected 200 wrong_order 264\ntruncated_rejected 1 overflow_rejected 1\n"
+    },
+    {
+      "file": "color_tone_and_hdr.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "color-tone-and-hdr"
+      ],
+      "sha256": "3fe87da8a76f83cd3e3720dd4efa3e3f51e6c1e3c7c4afbd2271206955e5338c",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "linear 0.20000 0.20000 0.09000\nencoded 0.48453 0.48453 0.33183\nHDR_radiance 0.80000 all_clipped_unknown 1\n"
+    },
+    {
+      "file": "image_quality_and_temporal_tradeoffs.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "image-quality-and-temporal-tradeoffs"
+      ],
+      "sha256": "f4574988a9a24d2088b023480247732c17a004de47ecf58ea5f5156634a02c21",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "unclipped 0.000000 -0.333333 1.333333 1.000000\ntemporal_step 0.250000 0.437500 0.578125\nvariance_factor 0.142857\nPSNR_peak1_dB 20.000000\n"
+    },
+    {
+      "file": "pipeline_contracts_and_budgets.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "pipeline-contracts-and-budgets"
+      ],
+      "sha256": "c52bdf97416717e5ecfddf49a7d366d58661fe6711fa7aa2db13cf7eb71794a6",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "cancel_reclaims_inflight 0\nreuse_before_completion 0\nstale_release 0 new_generation 2\ncancel_before_submit 1\nactive_pool_bytes 49766400\npath_ms 75 slack_ms 25\n"
+    },
+    {
+      "file": "concurrency_and_service_contracts.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "concurrency-and-service-contracts"
+      ],
+      "sha256": "8fea13553f375854965730740decb01c0dd5dcbd2d0365d4716a42bbfac9dcaf",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "invalid_publish 0 revision 1\nvalid_publish 1\nold_revision 1 new_revision 2\nold_completion accept\nwrong_revision request_mismatch\nafter_restart stale_epoch\n"
+    },
+    {
+      "file": "components_with_testable_contracts.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "components-with-testable-contracts"
+      ],
+      "sha256": "7f1788314d2b037e29fe3f93cf6addbbd9f91d3e723bc7e5c8d49cb628732076",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "before_start not_running\ndecision accept\nactive 0 observer_drops 1\nfailure backend_error active 0\nstrict reject\n"
+    },
+    {
+      "file": "reliability_and_observable_recovery.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "reliability-and-observable-recovery"
+      ],
+      "sha256": "7c6320c2b08011a097f680064cf03dd57e7eb01a36ff8a89c839b064cc131c79",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "ready\ndegraded\ndegraded\ndegraded\nready\non_time_valid 3/5 p95_ms 120\nheartbeat_fresh 1 progress_stalled 1\nretry_waits_ms 100 200 400 800 total 1500\n"
+    },
+    {
+      "file": "bits_gates_and_datapaths.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "bits-gates-and-datapaths"
+      ],
+      "sha256": "103704ce1bca27fd576366a509e8837bdffe30342f244d3657bd69fc1f5e55ed",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "signed_count -1 scaled -0.0625\n0 -> 0\n2047 -> 2047\n2048 -> -2048\n4095 -> -1\nfull_adder sum 1 carry 1\nlittle_endian 4660 big_endian 13330\n"
+    },
+    {
+      "file": "instructions_and_pipeline_hazards.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "instructions-and-pipeline-hazards"
+      ],
+      "sha256": "3ff1cd619e83c58b7457ff44e471341b54f2c99bb9d2afefb8a163fb95295a11",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "ideal_cycles 12 modeled_cycles 17\nCPI_with_fill_drain 2.125\nfunctional_ADD_result 17\n"
+    },
+    {
+      "file": "arm_abi_and_ordering.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "arm-abi-and-ordering"
+      ],
+      "sha256": "77b48367aa51111963e5e71561795c932cd4ace74f8330d67c9c16e688506c21",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "scalar_ABI_result 12 preserved_x19 99\nwrite_w_zero_extends_model 3\nscalar_lane_reference 11 22 33 44\n"
+    },
+    {
+      "file": "addresses_translation_and_dma.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "addresses-translation-and-dma"
+      ],
+      "sha256": "bb4c9dddfc15ba86092b2fceed97aec51ddfd0bd3fd5b81dfdd70c7a0a7f4885",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "virtual 0x1234 physical 0x9234 toy_DMA 0xa234\nmissing_rejected 1 permission_rejected 1\n"
+    },
+    {
+      "file": "cache_lines_and_access_patterns.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "cache-lines-and-access-patterns"
+      ],
+      "sha256": "cd5ddf9f919ee82375a0a335bdccba97aa4324b44ed23d9330ad8c8f4c55dfe0",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "one_way_misses 4 two_way_misses 2\n"
+    },
+    {
+      "file": "soc_camera_to_accelerator.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "soc-camera-to-accelerator"
+      ],
+      "sha256": "ecb67eca6a246e2a79a3790e6c91eed0da9fdda489cbfb35a6eb0edcc5ce37a8",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "serial_work_ms 33 stage_limit_groups_s 50\ncombined_ideal_ceiling 40\n"
+    },
+    {
+      "file": "process_memory_and_open_files.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "process-memory-and-open-files"
+      ],
+      "sha256": "2ef27718cee455e9dcfb2f611872194d1f2958174faf9aada03d9f92e4ccdbe0",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "first AB\nduplicate CD\nfresh_open AB shared_offset 4\n"
+    },
+    {
+      "file": "tasks_scheduling_and_inversion.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "tasks-scheduling-and-inversion"
+      ],
+      "sha256": "d8b2f08705c5889397a257c8ff2cf524b4fc632db617ed37fbace903f547495e",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "A finish 6 wait 3\nB finish 4 wait 2\nC finish 5 wait 4\n"
+    },
+    {
+      "file": "syscalls_readiness_and_partial_io.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "syscalls-readiness-and-partial-io"
+      ],
+      "sha256": "af6782e94f3beeaf73274fab55ce295be4877707b01f30909bd6d0ca0be5d11d",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "advanced 2\nretry_same_offset 2\nwait_readiness offset 2\nadvanced 6\ncomplete 1\n"
+    },
+    {
+      "file": "ipc_messages_and_shared_buffers.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "ipc-messages-and-shared-buffers"
+      ],
+      "sha256": "92c6ea928aa39d97d61a88a4329f83faff5692def8e97b246c0b81434abd0dcc",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "payload 65 66 67\ntruncated_rejected 1 oversized_rejected 1\n"
+    },
+    {
+      "file": "diagnostics_script_contracts.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "diagnostics-script-contracts"
+      ],
+      "sha256": "6565cab88823df6a7c77ee8813e7ebec4dafa6a2c51672a3c37a108cd3362f0b",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "publish 0 exit_status 1\nbounded_attempts 3\n"
+    },
+    {
+      "file": "shell_words_and_expansion.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "shell-words-and-expansion"
+      ],
+      "sha256": "235f106cd0e350d3025217255ddd99b308593fe735445b9927cba3141b85d904",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "arg 0 length 4 [tool]\narg 1 length 9 [two words]\narg 2 length 5 [*.log]\narg 3 length 0 []\n"
+    },
+    {
+      "file": "pipelines_redirection_and_jobs.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "pipelines-redirection-and-jobs"
+      ],
+      "sha256": "062567e4adda35d82a4ef3769d4be62b6697cc989b249e80b47d0e1a391071dd",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "2>&1 >out stdout=file stderr=terminal\n>out 2>&1 stdout=file stderr=file\ndefault_status 0 pipefail_status 1\n"
+    },
+    {
+      "file": "scripts_with_cleanup_and_bounds.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "scripts-with-cleanup-and-bounds"
+      ],
+      "sha256": "9b7e9c58a6488ff821d6df5743c10866c508e23f9d3bbc29018de261a03b2972",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "retained_report known-good returned_status 7 cleanup_status 0\npreserved_arguments 4\n"
+    },
+    {
+      "file": "driver_lifetime_and_uapi.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "driver-lifetime-and-uapi"
+      ],
+      "sha256": "755454be8f891cf70266bde08fbc4385d9517a1189c42e5526aeb997ff7655fb",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "accepted 1 state 7\naccepted 0 state 7\naccepted 0 state 7\n"
+    },
+    {
+      "file": "boot_to_userspace.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "boot-to-userspace"
+      ],
+      "sha256": "2f2b00689daab203588c533d5ebed231a03b0cc3aec7a6905ec71588dad50182",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "loader\nhandoff\nkernel\nuserspace\nunknown\n"
+    },
+    {
+      "file": "reproducible_image_contracts.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "reproducible-image-contracts"
+      ],
+      "sha256": "bd6d1351b3efa4e766344af8bd4d19237ec8d7d8542232472bc17f39ca7d15a3",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "boot 1 slot B\nboot 2 slot B\nboot 3 slot A\ntrial B\nconfirmed B\n"
+    },
+    {
+      "file": "kernel_context_and_teardown.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "kernel-context-and-teardown"
+      ],
+      "sha256": "3ec0a33012201caa563d3ec59ce3a46cc78945c573e596df033e10eaed49f8fa",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "stopping active 1 free 0\nstopping active 0 free 1\ntask sleep 1 irq sleep 0 raw_spin sleep 0\n"
+    },
+    {
+      "file": "dma_sharing_and_completion.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "dma-sharing-and-completion"
+      ],
+      "sha256": "a1c2160ef7615fd507996b6d6a5a0995e3181410058cdb68ade3476de1c5cc88",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "dequeue cpu 1\nearly requeue 0\ncompleted requeue 1\nprogram_segments 2 unmap_original_entries 3\n"
+    },
+    {
+      "file": "v4l2_buffer_lifecycle.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "v4l2-buffer-lifecycle"
+      ],
+      "sha256": "ee2e16047f41b00997fceacaf9ab4be864458014b67033e5a7e81091e51c947c",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "bytesused 19 valid 0\nbytesused 20 valid 1\nbytesused 24 valid 1\nbytesused 25 valid 0\nwrap_delta 1\n"
+    },
+    {
+      "file": "orin_camera_to_inference.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "orin-camera-to-inference"
+      ],
+      "sha256": "16567a921c80ef54060ef5d1bac34dcbb299806af58f172ee751c4f194bcab10",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "serial 19.00 ms, ideal 83.33 fps\nserial 27.00 ms, ideal 50.00 fps\nconsumer complete=0 reuse=0\nconsumer complete=1 reuse=1\n"
+    },
+    {
+      "file": "linux_evidence_and_diagnostics.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "linux-evidence-and-diagnostics"
+      ],
+      "sha256": "a4d3bb6a351d1030e383e14efc4644f5c937d6bc88d433d54db904b49c2446a2",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "strace: inspect open result and errno\nperf: sample on-CPU work\nscheduler tracepoints: wake to run\nKASAN: configured debug kernel\nstate hypothesis and measurement point\n"
+    },
+    {
+      "file": "orin_platform_contract.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "orin-platform-contract"
+      ],
+      "sha256": "cfd2530b451d67b51ed91c8e501e6f3b21e47d757281ac41a8a3c4e74bda914f",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "30 fps: 373.248 MB/s\n60 fps: 746.496 MB/s\nbuffer bytes 49766400\n"
+    },
+    {
+      "file": "iq9075_identity_and_engines.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "iq9075-identity-and-engines"
+      ],
+      "sha256": "1bbc162ff3af5409792173a19025193786fdb65f29d07522205979bbc2fbd68c",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "ready=0\nfields complete=1 (values still require evidence)\n"
+    },
+    {
+      "file": "qualcomm_inference_contract.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "qualcomm-inference-contract"
+      ],
+      "sha256": "5a403694d149db38fcedc77fd8ed5ccbd9fde7e63baa76cf425449ad49f3b8b7",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "0.23 -> 130 -> 0.20\n20.00 -> 255 -> 12.70\nCPU 8 ms, partition 10 ms\n"
+    },
+    {
+      "file": "v4h_hardware_responsibilities.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "v4h-hardware-responsibilities"
+      ],
+      "sha256": "fef2f74f87e21a974c86a8614f0055c513a4e652d3e0652bd34959b07a359e6c",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "RGB frame 2764800 bytes\nintermediate roundtrip 5529600 bytes/frame\nextra traffic 165.888 MB/s\nA76: application\nR52 lockstep: qualified real-time role\nISP: image formation\nIMR: geometry\nCNN engine: supported inference\n"
+    },
+    {
+      "file": "v4h_graph_to_target.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "v4h-graph-to-target"
+      ],
+      "sha256": "e52660641d0debcb628cd947f7f4b17bea22b30dd9e74430f5e7ac519e949d30",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "16x16: 17984 bytes, fits simplified 16KiB=0\n14x14: 14976 bytes, fits simplified 16KiB=1\n"
+    },
+    {
+      "file": "ros_communication_contracts.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "ros-communication-contracts"
+      ],
+      "sha256": "976934390f716073b8594c5f6e7c58616fdf1cacd3091f585bfba8b32fc7e5eb",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "retained: 3 4 5\ndropped=2\n"
+    },
+    {
+      "file": "ros_frames_and_time.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "ros-frames-and-time"
+      ],
+      "sha256": "d91361d2a888ca4176c50034abf11e9c19c4de31fc54506dcb921d6b0e781ba1",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "base 3.00 -0.20 0.90\nyaw90 0.20 3.00 0.90\n"
+    },
+    {
+      "file": "ros_qos_and_execution.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "ros-qos-and-execution"
+      ],
+      "sha256": "2234f0ce226b52d30e752cadb2f3ec89ca62a9c60115d44d86e4925216d05764",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "reliability pub=0 sub=0 match=1\nreliability pub=0 sub=1 match=0\nreliability pub=1 sub=0 match=1\nreliability pub=1 sub=1 match=1\nvolatile to transient=0\n45ms work at 30Hz overloaded=1\n"
+    },
+    {
+      "file": "ros_record_replay_evidence.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "ros-record-replay-evidence"
+      ],
+      "sha256": "6b63f6f4f608c89f09d1624f20863efd6b1b503df3a84fbddb60f011b43a3898",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "missing=2 backward_jumps=1\n"
+    },
+    {
+      "file": "simulation_truth_and_step.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "simulation-truth-and-step"
+      ],
+      "sha256": "b48d86ef4b4e25e85856d134fcbc8b36c7ab2f45cdc036f631803995c10de687",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "dt=0.100 distance=10.500\ndt=0.010 distance=10.050\nanalytic=10.000\n"
+    },
+    {
+      "file": "gazebo_carla_frame_contract.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "gazebo-carla-frame-contract"
+      ],
+      "sha256": "50d2f8cc1402e5c37d50752d184f58760aa11a795643f08448b1162cd2ab3b58",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "target=41 match=1 stale=1 future=1\nOnly an equal frame is accepted.\n"
+    },
+    {
+      "file": "isaac_and_vehicle_workflows.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "isaac-and-vehicle-workflows"
+      ],
+      "sha256": "6bcf4e23ee9c6c7a93c90a6de3f8770d7737ce20edb925a1f56619afbcd067c6",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "delay 0.2 s: model distance 44.0 m\ndelay 0.5 s: model distance 50.0 m\nIllustrative kinematics, not vehicle validation.\n"
+    },
+    {
+      "file": "measure_power_before_blame.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "measure-power-before-blame"
+      ],
+      "sha256": "b5474db689f6a4a13f835d503608dd3d1c48dee57a607f7c6bad9fb74fbaf32c",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "load 2 A 4 V 8 W\ncable drop 0.60 V, loss 1.80 W\n"
+    },
+    {
+      "file": "sample_trigger_decode.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "sample-trigger-decode"
+      ],
+      "sha256": "03ec08cb33351ca7847a7c5b32e6ea8f4c15f48d2fdb4474849bf88abbafc010",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "samples/bit 8.681, capture ms 100.000\nsamples/bit 17.361, capture ms 50.000\nLSB-first payload 165\n"
+    },
+    {
+      "file": "console_debug_recovery.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "console-debug-recovery"
+      ],
+      "sha256": "ad2ff7a19ce990b0af8cdcd6803aa45d71c04a51b87a355f0d28e21ccd93f06b",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "console available does not imply debug access\nmissing recovery: 0\nall preflight fields: 1 (still follow target procedure)\n"
+    },
+    {
+      "file": "repeatable_camera_bench.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "repeatable-camera-bench"
+      ],
+      "sha256": "532f04c88dc59e6c396dac3a25bc26c506bc810d660592b86942b00949101ee1",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "RMS per 2D point 0.7906 pixels\n"
+    },
+    {
+      "file": "compute_target_capability_matrix.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "compute-target-capability-matrix"
+      ],
+      "sha256": "e59fac798aa0a999b34d718f51f82e61e424cce8b942113a03adbaf820a46fa6",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "required 7 GiB, free 6, budget fits=0\nrequired 7 GiB, free 8, budget fits=1\n"
+    },
+    {
+      "file": "sil_pil_hil_boundaries.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "sil-pil-hil-boundaries"
+      ],
+      "sha256": "6918179cea3bf3743da7e0150b8b664f68c8321b2f111c4eb5272a0228d6a405",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "serial loop 9 ms, 10ms deadline met=1\nserial loop 11 ms, 10ms deadline met=0\ncommand -1\ncommand 1\ncommand 1\n"
+    },
+    {
+      "file": "choose_the_execution_host.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "choose-the-execution-host"
+      ],
+      "sha256": "938122110d35b59856a3f68f9fc61a3b6dd5d358d47925095122f5e1e5b38b1c",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "Linux artifact on Mac native=0\nsame basic target=1 (libraries still unchecked)\n"
+    },
+    {
+      "file": "build_targets_and_artifacts.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "build-targets-and-artifacts"
+      ],
+      "sha256": "c358ca8e88eee7d83857118f66e3d8acfca98a7b4382e4ed36b22b9d81039ced",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "A rebuild=1\nB rebuild=1\nC rebuild=1\nD rebuild=0\n"
+    },
+    {
+      "file": "debug_with_evidence.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "debug-with-evidence"
+      ],
+      "sha256": "dfaae2ec00facc48df8534a7a18a93d5847dd5e5c023e0ec4fcb781554ba90f6",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "index -1: reject\nindex 0: 10\nindex 3: 40\nindex 4: reject\n"
+    },
+    {
+      "file": "robot_bench_observation_contract.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "robot-bench-observation-contract"
+      ],
+      "sha256": "d54654ac683aa18883f10d1c4e7ccdb68e8149516534a9c37548368474131ce7",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "queue 40 ms, compute 5 ms, transport 15 ms\ncapture-to-application 60 ms\n"
+    },
+    {
+      "file": "gpu_tools_by_question.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "gpu-tools-by-question"
+      ],
+      "sha256": "2cc1379c9c6d3d1d9aa44c93a2d2d322a0cc913940a599d79b861d71aab3287e",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "frame 0 compute [3,10] ms\nframe 1 compute [10,17] ms\nframe 2 compute [17,24] ms\nserial 30 ms, ideal overlap 24 ms\n"
+    },
+    {
+      "file": "camera_video_toolchain.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "camera-video-toolchain"
+      ],
+      "sha256": "4aff388b9dc43e98dafd6a4237e02d7d2e7af98c24d825ad130cb83049421a18",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "active 18, allocated 24, required extent 21 bytes\nbytesused 20 valid=0\nbytesused 21 valid=1\nbytesused 24 valid=1\nbytesused 25 valid=0\n"
+    },
+    {
+      "file": "profile_the_bottleneck.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "profile-the-bottleneck"
+      ],
+      "sha256": "7f50a62dad3c41aba3d02b74afa0e39a27a734cb42ffc781a4ab04b7df1a0efd",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "ideal overall speedup 1.6667\nsample share 60 percent (not wall-time proof)\nsample share 25 percent (not wall-time proof)\nsample share 15 percent (not wall-time proof)\n"
+    },
+    {
+      "file": "python_contracts_not_glue.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "python-contracts-not-glue"
+      ],
+      "sha256": "bdd2ee0fd36053507fc1dc87d4047a8221d70b0718c29913da875aa1a40cc114",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "-1: reject\n0: accept\n7: accept\n8: reject\n"
+    },
+    {
+      "file": "numpy_layout_before_speed.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "numpy-layout-before-speed"
+      ],
+      "sha256": "b1e201ca279ddd912b2cd929b62f0fa0aeb351f99248e7f04ca470977363e420",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "0.500000\n0.001961\n-0.500000\n"
+    },
+    {
+      "file": "bounded_python_automation.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "bounded-python-automation"
+      ],
+      "sha256": "9eeb7041f30668aff1f172666dec242fce1bf78608aed29a3337da2f5284526a",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "attempts=3\n"
+    },
+    {
+      "file": "datasets_you_can_replay.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "datasets-you-can-replay"
+      ],
+      "sha256": "ba31d6b56ebba01a9c50a7c44c256d116e97b6e8ccfde57f2e357069e0bfb54f",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "0 ms\n16.5 ms\n33 ms\n"
+    },
+    {
+      "file": "local_object_store_contract.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "local-object-store-contract"
+      ],
+      "sha256": "770ddcbe650a97eacabf8fb3edb5fe90412d07872d0e42f5c484f5fdff45e353",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "wait_ms=300 maximum_model_ms=900\n"
+    },
+    {
+      "file": "services_observable_by_contract.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "services-observable-by-contract"
+      ],
+      "sha256": "cf6a192d4b9ace54a2a74cc93abc6110157803e70785639e1c1e0804bb08fb4c",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "missing_sequences=2\n"
+    },
+    {
+      "file": "protocol_tools_by_layer.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "protocol-tools-by-layer"
+      ],
+      "sha256": "0e86868dd91a1aa1153c9c7036d632f75e5955e024568fbfb6b35d93769da16f",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "raw=4660 scaled=46.6\n"
+    },
+    {
+      "file": "inspect_models_before_deploying.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "inspect-models-before-deploying"
+      ],
+      "sha256": "7adde0de051194fb1988a5da379b3cfd118979e0599ff0a593c874cf78e9fdf5",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "max_abs=0.040\n"
+    },
+    {
+      "file": "vendor_inference_evidence_chain.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "vendor-inference-evidence-chain"
+      ],
+      "sha256": "3ed6d8de8154e8fdb868edcba677f8c0d12fa4897dbf8a704c7da6232f1cc934",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "total_ms=7.6\n"
+    },
+    {
+      "file": "reproducible_environment_artifacts.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "reproducible-environment-artifacts"
+      ],
+      "sha256": "ff11fa7e0fecc9e5f1e4d2af23519065830cf8e98558ba79f2649cbfc7b0b26b",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "clean_s=60 rebuild_s=30\n"
+    },
+    {
+      "file": "requirements_to_test_evidence.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "requirements-to-test-evidence"
+      ],
+      "sha256": "1c8c9e2006cf4a9851c649885c56772642678ede0999c35ff994308eda4d4791",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "requirements=3/4 percent=75\n"
+    },
+    {
+      "file": "simulation_tools_one_scenario.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "simulation-tools-one-scenario"
+      ],
+      "sha256": "416d12b928b9085c96ad4627db9f154bd7754f578402c02a50620a18c0b11dc0",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "age=45 reject\nage=25 fresh\nage=5 fresh\n"
+    },
+    {
+      "file": "gpu_residency_and_latency.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "gpu-residency-and-latency"
+      ],
+      "sha256": "5f1c1601f728d5790f14d74e300ff61b8c5ad4b8f618f501a3bb0cfc03349925",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "resident_blocks=4 warps=32 occupancy_model=50%\n"
+    },
+    {
+      "file": "cuda_domains_and_build_contract.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "cuda-domains-and-build-contract"
+      ],
+      "sha256": "45a58f19092159d31997a27d4b5329cf5ba2a6d1d589293d3c422869d907cd21",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "grid=2x2 launched=32 covered=15 inactive=17\n"
+    },
+    {
+      "file": "board_update_recovery_evidence.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "board-update-recovery-evidence"
+      ],
+      "sha256": "60af6434a0c5f7a3570c09d37cd5e32ece1297e795b660b4d6ae70be80d5d469",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "trial failed; remaining=1\ntrial failed; remaining=0\nselect known-good slot\n"
+    },
+    {
+      "file": "cuda_memory_paths_and_pitch.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "cuda-memory-paths-and-pitch"
+      ],
+      "sha256": "50a65805e7746e519785edda3892f675dbce62997fff3ea6b927feae057fe3c5",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "active=60 allocation=96 extent=84\nrow0 starts=0\nrow1 starts=32\nrow2 starts=64\n"
+    },
+    {
+      "file": "cuda_access_and_collectives.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "cuda-access-and-collectives"
+      ],
+      "sha256": "acb4c30378b0ba8bd9b1a8eec015350d41982e7c7fa77ff7f83a8d4f355266b0",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "stride=4 partial=6\nstride=2 partial=16\nstride=1 partial=36\nsum=36\n"
+    },
+    {
+      "file": "cuda_stream_dependency_timeline.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "cuda-stream-dependency-timeline"
+      ],
+      "sha256": "8cf4272808bea9d627ceabcb1a48529bbe3a871149da5280ae3eac45cdfa0824",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "frame=0 complete_ms=12\nframe=1 complete_ms=19\nframe=2 complete_ms=26\nserial_ms=36\n"
+    },
+    {
+      "file": "opencl_discovery_to_kernel.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "opencl-discovery-to-kernel"
+      ],
+      "sha256": "24453c3cb397610ad525a42ef9980417581d99b7d2c0a22bb4800190531150cb",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "groups=16 global=1024 inactive=21\n"
+    },
+    {
+      "file": "cuda_libraries_and_roofline.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "cuda-libraries-and-roofline"
+      ],
+      "sha256": "9cbf61303703adaf00482dbb795bfc710f33a50a79e0502e7c53f4912072db87",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "intensity=0.167 bound_GFLOPs=33.333\nintensity=0.250 bound_GFLOPs=50.000\nintensity=100.000 bound_GFLOPs=10000.000\n"
+    },
+    {
+      "file": "cuda_toolchain_evidence.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "cuda-toolchain-evidence"
+      ],
+      "sha256": "6fdc72739241fde9c4f52f2a9a1bf121bcaca8b8e96948d3e238d7e38d6e37e3",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "bad_index=33\nbad_count=1 fixed_count=0\n"
+    },
+    {
+      "file": "opencl_memory_ownership.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "opencl-memory-ownership"
+      ],
+      "sha256": "a39dafc503cca0d51c0f2a51679164aac5adf7bade1ac1f2f6771fa9ae1c4035",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "0: aligned\n8: reject\n16: aligned\n24: reject\n"
+    },
+    {
+      "file": "opencl_events_and_clock.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "opencl-events-and-clock"
+      ],
+      "sha256": "146de686c9f8ccedb96d169c48ca1e48b1aa5fd4d1086f43279eed0ae68fc5f6",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "submit_delay_ns=30 queue_delay_ns=100 execution_ns=60\n"
+    },
+    {
+      "file": "opencl_portable_optimization.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "opencl-portable-optimization"
+      ],
+      "sha256": "8075161bae900286d3aafe0205b2baa268906fc3d572b25b313699d81f05199d",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "partials=16 last_valid=43 last_padding=21\n"
+    },
+    {
+      "file": "opengl_state_to_pixels.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "opengl-state-to-pixels"
+      ],
+      "sha256": "65e0fe8474dc17b2f49cb8cc3d074a36a3deb5fb1099bd95511b98c95a55325b",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "scale_then_translate=5 translate_then_scale=8\n"
+    },
+    {
+      "file": "gl_images_and_framebuffers.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "gl-images-and-framebuffers"
+      ],
+      "sha256": "500c91bba6c7517d406286256c35bc8067369204bbe725aab3d8aeee8795c3e5",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "useful=15 stride4=16 allocation=48\nlinear half encoded=0.735357\n"
+    },
+    {
+      "file": "gl_streaming_and_compute.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "gl-streaming-and-compute"
+      ],
+      "sha256": "d2a723356fa357ba45e9e06decf503f5c892cfe032ef4400c6ed51536fe1e449",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "frame2 before completion=blocked\nslot0 owner=2 slot1 owner=1\n"
+    },
+    {
+      "file": "vulkan_device_and_command_contract.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "vulkan-device-and-command-contract"
+      ],
+      "sha256": "3c9755fc7bbba62115c63cb816ae76c5d5d013b21976bd4d8ccae24df374bdc2",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "family=0 compatible=1\nfamily=1 compatible=0\nfamily=2 compatible=0\nreset while pending=0\nafter completion reset=1\n"
+    },
+    {
+      "file": "egl_images_and_ownership.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "egl-images-and-ownership"
+      ],
+      "sha256": "5943958986180253bf805cff117659c9e5642255835913fee82e22712fe980e4",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "linear NV12 valid=1\nY offset=0 UV offset=322560 allocation=483840\nproducer FD ownership retained; completion tracked separately\n"
+    },
+    {
+      "file": "gles_mobile_contracts.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "gles-mobile-contracts"
+      ],
+      "sha256": "1237bcbde4182c84a83d44abc4ad1ddb361983cb861eacfaac4554aa96049a08",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "bits=10 bound_px=2.0000 observed_px=1.1968\nbits=12 bound_px=0.5000 observed_px=0.1968\n"
+    },
+    {
+      "file": "vulkan_memory_and_image_contract.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "vulkan-memory-and-image-contract"
+      ],
+      "sha256": "317e41e3401af8efa2777ed89cf005fb0ecc2f2a93700e2331301bed603880c0",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "flush [64,192) bytes=128\nbind offset=64 end=164\n"
+    },
+    {
+      "file": "vulkan_dependencies_and_visibility.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "vulkan-dependencies-and-visibility"
+      ],
+      "sha256": "805676bc9db406713033ebb32fa3ca3f63aca47d45447bd977eb867380eb9d20",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "wrong consumer scopes=0\nvertex consumer scopes=1\ncross-family ownership valid=0\ncross-family ownership valid=1\n"
+    },
+    {
+      "file": "vulkan_shaders_and_bindings.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "vulkan-shaders-and-bindings"
+      ],
+      "sha256": "752fd180ea053d61e71432c304ae8fe40b943cbed922b0ac35538b1606b42d7a",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "host type=1 compatible=1\nhost type=2 compatible=0\ngroups=16 guarded=21\n"
+    },
+    {
+      "file": "vulkan_performance_and_portability.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "vulkan-performance-and-portability"
+      ],
+      "sha256": "24cf83b755e6374bade25040ee1aee6332e1c6600f977e735a98b1cf8c4b695d",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "frames=10 baseline_ms=22.0 candidate_ms=37.0\nframes=40 baseline_ms=88.0 candidate_ms=88.0\nframes=100 baseline_ms=220.0 candidate_ms=190.0\nillustrative median_ms=2.2 max_ms=8.0\n"
+    },
+    {
+      "file": "cross_api_memory_and_fences.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "cross-api-memory-and-fences"
+      ],
+      "sha256": "ae6cf65d48905660e874a1f6829ad57d245ca62505d3108966b4a98550a7a0a4",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "handoff=0\nhandoff=0\nhandoff=1\nframe_bytes=8294400 copy_bytes_per_s=497664000\n"
+    },
+    {
+      "file": "vulkan_frames_and_presentation.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "vulkan-frames-and-presentation"
+      ],
+      "sha256": "13ecd23310d6490fd003a189b58372d6db9adfc23c99623c18576808e434a273",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "out-of-date retains signaled fence=1\nticks=16 elapsed_ns=32\nframe0 owns present semaphore for image=2\n"
+    },
+    {
+      "file": "hpc_scaling_and_efficiency.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "hpc-scaling-and-efficiency"
+      ],
+      "sha256": "596c63187626558ecc0900c04d92e13955a2be6c2b72b6db705df9fac798397c",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "amdahl=4.705882 gustafson=7.300000\nroofline_Gops_s=200.000000\nJ_per_result_A=0.400000 B=0.333333\n"
+    },
+    {
+      "file": "gst_objects_pads_and_ownership.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "gst-objects-pads-and-ownership"
+      ],
+      "sha256": "00740e71c339f8e1cba0a148f8d297f2f8946e113736592578bd513fdaec687c",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "parent=1 lookup=1 pad=1 request=1\nafter application cleanup child_alive=1\nafter NULL and parent release child_alive=0\n"
+    },
+    {
+      "file": "gst_caps_and_negotiation.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "gst-caps-and-negotiation"
+      ],
+      "sha256": "da9836d603aaf32731d3a0c066c7ce69eeb17a5cc20bc039382ae5c4224e3f16",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "direct common formats=0\nafter supported conversion=RGB\ncapsfilter alone converts=0; allocation still separate\n"
+    },
+    {
+      "file": "gst_clocks_segments_and_latency.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "gst-clocks-segments-and-latency"
+      ],
+      "sha256": "9cfa139674015039738c01710d3ad723d71de370d3b92570471e54ff3e4d75d0",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "running_ns=2100000000 due_ns=2150000000\narrival=2120000000 lateness_ms=-30\narrival=2180000000 lateness_ms=30\nmodel: rate1 offset0 known timestamps; not camera-to-display measurement\n"
+    },
+    {
+      "file": "gst_states_bus_and_shutdown.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "gst-states-bus-and-shutdown"
+      ],
+      "sha256": "ea77972cd13399b8efbba638280ef4b9159944c3a3b3eed5268033370d587599",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "bounded wait or bus\nlive: continue PLAYING path\ninspect bus error\nEOS resources_open=1\nafter NULL resources_open=0\n"
+    },
+    {
+      "file": "gst_buffers_memory_and_pools.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "gst-buffers-memory-and-pools"
+      ],
+      "sha256": "a3584de0e45675754d52d807efe1edfa4bd1107b44c6a8b8ca5c79e60627116b",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "shared users=2\nedited=99 original=10\nfree pool slots=0\nafter release=1\n"
+    },
+    {
+      "file": "gst_appsrc_appsink_cpp_bridge.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "gst-appsrc-appsink-cpp-bridge"
+      ],
+      "sha256": "bc3cb262bb58dab4da765a19c9a3c707fef50cbb00eb84a77cc68692ed3ce52a",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "owned pixels: 10 20 30 40 50 60\ncopy_bytes=6 original_stride=4\n"
+    },
+    {
+      "file": "gst_hardware_memory_paths.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "gst-hardware-memory-paths"
+      ],
+      "sha256": "6ab81affa0d5f0aeb9a08bd3438d3ef85513d6a6a276c7502b337b24ec1df262",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "NV12 packed_bytes=3110400 copy_bytes_per_s=186624000\ncontracts=7 safe_handoff=0\ncontracts=11 safe_handoff=0\ncontracts=13 safe_handoff=0\ncontracts=14 safe_handoff=0\ncontracts=15 safe_handoff=1\nmodel excludes pitch/modifier/cache overhead; target evidence required\n"
+    },
+    {
+      "file": "gst_queues_backpressure_and_probes.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "gst-queues-backpressure-and-probes"
+      ],
+      "sha256": "aba2d4b1b676bf1f444206c0b4e6e85776f90ba69862b575dd6a9fc527e426bf",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "policy=0 queue: 0 1 2 rejected=0 evicted=0\npolicy=1 queue: 0 1 2 rejected=3 evicted=0\npolicy=2 queue: 3 4 5 rejected=0 evicted=3\n"
+    },
+    {
+      "file": "vfy_requirements_and_oracles.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "vfy-requirements-and-oracles"
+      ],
+      "sha256": "bfe0d7be7f74f462b7e8d0d3ea986334923803442242d2fb213feae21f4ec82f",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "R-SYNC case0 expected=1 observed=1\nR-SYNC case1 expected=0 observed=0\nR-SYNC case2 expected=0 observed=0\n"
+    },
+    {
+      "file": "gst_codecs_rtp_and_jitter.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "gst-codecs-rtp-and-jitter"
+      ],
+      "sha256": "9f3dda56e38b6473b4712626bf537e13cdaf6da37dc10c61e1c6743dba0a7cc8",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "ticks_per_frame=3000\nordered sequence: 100 101 102 104\nmissing_packets=1 decoded_frames_lost=not_determined\n"
+    },
+    {
+      "file": "gst_debugging_and_custom_transform.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "gst-debugging-and-custom-transform"
+      ],
+      "sha256": "c95c6b6e49dc4b677981df004dded0191c35b8780edf3d249cef91bdeb00a70e",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "row0: 30 255 50 7\nrow1: 60 70 80 9\n"
+    },
+    {
+      "file": "vfy_test_design.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "vfy-test-design"
+      ],
+      "sha256": "f41ffed20eaa39dd61267d7e1115ce9ab55b72c3cd9918c4011a84fe607b6049",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "age=99 skew=4 accept=1\nage=99 skew=5 accept=1\nage=99 skew=6 accept=0\nage=100 skew=4 accept=1\nage=100 skew=5 accept=1\nage=100 skew=6 accept=0\nage=101 skew=4 accept=0\nage=101 skew=5 accept=0\nage=101 skew=6 accept=0\naccepted permutations=24\n"
+    },
+    {
+      "file": "vfy_static_and_runtime_tools.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "vfy-static-and-runtime-tools"
+      ],
+      "sha256": "e863086ab8a87b0554797d37bb0d24a562a5f9478fe52dd9c3a52750f660058a",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "int overflow rejected=1\nvalid=42\nwide=2147483648\nowned value=7\n"
+    },
+    {
+      "file": "vfy_levels_and_test_doubles.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "vfy-levels-and-test-doubles"
+      ],
+      "sha256": "d67cd2bcf061b1ad18770aaf86363752ebba2397300dc27deb4c605d88c16b14",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "padded mean=35\ntruncated valid=0\ndark\nmissing\nbright\n"
+    },
+    {
+      "file": "vfy_fuzzing_and_recovery.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "vfy-fuzzing-and-recovery"
+      ],
+      "sha256": "3cafd790faa1f17cb834b162bb6e73879dcda05a48e3280e788d2491bbd99fee",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "valid=1\nprefix0=0\nprefix1=0\nprefix2=0\nprefix3=0\nprefix4=0\nmalformed=0\nrecovery=1\n"
+    },
+    {
+      "file": "vfy_operator_numerics.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "vfy-operator-numerics"
+      ],
+      "sha256": "34ab04f8d3d1d9ce9d1ff89cc9a432511783a546a01c666e5c29c597ca5859f5",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "-4 -4 \n-4 -4 \nderivative=6.000000 analytic=6.000000\nnear zero passes=1\n"
+    },
+    {
+      "file": "vfy_coverage_and_mutation.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "vfy-coverage-and-mutation"
+      ],
+      "sha256": "e162a5b0ea44298f69271fcbb71a0aa1cbc41bf0364b4b7767fdb6a363f2818e",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "weak distinguishing cases=0\nwith equality=1\n111 -> 1\n011 -> 0\n101 -> 0\n110 -> 0\n"
+    },
+    {
+      "file": "vfy_drive_splits.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "vfy-drive-splits"
+      ],
+      "sha256": "7f91e2ca6b6ef37757b5917684a10a9502e89c030410d7f616adf630b55486f2",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "t=0.4 TP FP FN TN: 2 1 0 1\nt=0.5 TP FP FN TN: 1 1 1 1\nt=0.7 TP FP FN TN: 1 0 1 2\nBrier mean squared error=0.185625\n"
+    },
+    {
+      "file": "vfy_loss_and_optimizer_state.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "vfy-loss-and-optimizer-state"
+      ],
+      "sha256": "83c0336ace994f5b79dc0fba0b7e82af445f0c8b9220db5341daf337abe6cba1",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "gradient=3.000 buffer=3.000 w=1.700\ngradient=0.000 buffer=2.700 w=1.430\nBCE=0.693 dlogit=-0.500\nfull mean gradient=-10.000 scaled accumulation=-10.000\n"
+    },
+    {
+      "file": "vfy_training_sanity.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "vfy-training-sanity"
+      ],
+      "sha256": "3d3a0bf14f79dc8fb0d8583485bd2000f39f38cf0453d6b761f437216b56ae19",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "step=0 loss=9.000000 w=0.000000 b=0.000000\nstep=10 loss=0.011822 w=1.987907 b=0.892626\nstep=100 loss=0.000000 w=2.000000 b=1.000000\n"
+    },
+    {
+      "file": "vfy_gpu_oracles.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "vfy-gpu-oracles"
+      ],
+      "sha256": "51e358a9e3a439801086e2c2d7a4ec40469e54973ae39fcd2201ab602a02254c",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "groups=3 skipped over two passes=14\nlast=67 guard intact=1 oracle=1\n"
+    },
+    {
+      "file": "vfy_camera_recovery.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "vfy-camera-recovery"
+      ],
+      "sha256": "196bb0ec1ea23b3e8394f1cdb23624a420e85b93c5002805e256189a6068586e",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "seq 0: visible\nseq 1: black\nseq 3: gap time-regression short-plane\nseq 4: visible\n"
+    },
+    {
+      "file": "vfy_backend_parity.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "vfy-backend-parity"
+      ],
+      "sha256": "58fb3d0f337c47231f6f3cc566750a4a4dd431be7140fdeb3c9efc6d83203fe3",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "pixel 120 center -8 ref -1 restored -1 flip 0\npixel 127 center -1 ref -0.125 restored 0 flip 0\npixel 128 center 0 ref 0 restored 0 flip 0\npixel 129 center 1 ref 0.125 restored 0 flip 1\npixel 140 center 12 ref 1.5 restored 1.5 flip 0\nchanged decisions=1\n"
+    },
+    {
+      "file": "vfy_replay_boundaries.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "vfy-replay-boundaries"
+      ],
+      "sha256": "9434426df0cf717d1dfc0eba6443bf90a2ee2b518318c5a82715da139721b84a",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "tick 0 arrival 1 healthy 1 transition\ntick 1 arrival 1 healthy 1\ntick 2 arrival 0 healthy 1\ntick 3 arrival 0 healthy 1\ntick 4 arrival 0 healthy 0 transition\ntick 5 arrival 1 healthy 1 transition\ntick 6 arrival 1 healthy 1\ntick 7 arrival 1 healthy 1\n"
+    },
+    {
+      "file": "vfy_frame_age.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "vfy-frame-age"
+      ],
+      "sha256": "64c8ba2d17e0614658044c817c663d98aaeef0910c8b507f67e17c826f558c78",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "p50 age=34 ms\np95 age=38 ms\np99 age=38 ms\noutput FPS=28.57\n"
+    },
+    {
+      "file": "vfy_bounded_stress.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "vfy-bounded-stress"
+      ],
+      "sha256": "74e4be2d5ad7ca04356540439e39f7f95869a8fc0114e469c5c03230abb5c094",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "produced 150 served 65 dropped 81 drained 4\npeak 4 conserved 1 empty 1\n"
+    },
+    {
+      "file": "vfy_workbench_truth.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "vfy-workbench-truth"
+      ],
+      "sha256": "751a92e2dfb27d2388567511bea1e53ce93c5af390df66e346660794d96f4c07",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "after late A: Running\nafter current B: 42\nafter reset: Original source restored\n"
+    },
+    {
+      "file": "vfy_safety_evidence.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "vfy-safety-evidence"
+      ],
+      "sha256": "8e67065cf2ee9ffcfb6b20f4b04d25adc109afee6a2c992ff3323fa7701b4bf6",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "stale 0 monitor 0 stale used 0\nstale 0 monitor 1 stale used 0\nstale 1 monitor 0 stale used 1\nstale 1 monitor 1 stale used 0\nobserved detection fraction 18/20\nA fresh frame can still be obscured by glare.\n"
+    },
+    {
+      "file": "vfy_paired_statistics.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "vfy-paired-statistics"
+      ],
+      "sha256": "8874dfc99c765151860fff7e2899206f88f27615e2eeea1d251127babc63f1d9",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "mean saving 1.167 ms\nsample SD 1.169 ms\ndrives slower under B=1\n"
+    },
+    {
+      "file": "net_wire_budget.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "net-wire-budget"
+      ],
+      "sha256": "48f5a5664520a256193546830b29fd98d39dd040f42c577665fd3b8950b2d41a",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "IP bytes 1228\nMAC frame 1246 B, slot 1266 byte-times\nslot 101.28 us\npayload goodput 94.79 Mbit/s\nlast FCS arrives 802.88 us\n10 ms RTT BDP 125000.00 B\n"
+    },
+    {
+      "file": "net_next_hop.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "net-next-hop"
+      ],
+      "sha256": "b4bcf0be95e7cc3bbdecac35ef8a485c1fe873ae4ccc64737098e2fa24d33500",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "IPv4 destination 192.0.2.200 source prefix /25\nARP target 192.0.2.1\nreply from gateway\nUDP frame for 192.0.2.200\n"
+    },
+    {
+      "file": "net_stream_frames.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "net-stream-framing"
+      ],
+      "sha256": "2b5139b99684a1e2c37b679f8d466b854d0db93a85405b668df3f16e31ea90c1",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "record CAM\nrecord OK\nreads 4\nEOF on boundary\n"
+    },
+    {
+      "file": "net_telemetry_delivery.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "net-telemetry-events"
+      ],
+      "sha256": "1d84a11317a692fdf7f0b7dfa06e4356327d72bc159770c1ce0179519929eb25",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "40 new event age 10 ms\n41 new event age 10 ms\n41 duplicate age 40 ms\n42 stale age 160 ms\n43 new event age 30 ms\nevents 3\n"
+    },
+    {
+      "file": "net_video_playout.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "net-video-playout"
+      ],
+      "sha256": "405bd0b559fa08476f4d4aabb3f17ed91b7b15c38bd6b818ee40f4bf42883881",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "frame 0 capture 0 ms: ready 25, deadline 50, display age 50\nframe 1 capture 40 ms: ready 103, deadline 90, late\nframe 2 capture 80 ms: ready 118, deadline 130, display age 50\ndisplayed 2/3\n"
+    },
+    {
+      "file": "net_record_crc.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "net-socket-record"
+      ],
+      "sha256": "f58dbe1c013510521b4956b356174c68cf1b8dbbe628e8bcd3627de3ed9f10f9",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "wire 01 00 03 43 41 4D 82\naccepted\n"
+    },
+    {
+      "file": "net_serial_trace.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "net-serial-traces"
+      ],
+      "sha256": "374e14951a177a054b38a1934ce96a8171f6df1aaedad53f5f5c016417d2dfbb",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "UART 0x53, parity ok, stop ok\n"
+    },
+    {
+      "file": "net_can_filter.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "net-can-filter"
+      ],
+      "sha256": "a87e311e0ce20de8d9546ba0df88849c2bf274ef472b1655c4cf1b9ba7646584",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "0x120 wins at ID bit 3 (LSB is 0)\nspeed 46.60 km/h\nbudget 2.60% of 500 kbit/s\n"
+    },
+    {
+      "file": "net_uds_reply.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "net-uds-reply"
+      ],
+      "sha256": "853e359fb94a01164591f2a2010a9504eab2f5ea8d65d45a57df8a82f428538a",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "first frame 11 bytes; flow control CTS\npositive 62 F1 A0: SENSOR-7\n"
+    },
+    {
+      "file": "net_csi_counters.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "net-csi-counters"
+      ],
+      "sha256": "f7318d727387c86342f040af9483c67e276cbcefb2562901f0b6d9ebcf34f6ab",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "trigger/start 30/30 lock 1 VC0/VC1 30/0 CRC 0 dequeued 30\nframes delivered within skew budget\n"
+    },
+    {
+      "file": "net_io_boundary.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "net-io-boundary"
+      ],
+      "sha256": "01b43a0f6f0fa9ae5cba43fe9de1995d2bd9920875568a460bd75dac3c7fed6f",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "observed: USB descriptors\nobserved: UVC driver\nfirst unverified: isochronous bandwidth\n"
+    },
+    {
+      "file": "net_service_age.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "net-service-age"
+      ],
+      "sha256": "8fe34bb682487a0767ad8b4fb86a484a2af9c48a374cb7d68522681b809762d2",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "service offer observed\nDDS sample delivered at 72 ms\ncapture age 32 ms; accept\n"
+    },
+    {
+      "file": "net_clock_pairs.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "net-clock-pairs"
+      ],
+      "sha256": "7919204c22a2b870d4cf3ae876b45117267053d08a0c65b6a395e8b56a418698",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "signed skew 300 us; pair\nsigned skew 300 us; pair\nadmitted 2/2\n"
+    },
+    {
+      "file": "net_trace_diagnosis.cpp",
+      "standard": "c++17",
+      "lessons": [
+        "net-trace-diagnosis"
+      ],
+      "sha256": "fa54fafa7d60d15d93c2717fef60ee1f4243d95eadf767b8003cdf267ed907bf",
+      "compiled": true,
+      "matched": true,
+      "identity": true,
+      "stdout": "sent/NIC capture/app 6/6/4\ninspect receive queue overflow\n"
+    }
+  ]
+}

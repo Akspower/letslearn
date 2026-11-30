@@ -1,0 +1,44 @@
+{
+  "shared_ns": [
+    5961495,
+    2186991,
+    4051564,
+    4581980,
+    3721635,
+    4225627,
+    3054837
+  ],
+  "local_ns": [
+    734428,
+    866904,
+    852343,
+    982846,
+    899208,
+    867916,
+    1116345
+  ],
+  "heap_allocations": 100,
+  "arena_upstream_allocations": 0,
+  "resource_checksum": 20275200,
+  "aos_stride": 16,
+  "soa_score_stride": 4,
+  "layout_checksum": 16384,
+  "host": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "compiler": "c++ (Debian 14.2.0-19) 14.2.0",
+  "command": [
+    "c++",
+    "-std=c++17",
+    "-O2",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-pedantic",
+    "-pthread",
+    "/workspace/scratch/0bf0a362168c/studio/native/advanced/workload.cpp",
+    "-o",
+    "/tmp/tmpnrsyzkce/workload"
+  ],
+  "shared_median_ns": 4051564,
+  "local_median_ns": 867916,
+  "limitations": "Includes thread startup/join. Compiler may collapse local loops. Not an isolated false-sharing measurement, layout timing, real-time guarantee or board result."
+}

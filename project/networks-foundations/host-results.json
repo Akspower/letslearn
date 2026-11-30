@@ -1,0 +1,740 @@
+{
+  "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+  "pcap": [
+    "VLAN 20 ARP request, reply and gateway MAC with remote IP",
+    "wrong-prefix unresolved ARP target",
+    "IPv4 and UDP checksums",
+    "RTP reorder and sequence/timestamp wrap",
+    "six RTP datagrams received on loopback"
+  ],
+  "bus": [
+    "nine recorded level sequences and the stretch interval"
+  ],
+  "vehicle_and_links": [
+    "python-can virtual bus delivery with independent cantools DBC decode",
+    "udsoncan positive, negative and response-pending decode over reconstructed bytes",
+    "two-anchor clock conversion using exact rational arithmetic",
+    "CSI interval counters, RAW10 payload budget and I2S slot clock",
+    "dpkt decode of sender and receiver sequence captures, observer and port distinctions"
+  ],
+  "sockets": [
+    "TCP read caps 1, 2, 7",
+    "TCP half-close within a record",
+    "declared length rejected",
+    "two UDP datagram boundaries"
+  ],
+  "programs": [
+    {
+      "file": "net_wire_budget.cpp",
+      "sha256": "48f5a5664520a256193546830b29fd98d39dd040f42c577665fd3b8950b2d41a",
+      "default": "IP bytes 1228\nMAC frame 1246 B, slot 1266 byte-times\nslot 101.28 us\npayload goodput 94.79 Mbit/s\nlast FCS arrives 802.88 us\n10 ms RTT BDP 125000.00 B\n",
+      "cases": [
+        {
+          "stdin": "12 0",
+          "verified": "MAC frame 64 B, slot 84 byte-times",
+          "stdout": "IP bytes 40\nMAC frame 64 B, slot 84 byte-times\nslot 6.72 us\npayload goodput 14.29 Mbit/s\nlast FCS arrives 505.76 us\n10 ms RTT BDP 125000.00 B\n"
+        },
+        {
+          "stdin": "1472 0",
+          "verified": "IP bytes 1500",
+          "stdout": "IP bytes 1500\nMAC frame 1518 B, slot 1538 byte-times\nslot 123.04 us\npayload goodput 95.71 Mbit/s\nlast FCS arrives 622.08 us\n10 ms RTT BDP 125000.00 B\n"
+        },
+        {
+          "stdin": "1473 0",
+          "verified": "exceeds MTU with DF set",
+          "stdout": "IP bytes 1501\nexceeds MTU with DF set\n"
+        },
+        {
+          "stdin": "1200 0",
+          "verified": "last FCS arrives 600.32 us",
+          "stdout": "IP bytes 1228\nMAC frame 1246 B, slot 1266 byte-times\nslot 101.28 us\npayload goodput 94.79 Mbit/s\nlast FCS arrives 600.32 us\n10 ms RTT BDP 125000.00 B\n"
+        }
+      ],
+      "invalid_input_exit": 1
+    },
+    {
+      "file": "net_next_hop.cpp",
+      "sha256": "b4bcf0be95e7cc3bbdecac35ef8a485c1fe873ae4ccc64737098e2fa24d33500",
+      "default": "IPv4 destination 192.0.2.200 source prefix /25\nARP target 192.0.2.1\nreply from gateway\nUDP frame for 192.0.2.200\n",
+      "cases": [
+        {
+          "stdin": "0",
+          "verified": "ARP target 192.0.2.1\nreply from gateway",
+          "stdout": "IPv4 destination 192.0.2.200 source prefix /25\nARP target 192.0.2.1\nreply from gateway\nUDP frame for 192.0.2.200\n"
+        },
+        {
+          "stdin": "1",
+          "verified": "ARP target 192.0.2.200\nno reply on camera LAN",
+          "stdout": "IPv4 destination 192.0.2.200 source prefix /24\nARP target 192.0.2.200\nno reply on camera LAN\n"
+        },
+        {
+          "stdin": "2",
+          "verified": "no reply on VLAN 30",
+          "stdout": "IPv4 destination 192.0.2.200 source prefix /25\nARP target 192.0.2.1\nno reply on VLAN 30\n"
+        },
+        {
+          "stdin": "3",
+          "verified": "no matching route; no ARP sent",
+          "stdout": "IPv4 destination 192.0.2.200 source prefix /25\nno matching route; no ARP sent\n"
+        },
+        {
+          "stdin": "4",
+          "verified": "ARP target 192.0.2.42\nreply from peer",
+          "stdout": "IPv4 destination 192.0.2.42 source prefix /25\nARP target 192.0.2.42\nreply from peer\nUDP frame for 192.0.2.42\n"
+        }
+      ],
+      "invalid_input_exit": 1
+    },
+    {
+      "file": "net_stream_frames.cpp",
+      "sha256": "2b5139b99684a1e2c37b679f8d466b854d0db93a85405b668df3f16e31ea90c1",
+      "default": "record CAM\nrecord OK\nreads 4\nEOF on boundary\n",
+      "cases": [
+        {
+          "stdin": "1 0",
+          "verified": "record CAM\nrecord OK\nreads 7\nEOF on boundary",
+          "stdout": "record CAM\nrecord OK\nreads 7\nEOF on boundary\n"
+        },
+        {
+          "stdin": "1 1",
+          "verified": "record CAM\nreads 6\nEOF inside record",
+          "stdout": "record CAM\nreads 6\nEOF inside record\n"
+        },
+        {
+          "stdin": "2 0",
+          "verified": "record CAM\nrecord OK\nreads 4\nEOF on boundary",
+          "stdout": "record CAM\nrecord OK\nreads 4\nEOF on boundary\n"
+        },
+        {
+          "stdin": "2 1",
+          "verified": "record CAM\nreads 3\nEOF inside record",
+          "stdout": "record CAM\nreads 3\nEOF inside record\n"
+        },
+        {
+          "stdin": "3 0",
+          "verified": "record CAM\nrecord OK\nreads 3\nEOF on boundary",
+          "stdout": "record CAM\nrecord OK\nreads 3\nEOF on boundary\n"
+        },
+        {
+          "stdin": "3 1",
+          "verified": "record CAM\nreads 2\nEOF inside record",
+          "stdout": "record CAM\nreads 2\nEOF inside record\n"
+        },
+        {
+          "stdin": "4 0",
+          "verified": "record CAM\nrecord OK\nreads 2\nEOF on boundary",
+          "stdout": "record CAM\nrecord OK\nreads 2\nEOF on boundary\n"
+        },
+        {
+          "stdin": "4 1",
+          "verified": "record CAM\nreads 2\nEOF inside record",
+          "stdout": "record CAM\nreads 2\nEOF inside record\n"
+        },
+        {
+          "stdin": "5 0",
+          "verified": "record CAM\nrecord OK\nreads 2\nEOF on boundary",
+          "stdout": "record CAM\nrecord OK\nreads 2\nEOF on boundary\n"
+        },
+        {
+          "stdin": "5 1",
+          "verified": "record CAM\nreads 2\nEOF inside record",
+          "stdout": "record CAM\nreads 2\nEOF inside record\n"
+        },
+        {
+          "stdin": "6 0",
+          "verified": "record CAM\nrecord OK\nreads 2\nEOF on boundary",
+          "stdout": "record CAM\nrecord OK\nreads 2\nEOF on boundary\n"
+        },
+        {
+          "stdin": "6 1",
+          "verified": "record CAM\nreads 1\nEOF inside record",
+          "stdout": "record CAM\nreads 1\nEOF inside record\n"
+        },
+        {
+          "stdin": "7 0",
+          "verified": "record CAM\nrecord OK\nreads 1\nEOF on boundary",
+          "stdout": "record CAM\nrecord OK\nreads 1\nEOF on boundary\n"
+        },
+        {
+          "stdin": "7 1",
+          "verified": "record CAM\nreads 1\nEOF inside record",
+          "stdout": "record CAM\nreads 1\nEOF inside record\n"
+        }
+      ],
+      "invalid_input_exit": 1
+    },
+    {
+      "file": "net_record_crc.cpp",
+      "sha256": "f58dbe1c013510521b4956b356174c68cf1b8dbbe628e8bcd3627de3ed9f10f9",
+      "default": "wire 01 00 03 43 41 4D 82\naccepted\n",
+      "cases": [
+        {
+          "stdin": "0",
+          "verified": "accepted",
+          "stdout": "wire 01 00 03 43 41 4D 82\naccepted\n"
+        },
+        {
+          "stdin": "1",
+          "verified": "CRC mismatch",
+          "stdout": "wire 01 00 03 43 40 4D 82\nCRC mismatch\n"
+        },
+        {
+          "stdin": "2",
+          "verified": "truncated record",
+          "stdout": "wire 01 00 03 43 41 4D\ntruncated record\n"
+        },
+        {
+          "stdin": "3",
+          "verified": "unsupported version",
+          "stdout": "wire 02 00 03 43 41 4D 82\nunsupported version\n"
+        },
+        {
+          "stdin": "4",
+          "verified": "length exceeds 8",
+          "stdout": "wire 01 03 00 43 41 4D 82\nlength exceeds 8\n"
+        },
+        {
+          "stdin": "5",
+          "verified": "trailing bytes",
+          "stdout": "wire 01 00 03 43 41 4D 82 00\ntrailing bytes\n"
+        }
+      ],
+      "invalid_input_exit": 1
+    },
+    {
+      "file": "net_telemetry_delivery.cpp",
+      "sha256": "1d84a11317a692fdf7f0b7dfa06e4356327d72bc159770c1ce0179519929eb25",
+      "default": "40 new event age 10 ms\n41 new event age 10 ms\n41 duplicate age 40 ms\n42 stale age 160 ms\n43 new event age 30 ms\nevents 3\n",
+      "cases": [
+        {
+          "stdin": "0 0",
+          "verified": "events 0\n",
+          "stdout": "40 stale age 10 ms\n41 stale age 10 ms\n41 duplicate age 40 ms\n42 stale age 160 ms\n43 stale age 30 ms\nevents 0\n"
+        },
+        {
+          "stdin": "0 10",
+          "verified": "events 2\n",
+          "stdout": "40 new event age 10 ms\n41 new event age 10 ms\n41 duplicate age 40 ms\n42 stale age 160 ms\n43 stale age 30 ms\nevents 2\n"
+        },
+        {
+          "stdin": "0 100",
+          "verified": "events 3\n",
+          "stdout": "40 new event age 10 ms\n41 new event age 10 ms\n41 duplicate age 40 ms\n42 stale age 160 ms\n43 new event age 30 ms\nevents 3\n"
+        },
+        {
+          "stdin": "0 159",
+          "verified": "events 3\n",
+          "stdout": "40 new event age 10 ms\n41 new event age 10 ms\n41 duplicate age 40 ms\n42 stale age 160 ms\n43 new event age 30 ms\nevents 3\n"
+        },
+        {
+          "stdin": "0 160",
+          "verified": "events 4\n",
+          "stdout": "40 new event age 10 ms\n41 new event age 10 ms\n41 duplicate age 40 ms\n42 new event age 160 ms\n43 new event age 30 ms\nevents 4\n"
+        },
+        {
+          "stdin": "0 205",
+          "verified": "events 4\n",
+          "stdout": "40 new event age 10 ms\n41 new event age 10 ms\n41 duplicate age 40 ms\n42 new event age 160 ms\n43 new event age 30 ms\nevents 4\n"
+        },
+        {
+          "stdin": "0 300",
+          "verified": "events 4\n",
+          "stdout": "40 new event age 10 ms\n41 new event age 10 ms\n41 duplicate age 40 ms\n42 new event age 160 ms\n43 new event age 30 ms\nevents 4\n"
+        },
+        {
+          "stdin": "1 0",
+          "verified": "events 0\n",
+          "stdout": "40 stale age 10 ms\n41 stale age 10 ms\n41 duplicate age 40 ms\n43 stale age 30 ms\nevents 0\n"
+        },
+        {
+          "stdin": "1 10",
+          "verified": "events 2\n",
+          "stdout": "40 new event age 10 ms\n41 new event age 10 ms\n41 duplicate age 40 ms\n43 stale age 30 ms\nevents 2\n"
+        },
+        {
+          "stdin": "1 100",
+          "verified": "events 3\n",
+          "stdout": "40 new event age 10 ms\n41 new event age 10 ms\n41 duplicate age 40 ms\n43 new event age 30 ms\nevents 3\n"
+        },
+        {
+          "stdin": "1 159",
+          "verified": "events 3\n",
+          "stdout": "40 new event age 10 ms\n41 new event age 10 ms\n41 duplicate age 40 ms\n43 new event age 30 ms\nevents 3\n"
+        },
+        {
+          "stdin": "1 160",
+          "verified": "events 3\n",
+          "stdout": "40 new event age 10 ms\n41 new event age 10 ms\n41 duplicate age 40 ms\n43 new event age 30 ms\nevents 3\n"
+        },
+        {
+          "stdin": "1 205",
+          "verified": "events 3\n",
+          "stdout": "40 new event age 10 ms\n41 new event age 10 ms\n41 duplicate age 40 ms\n43 new event age 30 ms\nevents 3\n"
+        },
+        {
+          "stdin": "1 300",
+          "verified": "events 3\n",
+          "stdout": "40 new event age 10 ms\n41 new event age 10 ms\n41 duplicate age 40 ms\n43 new event age 30 ms\nevents 3\n"
+        },
+        {
+          "stdin": "2 0",
+          "verified": "events 0\n",
+          "stdout": "40 stale age 10 ms\n41 stale age 10 ms\n41 duplicate age 40 ms\n41 stale snapshot age 205 ms\n43 stale age 30 ms\nevents 0\n"
+        },
+        {
+          "stdin": "2 10",
+          "verified": "events 2\n",
+          "stdout": "40 new event age 10 ms\n41 new event age 10 ms\n41 duplicate age 40 ms\n41 stale snapshot age 205 ms\n43 stale age 30 ms\nevents 2\n"
+        },
+        {
+          "stdin": "2 100",
+          "verified": "events 3\n",
+          "stdout": "40 new event age 10 ms\n41 new event age 10 ms\n41 duplicate age 40 ms\n41 stale snapshot age 205 ms\n43 new event age 30 ms\nevents 3\n"
+        },
+        {
+          "stdin": "2 159",
+          "verified": "events 3\n",
+          "stdout": "40 new event age 10 ms\n41 new event age 10 ms\n41 duplicate age 40 ms\n41 stale snapshot age 205 ms\n43 new event age 30 ms\nevents 3\n"
+        },
+        {
+          "stdin": "2 160",
+          "verified": "events 3\n",
+          "stdout": "40 new event age 10 ms\n41 new event age 10 ms\n41 duplicate age 40 ms\n41 stale snapshot age 205 ms\n43 new event age 30 ms\nevents 3\n"
+        },
+        {
+          "stdin": "2 205",
+          "verified": "events 3\n",
+          "stdout": "40 new event age 10 ms\n41 new event age 10 ms\n41 duplicate age 40 ms\n41 state snapshot age 205 ms\n43 new event age 30 ms\nevents 3\n"
+        },
+        {
+          "stdin": "2 300",
+          "verified": "events 3\n",
+          "stdout": "40 new event age 10 ms\n41 new event age 10 ms\n41 duplicate age 40 ms\n41 state snapshot age 205 ms\n43 new event age 30 ms\nevents 3\n"
+        }
+      ],
+      "invalid_input_exit": 1
+    },
+    {
+      "file": "net_video_playout.cpp",
+      "sha256": "405bd0b559fa08476f4d4aabb3f17ed91b7b15c38bd6b818ee40f4bf42883881",
+      "default": "frame 0 capture 0 ms: ready 25, deadline 50, display age 50\nframe 1 capture 40 ms: ready 103, deadline 90, late\nframe 2 capture 80 ms: ready 118, deadline 130, display age 50\ndisplayed 2/3\n",
+      "cases": [
+        {
+          "stdin": "10 0",
+          "verified": "displayed 0/3",
+          "stdout": "frame 0 capture 0 ms: ready 25, deadline 10, late\nframe 1 capture 40 ms: ready 103, deadline 50, late\nframe 2 capture 80 ms: ready 118, deadline 90, late\ndisplayed 0/3\n"
+        },
+        {
+          "stdin": "10 1",
+          "verified": "displayed 0/3",
+          "stdout": "frame 0 capture 0 ms: ready 25, deadline 10, late\nframe 1 capture 40 ms: ready 103, deadline 50, late\nframe 2 capture 80 ms: missing packet\ndisplayed 0/3\n"
+        },
+        {
+          "stdin": "25 0",
+          "verified": "displayed 1/3",
+          "stdout": "frame 0 capture 0 ms: ready 25, deadline 25, display age 25\nframe 1 capture 40 ms: ready 103, deadline 65, late\nframe 2 capture 80 ms: ready 118, deadline 105, late\ndisplayed 1/3\n"
+        },
+        {
+          "stdin": "25 1",
+          "verified": "displayed 1/3",
+          "stdout": "frame 0 capture 0 ms: ready 25, deadline 25, display age 25\nframe 1 capture 40 ms: ready 103, deadline 65, late\nframe 2 capture 80 ms: missing packet\ndisplayed 1/3\n"
+        },
+        {
+          "stdin": "38 0",
+          "verified": "displayed 2/3",
+          "stdout": "frame 0 capture 0 ms: ready 25, deadline 38, display age 38\nframe 1 capture 40 ms: ready 103, deadline 78, late\nframe 2 capture 80 ms: ready 118, deadline 118, display age 38\ndisplayed 2/3\n"
+        },
+        {
+          "stdin": "38 1",
+          "verified": "displayed 1/3",
+          "stdout": "frame 0 capture 0 ms: ready 25, deadline 38, display age 38\nframe 1 capture 40 ms: ready 103, deadline 78, late\nframe 2 capture 80 ms: missing packet\ndisplayed 1/3\n"
+        },
+        {
+          "stdin": "50 0",
+          "verified": "displayed 2/3",
+          "stdout": "frame 0 capture 0 ms: ready 25, deadline 50, display age 50\nframe 1 capture 40 ms: ready 103, deadline 90, late\nframe 2 capture 80 ms: ready 118, deadline 130, display age 50\ndisplayed 2/3\n"
+        },
+        {
+          "stdin": "50 1",
+          "verified": "displayed 1/3",
+          "stdout": "frame 0 capture 0 ms: ready 25, deadline 50, display age 50\nframe 1 capture 40 ms: ready 103, deadline 90, late\nframe 2 capture 80 ms: missing packet\ndisplayed 1/3\n"
+        },
+        {
+          "stdin": "62 0",
+          "verified": "displayed 2/3",
+          "stdout": "frame 0 capture 0 ms: ready 25, deadline 62, display age 62\nframe 1 capture 40 ms: ready 103, deadline 102, late\nframe 2 capture 80 ms: ready 118, deadline 142, display age 62\ndisplayed 2/3\n"
+        },
+        {
+          "stdin": "62 1",
+          "verified": "displayed 1/3",
+          "stdout": "frame 0 capture 0 ms: ready 25, deadline 62, display age 62\nframe 1 capture 40 ms: ready 103, deadline 102, late\nframe 2 capture 80 ms: missing packet\ndisplayed 1/3\n"
+        },
+        {
+          "stdin": "63 0",
+          "verified": "displayed 3/3",
+          "stdout": "frame 0 capture 0 ms: ready 25, deadline 63, display age 63\nframe 1 capture 40 ms: ready 103, deadline 103, display age 63\nframe 2 capture 80 ms: ready 118, deadline 143, display age 63\ndisplayed 3/3\n"
+        },
+        {
+          "stdin": "63 1",
+          "verified": "displayed 2/3",
+          "stdout": "frame 0 capture 0 ms: ready 25, deadline 63, display age 63\nframe 1 capture 40 ms: ready 103, deadline 103, display age 63\nframe 2 capture 80 ms: missing packet\ndisplayed 2/3\n"
+        },
+        {
+          "stdin": "70 0",
+          "verified": "displayed 3/3",
+          "stdout": "frame 0 capture 0 ms: ready 25, deadline 70, display age 70\nframe 1 capture 40 ms: ready 103, deadline 110, display age 70\nframe 2 capture 80 ms: ready 118, deadline 150, display age 70\ndisplayed 3/3\n"
+        },
+        {
+          "stdin": "70 1",
+          "verified": "displayed 2/3",
+          "stdout": "frame 0 capture 0 ms: ready 25, deadline 70, display age 70\nframe 1 capture 40 ms: ready 103, deadline 110, display age 70\nframe 2 capture 80 ms: missing packet\ndisplayed 2/3\n"
+        },
+        {
+          "stdin": "100 0",
+          "verified": "displayed 3/3",
+          "stdout": "frame 0 capture 0 ms: ready 25, deadline 100, display age 100\nframe 1 capture 40 ms: ready 103, deadline 140, display age 100\nframe 2 capture 80 ms: ready 118, deadline 180, display age 100\ndisplayed 3/3\n"
+        },
+        {
+          "stdin": "100 1",
+          "verified": "displayed 2/3",
+          "stdout": "frame 0 capture 0 ms: ready 25, deadline 100, display age 100\nframe 1 capture 40 ms: ready 103, deadline 140, display age 100\nframe 2 capture 80 ms: missing packet\ndisplayed 2/3\n"
+        }
+      ],
+      "invalid_input_exit": 1
+    },
+    {
+      "file": "net_serial_trace.cpp",
+      "sha256": "374e14951a177a054b38a1934ce96a8171f6df1aaedad53f5f5c016417d2dfbb",
+      "default": "UART 0x53, parity ok, stop ok\n",
+      "cases": [
+        {
+          "stdin": "0",
+          "verified": "UART 0x53, parity ok, stop ok",
+          "stdout": "UART 0x53, parity ok, stop ok\n"
+        },
+        {
+          "stdin": "1",
+          "verified": "UART 0x53, parity error, stop ok",
+          "stdout": "UART 0x53, parity error, stop ok\n"
+        },
+        {
+          "stdin": "2",
+          "verified": "UART 0x53, parity ok, stop error",
+          "stdout": "UART 0x53, parity ok, stop error\n"
+        },
+        {
+          "stdin": "3",
+          "verified": "SPI 0xA6",
+          "stdout": "SPI 0xA6\n"
+        },
+        {
+          "stdin": "4",
+          "verified": "SPI 0x4C",
+          "stdout": "SPI 0x4C\n"
+        },
+        {
+          "stdin": "5",
+          "verified": "I2C address 0x48 write ACK, extra SCL low 0 us",
+          "stdout": "I2C address 0x48 write ACK, extra SCL low 0 us\n"
+        },
+        {
+          "stdin": "6",
+          "verified": "I2C address 0x48 write NACK, extra SCL low 0 us",
+          "stdout": "I2C address 0x48 write NACK, extra SCL low 0 us\n"
+        },
+        {
+          "stdin": "7",
+          "verified": "I2C address 0x48 write ACK, extra SCL low 5 us",
+          "stdout": "I2C address 0x48 write ACK, extra SCL low 5 us\n"
+        },
+        {
+          "stdin": "8",
+          "verified": "GPIO rising edges 2, final level 1",
+          "stdout": "GPIO rising edges 2, final level 1\n"
+        }
+      ],
+      "invalid_input_exit": 1
+    },
+    {
+      "file": "net_can_filter.cpp",
+      "sha256": "a87e311e0ce20de8d9546ba0df88849c2bf274ef472b1655c4cf1b9ba7646584",
+      "default": "0x120 wins at ID bit 3 (LSB is 0)\nspeed 46.60 km/h\nbudget 2.60% of 500 kbit/s\n",
+      "cases": [
+        {
+          "stdin": "0 100",
+          "verified": "speed 46.60 km/h",
+          "stdout": "0x120 wins at ID bit 3 (LSB is 0)\nspeed 46.60 km/h\nbudget 2.60% of 500 kbit/s\n"
+        },
+        {
+          "stdin": "1 100",
+          "verified": "temperature 40 C",
+          "stdout": "0x120 wins at ID bit 3 (LSB is 0)\ntemperature 40 C\nbudget 2.60% of 500 kbit/s\n"
+        },
+        {
+          "stdin": "2 100",
+          "verified": "speed 46.60 km/h\ntemperature 40 C",
+          "stdout": "0x120 wins at ID bit 3 (LSB is 0)\nspeed 46.60 km/h\ntemperature 40 C\nbudget 2.60% of 500 kbit/s\n"
+        },
+        {
+          "stdin": "2 200",
+          "verified": "budget 5.20%",
+          "stdout": "0x120 wins at ID bit 3 (LSB is 0)\nspeed 46.60 km/h\ntemperature 40 C\nbudget 5.20% of 500 kbit/s\n"
+        },
+        {
+          "stdin": "0 600",
+          "verified": "budget 15.60%",
+          "stdout": "0x120 wins at ID bit 3 (LSB is 0)\nspeed 46.60 km/h\nbudget 15.60% of 500 kbit/s\n"
+        }
+      ],
+      "invalid_input_exit": 1
+    },
+    {
+      "file": "net_uds_reply.cpp",
+      "sha256": "853e359fb94a01164591f2a2010a9504eab2f5ea8d65d45a57df8a82f428538a",
+      "default": "first frame 11 bytes; flow control CTS\npositive 62 F1 A0: SENSOR-7\n",
+      "cases": [
+        {
+          "stdin": "0",
+          "verified": "positive 62 F1 A0: SENSOR-7",
+          "stdout": "first frame 11 bytes; flow control CTS\npositive 62 F1 A0: SENSOR-7\n"
+        },
+        {
+          "stdin": "1",
+          "verified": "pending at 30 ms; deadline 130 ms",
+          "stdout": "pending at 30 ms; deadline 130 ms\nfirst frame 11 bytes; flow control CTS\npositive 62 F1 A0: SENSOR-7\n"
+        },
+        {
+          "stdin": "2",
+          "verified": "negative 7F 22 31",
+          "stdout": "negative 7F 22 31: request out of range\n"
+        },
+        {
+          "stdin": "3",
+          "verified": "timeout at 50 ms",
+          "stdout": "timeout at 50 ms\n"
+        },
+        {
+          "stdin": "4",
+          "verified": "sequence error; discard assembly",
+          "stdout": "first frame 11 bytes; flow control CTS\nsequence error; discard assembly\n"
+        },
+        {
+          "stdin": "5",
+          "verified": "timeout at 130 ms",
+          "stdout": "pending at 30 ms; deadline 130 ms\ntimeout at 130 ms\n"
+        }
+      ],
+      "invalid_input_exit": 1
+    },
+    {
+      "file": "net_service_age.cpp",
+      "sha256": "8fe34bb682487a0767ad8b4fb86a484a2af9c48a374cb7d68522681b809762d2",
+      "default": "service offer observed\nDDS sample delivered at 72 ms\ncapture age 32 ms; accept\n",
+      "cases": [
+        {
+          "stdin": "0 32",
+          "verified": "capture age 32 ms; accept",
+          "stdout": "service offer observed\nDDS sample delivered at 72 ms\ncapture age 32 ms; accept\n"
+        },
+        {
+          "stdin": "0 31",
+          "verified": "32 ms; stale",
+          "stdout": "service offer observed\nDDS sample delivered at 72 ms\ncapture age 32 ms; stale\n"
+        },
+        {
+          "stdin": "1 60",
+          "verified": "service offer absent",
+          "stdout": "service offer absent; inspect discovery\n"
+        },
+        {
+          "stdin": "2 60",
+          "verified": "reliability incompatible",
+          "stdout": "service offer observed\nDDS reliability incompatible; no delivery\n"
+        },
+        {
+          "stdin": "3 60",
+          "verified": "85 ms; stale",
+          "stdout": "service offer observed\nDDS sample delivered at 125 ms\ncapture age 85 ms; stale\n"
+        },
+        {
+          "stdin": "3 85",
+          "verified": "85 ms; accept",
+          "stdout": "service offer observed\nDDS sample delivered at 125 ms\ncapture age 85 ms; accept\n"
+        },
+        {
+          "stdin": "4 150",
+          "verified": "age indeterminate",
+          "stdout": "service offer observed\nDDS sample delivered at 72 ms\nclock relationship unknown; age indeterminate\n"
+        }
+      ],
+      "invalid_input_exit": 1
+    },
+    {
+      "file": "net_csi_counters.cpp",
+      "sha256": "f7318d727387c86342f040af9483c67e276cbcefb2562901f0b6d9ebcf34f6ab",
+      "default": "trigger/start 30/30 lock 1 VC0/VC1 30/0 CRC 0 dequeued 30\nframes delivered within skew budget\n",
+      "cases": [
+        {
+          "stdin": "0",
+          "verified": "within skew budget",
+          "stdout": "trigger/start 30/30 lock 1 VC0/VC1 30/0 CRC 0 dequeued 30\nframes delivered within skew budget\n"
+        },
+        {
+          "stdin": "1",
+          "verified": "check sensor streaming",
+          "stdout": "trigger/start 30/0 lock 1 VC0/VC1 0/0 CRC 0 dequeued 0\ncheck sensor streaming and trigger acceptance\n"
+        },
+        {
+          "stdin": "2",
+          "verified": "inspect SerDes lock",
+          "stdout": "trigger/start 30/30 lock 0 VC0/VC1 0/0 CRC 0 dequeued 0\ninspect SerDes lock interval\n"
+        },
+        {
+          "stdin": "3",
+          "verified": "check VC routing",
+          "stdout": "trigger/start 30/30 lock 1 VC0/VC1 0/30 CRC 0 dequeued 0\ncheck VC routing to the receiver\n"
+        },
+        {
+          "stdin": "4",
+          "verified": "inspect CSI payload",
+          "stdout": "trigger/start 30/30 lock 1 VC0/VC1 30/0 CRC 3 dequeued 27\ninspect CSI payload integrity\n"
+        },
+        {
+          "stdin": "5",
+          "verified": "inspect host buffers",
+          "stdout": "trigger/start 30/30 lock 1 VC0/VC1 30/0 CRC 0 dequeued 20\ninspect host buffers and dequeue timing\n"
+        },
+        {
+          "stdin": "6",
+          "verified": "compare trigger-to-exposure",
+          "stdout": "trigger/start 30/30 lock 1 VC0/VC1 30/0 CRC 0 dequeued 30\ncompare trigger-to-exposure timestamps\n"
+        }
+      ],
+      "invalid_input_exit": 1
+    },
+    {
+      "file": "net_io_boundary.cpp",
+      "sha256": "01b43a0f6f0fa9ae5cba43fe9de1995d2bd9920875568a460bd75dac3c7fed6f",
+      "default": "observed: USB descriptors\nobserved: UVC driver\nfirst unverified: isochronous bandwidth\n",
+      "cases": [
+        {
+          "stdin": "0",
+          "verified": "unverified: isochronous bandwidth",
+          "stdout": "observed: USB descriptors\nobserved: UVC driver\nfirst unverified: isochronous bandwidth\n"
+        },
+        {
+          "stdin": "1",
+          "verified": "unverified: UVC driver",
+          "stdout": "observed: USB descriptors\nfirst unverified: UVC driver\n"
+        },
+        {
+          "stdin": "2",
+          "verified": "unverified: driver bound",
+          "stdout": "observed: PCI function\nfirst unverified: driver bound\n"
+        },
+        {
+          "stdin": "3",
+          "verified": "unverified: interrupt observed",
+          "stdout": "observed: PCI function\nobserved: driver bound\nobserved: DMA completion in ring\nfirst unverified: interrupt observed\n"
+        },
+        {
+          "stdin": "4",
+          "verified": "required BCLK 3072000 Hz, measured 1536000 Hz",
+          "stdout": "required BCLK 3072000 Hz, measured 1536000 Hz\nobserved: I2S word select\nfirst unverified: bit clock matches slot format\n"
+        },
+        {
+          "stdin": "5",
+          "verified": "unverified: notifications enabled",
+          "stdout": "observed: BLE connection\nobserved: GATT characteristic discovered\nfirst unverified: notifications enabled\n"
+        },
+        {
+          "stdin": "6",
+          "verified": "unverified: IP address configured",
+          "stdout": "observed: Wi-Fi associated\nfirst unverified: IP address configured\n"
+        },
+        {
+          "stdin": "7",
+          "verified": "application received a frame",
+          "stdout": "observed: USB descriptors\nobserved: UVC driver\nobserved: isochronous bandwidth\nobserved: frame dequeued\napplication received a frame\n"
+        }
+      ],
+      "invalid_input_exit": 1
+    },
+    {
+      "file": "net_clock_pairs.cpp",
+      "sha256": "7919204c22a2b870d4cf3ae876b45117267053d08a0c65b6a395e8b56a418698",
+      "default": "signed skew 300 us; pair\nsigned skew 300 us; pair\nadmitted 2/2\n",
+      "cases": [
+        {
+          "stdin": "0 299",
+          "verified": "admitted 0/2",
+          "stdout": "signed skew 300 us; outside\nsigned skew 300 us; outside\nadmitted 0/2\n"
+        },
+        {
+          "stdin": "0 300",
+          "verified": "admitted 2/2",
+          "stdout": "signed skew 300 us; pair\nsigned skew 300 us; pair\nadmitted 2/2\n"
+        },
+        {
+          "stdin": "1 350",
+          "verified": "admitted 0/2",
+          "stdout": "signed skew 400 us; outside\nsigned skew 2300 us; outside\nadmitted 0/2\n"
+        },
+        {
+          "stdin": "1 400",
+          "verified": "admitted 1/2",
+          "stdout": "signed skew 400 us; pair\nsigned skew 2300 us; outside\nadmitted 1/2\n"
+        },
+        {
+          "stdin": "1 2300",
+          "verified": "admitted 2/2",
+          "stdout": "signed skew 400 us; pair\nsigned skew 2300 us; pair\nadmitted 2/2\n"
+        },
+        {
+          "stdin": "2 350",
+          "verified": "admitted 1/2",
+          "stdout": "signed skew -6000 us; outside\nsigned skew 300 us; pair\nadmitted 1/2\n"
+        }
+      ],
+      "invalid_input_exit": 1
+    },
+    {
+      "file": "net_trace_diagnosis.cpp",
+      "sha256": "fa54fafa7d60d15d93c2717fef60ee1f4243d95eadf767b8003cdf267ed907bf",
+      "default": "sent/NIC capture/app 6/6/4\ninspect receive queue overflow\n",
+      "cases": [
+        {
+          "stdin": "0",
+          "verified": "receive queue overflow",
+          "stdout": "sent/NIC capture/app 6/6/4\ninspect receive queue overflow\n"
+        },
+        {
+          "stdin": "1",
+          "verified": "gap between observation points",
+          "stdout": "sent/NIC capture/app 6/4/4\ngap between observation points; narrow the path\n"
+        },
+        {
+          "stdin": "2",
+          "verified": "capture observer missed",
+          "stdout": "sent/NIC capture/app 6/4/6\ncapture observer missed packets\n"
+        },
+        {
+          "stdin": "3",
+          "verified": "investigate age and buffering",
+          "stdout": "sent/NIC capture/app 6/6/6\nall delivered; investigate age and buffering\n"
+        },
+        {
+          "stdin": "4",
+          "verified": "destination with bound socket",
+          "stdout": "sent/NIC capture/app 6/6/0\ncompare UDP destination with bound socket\n"
+        }
+      ],
+      "invalid_input_exit": 1
+    }
+  ],
+  "mqtt": [
+    "two publishes, one application identity",
+    "persistent subscription receives offline QoS 1 event",
+    "new clean subscription receives retained state"
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "lessons": 278,
+  "topics": 234,
+  "openTopics": [],
+  "paths": 6,
+  "topicsReachableFromPaths": 234,
+  "scenarios": 261,
+  "scenarioSteps": 1044,
+  "quizChoices": 809,
+  "revisionCards": 1158,
+  "contextualSourceListings": 850,
+  "uniqueSourceLinks": 661,
+  "prerequisiteLinks": 305,
+  "projects": 5,
+  "bySubject": [
+    {
+      "name": "C++ & algorithms",
+      "lessons": 40,
+      "groups": 34,
+      "groupsWithLessons": 34
+    },
+    {
+      "name": "Linux & architecture",
+      "lessons": 21,
+      "groups": 21,
+      "groupsWithLessons": 21
+    },
+    {
+      "name": "Engineering mathematics",
+      "lessons": 6,
+      "groups": 6,
+      "groupsWithLessons": 6
+    },
+    {
+      "name": "Cameras, sensors & ISP",
+      "lessons": 15,
+      "groups": 14,
+      "groupsWithLessons": 14
+    },
+    {
+      "name": "Computer vision & perception",
+      "lessons": 13,
+      "groups": 13,
+      "groupsWithLessons": 13
+    },
+    {
+      "name": "AI & deep learning",
+      "lessons": 70,
+      "groups": 36,
+      "groupsWithLessons": 36
+    },
+    {
+      "name": "GPU computing & graphics",
+      "lessons": 26,
+      "groups": 24,
+      "groupsWithLessons": 24
+    },
+    {
+      "name": "Embedded boards",
+      "lessons": 6,
+      "groups": 6,
+      "groupsWithLessons": 6
+    },
+    {
+      "name": "ROS & simulation",
+      "lessons": 7,
+      "groups": 7,
+      "groupsWithLessons": 7
+    },
+    {
+      "name": "Networks & protocols",
+      "lessons": 14,
+      "groups": 14,
+      "groupsWithLessons": 14
+    },
+    {
+      "name": "Video & GStreamer",
+      "lessons": 10,
+      "groups": 10,
+      "groupsWithLessons": 10
+    },
+    {
+      "name": "Testing & validation",
+      "lessons": 19,
+      "groups": 19,
+      "groupsWithLessons": 19
+    },
+    {
+      "name": "Tools, Python & data",
+      "lessons": 26,
+      "groups": 26,
+      "groupsWithLessons": 26
+    },
+    {
+      "name": "System design",
+      "lessons": 5,
+      "groups": 4,
+      "groupsWithLessons": 4
+    }
+  ],
+  "issues": []
+}

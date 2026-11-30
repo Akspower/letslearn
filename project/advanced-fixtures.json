@@ -1,0 +1,26 @@
+[
+  {
+    "id": "template-forward-advanced",
+    "file": "template_contracts.cpp",
+    "standard": "c++20",
+    "output": "dependent 7 sfinae 1 2\ncapacity 4 square 25 generic 6\n"
+  },
+  {
+    "id": "iterator-erase-advanced",
+    "file": "library_contracts.cpp",
+    "standard": "c++20",
+    "output": "result missing\nfiltered squares 20 span 20 view 42\nlist 7 first key 1 saved 10\nmilliseconds 1\n"
+  },
+  {
+    "id": "timestamp-matching-c++17",
+    "file": "timestamp_matching.cpp",
+    "standard": "c++17",
+    "output": "0 -> 4\n5 -> 6\n256 oracle comparisons; duplicates checked\n"
+  },
+  {
+    "id": "timestamp-matching-c++20",
+    "file": "timestamp_matching.cpp",
+    "standard": "c++20",
+    "output": "0 -> 4\n5 -> 6\n256 oracle comparisons; duplicates checked\n"
+  }
+]

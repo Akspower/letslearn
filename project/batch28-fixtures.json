@@ -1,0 +1,38 @@
+[
+  {
+    "id": "iterator-erase-c++17",
+    "file": "iterator_erase.cpp",
+    "standard": "c++17",
+    "output": "size before erase 5 retained 3\n3 0 5 \nchecked 1093 filters\n"
+  },
+  {
+    "id": "iterator-erase-c++20",
+    "file": "iterator_erase.cpp",
+    "standard": "c++20",
+    "output": "size before erase 5 retained 3\n3 0 5 \nchecked 1093 filters\n"
+  },
+  {
+    "id": "strategy-pipeline-c++17",
+    "file": "strategy_pipeline.cpp",
+    "standard": "c++17",
+    "output": "accepted 1\nfake calls 1 frame 42\nchecked 5 thresholds\n"
+  },
+  {
+    "id": "strategy-pipeline-c++20",
+    "file": "strategy_pipeline.cpp",
+    "standard": "c++20",
+    "output": "accepted 1\nfake calls 1 frame 42\nchecked 5 thresholds\n"
+  },
+  {
+    "id": "layout-compare-c++17",
+    "file": "layout_compare.cpp",
+    "standard": "c++17",
+    "output": "AoS 6 SoA 6\nchecked 257 sizes\n"
+  },
+  {
+    "id": "layout-compare-c++20",
+    "file": "layout_compare.cpp",
+    "standard": "c++20",
+    "output": "AoS 6 SoA 6\nchecked 257 sizes\n"
+  }
+]

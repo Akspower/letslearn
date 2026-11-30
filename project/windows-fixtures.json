@@ -1,0 +1,26 @@
+[
+  {
+    "id": "timestamp-window-c++17",
+    "file": "window_counts.cpp",
+    "standard": "c++17",
+    "output": "1 2 3 3 2 \nchecked 5465 windows\n"
+  },
+  {
+    "id": "timestamp-window-c++20",
+    "file": "window_counts.cpp",
+    "standard": "c++20",
+    "output": "1 2 3 3 2 \nchecked 5465 windows\n"
+  },
+  {
+    "id": "bounded-ring-c++17",
+    "file": "bounded_ring.cpp",
+    "standard": "c++17",
+    "output": "full accepts 0\npop 10\n20 30 40 \nchecked 49152 queue operations\n"
+  },
+  {
+    "id": "bounded-ring-c++20",
+    "file": "bounded_ring.cpp",
+    "standard": "c++20",
+    "output": "full accepts 0\npop 10\n20 30 40 \nchecked 49152 queue operations\n"
+  }
+]

@@ -1,0 +1,41 @@
+{
+  "passed": 6,
+  "results": [
+    {
+      "name": "queue-shutdown-c++17",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "7 8 drained 1\n"
+    },
+    {
+      "name": "queue-shutdown-c++20",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "7 8 drained 1\n"
+    },
+    {
+      "name": "atomic-publication-c++17",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "write -> release -> observing acquire -> read\nlegal proof orderings 1\n"
+    },
+    {
+      "name": "atomic-publication-c++20",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "write -> release -> observing acquire -> read\nlegal proof orderings 1\n"
+    },
+    {
+      "name": "async-ownership-c++17",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "caller empty 1\ntask result 42\n"
+    },
+    {
+      "name": "async-ownership-c++20",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "caller empty 1\ntask result 42\n"
+    }
+  ]
+}

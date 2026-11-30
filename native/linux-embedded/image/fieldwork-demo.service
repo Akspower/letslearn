@@ -1,0 +1,7 @@
+[Unit]
+Description=Fieldwork one-shot demonstration
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/fieldwork-demo
+[Install]
+WantedBy=multi-user.target

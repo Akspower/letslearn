@@ -1,0 +1,258 @@
+{
+  "contract": "Teaching acceptance is bounded to stated concepts and runnable contracts, not production certification.",
+  "topics": [
+    {
+      "id": "AI-25",
+      "scope": "One/two-stage detection; proposals; RoI pooling/align; NMS/soft-NMS; top-k; class-aware/agnostic processing; set prediction/matching; version-specific YOLO designs",
+      "lessons": [
+        "nms-suppression",
+        "detection-operators"
+      ],
+      "review": "One/two-stage contracts; native RoIAlign/pooling, independent class-aware/agnostic/Soft-NMS, invalid/empty/tie policy and exact global assignment; versioned YOLO explanations.",
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "sources": [
+        [
+          "Neubeck & Van Gool (2006) Efficient Non-Maximum Suppression",
+          "https://ieeexplore.ieee.org/document/4011071"
+        ],
+        [
+          "Bodla et al. (2017) Soft-NMS -- Improving Object Detection With One Line of Code",
+          "https://arxiv.org/abs/1704.04503"
+        ],
+        [
+          "RoIAlign",
+          "https://docs.pytorch.org/vision/0.24/generated/torchvision.ops.roi_align.html"
+        ],
+        [
+          "Soft-NMS",
+          "https://arxiv.org/abs/1704.04503"
+        ],
+        [
+          "DETR",
+          "https://arxiv.org/abs/2005.12872"
+        ],
+        [
+          "YOLO architecture versions",
+          "https://docs.ultralytics.com/models/"
+        ]
+      ],
+      "evidence": [
+        "native/ai-models/verify.py",
+        "project/models/native-results.json",
+        "project/ai-models-fixtures.json",
+        "project/ai-models-compiler-results.json",
+        "tests/ai-models.test.cjs"
+      ],
+      "next": "Accepted for the declared teaching scope by reviewing base and companion together. Random-weight CPU experiments do not establish task accuracy, complete paper reproduction, target-device performance or production safety."
+    },
+    {
+      "id": "AI-26",
+      "scope": "Segmentation encoders/decoders, U-Net skip paths, FCN/DeepLab-style ideas, instance/panoptic outputs, depth/pose/keypoint heads, multi-task loss weighting",
+      "lessons": [
+        "segmentation-unet",
+        "dense-task-heads"
+      ],
+      "review": "Encoder/decoder and dense-task semantics; actual odd/singleton graph forward/backward, class-label interpolation, empty-mask policy and valid-depth arithmetic.",
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "sources": [
+        [
+          "Ronneberger et al. (2015) U-Net: Convolutional Networks for Biomedical Image Segmentation",
+          "https://arxiv.org/abs/1505.04597"
+        ],
+        [
+          "Chen et al. (2017) DeepLab: Semantic Image Segmentation with Deep Convolutional Nets",
+          "https://arxiv.org/abs/1606.00915"
+        ],
+        [
+          "U-Net",
+          "https://arxiv.org/abs/1505.04597"
+        ],
+        [
+          "FCN",
+          "https://arxiv.org/abs/1411.4038"
+        ],
+        [
+          "DeepLabv3",
+          "https://arxiv.org/abs/1706.05587"
+        ],
+        [
+          "Interpolation",
+          "https://docs.pytorch.org/docs/2.9/generated/torch.nn.functional.interpolate.html"
+        ]
+      ],
+      "evidence": [
+        "native/ai-models/verify.py",
+        "project/models/native-results.json",
+        "project/ai-models-fixtures.json",
+        "project/ai-models-compiler-results.json",
+        "tests/ai-models.test.cjs"
+      ],
+      "next": "Accepted for the declared teaching scope by reviewing base and companion together. Random-weight CPU experiments do not establish task accuracy, complete paper reproduction, target-device performance or production safety."
+    },
+    {
+      "id": "AI-27",
+      "scope": "LeNet/AlexNet/VGG/Inception/ResNet/DenseNet; MobileNet/ShuffleNet/EfficientNet; ConvNeXt; FCN/U-Net/DeepLab; representative detector families",
+      "lessons": [
+        "cnn-families",
+        "cnn-family-contracts"
+      ],
+      "review": "Family mechanisms and costs; nine complete random-weight classifiers with explicit CPU timing, parameter/MAC contracts and limitations.",
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "sources": [
+        [
+          "MobileNets",
+          "https://arxiv.org/abs/1704.04861"
+        ],
+        [
+          "ResNet",
+          "https://arxiv.org/abs/1512.03385"
+        ],
+        [
+          "ConvNeXt",
+          "https://arxiv.org/abs/2201.03545"
+        ],
+        [
+          "EfficientNet",
+          "https://arxiv.org/abs/1905.11946"
+        ],
+        [
+          "Torchvision models",
+          "https://docs.pytorch.org/vision/0.24/models.html"
+        ],
+        [
+          "MobileNetV2",
+          "https://arxiv.org/abs/1801.04381"
+        ],
+        [
+          "ShuffleNetV2",
+          "https://arxiv.org/abs/1807.11164"
+        ],
+        [
+          "ConvNeXt",
+          "https://arxiv.org/abs/2201.03545"
+        ]
+      ],
+      "evidence": [
+        "native/ai-models/verify.py",
+        "project/models/native-results.json",
+        "project/ai-models-fixtures.json",
+        "project/ai-models-compiler-results.json",
+        "tests/ai-models.test.cjs"
+      ],
+      "next": "Accepted for the declared teaching scope by reviewing base and companion together. Random-weight CPU experiments do not establish task accuracy, complete paper reproduction, target-device performance or production safety."
+    },
+    {
+      "id": "AI-28",
+      "scope": "Tokens/patch embedding, positional encodings, Q/K/V, scaled dot-product attention, softmax axis, multi-head attention, residual/MLP/norm order, masks, ViT/hierarchical-window designs",
+      "lessons": [
+        "vision-attention",
+        "attention-contracts"
+      ],
+      "review": "Independent multi-head/patch decomposition, key-axis normalization, mask polarity, causal/all-masked cases and local/shifted connectivity.",
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "sources": [
+        [
+          "Vaswani et al. (2017) Attention Is All You Need",
+          "https://arxiv.org/abs/1706.03762"
+        ],
+        [
+          "Dosovitskiy et al. (2020) An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale",
+          "https://arxiv.org/abs/2010.11929"
+        ],
+        [
+          "SDPA",
+          "https://docs.pytorch.org/docs/2.9/generated/torch.nn.functional.scaled_dot_product_attention.html"
+        ],
+        [
+          "MultiheadAttention",
+          "https://docs.pytorch.org/docs/2.9/generated/torch.nn.MultiheadAttention.html"
+        ],
+        [
+          "ViT",
+          "https://arxiv.org/abs/2010.11929"
+        ],
+        [
+          "Swin",
+          "https://arxiv.org/abs/2103.14030"
+        ]
+      ],
+      "evidence": [
+        "native/ai-models/verify.py",
+        "project/models/native-results.json",
+        "project/ai-models-fixtures.json",
+        "project/ai-models-compiler-results.json",
+        "tests/ai-models.test.cjs"
+      ],
+      "next": "Accepted for the declared teaching scope by reviewing base and companion together. Random-weight CPU experiments do not establish task accuracy, complete paper reproduction, target-device performance or production safety."
+    },
+    {
+      "id": "AI-29",
+      "scope": "RNN/LSTM/GRU, temporal convolutions, temporal attention, frame sampling, state/reset, temporal leakage, DMS smoothing/hysteresis",
+      "lessons": [
+        "temporal-smoothing",
+        "sequence-state"
+      ],
+      "review": "Independent RNN/LSTM/GRU equations, full/chunk state parity, reset differences, causal convolution, timestamp gaps and bounded DMS discussion.",
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "sources": [
+        [
+          "ISO 21815 Road vehicles -- Driver Monitoring Systems",
+          "https://www.iso.org/"
+        ],
+        [
+          "Smith et al. (2018) Real-Time Driver Drowsiness Detection Using Eye State Tracking",
+          "https://ieeexplore.ieee.org/"
+        ],
+        [
+          "GRU",
+          "https://docs.pytorch.org/docs/2.9/generated/torch.nn.GRU.html"
+        ],
+        [
+          "LSTM",
+          "https://docs.pytorch.org/docs/2.9/generated/torch.nn.LSTM.html"
+        ],
+        [
+          "RNN",
+          "https://docs.pytorch.org/docs/2.9/generated/torch.nn.RNN.html"
+        ],
+        [
+          "Temporal convolution",
+          "https://arxiv.org/abs/1803.01271"
+        ]
+      ],
+      "evidence": [
+        "native/ai-models/verify.py",
+        "project/models/native-results.json",
+        "project/ai-models-fixtures.json",
+        "project/ai-models-compiler-results.json",
+        "tests/ai-models.test.cjs"
+      ],
+      "next": "Accepted for the declared teaching scope by reviewing base and companion together. Random-weight CPU experiments do not establish task accuracy, complete paper reproduction, target-device performance or production safety."
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+WARNING:root:Please consider to run pre-processing before quantization. Refer to example: https://github.com/microsoft/onnxruntime-inference-examples/blob/main/quantization/image_classification/cpu/ReadMe.md 
+WARNING:root:Please consider pre-processing before quantization. See https://github.com/microsoft/onnxruntime-inference-examples/blob/main/quantization/image_classification/cpu/ReadMe.md 
+/workspace/scratch/0bf0a362168c/closure/Fieldwork_Engineering_Studio/native/ai-deployment/verify.py:107: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  compression=dict(rows=rows,distillation_losses=dloss,rank=rank,relative_weight_error=float(torch.linalg.vector_norm(model.fc1.weight-approx)/torch.linalg.vector_norm(model.fc1.weight)),contract='Actual CPU digit pipeline, batch one, 1 thread, 5 warmups and 30 samples: byte conversion, /16 normalization, explicit input copy, ORT forward, softmax/argmax. No capture, GPU transfer, camera or network latency. Test accuracy uses all 450 held-out digits; timing uses one fixed record. No forced speedup.')
+{"passed": 44, "checks": 44, "baseline": 0.9911110997200012, "ptq": 0.9888888888888889, "qat_fake": 0.9911110997200012}

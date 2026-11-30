@@ -1,0 +1,19 @@
+✔ fourteen Linux companions bind editable source output prerequisites and exercises (2.193598ms)
+✔ native evidence remains source-bound and distinguishes model from actual host execution (0.392482ms)
+✔ signed fields and pipeline models obey stated ranges (0.252671ms)
+✔ cache model distinguishes same line mapping conflict and added associativity (0.341716ms)
+✔ translation rejects absent pages and permissions without fabricating mappings (0.851103ms)
+✔ scheduler reference preserves total work and quantum-dependent waiting (0.290118ms)
+✔ partial IO replay retains offsets and rejects impossible transfer lengths (0.288936ms)
+✔ framed decoder rejects truncation oversized length and invalid byte values (0.405381ms)
+✔ shell preview preserves limited quoting and status semantics (0.62987ms)
+✔ fourteen panels render and respond to their real input callbacks (4.746558ms)
+✔ exact Linux fourteen accepted groups preserve seven advanced gaps and all previous subjects (3.809925ms)
+ℹ tests 11
+ℹ suites 0
+ℹ pass 11
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 222.870604

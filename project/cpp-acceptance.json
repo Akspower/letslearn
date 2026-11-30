@@ -1,0 +1,780 @@
+{
+  "milestone": "C++ and algorithms: planned 34-topic content scope",
+  "status": "accepted",
+  "topic_count": 34,
+  "lesson_count": 40,
+  "content_gates_passed": 136,
+  "content_gates_total": 136,
+  "offline": "Deferred by user; not a content acceptance prerequisite",
+  "scope_boundary": "Acceptance covers the stated 34-topic curriculum, not every possible C++ library, implementation or target-board certification.",
+  "topics": [
+    {
+      "topic": "CPP-01",
+      "scope": "Source, translation units, preprocessing, compiling, assembling, linking, loading",
+      "lessons": [
+        "build-boundary"
+      ],
+      "evidence": [
+        "native/build/check.py",
+        "native/advanced/compiler_experiments.py"
+      ],
+      "review": "Compile/link/load distinctions, macro limits, translation-unit and artifact inspection reviewed.",
+      "sources": [
+        "https://eel.is/c++draft/lex.phases"
+      ],
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "topic": "CPP-02",
+      "scope": "Binary/hex, signedness, promotions, conversions, overflow, bit operations",
+      "lessons": [
+        "sensor-bits"
+      ],
+      "evidence": [
+        "examples/sensor_bits.cpp"
+      ],
+      "review": "Exhaustive 12-bit decode; promotion versus conversion, overflow, unsigned masking, byte order and float limits reviewed.",
+      "sources": [
+        "https://eel.is/c++draft/expr.arith.conv"
+      ],
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "topic": "CPP-03",
+      "scope": "Fundamental types, qualifiers, initialization, narrowing, auto, decltype",
+      "lessons": [
+        "initialization-types"
+      ],
+      "evidence": [
+        "native/acceptance/check.py"
+      ],
+      "review": "Initialization/deduction contracts and narrowing/explicit-conversion rejections reviewed; no uninitialized-value output claimed.",
+      "sources": [
+        "https://eel.is/c++draft/dcl.init",
+        "https://eel.is/c++draft/dcl.init.list"
+      ],
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "topic": "CPP-04",
+      "scope": "Scope, names, linkage, storage duration and lifetime",
+      "lessons": [
+        "lifetime"
+      ],
+      "evidence": [
+        "project/cpp-block-review-results.json"
+      ],
+      "review": "Previously accepted scope/storage/lifetime explanations and traces retained; current native inventory verifies supplied programs.",
+      "sources": [
+        "https://eel.is/c++draft/basic.life",
+        "https://eel.is/c++draft/basic.link",
+        "https://eel.is/c++draft/basic.stc",
+        "https://eel.is/c++draft/stmt.dcl"
+      ],
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "topic": "CPP-05",
+      "scope": "Pointers, references, arrays, decay, spans and const combinations",
+      "lessons": [
+        "buffer-layout"
+      ],
+      "evidence": [
+        "examples/buffer_layout.cpp"
+      ],
+      "review": "Previously accepted pointers/arrays/decay, pitch, const and borrowing material retained; bounds and model limits explicit.",
+      "sources": [
+        "https://eel.is/c++draft/conv.array",
+        "https://eel.is/c++draft/dcl.array",
+        "https://eel.is/c++draft/dcl.ref",
+        "https://eel.is/c++draft/expr.add",
+        "https://eel.is/c++draft/views.span"
+      ],
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "topic": "CPP-06",
+      "scope": "Expressions, sequencing, evaluation order and value categories",
+      "lessons": [
+        "value-categories"
+      ],
+      "evidence": [
+        "project/move-native-results.json"
+      ],
+      "review": "Previously accepted categories/sequencing retained; permitted argument-order outputs remain a set rather than a false fixed ordering.",
+      "sources": [
+        "https://eel.is/c++draft/basic.lval",
+        "https://eel.is/c++draft/dcl.init.list",
+        "https://eel.is/c++draft/dcl.type.decltype",
+        "https://eel.is/c++draft/expr.assign",
+        "https://eel.is/c++draft/expr.call",
+        "https://eel.is/c++draft/expr.log.and",
+        "https://eel.is/c++draft/expr.pre",
+        "https://eel.is/c++draft/intro.execution"
+      ],
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "topic": "CPP-07",
+      "scope": "Functions, overload resolution, conversions, defaults and lambdas",
+      "lessons": [
+        "function-choices"
+      ],
+      "evidence": [
+        "native/functions/check_failures.py",
+        "native/acceptance/check.py"
+      ],
+      "review": "Overloads, ambiguity, defaults, ADL, lambda ownership and type-erasure constraints reviewed.",
+      "sources": [
+        "https://eel.is/c++draft/expr.prim.lambda.capture",
+        "https://eel.is/c++draft/over.match"
+      ],
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "topic": "CPP-08",
+      "scope": "Classes, access, invariants, construction, delegation and destruction",
+      "lessons": [
+        "member-construction"
+      ],
+      "evidence": [
+        "native/acceptance/check.py",
+        "project/construction-native-results.json"
+      ],
+      "review": "Construction order, delegation, invariants, reference members and injected partial-construction cleanup reviewed.",
+      "sources": [
+        "https://eel.is/c++draft/class.base.init",
+        "https://eel.is/c++draft/except.ctor"
+      ],
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "topic": "CPP-09",
+      "scope": "Copy/move operations, rule of zero/five, elision and noexcept",
+      "lessons": [
+        "copy-move"
+      ],
+      "evidence": [
+        "project/move-native-results.json"
+      ],
+      "review": "Previously accepted copy/move/elision/noexcept cases retained; std::move described as a cast, not a transfer operation.",
+      "sources": [
+        "https://eel.is/c++draft/class.copy.assign",
+        "https://eel.is/c++draft/class.copy.ctor",
+        "https://eel.is/c++draft/class.copy.elision",
+        "https://eel.is/c++draft/dcl.init",
+        "https://eel.is/c++draft/except.spec",
+        "https://eel.is/c++draft/forward",
+        "https://eel.is/c++draft/lib.types.movedfrom",
+        "https://eel.is/c++draft/stmt.return",
+        "https://eel.is/c++draft/vector.modifiers"
+      ],
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "topic": "CPP-10",
+      "scope": "RAII, unique/shared/weak ownership, custom deleters and cycles",
+      "lessons": [
+        "ownership",
+        "ownership-handles"
+      ],
+      "evidence": [
+        "native/ownership/unique_fd.cpp",
+        "native/acceptance/contracts.cpp"
+      ],
+      "review": "POSIX fd wrapper, custom deletion, aliasing control block, weak cycles, shared payload synchronization and frame leases reviewed.",
+      "sources": [
+        "https://docs.kernel.org/driver-api/dma-buf.html",
+        "https://eel.is/c%2B%2Bdraft/mem",
+        "https://eel.is/c++draft/smartptr",
+        "https://eel.is/c++draft/unique.ptr",
+        "https://learn.microsoft.com/en-us/cpp/standard-library/weak-ptr-class?view=msvc-170"
+      ],
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "topic": "CPP-11",
+      "scope": "Allocation, alignment, object representation, padding and pools",
+      "lessons": [
+        "aligned-lifetime"
+      ],
+      "evidence": [
+        "examples/aligned_lifetime.cpp",
+        "native/advanced/workload_check.py"
+      ],
+      "review": "Storage versus lifetime, alignment, representation, pool limits and PMR destruction-before-release reviewed.",
+      "sources": [
+        "https://eel.is/c++draft/basic.life"
+      ],
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "topic": "CPP-12",
+      "scope": "Inheritance, overriding/hiding, dynamic dispatch and slicing",
+      "lessons": [
+        "dispatch"
+      ],
+      "evidence": [
+        "project/cpp-block-review-results.json"
+      ],
+      "review": "Previously accepted dispatch/slicing/hiding cases retained; static default arguments remain separate from dynamic dispatch.",
+      "sources": [
+        "https://eel.is/c++draft/class.derived",
+        "https://eel.is/c++draft/class.member.lookup",
+        "https://eel.is/c++draft/class.virtual",
+        "https://eel.is/c++draft/dcl.fct.default"
+      ],
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "topic": "CPP-13",
+      "scope": "Virtual destruction, pure virtual functions, abstract types and constructor dispatch",
+      "lessons": [
+        "construction"
+      ],
+      "evidence": [
+        "project/construction-native-results.json"
+      ],
+      "review": "Previously accepted abstract/pure/virtual destruction and constructor-dispatch cases retained; invalid deletion not assigned an output.",
+      "sources": [
+        "https://eel.is/c++draft/class.abstract",
+        "https://eel.is/c++draft/class.base.init",
+        "https://eel.is/c++draft/class.cdtor",
+        "https://eel.is/c++draft/expr.delete"
+      ],
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "topic": "CPP-14",
+      "scope": "Multiple/virtual inheritance, casts, RTTI and typical ABI structures",
+      "lessons": [
+        "multiple-inheritance"
+      ],
+      "evidence": [
+        "examples/multiple_inheritance.cpp",
+        "native/acceptance/check.py"
+      ],
+      "review": "Diamond subobjects, ambiguous conversion rejection, checked casts and RTTI/ABI limits reviewed.",
+      "sources": [
+        "https://eel.is/c++draft/class.mi",
+        "https://eel.is/c++draft/expr.dynamic.cast"
+      ],
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "topic": "CPP-15",
+      "scope": "Error handling, exceptions, stack unwinding and guarantees",
+      "lessons": [
+        "validate-commit"
+      ],
+      "evidence": [
+        "native/errors/unwind.cpp",
+        "native/acceptance/check.py"
+      ],
+      "review": "Partial cleanup and four candidate-build failures tested; non-throwing commit assumptions and Release checks reviewed.",
+      "sources": [
+        "https://eel.is/c++draft/except",
+        "https://eel.is/c++draft/except.ctor"
+      ],
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "topic": "CPP-16",
+      "scope": "Templates, deduction, specialization, dependent names and instantiation",
+      "lessons": [
+        "template-forward"
+      ],
+      "evidence": [
+        "examples/template_contracts.cpp",
+        "native/acceptance/check.py"
+      ],
+      "review": "Deduction, class partial specialization, dependent names, ADL, instantiation and invalid function specialization reviewed.",
+      "sources": [
+        "https://eel.is/c++draft/temp",
+        "https://eel.is/c++draft/temp.deduct.call"
+      ],
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "topic": "CPP-17",
+      "scope": "SFINAE, constraints/concepts, traits, constexpr and consteval",
+      "lessons": [
+        "constexpr-traits"
+      ],
+      "evidence": [
+        "native/exercises/constraints.cpp",
+        "native/acceptance/check.py"
+      ],
+      "review": "SFINAE versus body errors, concepts, constexpr/consteval and domain/range checks reviewed with expected rejections.",
+      "sources": [
+        "https://eel.is/c++draft/dcl.constexpr",
+        "https://eel.is/c++draft/temp.constr"
+      ],
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "topic": "CPP-18",
+      "scope": "Vector/string/deque/list/associative containers and invalidation",
+      "lessons": [
+        "vector-lifetime"
+      ],
+      "evidence": [
+        "examples/vector_lifetime.cpp",
+        "native/acceptance/contracts.cpp"
+      ],
+      "review": "Vector/string/deque/list/map/hash and invalidation policies reviewed; tests never dereference an invalidated handle.",
+      "sources": [
+        "https://eel.is/c++draft/containers",
+        "https://eel.is/c++draft/vector.capacity"
+      ],
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "topic": "CPP-19",
+      "scope": "Iterators, algorithms, comparators, ranges and views",
+      "lessons": [
+        "iterator-erase"
+      ],
+      "evidence": [
+        "examples/library_contracts.cpp",
+        "examples/iterator_erase.cpp"
+      ],
+      "review": "Iterator categories, algorithm preconditions, strict ordering, lazy views and lifetime reviewed.",
+      "sources": [
+        "https://eel.is/c++draft/alg.remove",
+        "https://eel.is/c++draft/ranges"
+      ],
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "topic": "CPP-20",
+      "scope": "Optional, variant, expected, span, string_view, chrono and utility types",
+      "lessons": [
+        "optional-view"
+      ],
+      "evidence": [
+        "examples/library_contracts.cpp",
+        "native/advanced/expected.cpp"
+      ],
+      "review": "Optional/variant/expected, spans/string views and chrono contracts reviewed; C++23 expected remains a native example.",
+      "sources": [
+        "https://eel.is/c++draft/string.view",
+        "https://eel.is/c++draft/utilities"
+      ],
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "topic": "CPP-21",
+      "scope": "Threads, jthread, cancellation, mutexes, condition variables and deadlock",
+      "lessons": [
+        "queue-shutdown"
+      ],
+      "evidence": [
+        "native/exercises/bounded_queue.cpp",
+        "native/advanced/advanced_contracts.cpp"
+      ],
+      "review": "Predicate waits, close/drain behavior, jthread stop, lock ordering, join and shared-state lifetime reviewed.",
+      "sources": [
+        "https://eel.is/c++draft/thread",
+        "https://eel.is/c++draft/thread.condition.condvar"
+      ],
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "topic": "CPP-22",
+      "scope": "Atomics, happens-before, acquire/release, relaxed order and fences",
+      "lessons": [
+        "atomic-publication"
+      ],
+      "evidence": [
+        "native/advanced/advanced_contracts.cpp"
+      ],
+      "review": "Both SPSC publication directions, CAS retry/failure ordering, relaxed/SC and fence limits reviewed; stress is not a universal proof.",
+      "sources": [
+        "https://eel.is/c++draft/atomics.order"
+      ],
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "topic": "CPP-23",
+      "scope": "False sharing, contention, lock-free progress and reclamation",
+      "lessons": [
+        "contention-reclamation"
+      ],
+      "evidence": [
+        "native/advanced/workload_check.py",
+        "native/exercises/snapshot.cpp"
+      ],
+      "review": "Contention/progress/ABA/hazard/epoch distinctions reviewed. Reclamation sketches are not claimed as tested production implementations.",
+      "sources": [
+        "https://research.ibm.com/publications/hazard-pointers-safe-memory-reclamation-for-lock-free-objects",
+        "https://timsong-cpp.github.io/cppwp/n4659/util.smartptr.shared.atomic"
+      ],
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "topic": "CPP-24",
+      "scope": "Futures, async, thread pools, executors and coroutines",
+      "lessons": [
+        "async-ownership"
+      ],
+      "evidence": [
+        "native/advanced/advanced_contracts.cpp"
+      ],
+      "review": "Pool drain/reject/exception behavior and coroutine ownership/move/early destruction reviewed; scheduling/cancellation are explicit contracts.",
+      "sources": [
+        "https://eel.is/c++draft/dcl.fct.def.coroutine",
+        "https://eel.is/c++draft/futures.async"
+      ],
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "topic": "CPP-25",
+      "scope": "ODR, symbols, ELF, static/shared libraries, ABI and C interoperability",
+      "lessons": [
+        "c-linkage"
+      ],
+      "evidence": [
+        "native/toolchain/check.py",
+        "project/toolchain-gap-results.json"
+      ],
+      "review": "ODR/linkage/ELF/static/shared/C ABI material checked against actual native symbol and client-link evidence.",
+      "sources": [
+        "https://eel.is/c++draft/basic.def.odr",
+        "https://eel.is/c++draft/dcl.link"
+      ],
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "topic": "CPP-26",
+      "scope": "Optimizer model, inlining, vectorization, LTO/PGO and assembly",
+      "lessons": [
+        "optimizer-contract"
+      ],
+      "evidence": [
+        "native/advanced/compiler_experiments.py"
+      ],
+      "review": "Optimization semantics, vectorizer report, LTO and PGO execution reviewed; no unmeasured speedup asserted.",
+      "sources": [
+        "https://eel.is/c++draft/intro.abstract",
+        "https://gcc.gnu.org/onlinedocs/gcc/Optimize-Options.html"
+      ],
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "topic": "CPP-27",
+      "scope": "CMake targets, dependency boundaries, cross compilation and packaging",
+      "lessons": [
+        "build-targets"
+      ],
+      "evidence": [
+        "native/toolchain/CMakeLists.txt",
+        "project/toolchain-gap-results.json"
+      ],
+      "review": "Target interfaces and moved-prefix consumer tested previously. Cross compiler/sysroot/host-tool requirements explained without invented SDK paths.",
+      "sources": [
+        "https://cmake.org/cmake/help/latest/guide/importing-exporting/index.html",
+        "https://cmake.org/cmake/help/latest/manual/cmake-toolchains.7.html"
+      ],
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "topic": "CPP-28",
+      "scope": "Design patterns, API design and testability",
+      "lessons": [
+        "strategy-pipeline"
+      ],
+      "evidence": [
+        "examples/strategy_pipeline.cpp"
+      ],
+      "review": "Strategy/adapter/factory/observer/state/decorator/facade/DI/PImpl mechanisms and camera boundary contracts reviewed.",
+      "sources": [
+        "https://eel.is/c++draft/class"
+      ],
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "topic": "CPP-29",
+      "scope": "High-performance C++: layouts, allocation policy and data-oriented design",
+      "lessons": [
+        "layout-compare"
+      ],
+      "evidence": [
+        "native/advanced/workload_check.py"
+      ],
+      "review": "Allocation counts and layout checksums checked; bytes, latency/throughput, resource lifetime and zero-copy limits reviewed.",
+      "sources": [
+        "https://eel.is/c++draft/mem.res"
+      ],
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "topic": "CPP-30",
+      "scope": "Code review, refactoring, debugging and output prediction",
+      "lessons": [
+        "review-regression"
+      ],
+      "evidence": [
+        "native/acceptance/check.py",
+        "native/review/check.py"
+      ],
+      "review": "Failure-stage diagnosis, debugger/instrumentation scope, differential tests and detected DP mutation reviewed.",
+      "sources": [
+        "https://eel.is/c++draft/intro.compliance"
+      ],
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "topic": "DSA-01",
+      "scope": "Complexity, arrays/strings, hash maps, two pointers, sliding windows, sorting and binary search",
+      "lessons": [
+        "search-boundary",
+        "timestamp-window",
+        "detection-reduce"
+      ],
+      "evidence": [
+        "examples/search_boundary.cpp",
+        "examples/window_counts.cpp",
+        "examples/detection_reduce.cpp"
+      ],
+      "review": "Boundary-search and monotone-window invariants, sorting/hash tradeoffs, edge cases and complexity meanings reviewed.",
+      "sources": [
+        "https://eel.is/c++draft/algorithms",
+        "https://eel.is/c++draft/lower.bound",
+        "https://eel.is/c++draft/unord.req",
+        "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/pages/lecture-notes/"
+      ],
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "topic": "DSA-02",
+      "scope": "Ring buffers, heaps/top-k, interval merging, timestamp matching and bounded resources",
+      "lessons": [
+        "bounded-ring",
+        "top-k-selection",
+        "merge-intervals"
+      ],
+      "evidence": [
+        "examples/timestamp_matching.cpp",
+        "examples/top_k.cpp",
+        "examples/bounded_ring.cpp",
+        "examples/merge_intervals.cpp"
+      ],
+      "review": "Bounded queues, top-k, interval conventions and timestamp objective reviewed; greedy matching checked against 256 recursive oracle cases.",
+      "sources": [
+        "https://eel.is/c++draft/alg.sorting",
+        "https://eel.is/c++draft/array",
+        "https://eel.is/c++draft/optional",
+        "https://eel.is/c++draft/priority.queue",
+        "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/pages/lecture-notes/"
+      ],
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "topic": "DSA-03",
+      "scope": "Trees, spatial structures, BFS/DFS, dependency ordering, grid paths and cache tradeoffs",
+      "lessons": [
+        "bfs-distances",
+        "dependency-order"
+      ],
+      "evidence": [
+        "examples/bfs_distances.cpp",
+        "examples/dependency_order.cpp",
+        "native/advanced/spatial_index.cpp"
+      ],
+      "review": "DFS/BFS/topological/grid/tree/spatial mechanisms and complexity reviewed; KD tree passes brute-force comparisons and tie tests.",
+      "sources": [
+        "https://eel.is/c++draft/algorithms",
+        "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/pages/lecture-notes/"
+      ],
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "topic": "DSA-04",
+      "scope": "Recursion, memoization/tabulation, bit manipulation, correctness arguments and interview exercises",
+      "lessons": [
+        "dp-paths"
+      ],
+      "evidence": [
+        "native/acceptance/contracts.cpp",
+        "examples/dp_paths.cpp"
+      ],
+      "review": "Recursive memoization and tabulation compared with a subset oracle; state, update direction, stack/numeric/bitmask bounds reviewed.",
+      "sources": [
+        "https://eel.is/c++draft/algorithms",
+        "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/pages/lecture-notes/"
+      ],
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ]
+    }
+  ]
+}

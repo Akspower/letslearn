@@ -1,0 +1,241 @@
+{
+  "runs": [
+    {
+      "width": 1366,
+      "theme": "light",
+      "lessons": [
+        {
+          "id": "net-wire-budget",
+          "input": [
+            1473,
+            0
+          ],
+          "expected": "exceeds the 1,500 B MTU"
+        },
+        {
+          "id": "net-next-hop",
+          "input": [
+            1
+          ],
+          "expected": "Who has 192.0.2.200"
+        },
+        {
+          "id": "net-stream-framing",
+          "input": [
+            2,
+            1
+          ],
+          "expected": "EOF inside record"
+        },
+        {
+          "id": "net-socket-record",
+          "input": [
+            4
+          ],
+          "expected": "Length exceeds 8"
+        },
+        {
+          "id": "net-telemetry-events",
+          "input": [
+            0,
+            160
+          ],
+          "expected": "4 unique fresh events"
+        },
+        {
+          "id": "net-video-playout",
+          "input": [
+            70,
+            1
+          ],
+          "expected": "2 of 3 frames displayed"
+        },
+        {
+          "id": "net-serial-traces",
+          "input": [
+            6
+          ],
+          "expected": "Ninth sample high \u00b7 NACK"
+        },
+        {
+          "id": "net-can-filter",
+          "input": [
+            2,
+            200
+          ],
+          "expected": "5.20%"
+        },
+        {
+          "id": "net-uds-reply",
+          "input": [
+            4
+          ],
+          "expected": "Expected sequence 1, got 2"
+        },
+        {
+          "id": "net-service-age",
+          "input": [
+            3,
+            60
+          ],
+          "expected": "Stale by 25 ms"
+        },
+        {
+          "id": "net-csi-counters",
+          "input": [
+            3
+          ],
+          "expected": "Compare VC routing"
+        },
+        {
+          "id": "net-io-boundary",
+          "input": [
+            4
+          ],
+          "expected": "1.536 / 3.072 MHz"
+        },
+        {
+          "id": "net-clock-pairs",
+          "input": [
+            1,
+            2300
+          ],
+          "expected": "2 of 2 pairs admitted"
+        },
+        {
+          "id": "net-trace-diagnosis",
+          "input": [
+            2
+          ],
+          "expected": "The capture observer missed packets"
+        }
+      ]
+    },
+    {
+      "width": 360,
+      "theme": "dark",
+      "lessons": [
+        {
+          "id": "net-wire-budget",
+          "input": [
+            1473,
+            0
+          ],
+          "expected": "exceeds the 1,500 B MTU"
+        },
+        {
+          "id": "net-next-hop",
+          "input": [
+            1
+          ],
+          "expected": "Who has 192.0.2.200"
+        },
+        {
+          "id": "net-stream-framing",
+          "input": [
+            2,
+            1
+          ],
+          "expected": "EOF inside record"
+        },
+        {
+          "id": "net-socket-record",
+          "input": [
+            4
+          ],
+          "expected": "Length exceeds 8"
+        },
+        {
+          "id": "net-telemetry-events",
+          "input": [
+            0,
+            160
+          ],
+          "expected": "4 unique fresh events"
+        },
+        {
+          "id": "net-video-playout",
+          "input": [
+            70,
+            1
+          ],
+          "expected": "2 of 3 frames displayed"
+        },
+        {
+          "id": "net-serial-traces",
+          "input": [
+            6
+          ],
+          "expected": "Ninth sample high \u00b7 NACK"
+        },
+        {
+          "id": "net-can-filter",
+          "input": [
+            2,
+            200
+          ],
+          "expected": "5.20%"
+        },
+        {
+          "id": "net-uds-reply",
+          "input": [
+            4
+          ],
+          "expected": "Expected sequence 1, got 2"
+        },
+        {
+          "id": "net-service-age",
+          "input": [
+            3,
+            60
+          ],
+          "expected": "Stale by 25 ms"
+        },
+        {
+          "id": "net-csi-counters",
+          "input": [
+            3
+          ],
+          "expected": "Compare VC routing"
+        },
+        {
+          "id": "net-io-boundary",
+          "input": [
+            4
+          ],
+          "expected": "1.536 / 3.072 MHz"
+        },
+        {
+          "id": "net-clock-pairs",
+          "input": [
+            1,
+            2300
+          ],
+          "expected": "2 of 2 pairs admitted"
+        },
+        {
+          "id": "net-trace-diagnosis",
+          "input": [
+            2
+          ],
+          "expected": "The capture observer missed packets"
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "browser": "158.0.8127.88",
+  "visible_compiler": {
+    "lesson": "net-clock-pairs",
+    "stdin": "1 400",
+    "stdout": "signed skew 400 us; pair\nsigned skew 2300 us; outside\nadmitted 1/2\n"
+  },
+  "saved_note_roundtrip": true,
+  "hashes": {
+    "assets/content-networks.js": "7672e9ec12762826e985e52df8b252ec677c95cfe4861e20c12c7d906478b201",
+    "assets/network-labs.js": "e68362cfa485e5452d63dd2dd27f6d8517fbd97c65adef9c48bb931ebcd09e63",
+    "assets/network-link-labs.js": "122a846bcb39564ad5b9dfb07052042f0b73d5041cc769ba6606ae881e55c5c0",
+    "assets/app.js": "606cd39cc6a073f05f1ce87af6f0b9bd1288c7be5385030654d640b0a5a899df",
+    "assets/styles.css": "8eaf1857d287db0f069bac398d54ef0e0857d8e5115848b40240b9b3a68893bb"
+  }
+}

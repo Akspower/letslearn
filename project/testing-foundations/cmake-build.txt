@@ -1,0 +1,12 @@
+[ 25%] Building CXX object CMakeFiles/contract_tests.dir/contract_tests.cpp.o
+[ 25%] Building CXX object CMakeFiles/parser_tests.dir/fuzz.cpp.o
+[ 37%] Linking CXX executable parser_tests
+[ 50%] Linking CXX executable contract_tests
+[ 50%] Built target contract_tests
+[ 50%] Built target parser_tests
+[ 62%] Building CXX object CMakeFiles/coverage_original.dir/coverage.cpp.o
+[ 75%] Building CXX object CMakeFiles/coverage_mutant.dir/coverage.cpp.o
+[ 87%] Linking CXX executable coverage_original
+[100%] Linking CXX executable coverage_mutant
+[100%] Built target coverage_original
+[100%] Built target coverage_mutant

@@ -1,0 +1,30 @@
+[
+  {
+    "id": "pipeline-contracts-and-budgets",
+    "file": "pipeline_contracts_and_budgets.cpp",
+    "standard": "c++17",
+    "output": "cancel_reclaims_inflight 0\nreuse_before_completion 0\nstale_release 0 new_generation 2\ncancel_before_submit 1\nactive_pool_bytes 49766400\npath_ms 75 slack_ms 25\n",
+    "sha256": "c52bdf97416717e5ecfddf49a7d366d58661fe6711fa7aa2db13cf7eb71794a6"
+  },
+  {
+    "id": "components-with-testable-contracts",
+    "file": "components_with_testable_contracts.cpp",
+    "standard": "c++17",
+    "output": "before_start not_running\ndecision accept\nactive 0 observer_drops 1\nfailure backend_error active 0\nstrict reject\n",
+    "sha256": "7f1788314d2b037e29fe3f93cf6addbbd9f91d3e723bc7e5c8d49cb628732076"
+  },
+  {
+    "id": "concurrency-and-service-contracts",
+    "file": "concurrency_and_service_contracts.cpp",
+    "standard": "c++17",
+    "output": "invalid_publish 0 revision 1\nvalid_publish 1\nold_revision 1 new_revision 2\nold_completion accept\nwrong_revision request_mismatch\nafter_restart stale_epoch\n",
+    "sha256": "8fea13553f375854965730740decb01c0dd5dcbd2d0365d4716a42bbfac9dcaf"
+  },
+  {
+    "id": "reliability-and-observable-recovery",
+    "file": "reliability_and_observable_recovery.cpp",
+    "standard": "c++17",
+    "output": "ready\ndegraded\ndegraded\ndegraded\nready\non_time_valid 3/5 p95_ms 120\nheartbeat_fresh 1 progress_stalled 1\nretry_waits_ms 100 200 400 800 total 1500\n",
+    "sha256": "7c6320c2b08011a097f680064cf03dd57e7eb01a36ff8a89c839b064cc131c79"
+  }
+]

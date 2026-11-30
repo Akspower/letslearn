@@ -1,0 +1,27 @@
+{
+  "lessons": 245,
+  "video": 10,
+  "nativeChecks": 95,
+  "wasm": 10,
+  "tests": 250,
+  "routes": 1240,
+  "remainingGroups": 33,
+  "summary": {
+    "accepted": 820,
+    "total": 968,
+    "percent": "84.7",
+    "content": {
+      "done": 804,
+      "total": 936
+    },
+    "features": {
+      "done": 16,
+      "total": 20
+    },
+    "release": {
+      "done": 0,
+      "total": 12
+    },
+    "checkedGroups": 201
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "passed": 6,
+  "results": [
+    {
+      "name": "measurements-and-datasheets",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "pressure_kPa 50.00000 sigma_kPa 0.27386\noutside_range 1\nstep_at_tau 0.63212 bandwidth_Hz 7.95775\n"
+    },
+    {
+      "name": "conversion-and-sensor-clocks",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "LSB_mV 0.805664\ncode 2048 reconstructed_V 1.650403\noverrange_clipped 1 invalid_bits 1\nclock_drift_ms 1.200000 motion_m 0.040000\n"
+    },
+    {
+      "name": "photons-shutters-and-spectrum",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "signal_e 100.000 SNR 8.944\nsignal_e 400.000 SNR 19.403\nrow_skew_ms 9.990 motion_skew_px 9.990\nexposure_blur_px 2.000\nsaturated 1 stored_charge 500.000\ninvalid_noise 1\n"
+    },
+    {
+      "name": "optics-focus-and-calibration",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "FOV_deg 77.32\nhyper_mm 3208.00 near_mm 763.81 far_mm 1447.65\nfar_infinite 1 invalid_aperture 1\nprojection_u 380.00 cx_shift_error 5.00\n"
+    },
+    {
+      "name": "range-return-and-doppler",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "optical_range_m 15.000\nultrasound_m 1.715 radar_resolution_m 0.150\nradial_doppler_Hz 5133.333\nphase_period_m 7.500\ntrue_m 2.000 wrapped_m 2.000\ntrue_m 9.500 wrapped_m 2.000\nnegative_time_rejected 1\n"
+    },
+    {
+      "name": "inertial-motion-and-drift",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "velocity_error 0.20000 position_error 1.00000\ngyro_angle_error_deg 1.00000\ngravity_leak_m_s2 0.17115\nwheel_distance_m 0.94248 invalid_CPR 1\ndiff_drive_distance 1.10000 turn_rad 0.40000\n"
+    }
+  ]
+}

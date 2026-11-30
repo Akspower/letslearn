@@ -1,0 +1,93 @@
+[
+  {
+    "id": "python-contracts-not-glue",
+    "file": "python_contracts_not_glue.cpp",
+    "standard": "c++17",
+    "output": "-1: reject\n0: accept\n7: accept\n8: reject\n",
+    "sha256": "bdd2ee0fd36053507fc1dc87d4047a8221d70b0718c29913da875aa1a40cc114"
+  },
+  {
+    "id": "numpy-layout-before-speed",
+    "file": "numpy_layout_before_speed.cpp",
+    "standard": "c++17",
+    "output": "0.500000\n0.001961\n-0.500000\n",
+    "sha256": "b1e201ca279ddd912b2cd929b62f0fa0aeb351f99248e7f04ca470977363e420"
+  },
+  {
+    "id": "bounded-python-automation",
+    "file": "bounded_python_automation.cpp",
+    "standard": "c++17",
+    "output": "attempts=3\n",
+    "sha256": "9eeb7041f30668aff1f172666dec242fce1bf78608aed29a3337da2f5284526a"
+  },
+  {
+    "id": "datasets-you-can-replay",
+    "file": "datasets_you_can_replay.cpp",
+    "standard": "c++17",
+    "output": "0 ms\n16.5 ms\n33 ms\n",
+    "sha256": "ba31d6b56ebba01a9c50a7c44c256d116e97b6e8ccfde57f2e357069e0bfb54f"
+  },
+  {
+    "id": "local-object-store-contract",
+    "file": "local_object_store_contract.cpp",
+    "standard": "c++17",
+    "output": "wait_ms=300 maximum_model_ms=900\n",
+    "sha256": "770ddcbe650a97eacabf8fb3edb5fe90412d07872d0e42f5c484f5fdff45e353"
+  },
+  {
+    "id": "services-observable-by-contract",
+    "file": "services_observable_by_contract.cpp",
+    "standard": "c++17",
+    "output": "missing_sequences=2\n",
+    "sha256": "cf6a192d4b9ace54a2a74cc93abc6110157803e70785639e1c1e0804bb08fb4c"
+  },
+  {
+    "id": "inspect-models-before-deploying",
+    "file": "inspect_models_before_deploying.cpp",
+    "standard": "c++17",
+    "output": "max_abs=0.040\n",
+    "sha256": "7adde0de051194fb1988a5da379b3cfd118979e0599ff0a593c874cf78e9fdf5"
+  },
+  {
+    "id": "vendor-inference-evidence-chain",
+    "file": "vendor_inference_evidence_chain.cpp",
+    "standard": "c++17",
+    "output": "total_ms=7.6\n",
+    "sha256": "3ed6d8de8154e8fdb868edcba677f8c0d12fa4897dbf8a704c7da6232f1cc934"
+  },
+  {
+    "id": "protocol-tools-by-layer",
+    "file": "protocol_tools_by_layer.cpp",
+    "standard": "c++17",
+    "output": "raw=4660 scaled=46.6\n",
+    "sha256": "0e86868dd91a1aa1153c9c7036d632f75e5955e024568fbfb6b35d93769da16f"
+  },
+  {
+    "id": "requirements-to-test-evidence",
+    "file": "requirements_to_test_evidence.cpp",
+    "standard": "c++17",
+    "output": "requirements=3/4 percent=75\n",
+    "sha256": "1c8c9e2006cf4a9851c649885c56772642678ede0999c35ff994308eda4d4791"
+  },
+  {
+    "id": "simulation-tools-one-scenario",
+    "file": "simulation_tools_one_scenario.cpp",
+    "standard": "c++17",
+    "output": "age=45 reject\nage=25 fresh\nage=5 fresh\n",
+    "sha256": "416d12b928b9085c96ad4627db9f154bd7754f578402c02a50620a18c0b11dc0"
+  },
+  {
+    "id": "reproducible-environment-artifacts",
+    "file": "reproducible_environment_artifacts.cpp",
+    "standard": "c++17",
+    "output": "clean_s=60 rebuild_s=30\n",
+    "sha256": "ff11fa7e0fecc9e5f1e4d2af23519065830cf8e98558ba79f2649cbfc7b0b26b"
+  },
+  {
+    "id": "board-update-recovery-evidence",
+    "file": "board_update_recovery_evidence.cpp",
+    "standard": "c++17",
+    "output": "trial failed; remaining=1\ntrial failed; remaining=0\nselect known-good slot\n",
+    "sha256": "60af6434a0c5f7a3570c09d37cd5e32ece1297e795b660b4d6ae70be80d5d469"
+  }
+]

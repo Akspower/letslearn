@@ -1,0 +1,51 @@
+[
+  {
+    "id": "supporting-sensors-and-health",
+    "file": "supporting_sensors_and_health.cpp",
+    "standard": "c++17",
+    "output": "current_A 5.000 shunt_W 0.250\nRTD_temperature_C 50.000\nnormal\nhot\nhot\nhot\nnormal\ninvalid_shunt 1\n",
+    "sha256": "349bca93707ef8acf0c0d2225713bc8f904c502b6b826a96fa2fbd7965b4c99f"
+  },
+  {
+    "id": "sensor-links-and-bringup",
+    "file": "sensor_links_and_bringup.cpp",
+    "standard": "c++17",
+    "output": "premature_start 0\nready_start 1\nactive_payload_Gbps 2.986\nwrite_16bit_MB_s 497.664 one_read_write_MB_s 995.328\nillustrative_20percent_Gbps 3.583\n",
+    "sha256": "fadf3f26a8abe0b9e4ac3fc0c8728018e8faf2f41a029ce7f861d451bf45db72"
+  },
+  {
+    "id": "characterize-before-tuning",
+    "file": "characterize_before_tuning.cpp",
+    "standard": "c++17",
+    "output": "temporal_estimate_DN2 2\nfixed_pattern_cancels 2\nshape_rejected 1\nsignal_DN 200 shot_variance_DN2 400\n",
+    "sha256": "1ae1868270a51d36be72f95c9c314c847b85394f2d6c6500ba2429a5dbe85ca5"
+  },
+  {
+    "id": "sensor-message-contracts",
+    "file": "sensor_message_contracts.cpp",
+    "standard": "c++17",
+    "output": "accept last 10\nsequence last 10\ncontract last 10\naccept last 11\ntime last 11\n",
+    "sha256": "20bee47809bff172bbf1651c76b962aa46e7edf6a85512fdfbba67aa33d49619"
+  },
+  {
+    "id": "raw-packing-and-corrections",
+    "file": "raw_packing_and_corrections.cpp",
+    "standard": "c++17",
+    "output": "bytes 0 0 128 255 196\nsamples 0 1 512 1023\ncorrected 200 wrong_order 264\ntruncated_rejected 1 overflow_rejected 1\n",
+    "sha256": "3cbb3903f8f9fbc15a67ef9269c601e900e0d9e4d5f28cc652951caee22e1153"
+  },
+  {
+    "id": "color-tone-and-hdr",
+    "file": "color_tone_and_hdr.cpp",
+    "standard": "c++17",
+    "output": "linear 0.20000 0.20000 0.09000\nencoded 0.48453 0.48453 0.33183\nHDR_radiance 0.80000 all_clipped_unknown 1\n",
+    "sha256": "3fe87da8a76f83cd3e3720dd4efa3e3f51e6c1e3c7c4afbd2271206955e5338c"
+  },
+  {
+    "id": "image-quality-and-temporal-tradeoffs",
+    "file": "image_quality_and_temporal_tradeoffs.cpp",
+    "standard": "c++17",
+    "output": "unclipped 0.000000 -0.333333 1.333333 1.000000\ntemporal_step 0.250000 0.437500 0.578125\nvariance_factor 0.142857\nPSNR_peak1_dB 20.000000\n",
+    "sha256": "f4574988a9a24d2088b023480247732c17a004de47ecf58ea5f5156634a02c21"
+  }
+]

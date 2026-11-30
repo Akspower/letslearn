@@ -1,0 +1,8 @@
+cmake_minimum_required(VERSION 3.20)
+project(InstalledConsumer LANGUAGES C CXX)
+find_package(Fieldwork 1 CONFIG REQUIRED)
+add_executable(consumer main.c)
+target_link_libraries(consumer PRIVATE Fieldwork::score)
+set_target_properties(consumer PROPERTIES LINKER_LANGUAGE CXX)
+enable_testing()
+add_test(NAME installed_boundary COMMAND consumer)

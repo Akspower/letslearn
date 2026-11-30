@@ -1,0 +1,72 @@
+[
+  {
+    "id": "vfy-drive-splits",
+    "file": "vfy_drive_splits.cpp",
+    "standard": "c++17",
+    "output": "t=0.4 TP FP FN TN: 2 1 0 1\nt=0.5 TP FP FN TN: 1 1 1 1\nt=0.7 TP FP FN TN: 1 0 1 2\nBrier mean squared error=0.185625\n",
+    "sha256": "7f91e2ca6b6ef37757b5917684a10a9502e89c030410d7f616adf630b55486f2"
+  },
+  {
+    "id": "vfy-backend-parity",
+    "file": "vfy_backend_parity.cpp",
+    "standard": "c++17",
+    "output": "pixel 120 center -8 ref -1 restored -1 flip 0\npixel 127 center -1 ref -0.125 restored 0 flip 0\npixel 128 center 0 ref 0 restored 0 flip 0\npixel 129 center 1 ref 0.125 restored 0 flip 1\npixel 140 center 12 ref 1.5 restored 1.5 flip 0\nchanged decisions=1\n",
+    "sha256": "58fb3d0f337c47231f6f3cc566750a4a4dd431be7140fdeb3c9efc6d83203fe3"
+  },
+  {
+    "id": "vfy-gpu-oracles",
+    "file": "vfy_gpu_oracles.cpp",
+    "standard": "c++17",
+    "output": "groups=3 skipped over two passes=14\nlast=67 guard intact=1 oracle=1\n",
+    "sha256": "51e358a9e3a439801086e2c2d7a4ec40469e54973ae39fcd2201ab602a02254c"
+  },
+  {
+    "id": "vfy-camera-recovery",
+    "file": "vfy_camera_recovery.cpp",
+    "standard": "c++17",
+    "output": "seq 0: visible\nseq 1: black\nseq 3: gap time-regression short-plane\nseq 4: visible\n",
+    "sha256": "196bb0ec1ea23b3e8394f1cdb23624a420e85b93c5002805e256189a6068586e"
+  },
+  {
+    "id": "vfy-frame-age",
+    "file": "vfy_frame_age.cpp",
+    "standard": "c++17",
+    "output": "p50 age=34 ms\np95 age=38 ms\np99 age=38 ms\noutput FPS=28.57\n",
+    "sha256": "64c8ba2d17e0614658044c817c663d98aaeef0910c8b507f67e17c826f558c78"
+  },
+  {
+    "id": "vfy-bounded-stress",
+    "file": "vfy_bounded_stress.cpp",
+    "standard": "c++17",
+    "output": "produced 150 served 65 dropped 81 drained 4\npeak 4 conserved 1 empty 1\n",
+    "sha256": "74e4be2d5ad7ca04356540439e39f7f95869a8fc0114e469c5c03230abb5c094"
+  },
+  {
+    "id": "vfy-replay-boundaries",
+    "file": "vfy_replay_boundaries.cpp",
+    "standard": "c++17",
+    "output": "tick 0 arrival 1 healthy 1 transition\ntick 1 arrival 1 healthy 1\ntick 2 arrival 0 healthy 1\ntick 3 arrival 0 healthy 1\ntick 4 arrival 0 healthy 0 transition\ntick 5 arrival 1 healthy 1 transition\ntick 6 arrival 1 healthy 1\ntick 7 arrival 1 healthy 1\n",
+    "sha256": "9434426df0cf717d1dfc0eba6443bf90a2ee2b518318c5a82715da139721b84a"
+  },
+  {
+    "id": "vfy-safety-evidence",
+    "file": "vfy_safety_evidence.cpp",
+    "standard": "c++17",
+    "output": "stale 0 monitor 0 stale used 0\nstale 0 monitor 1 stale used 0\nstale 1 monitor 0 stale used 1\nstale 1 monitor 1 stale used 0\nobserved detection fraction 18/20\nA fresh frame can still be obscured by glare.\n",
+    "sha256": "8e67065cf2ee9ffcfb6b20f4b04d25adc109afee6a2c992ff3323fa7701b4bf6"
+  },
+  {
+    "id": "vfy-paired-statistics",
+    "file": "vfy_paired_statistics.cpp",
+    "standard": "c++17",
+    "output": "mean saving 1.167 ms\nsample SD 1.169 ms\ndrives slower under B=1\n",
+    "sha256": "8874dfc99c765151860fff7e2899206f88f27615e2eeea1d251127babc63f1d9"
+  },
+  {
+    "id": "vfy-workbench-truth",
+    "file": "vfy_workbench_truth.cpp",
+    "standard": "c++17",
+    "output": "after late A: Running\nafter current B: 42\nafter reset: Original source restored\n",
+    "sha256": "751a92e2dfb27d2388567511bea1e53ce93c5af390df66e346660794d96f4c07"
+  }
+]

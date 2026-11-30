@@ -1,0 +1,72 @@
+digraph pipeline {
+  rankdir=LR;
+  fontname="sans";
+  fontsize="10";
+  labelloc=t;
+  nodesep=.1;
+  ranksep=.2;
+  label="<GstPipeline>\npipeline4\n[>]";
+  node [style="filled,rounded", shape=box, fontsize="9", fontname="sans", margin="0.0,0.0"];
+  edge [labelfontsize="6", fontsize="9", fontname="monospace"];
+  
+  legend [
+    pos="0,0!",
+    margin="0.05,0.05",
+    style="filled",
+    label="Legend\lElement-States: [~] void-pending, [0] null, [-] ready, [=] paused, [>] playing\lPad-Activation: [-] none, [>] push, [<] pull\lPad-Flags: [b]locked, [f]lushing, [b]locking, [E]OS; upper-case is set\lPad-Task: [T] has started task, [t] has paused task\l",
+  ];
+  subgraph cluster_node_out_0x55c8a5691e30 {
+    fontname="Bitstream Vera Sans";
+    fontsize="8";
+    style="filled,rounded";
+    color=black;
+    label="GstAppSink\nout\n[>]\nsync=FALSE\nenable-last-sample=FALSE\nmax-buffers=2";
+    subgraph cluster_node_out_0x55c8a5691e30_sink {
+      label="";
+      style="invis";
+      node_out_0x55c8a5691e30_node_sink_0x7fe8980037e0 [color=black, fillcolor="#aaaaff", label="sink\n[>][bfbE]", height="0.2", style="filled,solid"];
+    }
+
+    fillcolor="#aaaaff";
+  }
+
+  subgraph cluster_node_fieldworkbias0_0x55c8a5638220 {
+    fontname="Bitstream Vera Sans";
+    fontsize="8";
+    style="filled,rounded";
+    color=black;
+    label="FieldworkBias\nfieldworkbias0\n[>]\nbias=20";
+    subgraph cluster_node_fieldworkbias0_0x55c8a5638220_sink {
+      label="";
+      style="invis";
+      node_fieldworkbias0_0x55c8a5638220_node_sink_0x55c8a562e9a0 [color=black, fillcolor="#aaaaff", label="sink\n[>][bfbE]", height="0.2", style="filled,solid"];
+    }
+
+    subgraph cluster_node_fieldworkbias0_0x55c8a5638220_src {
+      label="";
+      style="invis";
+      node_fieldworkbias0_0x55c8a5638220_node_src_0x55c8a5697860 [color=black, fillcolor="#ffaaaa", label="src\n[>][bfbE]", height="0.2", style="filled,solid"];
+    }
+
+    node_fieldworkbias0_0x55c8a5638220_node_sink_0x55c8a562e9a0 -> node_fieldworkbias0_0x55c8a5638220_node_src_0x55c8a5697860 [style="invis"];
+    fillcolor="#aaffaa";
+  }
+
+  node_fieldworkbias0_0x55c8a5638220_node_src_0x55c8a5697860 -> node_out_0x55c8a5691e30_node_sink_0x7fe8980037e0 [label="video/x-raw\l              format: GRAY8\l               width: 3\l              height: 2\l           framerate: 30/1\l"]
+  subgraph cluster_node_in_0x55c8a5688990 {
+    fontname="Bitstream Vera Sans";
+    fontsize="8";
+    style="filled,rounded";
+    color=black;
+    label="GstAppSrc\nin\n[>]\ncaps=video/x-raw, format=(string)GRAY8, width=(int)3, height=(int)2, framerate=(fract…\nmax-buffers=2\nformat=time\nblock=TRUE";
+    subgraph cluster_node_in_0x55c8a5688990_src {
+      label="";
+      style="invis";
+      node_in_0x55c8a5688990_node_src_0x55c8a55e7f20 [color=black, fillcolor="#ffaaaa", label="src\n[>][bfbE][t]", height="0.2", style="filled,solid"];
+    }
+
+    fillcolor="#ffaaaa";
+  }
+
+  node_in_0x55c8a5688990_node_src_0x55c8a55e7f20 -> node_fieldworkbias0_0x55c8a5638220_node_sink_0x55c8a562e9a0 [label="video/x-raw\l              format: GRAY8\l               width: 3\l              height: 2\l           framerate: 30/1\l"]
+}

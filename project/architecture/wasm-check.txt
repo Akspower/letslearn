@@ -1,0 +1,6 @@
+PASS resize-contracts
+PASS block-ablation
+PASS tiny-perception-graph
+PASS pyramid-paths
+PASS detector-contracts
+PASS 5 shipped compiler checks

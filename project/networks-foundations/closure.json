@@ -1,0 +1,673 @@
+[
+  {
+    "id": "net-can-filter",
+    "file": "net_can_filter.cpp",
+    "title": "Which CAN frame wins the bus?",
+    "subtitle": "Read a two-frame trace, decode a signal from its DBC and put a number on bus occupancy.",
+    "tag": "Vehicle buses",
+    "time": "15 min",
+    "keywords": "CAN CAN FD LIN ID arbitration stuffing acceptance mask DLC error passive ACK termination DBC signal endianness bitrate",
+    "prerequisites": [
+      "net-serial-traces"
+    ],
+    "quick": [
+      "Watch the first different bit",
+      "CAN nodes can begin together. While the identifiers are being arbitrated, a transmitter sending recessive 1 and observing dominant 0 withdraws and retries later. For two standard data frames, the lower numerical identifier wins. The ID labels the frame for receivers. A DBC tells the application what the payload bits mean."
+    ],
+    "understand": [
+      [
+        "Two speakers with an electrical tie-breaker",
+        "The fixture has two 11-bit data IDs, 0x120 and 0x128. Their first difference from the most significant end is bit 3, numbering the least significant bit zero. ID 0x120 transmits zero there and continues. The loser stops without corrupting the winner. With standard versus extended frames or remote requests, include the other arbitration fields before predicting the winner."
+      ],
+      [
+        "Turn payload bytes into a signal",
+        "The supplied DBC defines speed at starting bit 0, length 16, unsigned little-endian, factor 0.01 km/h, offset zero. On 0x120 the bytes 34 12 therefore mean raw 0x1234 = 4,660 and speed 46.60 km/h. On 0x128, byte 50 hex means raw 80, minus 40 = 40 °C. Acceptance filters select IDs before signal decoding. Changing the receiver filter does not reduce traffic already on the wire."
+      ],
+      [
+        "Count occupied bit-times",
+        "Assume a 500 kbit/s classical bus and budget 130 occupied bits per frame, including an explicit stuffing and intermission allowance. One recurring stream at 100 frames/s uses 13,000 bit/s, or 2.60%. Double the total frame rate to 200 and obtain 5.20%. This is an assumed traffic budget. Actual stuffing depends on the frame bits, and error retransmissions take additional time."
+      ]
+    ],
+    "deep": [
+      [
+        "Acknowledge the frame and inspect the bus state",
+        "A receiver that correctly receives a frame can drive the ACK slot dominant even if its application ignores the ID. ACK does not identify the consumer. On classical CAN, a run of five equal bits in the stuffed region is followed by a complementary bit. Errors trigger signaling and controller error counters. A node can move from error-active to error-passive and then bus-off after excessive transmit errors. Distinguish arbitration loss from a bus error."
+      ],
+      [
+        "Know which timing you budgeted",
+        "The nominal bit time combines synchronization, propagation and phase segments in time quanta. The sample point and resynchronization allowance affect timing margin. Conventional high-speed linear CAN uses termination at the two physical ends, commonly 120 Ω each. CAN FD permits up to 64 payload bytes and optional bit-rate switching during the data phase. Split nominal-rate and data-rate bit times in an FD budget. LIN instead has a scheduled header from a commander followed by a designated responder’s data, useful for small predictable transfers."
+      ],
+      [
+        "Exercise the filter",
+        "Enter 1 100, then 2 100. Temperature alone becomes both decoded signals while estimated bus occupancy stays 2.60%. Open the supplied candump-format log with the DBC or run the virtual-bus companion. It checks both decoded signals while exercising software framing. Physical arbitration, termination and transceiver timing require instruments on a real bus."
+      ]
+    ],
+    "links": [
+      [
+        "Download the CAN trace",
+        "native/networks-foundations/vehicle.log"
+      ],
+      [
+        "Download its signal definition",
+        "native/networks-foundations/vehicle.dbc"
+      ]
+    ],
+    "cards": [
+      [
+        "What is lost during non-destructive arbitration?",
+        "The losing transmitter’s turn, while the winning frame continues."
+      ],
+      [
+        "What does CAN ACK establish?",
+        "At least one other active receiver acknowledged a valid frame. Application processing still needs its own evidence."
+      ],
+      [
+        "How is 34 12 decoded by this DBC?",
+        "Unsigned little-endian raw 0x1234, scaled to 46.60 km/h."
+      ],
+      [
+        "Why split an FD load budget into phases?",
+        "The arbitration and data phases can use different bit rates."
+      ]
+    ],
+    "quiz": [
+      "The receiver now filters out 0x128. What happens to the existing bus traffic?",
+      [
+        "The 0x128 sender automatically stops",
+        "The traffic is still transmitted, but this receiver no longer passes that ID to the decoder",
+        "Every 0x128 value becomes zero"
+      ],
+      1,
+      "The receiver’s acceptance mask changes local delivery. The source and its frame rate are unchanged."
+    ],
+    "sources": [
+      [
+        "CiA · classical CAN",
+        "https://www.can-cia.org/can-knowledge/can-cc"
+      ],
+      [
+        "CiA · CAN FD",
+        "https://www.can-cia.org/can-knowledge/can-fd-the-basic-idea"
+      ],
+      [
+        "Linux · SocketCAN and filters",
+        "https://docs.kernel.org/networking/can.html"
+      ],
+      [
+        "CSS Electronics · LIN bus and schedule",
+        "https://www.csselectronics.com/pages/lin-bus-protocol-intro-basics"
+      ]
+    ],
+    "output": "0x120 wins at ID bit 3 (LSB is 0)\nspeed 46.60 km/h\nbudget 2.60% of 500 kbit/s\n"
+  },
+  {
+    "id": "net-uds-reply",
+    "file": "net_uds_reply.cpp",
+    "title": "Is the diagnostic reply pending, negative or incomplete?",
+    "subtitle": "Reassemble a read-only simulated ECU reply and keep transport errors separate from service outcomes.",
+    "tag": "UDS & ISO-TP",
+    "time": "16 min",
+    "keywords": "UDS ECU DTC diagnostic session DID 0x22 0x62 negative response NRC 0x78 ISO-TP flow control block size STmin DoIP OBD P2 timeout",
+    "prerequisites": [
+      "net-can-filter",
+      "net-socket-record"
+    ],
+    "quick": [
+      "Ask two questions in order",
+      "Did ISO-TP deliver a complete payload, and what did UDS say about the requested service? A missing consecutive frame is a transport problem. A complete 7F 22 31 is a valid negative application response to service 22. A 7F 22 78 response means the server is still working and a final reply is due."
+    ],
+    "understand": [
+      [
+        "A reply in two envelopes",
+        "Our fictional ECU reads the fixture-defined identifier F1 A0. A positive response starts 62 F1 A0 followed by the eight ASCII bytes of SENSOR-7. Eleven UDS bytes do not fit a classical CAN single frame with normal addressing. The ISO-TP first frame begins 10 0B and carries six body bytes. The receiver returns flow-control CTS. The consecutive frame begins 21 and supplies the remaining five."
+      ],
+      [
+        "Separate the two waiting periods",
+        "Our client starts at time zero with a 50 ms initial P2 budget. In case 1 it receives 7F 22 78 at 30 ms and grants a 100 ms P2* wait from there. The final response begins at 95 ms, before the 130 ms deadline. In case 5 it never begins in time. Real timing is negotiated or configured per diagnostic session, and ISO-TP has separate inter-frame timers."
+      ],
+      [
+        "Recognize a real rejection",
+        "A positive response normally uses request SID + 0x40 and includes the operation’s required correlation fields. A negative response contains 7F, the requested SID and an NRC. Here 31 means request out of range. Keep the original reason in logs. Use separate states for waiting, pending, completed, rejected and timed out. A generic retry loses the difference."
+      ]
+    ],
+    "deep": [
+      [
+        "Stop a partial assembly from looking valid",
+        "The first frame declares the total payload length. Bound it before allocating. The receiver’s flow-control frame advertises Continue To Send, Wait or Overflow plus block size and minimum separation. The four-bit consecutive-frame number starts at one and wraps. Case 4 injects 22 in place of 21. Discard the assembly even if the printed text looks plausible. Normal and extended addressing change available bytes per frame."
+      ],
+      [
+        "Put sessions, DTCs and transport in their place",
+        "UDS distinguishes default and additional server-supported sessions. Service availability and timing can vary by session. ReadDTCInformation (0x19) requests diagnostic trouble-code data and status information. Physical addressing targets an individual server, while functional addressing may reach multiple servers subject to protocol rules. DoIP carries diagnostic messages over IP. OBD covers standardized emissions-related diagnostic use cases and exposes a different service/data vocabulary."
+      ],
+      [
+        "Predict before running",
+        "Choose 1 for pending then success, 2 for negative, 3 for silence, and 4 for a sequence mismatch. Choose 5 to reach the extended deadline. The saved text transcript includes request/response direction and the flow-control packet. All identifiers, replies and timing budgets here belong to a self-contained read-only fixture."
+      ]
+    ],
+    "links": [
+      [
+        "Download the annotated diagnostic trace",
+        "native/networks-foundations/diagnostic.txt"
+      ]
+    ],
+    "cards": [
+      [
+        "What does 7F 22 78 change?",
+        "The request remains pending and the client waits under its extended response budget."
+      ],
+      [
+        "What does block size zero in a CTS frame mean?",
+        "The sender may send the remaining consecutive frames without another block-level flow-control grant."
+      ],
+      [
+        "When can the client interpret the DID value?",
+        "After complete transport reassembly and matching the positive SID and DID."
+      ],
+      [
+        "How does a DTC differ from a DID?",
+        "A DTC describes a diagnostic fault condition. A DID identifies a data item for a service such as ReadDataByIdentifier."
+      ]
+    ],
+    "quiz": [
+      "First frame 10 0B arrives. The next consecutive frame is 22, although 21 was due. What should the receiver report?",
+      [
+        "A valid negative response",
+        "The final five bytes as a new DID",
+        "A transport sequence error and an incomplete UDS reply"
+      ],
+      2,
+      "A missing or unexpected consecutive sequence number breaks reassembly. There is no complete service response to interpret."
+    ],
+    "sources": [
+      [
+        "Linux · ISO 15765-2 transport",
+        "https://docs.kernel.org/networking/iso15765-2.html"
+      ],
+      [
+        "udsoncan · diagnostic services",
+        "https://udsoncan.readthedocs.io/en/latest/udsoncan/services.html"
+      ]
+    ],
+    "output": "first frame 11 bytes; flow control CTS\npositive 62 F1 A0: SENSOR-7\n"
+  },
+  {
+    "id": "net-service-age",
+    "file": "net_service_age.cpp",
+    "title": "A reliable vehicle service can still deliver stale data",
+    "subtitle": "Trace a gateway across service discovery, DDS compatibility, clock alignment and freshness.",
+    "tag": "Automotive Ethernet",
+    "time": "14 min",
+    "keywords": "100BASE-T1 1000BASE-T1 switched automotive Ethernet SOME/IP service discovery offer find eventgroup methods DDS ROS 2 RMW QoS PTP gPTP TSN freshness deadline",
+    "prerequisites": [
+      "net-next-hop",
+      "net-telemetry-events",
+      "net-video-playout"
+    ],
+    "quick": [
+      "Identify the four contracts",
+      "Discover the vehicle service, match compatible middleware endpoints, observe delivery, then compute age in a known clock domain. An application can receive a reliable sample after its usefulness expires. Conversely, synchronized clocks alone do not deliver a missing packet."
+    ],
+    "understand": [
+      [
+        "A gateway speaks two languages",
+        "In this design a camera-health ECU offers a SOME/IP service. A gateway discovers its instance and endpoint, receives an event, then publishes a DDS sample to a ROS 2 consumer. That conversion belongs to an explicitly implemented gateway. SOME/IP and DDS endpoints do not automatically communicate. Switched single-pair Ethernet transports the traffic. A PHY link-up alone proves neither discovery nor subscription."
+      ],
+      [
+        "A match has prerequisites",
+        "SOME/IP-SD can find or offer a service and negotiate event-group subscriptions. Service and instance identifiers, versions, endpoint addresses and offer lifetimes matter. On the DDS side, writers and readers must discover each other and offer/request compatible policies. A reader requiring reliable delivery cannot match a best-effort-only writer. Other policies include history depth, durability, deadline and lifespan. A ROS 2 RMW implementation maps the ROS interfaces to its selected middleware."
+      ],
+      [
+        "Follow one capture time",
+        "Capture is at 40 ms and the subscriber receives at 72 ms on the fixture’s common clock. Age is 32 ms, within a 60 ms limit. In the recovery case the same sample arrives at 125 ms. Delivery succeeded, but 85 ms is too old. Changing the limit to 85 admits exactly that boundary without changing any network transport."
+      ]
+    ],
+    "deep": [
+      [
+        "PTP and TSN solve different problems",
+        "PTP estimates clock offset and path delay, often using hardware timestamps. gPTP profiles it for time-sensitive networks. An offset bound matters when comparing two timestamps. Time-aware scheduling such as IEEE 802.1Qbv gates traffic classes on a schedule. Shaping and prioritization need a designed topology, admitted traffic and consistent configuration to support a delay budget. A traffic class label alone provides no end-to-end bound."
+      ],
+      [
+        "Place each observation",
+        "No offer calls for checking discovery traffic, VLAN and service TTL. A valid offer but no DDS match calls for inspecting domain, topic/type and offered/requested policies. Check a capture-to-consume age after a successful delivery. With clock error bounded by ±2 ms, an estimated age of 59 ms spans 57–61 ms and cannot prove compliance with a 60 ms requirement."
+      ],
+      [
+        "Try the handoff failure",
+        "Case 2 keeps the SOME/IP offer but changes only DDS reliability. Case 4 delivers the sample with an unknown clock relationship. The model reports age indeterminate. A consumer can separately enforce a local time-since-receipt limit, but that limit says nothing about time spent before receipt."
+      ]
+    ],
+    "cards": [
+      [
+        "Does an offer establish that a DDS reader is matched?",
+        "It establishes one upstream discovery fact. The gateway and DDS matching are separate observations."
+      ],
+      [
+        "Which DDS mismatch is used here?",
+        "A reliable reader requests more reliability than a best-effort writer offers."
+      ],
+      [
+        "What does a lifespan or freshness limit express?",
+        "How old a sample may be before it should stop being used, under the defined time basis."
+      ],
+      [
+        "When can you claim a one-way age budget?",
+        "When the timestamp endpoints, clock mapping and uncertainty support the bound."
+      ]
+    ],
+    "quiz": [
+      "A reliable sample is received at 125 ms with capture time 40 ms on the same clock. The age budget is 60 ms. What happened?",
+      [
+        "Discovery failed",
+        "Delivery succeeded and the sample is stale by 25 ms",
+        "PTP must have lost a packet"
+      ],
+      1,
+      "The age is 85 ms, exceeding the allowed 60 ms by 25 ms. Delivery and freshness are separate contracts."
+    ],
+    "sources": [
+      [
+        "COVESA · SOME/IP communication and discovery",
+        "https://github.com/COVESA/vsomeip/wiki/vsomeip-in-10-minutes"
+      ],
+      [
+        "ROS 2 · QoS concepts and compatibility",
+        "https://docs.ros.org/en/jazzy/Concepts/Intermediate/About-Quality-of-Service-Settings.html"
+      ],
+      [
+        "LinuxPTP · clock and timestamp choices",
+        "https://www.linuxptp.org/documentation/ptp4l/"
+      ],
+      [
+        "IEEE 802.1 · Time-Sensitive Networking",
+        "https://1.ieee802.org/tsn/"
+      ]
+    ],
+    "output": "service offer observed\nDDS sample delivered at 72 ms\ncapture age 32 ms; accept\n"
+  },
+  {
+    "id": "net-csi-counters",
+    "file": "net_csi_counters.cpp",
+    "title": "A camera answers over I²C. Where did its frames go?",
+    "subtitle": "Localize a missing stream using trigger, SerDes, CSI virtual-channel and host-buffer observations.",
+    "tag": "Camera links",
+    "time": "16 min",
+    "keywords": "MIPI CSI-2 D-PHY C-PHY camera lanes virtual channel GMSL FPD-Link SerDes I2C CCI ECC CRC trigger frame sync RAW10 V4L2",
+    "prerequisites": [
+      "net-serial-traces"
+    ],
+    "quick": [
+      "Follow control, pixels and time separately",
+      "An I²C register read establishes a control transaction. Pixels follow a different route from the sensor through a serializer, link, deserializer, CSI receiver and host buffers. A third path carries trigger and timestamp information. Find the first boundary where the expected observation changes."
+    ],
+    "understand": [
+      [
+        "Four cameras can share an output",
+        "A deserializer can merge several camera streams onto one CSI-2 interface. CSI packet identifiers distinguish data types and virtual channels. The receiver must route the expected VC and data type to the intended capture stream. Lanes carry portions of a link. A virtual channel is a logical stream inside that link. A correct lane count cannot fix a VC routing mismatch."
+      ],
+      [
+        "Read the evidence left to right",
+        "Count events over the same interval. In the wrong-VC fixture there are 30 triggers, 30 sensor starts, SerDes lock, zero starts on VC0 and 30 on VC1. Inspect the mapping. In the host-buffer fixture the receiver sees 30 clean VC0 starts but the application dequeues only 20 frames. Inspect queue depth, ownership and scheduling."
+      ],
+      [
+        "Estimate active-pixel bandwidth",
+        "One 1,920-pixel RAW10 line packs four pixels into five bytes, so the word count is 2,400 payload bytes. Four 1,920 × 1,080 streams at 30 fps and 10 bits/pixel require 2.48832 Gbit/s of active payload. Add packet overhead, gaps, metadata and timing margin before checking lane capacity."
+      ]
+    ],
+    "deep": [
+      [
+        "Read the packet and PHY at their own layer",
+        "In the conventional D-PHY example, short packets mark events such as frame start and end. A long packet has a header identifying VC, type and byte count, header ECC and a payload CRC footer. D-PHY in forwarded-clock operation uses differential data lanes and a clock lane. C-PHY uses three-wire trios with embedded clock information and different symbol coding. Match the PHY mode, mapping and supported rate at both ends."
+      ],
+      [
+        "Know what the lock indicator measures",
+        "GMSL and FPD-Link are distinct SerDes families that can carry video and a control backchannel. Remote sensor access via I²C/CCI and link lock each establish only the observed path. Verify streaming state, data type, VC assignment and exposure trigger configuration. Equal frame-start counts alone cannot establish simultaneous exposure."
+      ],
+      [
+        "Run the fault comparison",
+        "Cases 1 and 2 separate an absent sensor start from a link losing lock. Cases 3 and 4 separate misrouting from payload CRC errors. Case 6 delivers all frames but measured exposure skew is 1,900 µs against a 500 µs budget. On a board record counter definitions, resets, frame IDs, clock domains and collection intervals before drawing a conclusion."
+      ]
+    ],
+    "links": [
+      [
+        "Download the camera interval observations",
+        "native/networks-foundations/camera-intervals.csv"
+      ]
+    ],
+    "cards": [
+      [
+        "Why can I²C succeed with no frames?",
+        "Sensor control and high-rate pixel transport follow different paths."
+      ],
+      [
+        "Does each CSI lane identify a camera?",
+        "No. A lane is part of the physical link. Virtual channels distinguish logical packet streams."
+      ],
+      [
+        "What if only VC1 shows starts?",
+        "Inspect the mapping and receiver filter for the stream expected on VC0."
+      ],
+      [
+        "What evidence does exposure synchronization require?",
+        "A defined exposure or trigger event, timestamps mapped to a shared domain and an uncertainty bound."
+      ]
+    ],
+    "quiz": [
+      "All 30 starts arrive on VC0, CRC errors stay at zero and the app dequeues 20 buffers. Which check is closest to the discrepancy?",
+      [
+        "Sensor register alias",
+        "CAN termination",
+        "Host buffer ownership, queue depth and dequeue timing"
+      ],
+      2,
+      "The receiver observed the expected stream. The first disagreement is between receiver evidence and application delivery."
+    ],
+    "sources": [
+      [
+        "MIPI Alliance · CSI-2",
+        "https://www.mipi.org/specifications/csi-2"
+      ],
+      [
+        "NVIDIA Jetson · virtual channels with GMSL",
+        "https://docs.nvidia.com/jetson/archives/r36.4.4/DeveloperGuide/SD/CameraDevelopment/JetsonVirtualChannelWithGmslCameraFramework.html"
+      ],
+      [
+        "Texas Instruments · deserializer CSI-2 bandwidth",
+        "https://www.ti.com/lit/an/sdaa236b/sdaa236b.pdf"
+      ]
+    ],
+    "output": "trigger/start 30/30 lock 1 VC0/VC1 30/0 CRC 0 dequeued 30\nframes delivered within skew budget\n"
+  },
+  {
+    "id": "net-io-boundary",
+    "file": "net_io_boundary.cpp",
+    "title": "The peripheral is listed. Can the application use it?",
+    "subtitle": "Find the first unverified step in USB video, PCIe DMA, digital audio and wireless sensors.",
+    "tag": "Peripheral I/O",
+    "time": "15 min",
+    "keywords": "USB enumeration configuration endpoint control bulk interrupt isochronous UVC PCIe BAR MSI DMA lanes IOMMU I2S BCLK WS BLE GATT Wi-Fi",
+    "prerequisites": [
+      "net-serial-traces",
+      "net-next-hop"
+    ],
+    "quick": [
+      "Locate the last observed boundary",
+      "Enumeration establishes that the host obtained identifying information. Driver binding, resource negotiation, data movement and completion delivery follow. Stop at the first stage that lacks evidence. An unobserved downstream event alone cannot locate a fault."
+    ],
+    "understand": [
+      [
+        "USB video from plug-in to a buffer",
+        "The host detects and addresses a device, reads descriptors, selects a configuration and binds drivers to interfaces. Control transfers configure, bulk trades latency for reliable delivery, interrupt transfers are periodically serviced and isochronous transfers reserve timing without normal retransmission. UVC negotiates a supported format and interval. For an isochronous stream the selected interface setting must reserve enough bandwidth. UVC can also use bulk."
+      ],
+      [
+        "PCIe from link to completion",
+        "The link negotiates speed and lane width. Enumeration exposes a bus/device/function and configuration space. BARs describe device register or memory windows. The bound driver maps resources, allocates or maps a DMA buffer, and coordinates ownership. MSI/MSI-X conveys an interrupt via a message write. A visible ring completion but no monitored interrupt calls for a different check than an unbound function."
+      ],
+      [
+        "Audio needs the right slot clock",
+        "I²S uses bit clock, word select and serial data, with the MSB appearing one clock after the word-select transition in standard I²S. At 48 kHz with two 32-bit slots, BCLK = 48,000 × 2 × 32 = 3.072 MHz, even with only 24 useful data bits per slot. The fixture measures 1.536 MHz. Check format, slot width and clock role."
+      ]
+    ],
+    "deep": [
+      [
+        "Two wireless paths",
+        "Wi-Fi association establishes a link to an access point. IP configuration, routes and application reachability follow. BLE commonly uses advertising/scanning and a central/peripheral connection. With GATT, discover services and characteristics and enable the characteristic’s notifications through its client configuration descriptor where required. A subscribed measurement and an established radio connection are different observations."
+      ],
+      [
+        "Read the host evidence",
+        "For a USB camera compare lsusb -t, the bound interface driver, advertised video formats and dequeued frames. For PCIe compare lspci -nnk, negotiated link capabilities, the bound driver, completion counters and interrupt counts. DMA mappings can use device-specific addresses or an IOMMU. A CPU virtual pointer or enumerated BAR alone does not establish DMA reachability."
+      ],
+      [
+        "Try two look-alike failures",
+        "Cases 0 and 1 both yield a listed camera without frames. Case 0 has a driver and fails streaming bandwidth; case 1 lacks a bound UVC driver. Case 7 reaches a dequeued frame. In case 3 the DMA ring has a completion but the interrupt count stays flat. Inspect interrupt mapping, masking or polling configuration under that driver’s design."
+      ]
+    ],
+    "cards": [
+      [
+        "Which boundary does USB enumeration validate?",
+        "The host read identifying descriptors. Streaming requires further steps."
+      ],
+      [
+        "What does a BAR describe?",
+        "An addressable resource window exposed by a PCI function."
+      ],
+      [
+        "What BCLK does stereo 48 kHz with 32-bit slots require?",
+        "3.072 MHz."
+      ],
+      [
+        "Can BLE be connected without delivering measurements?",
+        "Yes. Check characteristic discovery, subscription and peripheral updates."
+      ]
+    ],
+    "quiz": [
+      "DMA has completed into a ring. The application waits and the expected interrupt counter stays flat. What should you inspect?",
+      [
+        "Interrupt or polling configuration and driver completion handling",
+        "The USB control endpoint",
+        "Image compression ratio"
+      ],
+      0,
+      "A completion in memory places the next unresolved boundary between the ring, notification and driver handling."
+    ],
+    "sources": [
+      [
+        "Linux · USB host interface and endpoints",
+        "https://docs.kernel.org/driver-api/usb/usb.html"
+      ],
+      [
+        "Linux · writing PCI drivers",
+        "https://docs.kernel.org/PCI/pci.html"
+      ],
+      [
+        "NXP · I²S bus specification",
+        "https://www.nxp.com/docs/en/user-manual/UM11732.pdf"
+      ],
+      [
+        "Bluetooth SIG · Bluetooth LE primer",
+        "https://www.bluetooth.com/bluetooth-le-primer/"
+      ]
+    ],
+    "output": "observed: USB descriptors\nobserved: UVC driver\nfirst unverified: isochronous bandwidth\n"
+  },
+  {
+    "id": "net-clock-pairs",
+    "file": "net_clock_pairs.cpp",
+    "title": "Did the two cameras expose at the same time?",
+    "subtitle": "Correct timestamp offset and drift, then compare capture skew with arrival skew.",
+    "tag": "Clock domains",
+    "time": "15 min",
+    "keywords": "PTP PHC hardware software timestamp offset drift ppm affine clock alignment buffering transport delay sequence pairs freshness trigger uncertainty",
+    "prerequisites": [
+      "net-video-playout",
+      "net-csi-counters"
+    ],
+    "quick": [
+      "Name the event and the clock",
+      "Exposure start, NIC arrival and application dequeue are different events. Name the event, clock domain and units. Translate capture times to one clock, compare absolute skew to a tolerance and account for uncertainty. Buffering can reorder arrivals without changing when either camera exposed."
+    ],
+    "understand": [
+      [
+        "Two wristwatches can disagree twice",
+        "Camera B starts 5,000 µs ahead. Over 1,000,000 reference microseconds it advances 1,000,100 µs, or +100 ppm. Subtracting only the starting offset fixes one instant. It leaves about 100 µs of extra error every second. Two paired anchors let us estimate both offset and rate."
+      ],
+      [
+        "Work one capture by hand",
+        "Reference = (B local − 5,000) × 1,000,000 / 1,000,100. For B local 1,005,400, the rounded reference capture is 1,000,300 µs. Camera A captured at 1,000,000, so B minus A is +300 µs. A arrived at 1,012,000 and B at 1,006,000. Arrival skew is −6,000 µs and the delivery order has reversed."
+      ],
+      [
+        "Play the longer run",
+        "At 20 seconds the offset-only conversion reports +2,300 µs for the second pair. Correcting rate gives +300 µs. Set a 350 µs tolerance. Both mapped capture pairs pass. Arrival-only admits one pair and rejects the first even though both capture skews are equal."
+      ]
+    ],
+    "deep": [
+      [
+        "Read the timestamp boundary",
+        "Hardware timestamps are taken at a device-defined boundary, often near the MAC or PHY. Software receive timestamps include a different part of the stack. Linux SO_TIMESTAMPING can report different timestamp sources. Record the clock identity, transform, calibration interval and uncertainty. A hardware NIC arrival can still be far removed from sensor exposure."
+      ],
+      [
+        "Bound uncertainty and expire old samples",
+        "A mapped skew of 300 µs with ±80 µs uncertainty cannot guarantee a 350 µs maximum. The upper bound is 380 µs. This fixture rounds to the nearest µs and assumes exact anchors. Real clocks can step or drift with temperature. Check residuals against more paired events and reset after discontinuities. Evaluate freshness at processing time separately from inter-camera skew."
+      ],
+      [
+        "Design the online matcher",
+        "Keep bounded queues with capture time, source and epoch-qualified sequence. Use each frame once and wait only up to a defined lateness budget. Evict stale unmatched frames and account for duplicates and rollovers. The fixture provides two preassociated pairs so the lab isolates clock selection."
+      ]
+    ],
+    "links": [
+      [
+        "Download the anchors and paired timestamps",
+        "native/networks-foundations/clock-pairs.csv"
+      ]
+    ],
+    "cards": [
+      [
+        "What does 100 ppm mean in this fixture?",
+        "Camera B advances 100 extra microseconds per reference second."
+      ],
+      [
+        "How many anchors estimate offset and constant rate?",
+        "Two distinct paired instants. Use additional observations to check stability and uncertainty."
+      ],
+      [
+        "Does a shared NIC arrival clock establish simultaneous exposure?",
+        "No. Exposure and NIC arrival are separate events."
+      ],
+      [
+        "What does negative B minus A arrival skew mean?",
+        "B arrived first."
+      ]
+    ],
+    "quiz": [
+      "At 20 seconds offset-only gives +2,300 µs and calibrated capture gives +300 µs. What explains the 2 ms difference?",
+      [
+        "A mandatory frame drop",
+        "A 100 ppm rate difference accumulated over about 20 seconds",
+        "A change in image size"
+      ],
+      1,
+      "100 µs per second accumulates to 2,000 µs over 20 seconds. A fixed offset cannot correct rate drift."
+    ],
+    "sources": [
+      [
+        "Linux · packet timestamping",
+        "https://docs.kernel.org/networking/timestamping.html"
+      ],
+      [
+        "LinuxPTP · clocks and timestamps",
+        "https://www.linuxptp.org/documentation/ptp4l/"
+      ],
+      [
+        "RFC 3550 · RTP clock mappings",
+        "https://www.rfc-editor.org/rfc/rfc3550.html"
+      ]
+    ],
+    "output": "signed skew 300 us; pair\nsigned skew 300 us; pair\nadmitted 2/2\n"
+  },
+  {
+    "id": "net-trace-diagnosis",
+    "file": "net_trace_diagnosis.cpp",
+    "title": "The dashboard missed two packets. Where did they disappear?",
+    "subtitle": "Compare independent observations and choose the smallest next diagnostic check.",
+    "tag": "Protocol diagnosis",
+    "time": "16 min",
+    "keywords": "Wireshark tshark tcpdump pcap ip ss ethtool ping traceroute iperf3 loss delay SocketCAN can-utils candump DBC RX overflow packet observer diagnosis",
+    "prerequisites": [
+      "net-next-hop",
+      "net-can-filter",
+      "net-clock-pairs"
+    ],
+    "quick": [
+      "Choose an observation that separates two explanations",
+      "Define the symptom, endpoints, time interval and sequence range. Compare the sender, the receiving capture and the application. Include observer drops, socket port and timestamp domain. A gap at one capture point can reflect loss in the system or loss in the observer."
+    ],
+    "understand": [
+      [
+        "Three witnesses see six messages",
+        "The sender logs 100–105. In case 0 the receiver capture has all six, the app gets 100, 101, 104 and 105, and the socket overflow counter rises by two. Inspect the receive queue and scheduling. In case 2 the capture misses 102 and 103 but the app has all six. The capture observer dropped two. Increasing the sender rate would test neither explanation."
+      ],
+      [
+        "Read the files offline",
+        "Open sender.pcap and receiver-gap.pcap in Wireshark and filter udp.dstport == 5004. The first two UDP payload bytes encode a big-endian sequence ID. In a terminal, tshark -r receiver-gap.pcap -Y udp -T fields -e frame.number -e udp.payload shows the bytes. tcpdump -nn -r sender.pcap summarizes the file. The observation CSV records socket drops, capture drops, destination port and maximum age for each replay."
+      ],
+      [
+        "Select a tool for the next boundary",
+        "ip -br addr and ip route get inspect local addressing and route choice. ss -unap inspects UDP bindings and queues, subject to permissions. ethtool -S shows driver-defined interface counters. Compare deltas over the same interval. Wireshark display filters select decoded packets after collection. Capture filters determine which packets are recorded. A misapplied filter can resemble a silent endpoint."
+      ]
+    ],
+    "deep": [
+      [
+        "What a probe establishes",
+        "On your own test endpoints, ping measures an ICMP round trip, traceroute samples replies at increasing hop limits, and iperf3 measures performance for a specified host pair and workload. ICMP can be filtered or deprioritized. Throughput does not measure exposure-to-display age. Start with the recorded traces, then vary exactly one delay or loss condition in a local replay and repeat the observation."
+      ],
+      [
+        "Use the appropriate decoder",
+        "SocketCAN exposes CAN IDs and payloads. candump displays or records frames on a configured interface. A DBC decoder adds signal meaning and scaling. CAN frames, Ethernet packets and application events have different units. Compare logical IDs across a gateway and record repacketization, clock offset and observer loss before interpreting a mismatch."
+      ],
+      [
+        "Narrow the location",
+        "Case 1 shows the same gap at the receiver capture and app with clean local counters. A second observation on the path can narrow the location; these endpoints cannot identify the failed hop. Case 3 receives every ID but the oldest sample is 85 ms against a 40 ms budget. Case 4 reaches port 5005 while the app listens on 5004. Compare headers with socket bindings."
+      ]
+    ],
+    "links": [
+      [
+        "Download the sender capture",
+        "native/networks-foundations/sender.pcap"
+      ],
+      [
+        "Download the receiver gap capture",
+        "native/networks-foundations/receiver-gap.pcap"
+      ],
+      [
+        "Download the five observation sets",
+        "native/networks-foundations/observations.csv"
+      ]
+    ],
+    "cards": [
+      [
+        "What if the application has a packet that the capture lacks?",
+        "Check capture placement, filters and observer drops before claiming network loss."
+      ],
+      [
+        "Which observations support a socket overflow here?",
+        "All IDs at the receiving interface, two absent in the app and a matching socket-overflow delta."
+      ],
+      [
+        "Does a silent traceroute hop prove a broken link?",
+        "No. A router can forward traffic without returning that diagnostic reply."
+      ],
+      [
+        "How does a deadline miss differ from loss?",
+        "Every ID can arrive and still exceed the allowed age."
+      ]
+    ],
+    "quiz": [
+      "The sender and application saw all six IDs. A capture contains four and reports two capture drops. What is the best next check?",
+      [
+        "Inspect capture placement and observer capacity",
+        "Replace the upstream switch",
+        "Increase application retries"
+      ],
+      0,
+      "Successful application receipt is independent evidence that all six IDs reached it. The discrepancy is at the observer."
+    ],
+    "sources": [
+      [
+        "Wireshark · TShark offline read filters",
+        "https://www.wireshark.org/docs/man-pages/tshark.html"
+      ],
+      [
+        "ESnet · iperf3 usage and results",
+        "https://software.es.net/iperf/invoking.html"
+      ],
+      [
+        "Linux CAN project · can-utils",
+        "https://github.com/linux-can/can-utils"
+      ],
+      [
+        "Linux · SocketCAN interfaces and counters",
+        "https://docs.kernel.org/networking/can.html"
+      ]
+    ],
+    "output": "sent/NIC capture/app 6/6/4\ninspect receive queue overflow\n"
+  }
+]
+

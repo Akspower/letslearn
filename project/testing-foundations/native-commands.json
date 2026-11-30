@@ -1,0 +1,54 @@
+[
+  {
+    "command": [
+      "g++",
+      "-std=c++17",
+      "-O0",
+      "-g",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-pedantic",
+      "/Users/adiii/Downloads/Fieldwork_Engineering_Studio/native/testing-foundations/contract_tests.cpp",
+      "-o",
+      "/var/folders/hx/7_l1fqhs2sn_jxcydls523qr0000gn/T/fieldwork-vfy-78ifm6mo/contracts"
+    ],
+    "exit": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "/var/folders/hx/7_l1fqhs2sn_jxcydls523qr0000gn/T/fieldwork-vfy-78ifm6mo/contracts"
+    ],
+    "exit": 0,
+    "stdout": "PASS R-SYNC exact age100 skew5 accepted\nPASS R-AGE age101 rejected\nPASS R-AGE age99 accepted\nPASS R-SYNC skew6 rejected\nPASS R-SYNC skew4 accepted\nPASS R-ID missing camera\nPASS R-ID extra camera\nPASS R-ID duplicate\nPASS R-ID negative\nPASS R-ID out of range\nPASS R-CLOCK mixed domain\nPASS R-TIME future timestamp\nPASS R-TIME negative timestamp\nPASS R-TIME negative now\nPASS precedence clock before age\nPASS 500 seeded oracle cases seed9075\nPASS 500 permutation cases\nPASS 500 common-clock translation cases\nPASS R-PIX padding excluded hand oracle35\nPASS R-PIX zero width rejected\nPASS R-PIX short stride rejected\nPASS R-PIX truncated storage rejected\nPASS component dark fake\nPASS component missing is not dark\nPASS component recover white fake\nPASS component exhausted fake\nPASS R-MODEL inclusive128 boundary\nSUMMARY 27 checks; no physical camera or neural model\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "g++",
+      "-std=c++17",
+      "-O0",
+      "-g",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-pedantic",
+      "/Users/adiii/Downloads/Fieldwork_Engineering_Studio/native/testing-foundations/gst_adapter_test.cpp",
+      "-I/tmp/fieldwork-gst-sdk/usr/include/gstreamer-1.0",
+      "-I/tmp/fieldwork-gst-sdk/usr/include/glib-2.0",
+      "-I/tmp/fieldwork-gst-sdk/usr/lib/x86_64-linux-gnu/glib-2.0/include",
+      "-l:libgstapp-1.0.so.0",
+      "-l:libgstvideo-1.0.so.0",
+      "-l:libgstreamer-1.0.so.0",
+      "-l:libgobject-2.0.so.0",
+      "-l:libglib-2.0.so.0",
+      "-o",
+      "/var/folders/hx/7_l1fqhs2sn_jxcydls523qr0000gn/T/fieldwork-vfy-78ifm6mo/gst"
+    ],
+    "exit": 1,
+    "stdout": "",
+    "stderr": "/Users/adiii/Downloads/Fieldwork_Engineering_Studio/native/testing-foundations/gst_adapter_test.cpp:2:10: fatal error: 'gst/gst.h' file not found\n    2 | #include <gst/gst.h>\n      |          ^~~~~~~~~~~\n1 error generated.\n"
+  }
+]

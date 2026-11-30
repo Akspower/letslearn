@@ -1,0 +1,712 @@
+{
+  "cases": [
+    {
+      "file": "template_contracts.cpp",
+      "standard": "c++20",
+      "passed": true,
+      "stdout": "dependent 7 sfinae 1 2\ncapacity 4 square 25 generic 6\n",
+      "diagnostics": ""
+    },
+    {
+      "file": "library_contracts.cpp",
+      "standard": "c++20",
+      "passed": true,
+      "stdout": "result missing\nfiltered squares 20 span 20 view 42\nlist 7 first key 1 saved 10\nmilliseconds 1\n",
+      "diagnostics": ""
+    },
+    {
+      "file": "timestamp_matching.cpp",
+      "standard": "c++17",
+      "passed": true,
+      "stdout": "0 -> 4\n5 -> 6\n256 oracle comparisons; duplicates checked\n",
+      "diagnostics": ""
+    },
+    {
+      "file": "timestamp_matching.cpp",
+      "standard": "c++20",
+      "passed": true,
+      "stdout": "0 -> 4\n5 -> 6\n256 oracle comparisons; duplicates checked\n",
+      "diagnostics": ""
+    },
+    {
+      "file": "search_boundary.cpp",
+      "standard": "c++17",
+      "passed": true,
+      "stdout": "5 -> 0 value 10\n20 -> 1 value 20\n21 -> 3 value 40\n80 -> 5 end\nchecked 420 cases\n",
+      "diagnostics": ""
+    },
+    {
+      "file": "search_boundary.cpp",
+      "standard": "c++20",
+      "passed": true,
+      "stdout": "5 -> 0 value 10\n20 -> 1 value 20\n21 -> 3 value 40\n80 -> 5 end\nchecked 420 cases\n",
+      "diagnostics": ""
+    },
+    {
+      "file": "equal_range_count.cpp",
+      "standard": "c++17",
+      "passed": true,
+      "stdout": "5 range [0,0) count 0\n20 range [1,4) count 3\n30 range [4,4) count 0\n50 range [5,5) count 0\nchecked 420 ranges\n",
+      "diagnostics": ""
+    },
+    {
+      "file": "equal_range_count.cpp",
+      "standard": "c++20",
+      "passed": true,
+      "stdout": "5 range [0,0) count 0\n20 range [1,4) count 3\n30 range [4,4) count 0\n50 range [5,5) count 0\nchecked 420 ranges\n",
+      "diagnostics": ""
+    },
+    {
+      "file": "template_forward.cpp",
+      "standard": "c++17",
+      "passed": true,
+      "stdout": "mutable lvalue\nconst lvalue\nrvalue\nextent 3\n",
+      "diagnostics": ""
+    },
+    {
+      "file": "template_forward.cpp",
+      "standard": "c++20",
+      "passed": true,
+      "stdout": "mutable lvalue\nconst lvalue\nrvalue\nextent 3\n",
+      "diagnostics": ""
+    },
+    {
+      "file": "optional_view.cpp",
+      "standard": "c++17",
+      "passed": true,
+      "stdout": "[0] 0\n[255] 255\n[256] invalid\n[12x] invalid\n[] invalid\nCam\nchecked 1000 numbers\n",
+      "diagnostics": "/workspace/scratch/0bf0a362168c/antigravity-review/examples/optional_view.cpp: In function \u2018std::optional<unsigned int> parse_byte(std::string_view)\u2019:\n/workspace/scratch/0bf0a362168c/antigravity-review/examples/optional_view.cpp:7:2: warning: this \u2018if\u2019 clause does not guard... [-Wmisleading-indentation]\n    7 |  if(s.empty())return std::nullopt;unsigned value=0;\n      |  ^~\n/workspace/scratch/0bf0a362168c/antigravity-review/examples/optional_view.cpp:7:35: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the \u2018if\u2019\n    7 |  if(s.empty())return std::nullopt;unsigned value=0;\n      |                                   ^~~~~~~~\n"
+    },
+    {
+      "file": "optional_view.cpp",
+      "standard": "c++20",
+      "passed": true,
+      "stdout": "[0] 0\n[255] 255\n[256] invalid\n[12x] invalid\n[] invalid\nCam\nchecked 1000 numbers\n",
+      "diagnostics": "/workspace/scratch/0bf0a362168c/antigravity-review/examples/optional_view.cpp: In function \u2018std::optional<unsigned int> parse_byte(std::string_view)\u2019:\n/workspace/scratch/0bf0a362168c/antigravity-review/examples/optional_view.cpp:7:2: warning: this \u2018if\u2019 clause does not guard... [-Wmisleading-indentation]\n    7 |  if(s.empty())return std::nullopt;unsigned value=0;\n      |  ^~\n/workspace/scratch/0bf0a362168c/antigravity-review/examples/optional_view.cpp:7:35: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the \u2018if\u2019\n    7 |  if(s.empty())return std::nullopt;unsigned value=0;\n      |                                   ^~~~~~~~\n"
+    },
+    {
+      "file": "merge_intervals.cpp",
+      "standard": "c++17",
+      "passed": true,
+      "stdout": "[1,8) [10,12) \nchecked 3375 interval sets\n",
+      "diagnostics": "/workspace/scratch/0bf0a362168c/antigravity-review/examples/merge_intervals.cpp: In function \u2018int main()\u2019:\n/workspace/scratch/0bf0a362168c/antigravity-review/examples/merge_intervals.cpp:17:2: warning: this \u2018for\u2019 clause does not guard... [-Wmisleading-indentation]\n   17 |  for(std::size_t i=1;i<out.size();++i)assert(out[i-1].second<out[i].first);assert(merge(out)==out);++checked;}\n      |  ^~~\nIn file included from /usr/include/c++/14/cassert:44,\n                 from /workspace/scratch/0bf0a362168c/antigravity-review/examples/merge_intervals.cpp:2:\n/workspace/scratch/0bf0a362168c/antigravity-review/examples/merge_intervals.cpp:17:76: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the \u2018for\u2019\n   17 |  for(std::size_t i=1;i<out.size();++i)assert(out[i-1].second<out[i].first);assert(merge(out)==out);++checked;}\n      |                                                                            ^~~~~~\n"
+    },
+    {
+      "file": "merge_intervals.cpp",
+      "standard": "c++20",
+      "passed": true,
+      "stdout": "[1,8) [10,12) \nchecked 3375 interval sets\n",
+      "diagnostics": "/workspace/scratch/0bf0a362168c/antigravity-review/examples/merge_intervals.cpp: In function \u2018int main()\u2019:\n/workspace/scratch/0bf0a362168c/antigravity-review/examples/merge_intervals.cpp:17:2: warning: this \u2018for\u2019 clause does not guard... [-Wmisleading-indentation]\n   17 |  for(std::size_t i=1;i<out.size();++i)assert(out[i-1].second<out[i].first);assert(merge(out)==out);++checked;}\n      |  ^~~\nIn file included from /usr/include/c++/14/cassert:44,\n                 from /workspace/scratch/0bf0a362168c/antigravity-review/examples/merge_intervals.cpp:2:\n/workspace/scratch/0bf0a362168c/antigravity-review/examples/merge_intervals.cpp:17:76: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the \u2018for\u2019\n   17 |  for(std::size_t i=1;i<out.size();++i)assert(out[i-1].second<out[i].first);assert(merge(out)==out);++checked;}\n      |                                                                            ^~~~~~\n"
+    },
+    {
+      "file": "bfs_distances.cpp",
+      "standard": "c++17",
+      "passed": true,
+      "stdout": "0 1 1 2 -1 \nchecked 16384 graph sources\n",
+      "diagnostics": ""
+    },
+    {
+      "file": "bfs_distances.cpp",
+      "standard": "c++20",
+      "passed": true,
+      "stdout": "0 1 1 2 -1 \nchecked 16384 graph sources\n",
+      "diagnostics": ""
+    },
+    {
+      "file": "sensor_bits.cpp",
+      "standard": "c++17",
+      "passed": true,
+      "stdout": "raw 3996 signed -100\nchecked 4096 signed fields\n",
+      "diagnostics": ""
+    },
+    {
+      "file": "sensor_bits.cpp",
+      "standard": "c++20",
+      "passed": true,
+      "stdout": "raw 3996 signed -100\nchecked 4096 signed fields\n",
+      "diagnostics": ""
+    },
+    {
+      "file": "initialization_types.cpp",
+      "standard": "c++17",
+      "passed": true,
+      "stdout": "source 9 copy 8\nparen size 3 brace size 2\nzero 0\n",
+      "diagnostics": ""
+    },
+    {
+      "file": "initialization_types.cpp",
+      "standard": "c++20",
+      "passed": true,
+      "stdout": "source 9 copy 8\nparen size 3 brace size 2\nzero 0\n",
+      "diagnostics": ""
+    },
+    {
+      "file": "constexpr_traits.cpp",
+      "standard": "c++17",
+      "passed": true,
+      "stdout": "constant 49 runtime 9\nzero 1 text 0\n",
+      "diagnostics": ""
+    },
+    {
+      "file": "constexpr_traits.cpp",
+      "standard": "c++20",
+      "passed": true,
+      "stdout": "constant 49 runtime 9\nzero 1 text 0\n",
+      "diagnostics": ""
+    },
+    {
+      "file": "iterator_erase.cpp",
+      "standard": "c++17",
+      "passed": true,
+      "stdout": "size before erase 5 retained 3\n3 0 5 \nchecked 1093 filters\n",
+      "diagnostics": ""
+    },
+    {
+      "file": "iterator_erase.cpp",
+      "standard": "c++20",
+      "passed": true,
+      "stdout": "size before erase 5 retained 3\n3 0 5 \nchecked 1093 filters\n",
+      "diagnostics": ""
+    },
+    {
+      "file": "strategy_pipeline.cpp",
+      "standard": "c++17",
+      "passed": true,
+      "stdout": "accepted 1\nfake calls 1 frame 42\nchecked 5 thresholds\n",
+      "diagnostics": ""
+    },
+    {
+      "file": "strategy_pipeline.cpp",
+      "standard": "c++20",
+      "passed": true,
+      "stdout": "accepted 1\nfake calls 1 frame 42\nchecked 5 thresholds\n",
+      "diagnostics": ""
+    },
+    {
+      "file": "layout_compare.cpp",
+      "standard": "c++17",
+      "passed": true,
+      "stdout": "AoS 6 SoA 6\nchecked 257 sizes\n",
+      "diagnostics": ""
+    },
+    {
+      "file": "layout_compare.cpp",
+      "standard": "c++20",
+      "passed": true,
+      "stdout": "AoS 6 SoA 6\nchecked 257 sizes\n",
+      "diagnostics": ""
+    },
+    {
+      "file": "validate_commit.cpp",
+      "standard": "c++17",
+      "passed": true,
+      "stdout": "invalid accepted 0 width 640\nvalid accepted 1 width 1280\nchecked 25 updates\n",
+      "diagnostics": ""
+    },
+    {
+      "file": "validate_commit.cpp",
+      "standard": "c++20",
+      "passed": true,
+      "stdout": "invalid accepted 0 width 640\nvalid accepted 1 width 1280\nchecked 25 updates\n",
+      "diagnostics": ""
+    },
+    {
+      "file": "aligned_lifetime.cpp",
+      "standard": "c++17",
+      "passed": true,
+      "stdout": "construct 7\ndestroy 7\nconstruct 9\ndestroy 9\ntwo lifetimes, one storage region\n",
+      "diagnostics": ""
+    },
+    {
+      "file": "aligned_lifetime.cpp",
+      "standard": "c++20",
+      "passed": true,
+      "stdout": "construct 7\ndestroy 7\nconstruct 9\ndestroy 9\ntwo lifetimes, one storage region\n",
+      "diagnostics": ""
+    },
+    {
+      "file": "build_boundary.cpp",
+      "standard": "c++17",
+      "passed": true,
+      "stdout": "80\n",
+      "diagnostics": ""
+    },
+    {
+      "file": "build_boundary.cpp",
+      "standard": "c++20",
+      "passed": true,
+      "stdout": "80\n",
+      "diagnostics": ""
+    },
+    {
+      "file": "queue_shutdown_model.cpp",
+      "standard": "c++17",
+      "passed": true,
+      "stdout": "7 8 drained 1\n",
+      "diagnostics": "/workspace/scratch/0bf0a362168c/antigravity-review/examples/queue_shutdown_model.cpp: In function \u2018int main()\u2019:\n/workspace/scratch/0bf0a362168c/antigravity-review/examples/queue_shutdown_model.cpp:14:5: warning: this \u2018while\u2019 clause does not guard... [-Wmisleading-indentation]\n   14 |     while(auto value=q.take())std::cout<<*value<<' ';std::cout<<\"drained \"<<q.finished()<<'\\n';\n      |     ^~~~~\n/workspace/scratch/0bf0a362168c/antigravity-review/examples/queue_shutdown_model.cpp:14:54: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the \u2018while\u2019\n   14 |     while(auto value=q.take())std::cout<<*value<<' ';std::cout<<\"drained \"<<q.finished()<<'\\n';\n      |                                                      ^~~\n"
+    },
+    {
+      "file": "queue_shutdown_model.cpp",
+      "standard": "c++20",
+      "passed": true,
+      "stdout": "7 8 drained 1\n",
+      "diagnostics": "/workspace/scratch/0bf0a362168c/antigravity-review/examples/queue_shutdown_model.cpp: In function \u2018int main()\u2019:\n/workspace/scratch/0bf0a362168c/antigravity-review/examples/queue_shutdown_model.cpp:14:5: warning: this \u2018while\u2019 clause does not guard... [-Wmisleading-indentation]\n   14 |     while(auto value=q.take())std::cout<<*value<<' ';std::cout<<\"drained \"<<q.finished()<<'\\n';\n      |     ^~~~~\n/workspace/scratch/0bf0a362168c/antigravity-review/examples/queue_shutdown_model.cpp:14:54: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the \u2018while\u2019\n   14 |     while(auto value=q.take())std::cout<<*value<<' ';std::cout<<\"drained \"<<q.finished()<<'\\n';\n      |                                                      ^~~\n"
+    },
+    {
+      "file": "publication_model.cpp",
+      "standard": "c++17",
+      "passed": true,
+      "stdout": "write -> release -> observing acquire -> read\nlegal proof orderings 1\n",
+      "diagnostics": ""
+    },
+    {
+      "file": "publication_model.cpp",
+      "standard": "c++20",
+      "passed": true,
+      "stdout": "write -> release -> observing acquire -> read\nlegal proof orderings 1\n",
+      "diagnostics": ""
+    },
+    {
+      "file": "async_owner_model.cpp",
+      "standard": "c++17",
+      "passed": true,
+      "stdout": "caller empty 1\ntask result 42\n",
+      "diagnostics": ""
+    },
+    {
+      "file": "async_owner_model.cpp",
+      "standard": "c++20",
+      "passed": true,
+      "stdout": "caller empty 1\ntask result 42\n",
+      "diagnostics": ""
+    },
+    {
+      "file": "member_construction.cpp",
+      "standard": "c++17",
+      "passed": true,
+      "stdout": "construct input\nconstruct output\nbody width 640\ndelegating body\ndevice body\ndestroy output\ndestroy input\n",
+      "diagnostics": ""
+    },
+    {
+      "file": "member_construction.cpp",
+      "standard": "c++20",
+      "passed": true,
+      "stdout": "construct input\nconstruct output\nbody width 640\ndelegating body\ndevice body\ndestroy output\ndestroy input\n",
+      "diagnostics": ""
+    },
+    {
+      "file": "image_invariant.cpp",
+      "standard": "c++17",
+      "passed": true,
+      "stdout": "extent 44 last pixel 41\ninvalid dimensions, pitch, allocation and overflow rejected\n",
+      "diagnostics": ""
+    },
+    {
+      "file": "image_invariant.cpp",
+      "standard": "c++20",
+      "passed": true,
+      "stdout": "extent 44 last pixel 41\ninvalid dimensions, pitch, allocation and overflow rejected\n",
+      "diagnostics": ""
+    },
+    {
+      "file": "vector_lifetime.cpp",
+      "standard": "c++17",
+      "passed": true,
+      "stdout": "reserved, size 0\nstable first 10\nreacquired 10\n10 20 7 7 \nafter erase 20\ncleared size 0\n",
+      "diagnostics": ""
+    },
+    {
+      "file": "vector_lifetime.cpp",
+      "standard": "c++20",
+      "passed": true,
+      "stdout": "reserved, size 0\nstable first 10\nreacquired 10\n10 20 7 7 \nafter erase 20\ncleared size 0\n",
+      "diagnostics": ""
+    },
+    {
+      "file": "scope_lifetime.cpp",
+      "standard": "c++17",
+      "passed": true,
+      "stdout": "+ frame 1\n+ frame 2\nborrow 2\n- frame 1\nstill owned 2\n- frame 2\nowner empty true\n",
+      "diagnostics": ""
+    },
+    {
+      "file": "static_duration.cpp",
+      "standard": "c++17",
+      "passed": true,
+      "stdout": "1 1\n1 2\n1 3\n",
+      "diagnostics": ""
+    },
+    {
+      "file": "virtual_dispatch.cpp",
+      "standard": "c++17",
+      "passed": true,
+      "stdout": "object Camera\npointer Camera\nreference Camera\nnonvirtual generic\nqualified Sensor\nvalue Sensor\nreference Camera\n",
+      "diagnostics": ""
+    },
+    {
+      "file": "hidden_overload.cpp",
+      "standard": "c++17",
+      "passed": true,
+      "stdout": "Hidden double\nBase int\nExposed double\n",
+      "diagnostics": ""
+    },
+    {
+      "file": "virtual_defaults.cpp",
+      "standard": "c++17",
+      "passed": true,
+      "stdout": "Derived 1\nDerived 2\nDerived 7\n",
+      "diagnostics": ""
+    },
+    {
+      "file": "construction_dispatch.cpp",
+      "standard": "c++17",
+      "passed": true,
+      "stdout": "Base ctor: Base\nmember ctor\nDerived ctor: Derived\nbody: Derived\nDerived dtor: Derived\nmember dtor\nBase dtor: Base\n",
+      "diagnostics": ""
+    },
+    {
+      "file": "abstract_interface.cpp",
+      "standard": "c++17",
+      "passed": true,
+      "stdout": "Processor ctor\nDetector ctor\ndetect\nDetector dtor\nProcessor dtor\n",
+      "diagnostics": ""
+    },
+    {
+      "file": "dp_paths.cpp",
+      "standard": "c++17",
+      "passed": true,
+      "stdout": "paths around center 2\nchecked 512 obstacle grids\n",
+      "diagnostics": ""
+    },
+    {
+      "file": "dp_paths.cpp",
+      "standard": "c++20",
+      "passed": true,
+      "stdout": "paths around center 2\nchecked 512 obstacle grids\n",
+      "diagnostics": ""
+    },
+    {
+      "file": "dependency_order.cpp",
+      "standard": "c++17",
+      "passed": true,
+      "stdout": "0 1 2 3 \ncycle accepted 0\nchecked 4096 dependency graphs\n",
+      "diagnostics": "/workspace/scratch/0bf0a362168c/antigravity-review/examples/dependency_order.cpp: In function \u2018int main()\u2019:\n/workspace/scratch/0bf0a362168c/antigravity-review/examples/dependency_order.cpp:32:5: warning: this \u2018for\u2019 clause does not guard... [-Wmisleading-indentation]\n   32 |     for(int v:*result) std::cout<<v<<' ';std::cout<<'\\n';\n      |     ^~~\n/workspace/scratch/0bf0a362168c/antigravity-review/examples/dependency_order.cpp:32:42: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the \u2018for\u2019\n   32 |     for(int v:*result) std::cout<<v<<' ';std::cout<<'\\n';\n      |                                          ^~~\n"
+    },
+    {
+      "file": "dependency_order.cpp",
+      "standard": "c++20",
+      "passed": true,
+      "stdout": "0 1 2 3 \ncycle accepted 0\nchecked 4096 dependency graphs\n",
+      "diagnostics": "/workspace/scratch/0bf0a362168c/antigravity-review/examples/dependency_order.cpp: In function \u2018int main()\u2019:\n/workspace/scratch/0bf0a362168c/antigravity-review/examples/dependency_order.cpp:32:5: warning: this \u2018for\u2019 clause does not guard... [-Wmisleading-indentation]\n   32 |     for(int v:*result) std::cout<<v<<' ';std::cout<<'\\n';\n      |     ^~~\n/workspace/scratch/0bf0a362168c/antigravity-review/examples/dependency_order.cpp:32:42: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the \u2018for\u2019\n   32 |     for(int v:*result) std::cout<<v<<' ';std::cout<<'\\n';\n      |                                          ^~~\n"
+    },
+    {
+      "file": "function_choices.cpp",
+      "standard": "c++17",
+      "passed": true,
+      "stdout": "int\ndouble\ntext\nrepeat 7 times 2\nsnapshot 5 live 9\ncounter 1\ncounter 2\nsource empty 1 task 42\n",
+      "diagnostics": ""
+    },
+    {
+      "file": "function_choices.cpp",
+      "standard": "c++20",
+      "passed": true,
+      "stdout": "int\ndouble\ntext\nrepeat 7 times 2\nsnapshot 5 live 9\ncounter 1\ncounter 2\nsource empty 1 task 42\n",
+      "diagnostics": ""
+    },
+    {
+      "file": "multiple_inheritance.cpp",
+      "standard": "c++17",
+      "passed": true,
+      "stdout": "rig shared base 1\nfailed pointer cast is null\n",
+      "diagnostics": "In file included from /usr/include/c++/14/cassert:44,\n                 from /workspace/scratch/0bf0a362168c/antigravity-review/examples/multiple_inheritance.cpp:1:\n/workspace/scratch/0bf0a362168c/antigravity-review/examples/multiple_inheritance.cpp: In function \u2018int main()\u2019:\n/workspace/scratch/0bf0a362168c/antigravity-review/examples/multiple_inheritance.cpp:12:30: warning: \u2018dynamic_cast<struct Clock*>(Camera standalone)\u2019 can never succeed\n   12 |     Camera standalone;assert(dynamic_cast<Clock*>(&standalone)==nullptr);\n      |                              ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n"
+    },
+    {
+      "file": "multiple_inheritance.cpp",
+      "standard": "c++20",
+      "passed": true,
+      "stdout": "rig shared base 1\nfailed pointer cast is null\n",
+      "diagnostics": "In file included from /usr/include/c++/14/cassert:44,\n                 from /workspace/scratch/0bf0a362168c/antigravity-review/examples/multiple_inheritance.cpp:1:\n/workspace/scratch/0bf0a362168c/antigravity-review/examples/multiple_inheritance.cpp: In function \u2018int main()\u2019:\n/workspace/scratch/0bf0a362168c/antigravity-review/examples/multiple_inheritance.cpp:12:30: warning: \u2018dynamic_cast<struct Clock*>(Camera standalone)\u2019 can never succeed\n   12 |     Camera standalone;assert(dynamic_cast<Clock*>(&standalone)==nullptr);\n      |                              ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n"
+    },
+    {
+      "file": "review_regression.cpp",
+      "standard": "c++17",
+      "passed": true,
+      "stdout": "wrong packed offset 6 fixed 8\nchecked 1120 coordinates\n",
+      "diagnostics": ""
+    },
+    {
+      "file": "review_regression.cpp",
+      "standard": "c++20",
+      "passed": true,
+      "stdout": "wrong packed offset 6 fixed 8\nchecked 1120 coordinates\n",
+      "diagnostics": ""
+    },
+    {
+      "file": "buffer_layout.cpp",
+      "standard": "c++17",
+      "passed": true,
+      "stdout": "alias 11 pointer 20\nconst views 11 11\narray extent 3\nsum 62\ndistance 3\nspan needs C++20\npitch 18 allocation 54\ncorrect byte 25 value 61\npacked byte 22 value 56\npadding intact true\n",
+      "diagnostics": ""
+    },
+    {
+      "file": "buffer_layout.cpp",
+      "standard": "c++20",
+      "passed": true,
+      "stdout": "alias 11 pointer 20\nconst views 11 11\narray extent 3\nsum 62\ndistance 3\nspan tail 2 20\npitch 18 allocation 54\ncorrect byte 25 value 61\npacked byte 22 value 56\npadding intact true\n",
+      "diagnostics": ""
+    },
+    {
+      "file": "value_categories.cpp",
+      "standard": "c++17",
+      "passed": true,
+      "stdout": "frame: mutable lvalue\nfixed: const view\ntemporary: rvalue overload\nmove(frame): rvalue overload\nnamed Frame&&: mutable lvalue\nmove(named): rvalue overload\nmove(fixed): const view\nids unchanged 7 8 9\n",
+      "diagnostics": ""
+    },
+    {
+      "file": "sequencing_defined.cpp",
+      "standard": "c++17",
+      "passed": true,
+      "stdout": "list 0 1 i 2\nshort circuit false i 2\ncomma 30 i 3\nassignment 9 0 9 index 1\n",
+      "diagnostics": "/workspace/scratch/0bf0a362168c/antigravity-review/examples/sequencing_defined.cpp: In function \u2018int main()\u2019:\n/workspace/scratch/0bf0a362168c/antigravity-review/examples/sequencing_defined.cpp:12:25: warning: operation on \u2018index\u2019 may be undefined [-Wsequence-point]\n   12 |     slots[index] = index++; // C++17+: right operand sequenced before left.\n      |                    ~~~~~^~\n"
+    },
+    {
+      "file": "argument_order.cpp",
+      "standard": "c++17",
+      "passed": true,
+      "stdout": "1 0\nafter 2\n",
+      "diagnostics": "/workspace/scratch/0bf0a362168c/antigravity-review/examples/argument_order.cpp: In function \u2018int main()\u2019:\n/workspace/scratch/0bf0a362168c/antigravity-review/examples/argument_order.cpp:5:16: warning: operation on \u2018i\u2019 may be undefined [-Wsequence-point]\n    5 |     show(i++, i++);\n      |               ~^~\n/workspace/scratch/0bf0a362168c/antigravity-review/examples/argument_order.cpp:5:16: warning: operation on \u2018i\u2019 may be undefined [-Wsequence-point]\n"
+    },
+    {
+      "file": "copy_move_trace.cpp",
+      "standard": "c++17",
+      "passed": true,
+      "stdout": "construct 7\ncopy 7\nmove 7\nstate -1 7 7\ncopy assign 7\nmove assign 7\nconstruct 9\ncopy 9\nconst source 9 target 9\ndestroy 9\ndestroy 9\ndestroy 7\ndestroy -1\ndestroy -1\n",
+      "diagnostics": ""
+    },
+    {
+      "file": "elision_required.cpp",
+      "standard": "c++17",
+      "passed": true,
+      "stdout": "construct 7\nready\ndestroy\n",
+      "diagnostics": ""
+    },
+    {
+      "file": "move_if_noexcept.cpp",
+      "standard": "c++17",
+      "passed": true,
+      "stdout": "nothrow false true\nRisky copy\nSafe move\nRisky move\n",
+      "diagnostics": ""
+    },
+    {
+      "file": "ownership_handles.cpp",
+      "standard": "c++17",
+      "passed": true,
+      "stdout": "acquire 7\nsource empty 1 borrow 7\nreturn 7\ndestroy 7\nacquire 8\nowners 2\nlocked 8\ndestroy 8\nexpired 1\nnode destroyed\nnode destroyed\n",
+      "diagnostics": ""
+    },
+    {
+      "file": "ownership_handles.cpp",
+      "standard": "c++20",
+      "passed": true,
+      "stdout": "acquire 7\nsource empty 1 borrow 7\nreturn 7\ndestroy 7\nacquire 8\nowners 2\nlocked 8\ndestroy 8\nexpired 1\nnode destroyed\nnode destroyed\n",
+      "diagnostics": ""
+    },
+    {
+      "file": "frame_pool.cpp",
+      "standard": "c++17",
+      "passed": true,
+      "stdout": "slots 0 1 full -1\nreturns 3 all free\n",
+      "diagnostics": ""
+    },
+    {
+      "file": "frame_pool.cpp",
+      "standard": "c++20",
+      "passed": true,
+      "stdout": "slots 0 1 full -1\nreturns 3 all free\n",
+      "diagnostics": ""
+    },
+    {
+      "file": "detection_reduce.cpp",
+      "standard": "c++17",
+      "passed": true,
+      "stdout": "1 90 1\n2 95 2\nchecked 1365 reductions\n",
+      "diagnostics": ""
+    },
+    {
+      "file": "detection_reduce.cpp",
+      "standard": "c++20",
+      "passed": true,
+      "stdout": "1 90 1\n2 95 2\nchecked 1365 reductions\n",
+      "diagnostics": ""
+    },
+    {
+      "file": "top_k.cpp",
+      "standard": "c++17",
+      "passed": true,
+      "stdout": "9 9 8 \nchecked 8201 selections\n",
+      "diagnostics": ""
+    },
+    {
+      "file": "top_k.cpp",
+      "standard": "c++20",
+      "passed": true,
+      "stdout": "9 9 8 \nchecked 8201 selections\n",
+      "diagnostics": ""
+    },
+    {
+      "file": "c_linkage.cpp",
+      "standard": "c++17",
+      "passed": true,
+      "stdout": "C linkage result 42\n",
+      "diagnostics": ""
+    },
+    {
+      "file": "c_linkage.cpp",
+      "standard": "c++20",
+      "passed": true,
+      "stdout": "C linkage result 42\n",
+      "diagnostics": ""
+    },
+    {
+      "file": "build_target_model.cpp",
+      "standard": "c++17",
+      "passed": true,
+      "stdout": "host adapter -> core: 100\n",
+      "diagnostics": ""
+    },
+    {
+      "file": "build_target_model.cpp",
+      "standard": "c++20",
+      "passed": true,
+      "stdout": "host adapter -> core: 100\n",
+      "diagnostics": ""
+    },
+    {
+      "file": "optimizer_contract.cpp",
+      "standard": "c++17",
+      "passed": true,
+      "stdout": "checked 1001 bounded sums\n",
+      "diagnostics": ""
+    },
+    {
+      "file": "optimizer_contract.cpp",
+      "standard": "c++20",
+      "passed": true,
+      "stdout": "checked 1001 bounded sums\n",
+      "diagnostics": ""
+    },
+    {
+      "file": "contention_model.cpp",
+      "standard": "c++17",
+      "passed": true,
+      "stdout": "result 4000 shared updates 4000 merge inputs 4\n",
+      "diagnostics": ""
+    },
+    {
+      "file": "contention_model.cpp",
+      "standard": "c++20",
+      "passed": true,
+      "stdout": "result 4000 shared updates 4000 merge inputs 4\n",
+      "diagnostics": ""
+    },
+    {
+      "file": "window_counts.cpp",
+      "standard": "c++17",
+      "passed": true,
+      "stdout": "1 2 3 3 2 \nchecked 5465 windows\n",
+      "diagnostics": ""
+    },
+    {
+      "file": "window_counts.cpp",
+      "standard": "c++20",
+      "passed": true,
+      "stdout": "1 2 3 3 2 \nchecked 5465 windows\n",
+      "diagnostics": ""
+    },
+    {
+      "file": "bounded_ring.cpp",
+      "standard": "c++17",
+      "passed": true,
+      "stdout": "full accepts 0\npop 10\n20 30 40 \nchecked 49152 queue operations\n",
+      "diagnostics": ""
+    },
+    {
+      "file": "bounded_ring.cpp",
+      "standard": "c++20",
+      "passed": true,
+      "stdout": "full accepts 0\npop 10\n20 30 40 \nchecked 49152 queue operations\n",
+      "diagnostics": ""
+    },
+    {
+      "file": "frame_ownership.cpp",
+      "standard": "c++17",
+      "passed": true,
+      "stdout": "acquire frame 7\ninspect frame 7\nconsume frame 7\nrelease frame 7\nsource empty: true\n",
+      "diagnostics": ""
+    },
+    {
+      "file": "frame_ownership.cpp",
+      "standard": "c++20",
+      "passed": true,
+      "stdout": "acquire frame 7\ninspect frame 7\nconsume frame 7\nrelease frame 7\nsource empty: true\n",
+      "diagnostics": ""
+    }
+  ],
+  "source_files": [
+    "abstract_interface.cpp",
+    "aligned_lifetime.cpp",
+    "argument_order.cpp",
+    "async_owner_model.cpp",
+    "bfs_distances.cpp",
+    "bounded_ring.cpp",
+    "buffer_layout.cpp",
+    "build_boundary.cpp",
+    "build_target_model.cpp",
+    "c_linkage.cpp",
+    "constexpr_traits.cpp",
+    "construction_dispatch.cpp",
+    "contention_model.cpp",
+    "copy_move_trace.cpp",
+    "dependency_order.cpp",
+    "detection_reduce.cpp",
+    "dp_paths.cpp",
+    "elision_required.cpp",
+    "equal_range_count.cpp",
+    "frame_ownership.cpp",
+    "frame_pool.cpp",
+    "function_choices.cpp",
+    "hidden_overload.cpp",
+    "image_invariant.cpp",
+    "initialization_types.cpp",
+    "iterator_erase.cpp",
+    "layout_compare.cpp",
+    "library_contracts.cpp",
+    "member_construction.cpp",
+    "merge_intervals.cpp",
+    "move_if_noexcept.cpp",
+    "multiple_inheritance.cpp",
+    "optimizer_contract.cpp",
+    "optional_view.cpp",
+    "ownership_handles.cpp",
+    "publication_model.cpp",
+    "queue_shutdown_model.cpp",
+    "review_regression.cpp",
+    "scope_lifetime.cpp",
+    "search_boundary.cpp",
+    "sensor_bits.cpp",
+    "sequencing_defined.cpp",
+    "static_duration.cpp",
+    "strategy_pipeline.cpp",
+    "template_contracts.cpp",
+    "template_forward.cpp",
+    "timestamp_matching.cpp",
+    "top_k.cpp",
+    "validate_commit.cpp",
+    "value_categories.cpp",
+    "vector_lifetime.cpp",
+    "virtual_defaults.cpp",
+    "virtual_dispatch.cpp",
+    "window_counts.cpp"
+  ],
+  "uncovered": []
+}

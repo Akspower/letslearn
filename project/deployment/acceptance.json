@@ -1,0 +1,209 @@
+{
+  "contract": "Teaching scope acceptance, not production or hardware certification.",
+  "topics": [
+    {
+      "id": "AI-33",
+      "scope": "Export/eval parity, ONNX/opsets, shape inference, graph partitioning, CPU fallback, layout conversion, constant folding, operator fusion, backend/plugin support",
+      "lessons": [
+        "onnx-export-parity",
+        "runtime-parity"
+      ],
+      "review": "Actual trained-model ONNX export, checker/shape inference, dynamic batches, intermediate/logit optimized/unoptimized parity, invalid shapes, unknown operators and layout oracle. Provider partitioning concepts are explicit; only CPU was executed.",
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "sources": [
+        [
+          "ONNX Specification and Operator Schemas",
+          "https://onnx.ai/onnx/intro/"
+        ],
+        [
+          "TensorRT Best Practices Guide: Optimizing Performance",
+          "https://docs.nvidia.com/deeplearning/tensorrt/developer-guide/index.html"
+        ],
+        [
+          "PyTorch ONNX",
+          "https://docs.pytorch.org/docs/2.9/onnx.html"
+        ],
+        [
+          "ONNX checker",
+          "https://onnx.ai/onnx/api/checker.html"
+        ],
+        [
+          "Shape inference",
+          "https://onnx.ai/onnx/repo-docs/ShapeInference.html"
+        ],
+        [
+          "Execution providers",
+          "https://onnxruntime.ai/docs/execution-providers/"
+        ]
+      ],
+      "evidence": [
+        "native/ai-deployment/verify.py",
+        "project/deployment/native-results.json",
+        "project/ai-deployment-fixtures.json",
+        "project/ai-deployment-compiler-results.json",
+        "tests/ai-deployment.test.cjs"
+      ],
+      "next": "Accepted for the declared teaching scope across base and companion, with explicit component/CPU boundaries. Production accuracy, all exporter/backends, deployed QAT, hardware performance and complete speech/LLM applications require separate work."
+    },
+    {
+      "id": "AI-34",
+      "scope": "FP32/TF32/FP16/BF16/INT8 concepts as supported; quantization ranges, scales/zero points, symmetric/asymmetric, per-tensor/per-channel, PTQ/QAT, calibration, clipping/rounding",
+      "lessons": [
+        "quantization-int8",
+        "quantization-evidence"
+      ],
+      "review": "Actual calibrated per-channel-weight ONNX QDQ INT8 inference with held-out digits; backend rounding/saturation, floating-format conversion, surrogate gradient and trained fake-quant recipe. Fake-quant QAT is explicitly not a converted target INT8 model.",
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "sources": [
+        [
+          "Gholami et al. (2021) A Survey of Quantization Methods for Efficient Neural Network Inference",
+          "https://arxiv.org/abs/2103.13630"
+        ],
+        [
+          "NVIDIA TensorRT Developer Guide: Working with INT8",
+          "https://docs.nvidia.com/deeplearning/tensorrt/developer-guide/index.html#int8"
+        ],
+        [
+          "ORT quantization",
+          "https://onnxruntime.ai/docs/performance/model-optimizations/quantization.html"
+        ],
+        [
+          "ONNX QuantizeLinear",
+          "https://onnx.ai/onnx/operators/onnx__QuantizeLinear.html"
+        ],
+        [
+          "Fake quantization",
+          "https://docs.pytorch.org/docs/2.9/generated/torch.fake_quantize_per_tensor_affine.html"
+        ],
+        [
+          "Quantization-aware training",
+          "https://arxiv.org/abs/1712.05877"
+        ]
+      ],
+      "evidence": [
+        "native/ai-deployment/verify.py",
+        "project/deployment/native-results.json",
+        "project/ai-deployment-fixtures.json",
+        "project/ai-deployment-compiler-results.json",
+        "tests/ai-deployment.test.cjs"
+      ],
+      "next": "Accepted for the declared teaching scope across base and companion, with explicit component/CPU boundaries. Production accuracy, all exporter/backends, deployed QAT, hardware performance and complete speech/LLM applications require separate work."
+    },
+    {
+      "id": "AI-35",
+      "scope": "Pruning, sparsity, distillation, low-rank ideas, compiler/kernel selection, memory planning, batch/dynamic shapes, latency versus throughput",
+      "lessons": [
+        "knowledge-distillation",
+        "compression-measurements"
+      ],
+      "review": "Distilled compact model, zeroed dense weights, low-rank factors and actual declared CPU preprocessing/copy/ORT/postprocessing timings with held-out accuracy. No speedup is presumed.",
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "sources": [
+        [
+          "Hinton, Vinyals, Dean (2015) Distilling the Knowledge in a Neural Network",
+          "https://arxiv.org/abs/1503.02531"
+        ],
+        [
+          "Gou et al. (2021) Knowledge Distillation: A Survey",
+          "https://link.springer.com/article/10.1007/s11263-021-01453-z"
+        ],
+        [
+          "Distillation",
+          "https://arxiv.org/abs/1503.02531"
+        ],
+        [
+          "PyTorch pruning",
+          "https://docs.pytorch.org/tutorials/intermediate/pruning_tutorial.html"
+        ],
+        [
+          "ORT performance",
+          "https://onnxruntime.ai/docs/performance/"
+        ],
+        [
+          "SVD",
+          "https://docs.pytorch.org/docs/2.9/generated/torch.linalg.svd.html"
+        ]
+      ],
+      "evidence": [
+        "native/ai-deployment/verify.py",
+        "project/deployment/native-results.json",
+        "project/ai-deployment-fixtures.json",
+        "project/ai-deployment-compiler-results.json",
+        "tests/ai-deployment.test.cjs"
+      ],
+      "next": "Accepted for the declared teaching scope across base and companion, with explicit component/CPU boundaries. Production accuracy, all exporter/backends, deployed QAT, hardware performance and complete speech/LLM applications require separate work."
+    },
+    {
+      "id": "AI-36",
+      "scope": "Voice/ASR/TTS and LLM/VLM compact track: spectrogram/tokenization/embedding, encoder-decoder, prefill/decode/KV cache, sampling/temperature/top-k/top-p, RAG/fine-tuning and evaluation",
+      "lessons": [
+        "voice-generative",
+        "voice-token-workflows"
+      ],
+      "review": "Compact voice/generative scope: actual audio/STFT, exhaustive CTC, multilingual byte tokenizer, SDPA cache parity, sampling and labeled retrieval with abstention. Full ASR/TTS/LLM/VLM models are explained but not trained or claimed executed.",
+      "gates": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "sources": [
+        [
+          "Attention Is All You Need",
+          "https://arxiv.org/abs/1706.03762"
+        ],
+        [
+          "Whisper research",
+          "https://arxiv.org/abs/2212.04356"
+        ],
+        [
+          "RAG research",
+          "https://arxiv.org/abs/2005.11401"
+        ],
+        [
+          "Nucleus sampling research",
+          "https://arxiv.org/abs/1904.09751"
+        ],
+        [
+          "CTC",
+          "https://docs.pytorch.org/docs/2.9/generated/torch.nn.CTCLoss.html"
+        ],
+        [
+          "STFT",
+          "https://docs.pytorch.org/docs/2.9/generated/torch.stft.html"
+        ],
+        [
+          "Attention",
+          "https://arxiv.org/abs/1706.03762"
+        ],
+        [
+          "RAG",
+          "https://arxiv.org/abs/2005.11401"
+        ]
+      ],
+      "evidence": [
+        "native/ai-deployment/verify.py",
+        "project/deployment/native-results.json",
+        "project/ai-deployment-fixtures.json",
+        "project/ai-deployment-compiler-results.json",
+        "tests/ai-deployment.test.cjs"
+      ],
+      "next": "Accepted for the declared teaching scope across base and companion, with explicit component/CPU boundaries. Production accuracy, all exporter/backends, deployed QAT, hardware performance and complete speech/LLM applications require separate work."
+    }
+  ]
+}

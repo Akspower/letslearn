@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Native GPU lab · Fieldwork</title>
+    <link rel="stylesheet" href="../../assets/styles.css" />
+    <style>
+      body {
+        padding: clamp(18px, 5vw, 64px);
+      }
+      main {
+        max-width: 880px;
+        margin: auto;
+      }
+      .guide-nav {
+        display: flex;
+        gap: 24px;
+        flex-wrap: wrap;
+        margin-bottom: 36px;
+      }
+      h1 {
+        font-size: clamp(32px, 5vw, 52px);
+      }
+      h2 {
+        margin-top: 42px;
+      }
+      pre {
+        overflow: auto;
+        padding: 20px;
+        background: var(--soft);
+        font-size: 14px;
+      }
+      p,
+      li {
+        overflow-wrap: anywhere;
+      }
+      main > p {
+        max-width: 78ch;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <nav class="guide-nav">
+        <a href="../../index.html#/learn/gpu-indexing">← Indexing lesson</a
+        ><a href="../../index.html#/learn/gpu-handoff">Handoff lesson</a
+        ><a href="README.md" download>Download guide</a>
+      </nav>
+      <h1>Native GPU lab: a pitched affine image</h1>
+      <p>
+        These two source programs compute
+        <code>output = 2 × input + 1</code> for a 37 × 19 single-channel float
+        image. Both check every visible output against a CPU reference and
+        verify that output-row padding retains its sentinel.
+      </p>
+      <p>
+        <strong
+          >Execution status: source supplied; native GPU build and execution not
+          yet verified here.</strong
+        >
+        The browser workbench runs the separate portable C++ teaching models. A
+        mathematical model or successful browser C++ run is not a CUDA/OpenCL
+        device result.
+      </p>
+      <h2>Choose the actual execution environment</h2>
+      <ul>
+        <li>
+          CUDA: an NVIDIA device supported by the installed driver/toolkit,
+          <code>nvcc</code>, and its supported host compiler. Select the
+          architecture from the actual device and installed toolkit. Do not
+          assume the same toolkit image works on a Jetson and a desktop GPU.
+        </li>
+        <li>
+          OpenCL: Khronos-compatible headers, an OpenCL loader, a device
+          implementation/ICD and a source compiler supporting OpenCL C 1.2. The
+          sample selects the first available compiler-capable device across
+          platforms. It may be a CPU; read the printed device name and type
+          bits. Driver/board SDK setup is target-specific.
+        </li>
+        <li>
+          These programs do not establish support on Qualcomm or Renesas boards.
+          Their runtime, image formats, memory-sharing paths and vendor tools
+          require separate board profiles.
+        </li>
+      </ul>
+      <h2>CUDA: explicit row pitch and completion</h2>
+      <p>
+        <a href="pitched_affine.cu">pitched_affine.cu</a> uses separate
+        input/output pitches from <code>cudaMallocPitch</code>, pinned host
+        buffers, one explicitly created nonblocking stream, a bounds-guarded
+        kernel and a stream completion wait before host reads or buffer release.
+        Input upload and output initialization precede the kernel in that
+        stream; readback follows it.
+      </p>
+      <p>Example native Linux commands, from this folder:</p>
+      <pre><code>nvcc --version
+# Set this to the actual supported target, for example sm_&lt;capability&gt;.
+# Replace the placeholder before running; no default board is assumed.
+GPU_TARGET=&#x27;sm_REPLACE_WITH_ACTUAL_TARGET&#x27;
+nvcc -std=c++17 -O2 -lineinfo -arch=&quot;$GPU_TARGET&quot; pitched_affine.cu -o pitched_affine_cuda
+./pitched_affine_cuda
+compute-sanitizer --tool memcheck ./pitched_affine_cuda</code></pre>
+      <p>
+        A successful run must exit 0 and report zero value errors and zero
+        padding errors. The code checks launch errors and stream completion
+        errors separately. Cleanup on an error path is best effort; the original
+        failure is printed. The output pitch may equal the visible row size on a
+        device; when it does, there are no padding bytes for that run. Record
+        the pitch.
+      </p>
+      <p>
+        The event interval surrounds the kernel only. One interval is neither a
+        stable benchmark nor end-to-end latency. This example has no
+        shared-memory barrier, atomics, reduction or inter-stream overlap. Its
+        early bounds return must not be copied blindly into a collective kernel.
+      </p>
+      <h2>OpenCL: explicit wait lists and an offset origin</h2>
+      <p>
+        <a href="pitched_affine_opencl.cpp">pitched_affine_opencl.cpp</a>
+        includes the kernel as a source string. It targets the OpenCL 1.2 host
+        API / C language subset, prints build failures, queries device and
+        kernel work-group limits, and falls back from local size 8×4 to 1×1 if
+        required. Rows have 40 float elements, with 37 visible. Global offset is
+        (5,3), and the kernel explicitly subtracts it.
+      </p>
+      <p>
+        Example native Linux commands, after installing the appropriate
+        headers/loader/vendor ICD:
+      </p>
+      <pre><code>g++ -std=c++17 -O2 -Wall -Wextra -pedantic pitched_affine_opencl.cpp -lOpenCL -o pitched_affine_opencl
+./pitched_affine_opencl</code></pre>
+      <p>
+        The in-order queue also carries explicit event dependencies: input write
+        and output-sentinel write → kernel → readback. The host waits for
+        readback before examining output. The buffers and nonblocking-transfer
+        host storage survive until completion, including best-effort cleanup on
+        an error path. Kernel access flags <code>CL_MEM_READ_ONLY</code> /
+        <code>CL_MEM_WRITE_ONLY</code> describe kernel accesses; they do not
+        prohibit the host writes/reads used here.
+      </p>
+      <p>
+        A successful run must exit 0 and report zero value errors and zero
+        padding errors. Kernel profiling timestamps require the
+        profiling-enabled queue and completed event used in this program. A CPU
+        OpenCL pass is useful evidence for that implementation; it is not a GPU
+        performance result or proof of another board&#x27;s behavior.
+      </p>
+      <h2>Correctness matrix to complete on a real target</h2>
+      <div class="table-wrap">
+        <table>
+          <tr>
+            <th>Change</th>
+            <th>Why it matters</th>
+            <th>Required result</th>
+          </tr>
+          <tr>
+            <td>1×1</td>
+            <td>Smallest nonempty image</td>
+            <td>Correct element; padding intact</td>
+          </tr>
+          <tr>
+            <td>15×7, 16×8, 17×9 for CUDA block 16×8</td>
+            <td>Both sides of group boundaries</td>
+            <td>Every visible element correct</td>
+          </tr>
+          <tr>
+            <td>7×3, 8×4, 9×5 for OpenCL local 8×4</td>
+            <td>Both sides of local-size boundaries</td>
+            <td>Every visible element correct</td>
+          </tr>
+          <tr>
+            <td>37×19</td>
+            <td>Unequal dimensions and a padded tail</td>
+            <td>Zero value/padding errors</td>
+          </tr>
+          <tr>
+            <td>OpenCL zero and nonzero offsets</td>
+            <td>Relative versus absolute origin</td>
+            <td>Identical logical result</td>
+          </tr>
+          <tr>
+            <td>Changed output initialization sentinel</td>
+            <td>Detect unwritten outputs and padding overwrites</td>
+            <td>Visible output changes; padding does not</td>
+          </tr>
+        </table>
+      </div>
+      <p>
+        When changing OpenCL width, also choose
+        <code>pitch &gt;= width</code> (for example width + 3). Update the C++
+        constants, then rebuild. For runtime-supplied dimensions, add checked
+        arithmetic and input validation before allocation; these examples use
+        small compile-time constants.
+      </p>
+      <p>
+        Do not run a deliberately out-of-bounds or synchronization-fault variant
+        on a production pipeline. First use the arithmetic lab to classify the
+        failure; then use a dedicated debug target and the applicable diagnostic
+        tool. There is no recorded native pass, sanitizer result, device name or
+        timing bundled with these files.
+      </p>
+      <h2>Preserve evidence with each run</h2>
+      <p>
+        Record compiler and runtime/driver versions, actual device name/type and
+        capability queries, source/flags, dimensions, pitches, local/block size,
+        global/grid size, exit status, output comparison and diagnostic results.
+        Keep raw output. A clean diagnostic report alone does not prove
+        algorithmic correctness. Measure warm-up and repeated end-to-end runs
+        only after the correctness matrix passes.
+      </p>
+      <h2>Primary references</h2>
+      <ul>
+        <li>
+          <a
+            href="https://docs.nvidia.com/cuda/cuda-programming-guide/02-basics/writing-cuda-kernels.html"
+            >NVIDIA SIMT kernels</a
+          >
+        </li>
+        <li>
+          <a
+            href="https://docs.nvidia.com/cuda/cuda-programming-guide/02-basics/asynchronous-execution.html"
+            >NVIDIA asynchronous execution</a
+          >
+        </li>
+        <li>
+          <a
+            href="https://docs.nvidia.com/cuda/cuda-compiler-driver-nvcc/index.html"
+            >NVIDIA compiler driver</a
+          >
+        </li>
+        <li>
+          <a
+            href="https://registry.khronos.org/OpenCL/specs/unified/refpages/man/html/clEnqueueNDRangeKernel.html"
+            >Khronos NDRange</a
+          >
+        </li>
+        <li>
+          <a
+            href="https://registry.khronos.org/OpenCL/specs/unified/refpages/man/html/clGetEventProfilingInfo.html"
+            >Khronos event profiling</a
+          >
+        </li>
+      </ul>
+      <p>
+        Original sample code and explanations use this project&#x27;s MIT
+        license. SDKs, headers and device drivers retain their own terms and are
+        not bundled here.
+      </p>
+    </main>
+    <script>
+      try {
+        const s = JSON.parse(localStorage.getItem("fieldwork.v1") || "{}");
+        document.documentElement.dataset.theme =
+          s.theme === "dark" ||
+          ((!s.theme || s.theme === "system") &&
+            matchMedia("(prefers-color-scheme:dark)").matches)
+            ? "dark"
+            : "light";
+      } catch (e) {}
+    </script>
+    <div class="author-tag" aria-hidden="true">Aditya Kumar Sharma</div>
+  </body>
+</html>

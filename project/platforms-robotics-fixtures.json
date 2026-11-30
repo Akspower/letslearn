@@ -1,0 +1,93 @@
+[
+  {
+    "id": "orin-platform-contract",
+    "file": "orin_platform_contract.cpp",
+    "standard": "c++17",
+    "output": "30 fps: 373.248 MB/s\n60 fps: 746.496 MB/s\nbuffer bytes 49766400\n",
+    "sha256": "cfd2530b451d67b51ed91c8e501e6f3b21e47d757281ac41a8a3c4e74bda914f"
+  },
+  {
+    "id": "orin-camera-to-inference",
+    "file": "orin_camera_to_inference.cpp",
+    "standard": "c++17",
+    "output": "serial 19.00 ms, ideal 83.33 fps\nserial 27.00 ms, ideal 50.00 fps\nconsumer complete=0 reuse=0\nconsumer complete=1 reuse=1\n",
+    "sha256": "16567a921c80ef54060ef5d1bac34dcbb299806af58f172ee751c4f194bcab10"
+  },
+  {
+    "id": "iq9075-identity-and-engines",
+    "file": "iq9075_identity_and_engines.cpp",
+    "standard": "c++17",
+    "output": "ready=0\nfields complete=1 (values still require evidence)\n",
+    "sha256": "1bbc162ff3af5409792173a19025193786fdb65f29d07522205979bbc2fbd68c"
+  },
+  {
+    "id": "qualcomm-inference-contract",
+    "file": "qualcomm_inference_contract.cpp",
+    "standard": "c++17",
+    "output": "0.23 -> 130 -> 0.20\n20.00 -> 255 -> 12.70\nCPU 8 ms, partition 10 ms\n",
+    "sha256": "5a403694d149db38fcedc77fd8ed5ccbd9fde7e63baa76cf425449ad49f3b8b7"
+  },
+  {
+    "id": "v4h-hardware-responsibilities",
+    "file": "v4h_hardware_responsibilities.cpp",
+    "standard": "c++17",
+    "output": "RGB frame 2764800 bytes\nintermediate roundtrip 5529600 bytes/frame\nextra traffic 165.888 MB/s\nA76: application\nR52 lockstep: qualified real-time role\nISP: image formation\nIMR: geometry\nCNN engine: supported inference\n",
+    "sha256": "fef2f74f87e21a974c86a8614f0055c513a4e652d3e0652bd34959b07a359e6c"
+  },
+  {
+    "id": "v4h-graph-to-target",
+    "file": "v4h_graph_to_target.cpp",
+    "standard": "c++17",
+    "output": "16x16: 17984 bytes, fits simplified 16KiB=0\n14x14: 14976 bytes, fits simplified 16KiB=1\n",
+    "sha256": "e52660641d0debcb628cd947f7f4b17bea22b30dd9e74430f5e7ac519e949d30"
+  },
+  {
+    "id": "ros-communication-contracts",
+    "file": "ros_communication_contracts.cpp",
+    "standard": "c++17",
+    "output": "retained: 3 4 5\ndropped=2\n",
+    "sha256": "976934390f716073b8594c5f6e7c58616fdf1cacd3091f585bfba8b32fc7e5eb"
+  },
+  {
+    "id": "ros-frames-and-time",
+    "file": "ros_frames_and_time.cpp",
+    "standard": "c++17",
+    "output": "base 3.00 -0.20 0.90\nyaw90 0.20 3.00 0.90\n",
+    "sha256": "d91361d2a888ca4176c50034abf11e9c19c4de31fc54506dcb921d6b0e781ba1"
+  },
+  {
+    "id": "ros-qos-and-execution",
+    "file": "ros_qos_and_execution.cpp",
+    "standard": "c++17",
+    "output": "reliability pub=0 sub=0 match=1\nreliability pub=0 sub=1 match=0\nreliability pub=1 sub=0 match=1\nreliability pub=1 sub=1 match=1\nvolatile to transient=0\n45ms work at 30Hz overloaded=1\n",
+    "sha256": "2234f0ce226b52d30e752cadb2f3ec89ca62a9c60115d44d86e4925216d05764"
+  },
+  {
+    "id": "ros-record-replay-evidence",
+    "file": "ros_record_replay_evidence.cpp",
+    "standard": "c++17",
+    "output": "missing=2 backward_jumps=1\n",
+    "sha256": "6b63f6f4f608c89f09d1624f20863efd6b1b503df3a84fbddb60f011b43a3898"
+  },
+  {
+    "id": "simulation-truth-and-step",
+    "file": "simulation_truth_and_step.cpp",
+    "standard": "c++17",
+    "output": "dt=0.100 distance=10.500\ndt=0.010 distance=10.050\nanalytic=10.000\n",
+    "sha256": "b48d86ef4b4e25e85856d134fcbc8b36c7ab2f45cdc036f631803995c10de687"
+  },
+  {
+    "id": "gazebo-carla-frame-contract",
+    "file": "gazebo_carla_frame_contract.cpp",
+    "standard": "c++17",
+    "output": "target=41 match=1 stale=1 future=1\nOnly an equal frame is accepted.\n",
+    "sha256": "50d2f8cc1402e5c37d50752d184f58760aa11a795643f08448b1162cd2ab3b58"
+  },
+  {
+    "id": "isaac-and-vehicle-workflows",
+    "file": "isaac_and_vehicle_workflows.cpp",
+    "standard": "c++17",
+    "output": "delay 0.2 s: model distance 44.0 m\ndelay 0.5 s: model distance 50.0 m\nIllustrative kinematics, not vehicle validation.\n",
+    "sha256": "6bcf4e23ee9c6c7a93c90a6de3f8770d7737ce20edb925a1f56619afbcd067c6"
+  }
+]

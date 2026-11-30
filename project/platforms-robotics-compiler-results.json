@@ -1,0 +1,83 @@
+{
+  "passed": 13,
+  "results": [
+    {
+      "name": "orin-platform-contract",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "30 fps: 373.248 MB/s\n60 fps: 746.496 MB/s\nbuffer bytes 49766400\n"
+    },
+    {
+      "name": "orin-camera-to-inference",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "serial 19.00 ms, ideal 83.33 fps\nserial 27.00 ms, ideal 50.00 fps\nconsumer complete=0 reuse=0\nconsumer complete=1 reuse=1\n"
+    },
+    {
+      "name": "iq9075-identity-and-engines",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "ready=0\nfields complete=1 (values still require evidence)\n"
+    },
+    {
+      "name": "qualcomm-inference-contract",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "0.23 -> 130 -> 0.20\n20.00 -> 255 -> 12.70\nCPU 8 ms, partition 10 ms\n"
+    },
+    {
+      "name": "v4h-hardware-responsibilities",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "RGB frame 2764800 bytes\nintermediate roundtrip 5529600 bytes/frame\nextra traffic 165.888 MB/s\nA76: application\nR52 lockstep: qualified real-time role\nISP: image formation\nIMR: geometry\nCNN engine: supported inference\n"
+    },
+    {
+      "name": "v4h-graph-to-target",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "16x16: 17984 bytes, fits simplified 16KiB=0\n14x14: 14976 bytes, fits simplified 16KiB=1\n"
+    },
+    {
+      "name": "ros-communication-contracts",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "retained: 3 4 5\ndropped=2\n"
+    },
+    {
+      "name": "ros-frames-and-time",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "base 3.00 -0.20 0.90\nyaw90 0.20 3.00 0.90\n"
+    },
+    {
+      "name": "ros-qos-and-execution",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "reliability pub=0 sub=0 match=1\nreliability pub=0 sub=1 match=0\nreliability pub=1 sub=0 match=1\nreliability pub=1 sub=1 match=1\nvolatile to transient=0\n45ms work at 30Hz overloaded=1\n"
+    },
+    {
+      "name": "ros-record-replay-evidence",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "missing=2 backward_jumps=1\n"
+    },
+    {
+      "name": "simulation-truth-and-step",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "dt=0.100 distance=10.500\ndt=0.010 distance=10.050\nanalytic=10.000\n"
+    },
+    {
+      "name": "gazebo-carla-frame-contract",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "target=41 match=1 stale=1 future=1\nOnly an equal frame is accepted.\n"
+    },
+    {
+      "name": "isaac-and-vehicle-workflows",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "delay 0.2 s: model distance 44.0 m\ndelay 0.5 s: model distance 50.0 m\nIllustrative kinematics, not vehicle validation.\n"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+PASS vfy-drive-splits
+PASS vfy-backend-parity
+PASS vfy-gpu-oracles
+PASS vfy-camera-recovery
+PASS vfy-frame-age
+PASS vfy-bounded-stress
+PASS vfy-replay-boundaries
+PASS vfy-safety-evidence
+PASS vfy-paired-statistics
+PASS vfy-workbench-truth
+PASS 10 shipped compiler checks

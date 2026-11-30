@@ -1,0 +1,597 @@
+{
+  "passed": 55,
+  "checks": [
+    "left-constant power integral uses unequal intervals",
+    "reject nonmonotonic measurement time",
+    "reject nonfinite electrical value",
+    "UART byte 0x0",
+    "UART byte 0x1",
+    "UART byte 0x55",
+    "UART byte 0x80",
+    "UART byte 0xa5",
+    "UART byte 0xff",
+    "UART exhaustive 256-byte ideal roundtrip",
+    "UART bad stop rejected",
+    "UART missing start rejected",
+    "UART truncated capture rejected",
+    "UART nonbinary sample rejected",
+    "recovery preflight requires all four facts",
+    "preflight missing field 0",
+    "preflight missing field 1",
+    "preflight missing field 2",
+    "preflight missing field 3",
+    "RMS convention is per 2D point",
+    "empty residual set rejected",
+    "transitive build dependencies",
+    "dependency cycle terminates",
+    "unrelated target stays local",
+    "controller clamps both directions",
+    "controller rejects missing numeric input",
+    "timestamp ledger includes queue and transport",
+    "clock ordering rejected",
+    "real CTest reports all three cases passed",
+    "installed CLI executes expected result",
+    "CLI rejects 8",
+    "CLI rejects 0",
+    "CLI rejects -1",
+    "CLI rejects 12junk",
+    "CPack produces one TGZ artifact",
+    "package contains executable and public header",
+    "installed exported target works in a separate consumer",
+    "cross template rejects an unspecified SDK",
+    "symbol probe executes",
+    "actual host binary is ELF",
+    "symbol address resolves to its real source",
+    "objdump locates the chosen function",
+    "ASan diagnoses deliberate heap one-past-end access",
+    "ASan permits valid last index in same specimen",
+    "fixed accessor and extent compile under GCC analyzer",
+    "five actual equivalent-workload timings recorded",
+    "all profiling repetitions have the same checksum",
+    "actual cProfile workload retains UART oracle",
+    "OpenCV BGR conversion reverses red/blue explicitly",
+    "OpenCV roundtrip preserves fixture pixels",
+    "FFmpeg FFV1 encode/decode is byte-identical for original RGB fixture",
+    "real decoded-frame timestamps are present",
+    "ffprobe independently identifies FFV1 dimensions and decoded frame count",
+    "Python syntax verify.py",
+    "Python syntax models.py"
+  ],
+  "source_hashes": {
+    "README.md": "e5f46a6db49e337fb76f40b03699692c2c77837bb4b81eb841a22d4326b3c394",
+    "bad_bounds.cpp": "a5246ef7314ad70736488be8bff86398394e6b4934eeb192af3db90bce3a4484",
+    "bench-record.md": "1ce6600bd05230d7ce7f1e60724f57502c9e4c588d355ef11525b922812c1462",
+    "build-lab/CMakeLists.txt": "41dd51ef84603baa4ac88784955f461896b3240f74b95aedf96bd19d9efb23fa",
+    "build-lab/cmake/FieldworkMetricsConfig.cmake.in": "33b4948da1e6056d927675fce5dcb730fa9b0d1795e6f4a1a2c138421a4cce8c",
+    "build-lab/cmake/aarch64-example.cmake": "72eb55ce7947551880f06038813144c6b11a083f0474ed1bb9c4b85f6e0a1c5f",
+    "build-lab/include/metrics.hpp": "2ca07ac36e1375f750f9612b59cfb523a008283ece51e12e1e9add980f4c87c8",
+    "build-lab/src/main.cpp": "82996a42bc0496124f03b3897c57e004857563e57912869805168cd08a163765",
+    "build-lab/src/metrics.cpp": "7d54ab81d3fcb3e3e5b9a63b42fb95ae9a1840d88828d0184bfdf59d830dd1db",
+    "build-lab/src/test.cpp": "885d126ee1e8a26364dd521beb96d0d6b3046a44443cb26163ec93ca30e347bd",
+    "cuda_bounds.cu": "dc1db9e5ce70f989b45f27eaf7c3d8f1f667bc09efec25f956116708a93bbb3a",
+    "models.py": "4fcebcffe8cb23c3582b730bfef883f849202f285359e497e74c3d8bff98961e",
+    "profile_workload.cpp": "dde4b9371761ff7ba29a874e730f098c1ca58523b4b538f737171807b9261ea6",
+    "symbol_probe.cpp": "61547eeda84b362de2bdca6c222647232956eb2dddcc19b262e1e622bd5a90a9",
+    "verify.py": "616afc4564393858772f3fcf746cc2815208c2846187302598fe5fb7653b107a"
+  },
+  "environment": {
+    "machine": "x86_64",
+    "python": "3.12.14",
+    "tools": {
+      "cmake": "cmake version 3.31.6",
+      "ninja": "1.11.1.git.kitware.jobserver-1",
+      "g++": "g++ (Debian 14.2.0-19) 14.2.0",
+      "numpy": "2.3.5",
+      "opencv": "4.11.0",
+      "ffmpeg": "ffmpeg version 7.1.5-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers",
+      "ffprobe": "ffprobe version 7.1.5-0+deb13u1 Copyright (c) 2007-2026 the FFmpeg developers"
+    }
+  },
+  "observations": {
+    "build": {
+      "ctest": "Internal ctest changing into directory: /tmp/fieldwork-tools-539e_s3a/build\nTest project /tmp/fieldwork-tools-539e_s3a/build\n    Start 1: bounds_and_extent\n1/3 Test #1: bounds_and_extent ................   Passed    0.00 sec\n    Start 2: cli_valid\n2/3 Test #2: cli_valid ........................   Passed    0.00 sec\n    Start 3: cli_invalid\n3/3 Test #3: cli_invalid ......................   Passed    0.00 sec\n\n100% tests passed, 0 tests failed out of 3\n\nTotal Test time (real) =   0.01 sec\n",
+      "package_entries": [
+        "FieldworkMetrics-1.0.0-Linux/include",
+        "FieldworkMetrics-1.0.0-Linux/include/metrics.hpp",
+        "FieldworkMetrics-1.0.0-Linux/bin",
+        "FieldworkMetrics-1.0.0-Linux/bin/frame_budget",
+        "FieldworkMetrics-1.0.0-Linux/lib",
+        "FieldworkMetrics-1.0.0-Linux/lib/cmake",
+        "FieldworkMetrics-1.0.0-Linux/lib/cmake/FieldworkMetrics",
+        "FieldworkMetrics-1.0.0-Linux/lib/cmake/FieldworkMetrics/FieldworkMetricsConfigVersion.cmake",
+        "FieldworkMetrics-1.0.0-Linux/lib/cmake/FieldworkMetrics/FieldworkMetricsConfig.cmake",
+        "FieldworkMetrics-1.0.0-Linux/lib/cmake/FieldworkMetrics/FieldworkMetricsTargets-debug.cmake",
+        "FieldworkMetrics-1.0.0-Linux/lib/cmake/FieldworkMetrics/FieldworkMetricsTargets.cmake",
+        "FieldworkMetrics-1.0.0-Linux/lib/libfieldwork_metrics.a"
+      ],
+      "separate_consumer": "executed",
+      "cross": "missing SDK rejected, not cross-built"
+    },
+    "elf": {
+      "header": "ELF Header:\n  Magic:   7f 45 4c 46 02 01 01 00 00 00 00 00 00 00 00 00 \n  Class:                             ELF64\n  Data:                              2's complement, little endian\n  Version:                           1 (current)\n  OS/ABI:                            UNIX - System V\n  ABI Version:                       0\n  Type:                              EXEC (Executable file)\n  Machine:                           Advanced Micro Devices X86-64\n  Version:                           0x1\n  Entry point address:               0x401050\n  Start of program headers:          64 (bytes into file)\n  Start of section headers:          63960 (bytes into file)\n  Flags:                             0x0\n  Size of this header:               64 (bytes)\n  Size of program headers:           56 (bytes)\n  Number of program headers:         14\n  Size of section headers:           64 (bytes)\n  Number of section headers:         36\n  Section header string table index: 35\n",
+      "address": "0000000000401136",
+      "source": "fieldwork_marker\n/workspace/scratch/0bf0a362168c/current/Fieldwork_Engineering_Studio/native/tools-foundations/symbol_probe.cpp:2\n",
+      "disassembly": "\n/tmp/fieldwork-tools-539e_s3a/symbol-probe:     file format elf64-x86-64\n\n\nDisassembly of section .init:\n\nDisassembly of section .plt:\n\nDisassembly of section .text:\n\n0000000000401136 <fieldwork_marker>:\n  401136:\t55                   \tpush   %rbp\n  401137:\t48 89 e5             \tmov    %rsp,%rbp\n  40113a:\t89 7d fc             \tmov    %edi,-0x4(%rbp)\n  40113d:\t8b 55 fc             \tmov    -0x4(%rbp),%edx\n  401140:\t89 d0                \tmov    %edx,%eax\n  401142:\t01 c0                \tadd    %eax,%eax\n  401144:\t01 d0                \tadd    %edx,%eax\n  401146:\t83 c0 01             \tadd    $0x1,%eax\n  401149:\t5d                   \tpop    %rbp\n  40114a:\tc3                   \tret\n\nDisassembly of section .fini:\n"
+    },
+    "asan": {
+      "diagnostic": "=================================================================\n==135==ERROR: AddressSanitizer: heap-buffer-overflow on address 0x502000000020 at pc 0x0000004013d1 bp 0x7ffd4b9929f0 sp 0x7ffd4b9929e8\nREAD of size 4 at 0x502000000020 thread T0\n    #0 0x4013d0 in main /workspace/scratch/0bf0a362168c/current/Fieldwork_Engineering_Studio/native/tools-foundations/bad_bounds.cpp:8\n    #1 0x7f9c787d8ca7  (/lib/x86_64-linux-gnu/libc.so.6+0x29ca7) (BuildId: 5e5b51f4c39af9ac589408c1dc432ba390a273cc)\n    #2 0x7f9c787d8d64 in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x29d64) (BuildId: 5e5b51f4c39af9ac589408c1dc432ba390a273cc)\n    #3 0x401100 in _start (/tmp/fieldwork-tools-539e_s3a/bad-bounds+0x401100) (BuildId: 68769f1c0a4785b788313c2d56bba6578ed0de69)\n\n0x502000000020 is located 0 bytes after 16-byte region [0x502000000010,0x502000000020)\nallocated by thread T0 here:\n    #0 0x7f9c78e1d8d8 in operator new[](unsigned long) ../../../../src/libsanitizer/asan/asan_new_delete.cpp:98\n    #1 0x4012a1 in main /workspace/scratch/0bf0a362168c/current/Fieldwork_Engineering_Studio/native/tools-foundations/bad_bounds.cpp:7\n    #2 0x7f9c787d8ca7  (/lib/x86_64-linux-gnu/libc.so.6+0x29ca7) (BuildId: 5e5b51f4c39af9ac589408c1dc432ba390a273cc)\n\nSUMMARY: AddressSanitizer: heap-buffer-overflow /workspace/scratch/0bf0a362168c/current/Fieldwork_Engineering_Studio/native/tools-foundations/bad_bounds.cpp:8 in main\nShadow bytes around the buggy address:\n  0x501ffffffd80: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00\n  0x501ffffffe00: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00\n  0x501ffffffe80: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00\n  0x501fffffff00: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00\n  0x501fffffff80: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00\n=>0x502000000000: fa fa 00 00[fa]fa fa fa fa fa fa fa fa fa fa fa\n  0x502000000080: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa\n  0x502000000100: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa\n  0x502000000180: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa\n  0x502000000200: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa\n  0x502000000280: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa\nShadow byte legend (one shadow byte represents 8 application bytes):\n  Addressable:           00\n  Partially addressable: 01 02 03 04 05 06 07 \n  Heap left redzone:       fa\n  Freed heap region:       fd\n  Stack left redzone:      f1\n  Stack mid redzone:       f2\n  Stack right redzone:     f3\n  Stack after return:      f5\n  Stack use after scope:   f8\n  Global redzone:          f9\n  Global init order:       f6\n  Poisoned by user:        f7\n  Container overflow:      fc\n  Array cookie:            ac\n  Intra object redzone:    bb\n  ASan internal:           fe\n  Left alloca redzone:     ca\n  Right alloca redzone:    cb\n==135==ABORTING\n",
+      "invalid_exit": 1,
+      "leak_check": "disabled, not claimed"
+    },
+    "static_analysis": {
+      "tool": "GCC -fanalyzer",
+      "stderr": "",
+      "returncode": 0
+    },
+    "profile": {
+      "csv": "9.31012,0.534816,3222705606\n10.4567,0.175895,3222705606\n10.1882,0.164458,3222705606\n10.2141,0.226781,3222705606\n9.54714,0.149886,3222705606\n",
+      "naive_median_ms": 10.1882,
+      "sliding_median_ms": 0.175895,
+      "scope": "actual host wall timings, no perf/GPU counter capture; scheduling/order can affect results"
+    },
+    "cprofile": "         58114 function calls in 0.009 seconds\n\n   Ordered by: cumulative time\n\n   ncalls  tottime  percall  cumtime  percall filename:lineno(function)\n        1    0.000    0.000    0.009    0.009 /workspace/scratch/0bf0a362168c/current/Fieldwork_Engineering_Studio/native/tools-foundations/verify.py:145(analyze_signals)\n      256    0.001    0.000    0.008    0.000 /workspace/scratch/0bf0a362168c/current/Fieldwork_Engineering_Studio/native/tools-foundations/models.py:24(decode_uart)\n      256    0.003    0.000    0.006    0.000 {built-in method builtins.any}\n    53504    0.003    0.000    0.003    0.000 /workspace/scratch/0bf0a362168c/current/Fieldwork_Engineering_Studio/native/tools-foundations/models.py:25(<genexpr>)\n      256    0.001    0.000    0.001    0.000 /workspace/scratch/0bf0a362168c/current/Fieldwork_Engineering_Studio/native/tools-foundations/models.py:17(uart_wave)\n      256    0.000    0.000    0.000    0.000 {built-in method builtins.sum}\n      256    0.000    0.000    0.000    0.000 {built-in method builtins.next}\n      512    0.000    0.000    0.000    0.000 /workspace/scratch/0bf0a362168c/current/Fieldwork_Engineering_Studio/native/tools-foundations/models.py:27(<genexpr>)\n     2304    0.000    0.000    0.000    0.000 /workspace/scratch/0bf0a362168c/current/Fieldwork_Engineering_Studio/native/tools-foundations/models.py:36(<genexpr>)\n      512    0.000    0.000    0.000    0.000 {built-in method builtins.len}\n        1    0.000    0.000    0.000    0.000 {method 'disable' of '_lsprof.Profiler' objects}\n\n\n",
+    "video": {
+      "frames": 8,
+      "shape": [
+        6,
+        8,
+        3
+      ],
+      "codec": "FFV1",
+      "container": "Matroska",
+      "rgb_sha256": "2c4ca0d1d42154ba9967adca3f2b7b9610ebca40a26f6e3f907439e8cc93c35a",
+      "roundtrip": "byte-identical",
+      "ffmpeg_showinfo": "Input #0, matroska,webm, from '/tmp/fieldwork-tools-539e_s3a/fixture.mkv':\n  Metadata:\n    ENCODER         : Lavf61.7.103\n  Duration: 00:00:00.80, start: 0.000000, bitrate: 10 kb/s\n  Stream #0:0: Video: ffv1 (FFV1 / 0x31564646), bgr0(pc, gbr/unknown/unknown, progressive), 8x6, 10 fps, 10 tbr, 1k tbn\n      Metadata:\n        ENCODER         : Lavc61.19.101 ffv1\n        DURATION        : 00:00:00.800000000\nStream mapping:\n  Stream #0:0 -> #0:0 (ffv1 (native) -> wrapped_avframe (native))\nPress [q] to stop, [?] for help\n[Parsed_showinfo_0 @ 0x7f3c7c003140] config in time_base: 1/1000, frame_rate: 10/1\n[Parsed_showinfo_0 @ 0x7f3c7c003140] config out time_base: 0/0, frame_rate: 0/0\n[Parsed_showinfo_0 @ 0x7f3c7c003140] n:   0 pts:      0 pts_time:0       duration:    100 duration_time:0.1     fmt:bgr0 cl:unspecified sar:0/1 s:8x6 i:P iskey:1 type:I checksum:C8821710 plane_checksum:[C8821710] mean:[31] stdev:[39.3]\n[Parsed_showinfo_0 @ 0x7f3c7c003140] color_range:pc color_space:gbr color_primaries:unknown color_trc:unknown\nOutput #0, null, to 'pipe:':\n  Metadata:\n    encoder         : Lavf61.7.103\n  Stream #0:0: Video: wrapped_avframe, bgr0(pc, gbr/unknown/unknown, progressive), 8x6, q=2-31, 200 kb/s, 10 fps, 10 tbn\n      Metadata:\n        DURATION        : 00:00:00.800000000\n        encoder         : Lavc61.19.101 wrapped_avframe\n[Parsed_showinfo_0 @ 0x7f3c7c003140] n:   1 pts:    100 pts_time:0.1     duration:    100 duration_time:0.1     fmt:bgr0 cl:unspecified sar:0/1 s:8x6 i:P iskey:0 type:I checksum:91C11920 plane_checksum:[91C11920] mean:[34] stdev:[39.0]\n[Parsed_showinfo_0 @ 0x7f3c7c003140] color_range:pc color_space:gbr color_primaries:unknown color_trc:unknown\n[Parsed_showinfo_0 @ 0x7f3c7c003140] n:   2 pts:    200 pts_time:0.2     duration:    100 duration_time:0.1     fmt:bgr0 cl:unspecified sar:0/1 s:8x6 i:P iskey:0 type:I checksum:5B001B30 plane_checksum:[5B001B30] mean:[36] stdev:[38.8]\n[Parsed_showinfo_0 @ 0x7f3c7c003140] color_range:pc color_space:gbr color_primaries:unknown color_trc:unknown\n[Parsed_showinfo_0 @ 0x7f3c7c003140] n:   3 pts:    300 pts_time:0.3     duration:    100 duration_time:0.1     fmt:bgr0 cl:unspecified sar:0/1 s:8x6 i:P iskey:0 type:I checksum:243F1D40 plane_checksum:[243F1D40] mean:[39] stdev:[38.9]\n[Parsed_showinfo_0 @ 0x7f3c7c003140] color_range:pc color_space:gbr color_primaries:unknown color_trc:unknown\n[Parsed_showinfo_0 @ 0x7f3c7c003140] n:   4 pts:    400 pts_time:0.4     duration:    100 duration_time:0.1     fmt:bgr0 cl:unspecified sar:0/1 s:8x6 i:P iskey:0 type:I checksum:ED6F1F50 plane_checksum:[ED6F1F50] mean:[42] stdev:[39.1]\n[Parsed_showinfo_0 @ 0x7f3c7c003140] color_range:pc color_space:gbr color_primaries:unknown color_trc:unknown\n[Parsed_showinfo_0 @ 0x7f3c7c003140] n:   5 pts:    500 pts_time:0.5     duration:    100 duration_time:0.1     fmt:bgr0 cl:unspecified sar:0/1 s:8x6 i:P iskey:0 type:I checksum:B6AE2160 plane_checksum:[B6AE2160] mean:[45] stdev:[39.5]\n[Parsed_showinfo_0 @ 0x7f3c7c003140] color_range:pc color_space:gbr color_primaries:unknown color_trc:unknown\n[Parsed_showinfo_0 @ 0x7f3c7c003140] n:   6 pts:    600 pts_time:0.6     duration:    100 duration_time:0.1     fmt:bgr0 cl:unspecified sar:0/1 s:8x6 i:P iskey:0 type:I checksum:7FED2370 plane_checksum:[7FED2370] mean:[47] stdev:[40.1]\n[Parsed_showinfo_0 @ 0x7f3c7c003140] color_range:pc color_space:gbr color_primaries:unknown color_trc:unknown\n[Parsed_showinfo_0 @ 0x7f3c7c003140] n:   7 pts:    700 pts_time:0.7     duration:    100 duration_time:0.1     fmt:bgr0 cl:unspecified sar:0/1 s:8x6 i:P iskey:0 type:I checksum:492C2580 plane_checksum:[492C2580] mean:[50] stdev:[40.9]\n[Parsed_showinfo_0 @ 0x7f3c7c003140] color_range:pc color_space:gbr color_primaries:unknown color_trc:unknown\n[out#0/null @ 0x561352720b40] video:3KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nframe=    8 fps=0.0 q=-0.0 Lsize=N/A time=00:00:00.80 bitrate=N/A speed= 337x    \n",
+      "camera_capture": false,
+      "ffprobe_executed": true,
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "ffv1",
+            "width": 8,
+            "height": 6,
+            "nb_read_frames": "8"
+          }
+        ]
+      }
+    }
+  },
+  "not_executed": [
+    "physical DMM/power/scope/logic/camera/DAQ/robot measurements",
+    "JTAG/SWD/OpenOCD, firmware flash or recovery",
+    "AArch64 cross-build or board execution",
+    "GDB/LLDB/core-file debug, cppcheck/clang-tidy or Valgrind",
+    "perf/ftrace/LTTng/eBPF capture",
+    "CUDA/Nsight/RenderDoc/Vulkan validation execution",
+    "V4L2 device/compliance and GStreamer runtime/tracers"
+  ],
+  "commands": [
+    {
+      "command": [
+        "/tmp/fieldwork-tooling-deps/cmake/data/bin/cmake",
+        "--version"
+      ],
+      "returncode": 0,
+      "stdout": "cmake version 3.31.6\n\nCMake suite maintained and supported by Kitware (kitware.com/cmake).\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/tmp/fieldwork-tooling-deps/bin/ninja",
+        "--version"
+      ],
+      "returncode": 0,
+      "stdout": "1.11.1.git.kitware.jobserver-1\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "g++",
+        "--version"
+      ],
+      "returncode": 0,
+      "stdout": "g++ (Debian 14.2.0-19) 14.2.0\nCopyright (C) 2024 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/tmp/fieldwork-tooling-deps/cmake/data/bin/cmake",
+        "-S",
+        "/workspace/scratch/0bf0a362168c/current/Fieldwork_Engineering_Studio/native/tools-foundations/build-lab",
+        "-B",
+        "/tmp/fieldwork-tools-539e_s3a/build",
+        "-G",
+        "Ninja",
+        "-DCMAKE_MAKE_PROGRAM=/tmp/fieldwork-tooling-deps/bin/ninja",
+        "-DCMAKE_BUILD_TYPE=Debug",
+        "-DCMAKE_EXPORT_COMPILE_COMMANDS=ON"
+      ],
+      "returncode": 0,
+      "stdout": "-- The CXX compiler identification is GNU 14.2.0\n-- Detecting CXX compiler ABI info\n-- Detecting CXX compiler ABI info - done\n-- Check for working CXX compiler: /usr/bin/c++ - skipped\n-- Detecting CXX compile features\n-- Detecting CXX compile features - done\n-- Configuring done (0.2s)\n-- Generating done (0.0s)\n-- Build files have been written to: /tmp/fieldwork-tools-539e_s3a/build\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/tmp/fieldwork-tooling-deps/cmake/data/bin/cmake",
+        "--build",
+        "/tmp/fieldwork-tools-539e_s3a/build",
+        "--parallel",
+        "2"
+      ],
+      "returncode": 0,
+      "stdout": "[1/6] Building CXX object CMakeFiles/fieldwork_metrics.dir/src/metrics.cpp.o\n[2/6] Linking CXX static library libfieldwork_metrics.a\n[3/6] Building CXX object CMakeFiles/frame_budget.dir/src/main.cpp.o\n[4/6] Linking CXX executable frame_budget\n[5/6] Building CXX object CMakeFiles/metrics_test.dir/src/test.cpp.o\n[6/6] Linking CXX executable metrics_test\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/tmp/fieldwork-tooling-deps/cmake/data/bin/ctest",
+        "--test-dir",
+        "/tmp/fieldwork-tools-539e_s3a/build",
+        "--output-on-failure"
+      ],
+      "returncode": 0,
+      "stdout": "Internal ctest changing into directory: /tmp/fieldwork-tools-539e_s3a/build\nTest project /tmp/fieldwork-tools-539e_s3a/build\n    Start 1: bounds_and_extent\n1/3 Test #1: bounds_and_extent ................   Passed    0.00 sec\n    Start 2: cli_valid\n2/3 Test #2: cli_valid ........................   Passed    0.00 sec\n    Start 3: cli_invalid\n3/3 Test #3: cli_invalid ......................   Passed    0.00 sec\n\n100% tests passed, 0 tests failed out of 3\n\nTotal Test time (real) =   0.01 sec\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/tmp/fieldwork-tooling-deps/cmake/data/bin/cmake",
+        "--install",
+        "/tmp/fieldwork-tools-539e_s3a/build",
+        "--prefix",
+        "/tmp/fieldwork-tools-539e_s3a/install"
+      ],
+      "returncode": 0,
+      "stdout": "-- Install configuration: \"Debug\"\n-- Installing: /tmp/fieldwork-tools-539e_s3a/install/lib/libfieldwork_metrics.a\n-- Installing: /tmp/fieldwork-tools-539e_s3a/install/bin/frame_budget\n-- Installing: /tmp/fieldwork-tools-539e_s3a/install/include/metrics.hpp\n-- Installing: /tmp/fieldwork-tools-539e_s3a/install/lib/cmake/FieldworkMetrics/FieldworkMetricsTargets.cmake\n-- Installing: /tmp/fieldwork-tools-539e_s3a/install/lib/cmake/FieldworkMetrics/FieldworkMetricsTargets-debug.cmake\n-- Installing: /tmp/fieldwork-tools-539e_s3a/install/lib/cmake/FieldworkMetrics/FieldworkMetricsConfig.cmake\n-- Installing: /tmp/fieldwork-tools-539e_s3a/install/lib/cmake/FieldworkMetrics/FieldworkMetricsConfigVersion.cmake\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/tmp/fieldwork-tools-539e_s3a/install/bin/frame_budget",
+        "12"
+      ],
+      "returncode": 0,
+      "stdout": "required=21 allocation=24\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/tmp/fieldwork-tools-539e_s3a/install/bin/frame_budget",
+        "8"
+      ],
+      "returncode": 2,
+      "stdout": "",
+      "stderr": "invalid RGB extent\n"
+    },
+    {
+      "command": [
+        "/tmp/fieldwork-tools-539e_s3a/install/bin/frame_budget",
+        "0"
+      ],
+      "returncode": 2,
+      "stdout": "",
+      "stderr": "invalid RGB extent\n"
+    },
+    {
+      "command": [
+        "/tmp/fieldwork-tools-539e_s3a/install/bin/frame_budget",
+        "-1"
+      ],
+      "returncode": 2,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/tmp/fieldwork-tools-539e_s3a/install/bin/frame_budget",
+        "12junk"
+      ],
+      "returncode": 2,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/tmp/fieldwork-tooling-deps/cmake/data/bin/cpack",
+        "--config",
+        "/tmp/fieldwork-tools-539e_s3a/build/CPackConfig.cmake",
+        "-B",
+        "/tmp/fieldwork-tools-539e_s3a/package"
+      ],
+      "returncode": 0,
+      "stdout": "CPack: Create package using TGZ\nCPack: Install projects\nCPack: - Install project: FieldworkMetrics []\nCPack: Create package\nCPack: - package: /tmp/fieldwork-tools-539e_s3a/package/FieldworkMetrics-1.0.0-Linux.tar.gz generated.\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/tmp/fieldwork-tooling-deps/cmake/data/bin/cmake",
+        "-S",
+        "/tmp/fieldwork-tools-539e_s3a/consumer",
+        "-B",
+        "/tmp/fieldwork-tools-539e_s3a/consumer-build",
+        "-G",
+        "Ninja",
+        "-DCMAKE_MAKE_PROGRAM=/tmp/fieldwork-tooling-deps/bin/ninja",
+        "-DCMAKE_PREFIX_PATH=/tmp/fieldwork-tools-539e_s3a/install"
+      ],
+      "returncode": 0,
+      "stdout": "-- The CXX compiler identification is GNU 14.2.0\n-- Detecting CXX compiler ABI info\n-- Detecting CXX compiler ABI info - done\n-- Check for working CXX compiler: /usr/bin/c++ - skipped\n-- Detecting CXX compile features\n-- Detecting CXX compile features - done\n-- Configuring done (0.1s)\n-- Generating done (0.0s)\n-- Build files have been written to: /tmp/fieldwork-tools-539e_s3a/consumer-build\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/tmp/fieldwork-tooling-deps/cmake/data/bin/cmake",
+        "--build",
+        "/tmp/fieldwork-tools-539e_s3a/consumer-build",
+        "--parallel",
+        "2"
+      ],
+      "returncode": 0,
+      "stdout": "[1/2] Building CXX object CMakeFiles/consumer.dir/main.cpp.o\n[2/2] Linking CXX executable consumer\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/tmp/fieldwork-tools-539e_s3a/consumer-build/consumer"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/tmp/fieldwork-tooling-deps/cmake/data/bin/cmake",
+        "-S",
+        "/workspace/scratch/0bf0a362168c/current/Fieldwork_Engineering_Studio/native/tools-foundations/build-lab",
+        "-B",
+        "/tmp/fieldwork-tools-539e_s3a/cross",
+        "-DCMAKE_TOOLCHAIN_FILE=/workspace/scratch/0bf0a362168c/current/Fieldwork_Engineering_Studio/native/tools-foundations/build-lab/cmake/aarch64-example.cmake"
+      ],
+      "returncode": 1,
+      "stdout": "-- Configuring incomplete, errors occurred!\n",
+      "stderr": "CMake Error at cmake/aarch64-example.cmake:5 (message):\n  Set FIELDWORK_SDK to a verified target SDK; no cross target is bundled\nCall Stack (most recent call first):\n  /tmp/fieldwork-tooling-deps/cmake/data/share/cmake-3.31/Modules/CMakeDetermineSystem.cmake:146 (include)\n  CMakeLists.txt:2 (project)\n\n\nCMake Error: CMake was unable to find a build program corresponding to \"Unix Makefiles\".  CMAKE_MAKE_PROGRAM is not set.  You probably need to select a different build tool.\nCMake Error: CMAKE_CXX_COMPILER not set, after EnableLanguage\n"
+    },
+    {
+      "command": [
+        "g++",
+        "-std=c++17",
+        "-g",
+        "-O0",
+        "-fno-pie",
+        "-no-pie",
+        "/workspace/scratch/0bf0a362168c/current/Fieldwork_Engineering_Studio/native/tools-foundations/symbol_probe.cpp",
+        "-o",
+        "/tmp/fieldwork-tools-539e_s3a/symbol-probe"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/tmp/fieldwork-tools-539e_s3a/symbol-probe"
+      ],
+      "returncode": 0,
+      "stdout": "22\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "readelf",
+        "-h",
+        "/tmp/fieldwork-tools-539e_s3a/symbol-probe"
+      ],
+      "returncode": 0,
+      "stdout": "ELF Header:\n  Magic:   7f 45 4c 46 02 01 01 00 00 00 00 00 00 00 00 00 \n  Class:                             ELF64\n  Data:                              2's complement, little endian\n  Version:                           1 (current)\n  OS/ABI:                            UNIX - System V\n  ABI Version:                       0\n  Type:                              EXEC (Executable file)\n  Machine:                           Advanced Micro Devices X86-64\n  Version:                           0x1\n  Entry point address:               0x401050\n  Start of program headers:          64 (bytes into file)\n  Start of section headers:          63960 (bytes into file)\n  Flags:                             0x0\n  Size of this header:               64 (bytes)\n  Size of program headers:           56 (bytes)\n  Number of program headers:         14\n  Size of section headers:           64 (bytes)\n  Number of section headers:         36\n  Section header string table index: 35\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "nm",
+        "-n",
+        "/tmp/fieldwork-tools-539e_s3a/symbol-probe"
+      ],
+      "returncode": 0,
+      "stdout": "                 U _ZNSolsEi@GLIBCXX_3.4\n                 U _ZSt21ios_base_library_initv@GLIBCXX_3.4.32\n                 U _ZStlsISt11char_traitsIcEERSt13basic_ostreamIcT_ES5_c@GLIBCXX_3.4\n                 w __gmon_start__\n                 U __libc_start_main@GLIBC_2.34\n0000000000401000 T _init\n0000000000401050 T _start\n0000000000401080 T _dl_relocate_static_pie\n0000000000401090 t deregister_tm_clones\n00000000004010c0 t register_tm_clones\n0000000000401100 t __do_global_dtors_aux\n0000000000401130 t frame_dummy\n0000000000401136 T fieldwork_marker\n000000000040114b T main\n000000000040117c T _fini\n0000000000402000 R _IO_stdin_used\n0000000000402004 r _ZNSt8__detail30__integer_to_chars_is_unsignedIjEE\n0000000000402005 r _ZNSt8__detail30__integer_to_chars_is_unsignedImEE\n0000000000402006 r _ZNSt8__detail30__integer_to_chars_is_unsignedIyEE\n0000000000402008 r __GNU_EH_FRAME_HDR\n0000000000402100 r __FRAME_END__\n0000000000402104 r __abi_tag\n0000000000403de8 d __frame_dummy_init_array_entry\n0000000000403df0 d __do_global_dtors_aux_fini_array_entry\n0000000000403df8 d _DYNAMIC\n0000000000403fe8 d _GLOBAL_OFFSET_TABLE_\n0000000000404010 D __data_start\n0000000000404010 W data_start\n0000000000404018 D __dso_handle\n0000000000404020 D __TMC_END__\n0000000000404020 D _edata\n0000000000404040 B _ZSt4cout@GLIBCXX_3.4\n0000000000404040 B __bss_start\n0000000000404150 b completed.0\n0000000000404158 B _end\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "addr2line",
+        "-f",
+        "-e",
+        "/tmp/fieldwork-tools-539e_s3a/symbol-probe",
+        "0000000000401136"
+      ],
+      "returncode": 0,
+      "stdout": "fieldwork_marker\n/workspace/scratch/0bf0a362168c/current/Fieldwork_Engineering_Studio/native/tools-foundations/symbol_probe.cpp:2\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "objdump",
+        "-d",
+        "--disassemble=fieldwork_marker",
+        "/tmp/fieldwork-tools-539e_s3a/symbol-probe"
+      ],
+      "returncode": 0,
+      "stdout": "\n/tmp/fieldwork-tools-539e_s3a/symbol-probe:     file format elf64-x86-64\n\n\nDisassembly of section .init:\n\nDisassembly of section .plt:\n\nDisassembly of section .text:\n\n0000000000401136 <fieldwork_marker>:\n  401136:\t55                   \tpush   %rbp\n  401137:\t48 89 e5             \tmov    %rsp,%rbp\n  40113a:\t89 7d fc             \tmov    %edi,-0x4(%rbp)\n  40113d:\t8b 55 fc             \tmov    -0x4(%rbp),%edx\n  401140:\t89 d0                \tmov    %edx,%eax\n  401142:\t01 c0                \tadd    %eax,%eax\n  401144:\t01 d0                \tadd    %edx,%eax\n  401146:\t83 c0 01             \tadd    $0x1,%eax\n  401149:\t5d                   \tpop    %rbp\n  40114a:\tc3                   \tret\n\nDisassembly of section .fini:\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "g++",
+        "-std=c++17",
+        "-g",
+        "-O1",
+        "-fno-omit-frame-pointer",
+        "-fno-pie",
+        "-no-pie",
+        "-fsanitize=address",
+        "/workspace/scratch/0bf0a362168c/current/Fieldwork_Engineering_Studio/native/tools-foundations/bad_bounds.cpp",
+        "-o",
+        "/tmp/fieldwork-tools-539e_s3a/bad-bounds"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/tmp/fieldwork-tools-539e_s3a/bad-bounds",
+        "4"
+      ],
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "=================================================================\n==135==ERROR: AddressSanitizer: heap-buffer-overflow on address 0x502000000020 at pc 0x0000004013d1 bp 0x7ffd4b9929f0 sp 0x7ffd4b9929e8\nREAD of size 4 at 0x502000000020 thread T0\n    #0 0x4013d0 in main /workspace/scratch/0bf0a362168c/current/Fieldwork_Engineering_Studio/native/tools-foundations/bad_bounds.cpp:8\n    #1 0x7f9c787d8ca7  (/lib/x86_64-linux-gnu/libc.so.6+0x29ca7) (BuildId: 5e5b51f4c39af9ac589408c1dc432ba390a273cc)\n    #2 0x7f9c787d8d64 in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x29d64) (BuildId: 5e5b51f4c39af9ac589408c1dc432ba390a273cc)\n    #3 0x401100 in _start (/tmp/fieldwork-tools-539e_s3a/bad-bounds+0x401100) (BuildId: 68769f1c0a4785b788313c2d56bba6578ed0de69)\n\n0x502000000020 is located 0 bytes after 16-byte region [0x502000000010,0x502000000020)\nallocated by thread T0 here:\n    #0 0x7f9c78e1d8d8 in operator new[](unsigned long) ../../../../src/libsanitizer/asan/asan_new_delete.cpp:98\n    #1 0x4012a1 in main /workspace/scratch/0bf0a362168c/current/Fieldwork_Engineering_Studio/native/tools-foundations/bad_bounds.cpp:7\n    #2 0x7f9c787d8ca7  (/lib/x86_64-linux-gnu/libc.so.6+0x29ca7) (BuildId: 5e5b51f4c39af9ac589408c1dc432ba390a273cc)\n\nSUMMARY: AddressSanitizer: heap-buffer-overflow /workspace/scratch/0bf0a362168c/current/Fieldwork_Engineering_Studio/native/tools-foundations/bad_bounds.cpp:8 in main\nShadow bytes around the buggy address:\n  0x501ffffffd80: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00\n  0x501ffffffe00: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00\n  0x501ffffffe80: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00\n  0x501fffffff00: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00\n  0x501fffffff80: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00\n=>0x502000000000: fa fa 00 00[fa]fa fa fa fa fa fa fa fa fa fa fa\n  0x502000000080: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa\n  0x502000000100: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa\n  0x502000000180: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa\n  0x502000000200: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa\n  0x502000000280: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa\nShadow byte legend (one shadow byte represents 8 application bytes):\n  Addressable:           00\n  Partially addressable: 01 02 03 04 05 06 07 \n  Heap left redzone:       fa\n  Freed heap region:       fd\n  Stack left redzone:      f1\n  Stack mid redzone:       f2\n  Stack right redzone:     f3\n  Stack after return:      f5\n  Stack use after scope:   f8\n  Global redzone:          f9\n  Global init order:       f6\n  Poisoned by user:        f7\n  Container overflow:      fc\n  Array cookie:            ac\n  Intra object redzone:    bb\n  ASan internal:           fe\n  Left alloca redzone:     ca\n  Right alloca redzone:    cb\n==135==ABORTING\n"
+    },
+    {
+      "command": [
+        "/tmp/fieldwork-tools-539e_s3a/bad-bounds",
+        "3"
+      ],
+      "returncode": 0,
+      "stdout": "40\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "g++",
+        "-std=c++17",
+        "-fanalyzer",
+        "-Wall",
+        "-Wextra",
+        "-I/workspace/scratch/0bf0a362168c/current/Fieldwork_Engineering_Studio/native/tools-foundations/build-lab/include",
+        "-c",
+        "/workspace/scratch/0bf0a362168c/current/Fieldwork_Engineering_Studio/native/tools-foundations/build-lab/src/metrics.cpp",
+        "-o",
+        "/tmp/fieldwork-tools-539e_s3a/metrics.o"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "g++",
+        "-std=c++17",
+        "-O2",
+        "-g",
+        "/workspace/scratch/0bf0a362168c/current/Fieldwork_Engineering_Studio/native/tools-foundations/profile_workload.cpp",
+        "-o",
+        "/tmp/fieldwork-tools-539e_s3a/profile-workload"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/tmp/fieldwork-tools-539e_s3a/profile-workload"
+      ],
+      "returncode": 0,
+      "stdout": "9.31012,0.534816,3222705606\n10.4567,0.175895,3222705606\n10.1882,0.164458,3222705606\n10.2141,0.226781,3222705606\n9.54714,0.149886,3222705606\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/usr/bin/ffmpeg",
+        "-version"
+      ],
+      "returncode": 0,
+      "stdout": "ffmpeg version 7.1.5-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers\nbuilt with gcc 14 (Debian 14.2.0-19)\nconfiguration: --prefix=/usr --extra-version=0+deb13u1 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-libmfx --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libcaca --enable-libdvdnav --enable-libdvdread --enable-libjack --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-pocketsphinx --enable-librsvg --enable-libjxl --enable-shared\nlibavutil      59. 39.100 / 59. 39.100\nlibavcodec     61. 19.101 / 61. 19.101\nlibavformat    61.  7.103 / 61.  7.103\nlibavdevice    61.  3.100 / 61.  3.100\nlibavfilter    10.  5.100 / 10.  5.100\nlibswscale      8.  3.100 /  8.  3.100\nlibswresample   5.  3.100 /  5.  3.100\nlibpostproc    58.  3.100 / 58.  3.100\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/usr/bin/ffmpeg",
+        "-hide_banner",
+        "-loglevel",
+        "error",
+        "-f",
+        "rawvideo",
+        "-pixel_format",
+        "rgb24",
+        "-video_size",
+        "8x6",
+        "-framerate",
+        "10",
+        "-i",
+        "/tmp/fieldwork-tools-539e_s3a/input.rgb",
+        "-frames:v",
+        "8",
+        "-c:v",
+        "ffv1",
+        "-pix_fmt",
+        "bgr0",
+        "/tmp/fieldwork-tools-539e_s3a/fixture.mkv"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/usr/bin/ffmpeg",
+        "-hide_banner",
+        "-loglevel",
+        "error",
+        "-i",
+        "/tmp/fieldwork-tools-539e_s3a/fixture.mkv",
+        "-f",
+        "rawvideo",
+        "-pix_fmt",
+        "rgb24",
+        "/tmp/fieldwork-tools-539e_s3a/decoded.rgb"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/usr/bin/ffmpeg",
+        "-hide_banner",
+        "-i",
+        "/tmp/fieldwork-tools-539e_s3a/fixture.mkv",
+        "-vf",
+        "showinfo",
+        "-f",
+        "null",
+        "-"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "Input #0, matroska,webm, from '/tmp/fieldwork-tools-539e_s3a/fixture.mkv':\n  Metadata:\n    ENCODER         : Lavf61.7.103\n  Duration: 00:00:00.80, start: 0.000000, bitrate: 10 kb/s\n  Stream #0:0: Video: ffv1 (FFV1 / 0x31564646), bgr0(pc, gbr/unknown/unknown, progressive), 8x6, 10 fps, 10 tbr, 1k tbn\n      Metadata:\n        ENCODER         : Lavc61.19.101 ffv1\n        DURATION        : 00:00:00.800000000\nStream mapping:\n  Stream #0:0 -> #0:0 (ffv1 (native) -> wrapped_avframe (native))\nPress [q] to stop, [?] for help\n[Parsed_showinfo_0 @ 0x7f3c7c003140] config in time_base: 1/1000, frame_rate: 10/1\n[Parsed_showinfo_0 @ 0x7f3c7c003140] config out time_base: 0/0, frame_rate: 0/0\n[Parsed_showinfo_0 @ 0x7f3c7c003140] n:   0 pts:      0 pts_time:0       duration:    100 duration_time:0.1     fmt:bgr0 cl:unspecified sar:0/1 s:8x6 i:P iskey:1 type:I checksum:C8821710 plane_checksum:[C8821710] mean:[31] stdev:[39.3]\n[Parsed_showinfo_0 @ 0x7f3c7c003140] color_range:pc color_space:gbr color_primaries:unknown color_trc:unknown\nOutput #0, null, to 'pipe:':\n  Metadata:\n    encoder         : Lavf61.7.103\n  Stream #0:0: Video: wrapped_avframe, bgr0(pc, gbr/unknown/unknown, progressive), 8x6, q=2-31, 200 kb/s, 10 fps, 10 tbn\n      Metadata:\n        DURATION        : 00:00:00.800000000\n        encoder         : Lavc61.19.101 wrapped_avframe\n[Parsed_showinfo_0 @ 0x7f3c7c003140] n:   1 pts:    100 pts_time:0.1     duration:    100 duration_time:0.1     fmt:bgr0 cl:unspecified sar:0/1 s:8x6 i:P iskey:0 type:I checksum:91C11920 plane_checksum:[91C11920] mean:[34] stdev:[39.0]\n[Parsed_showinfo_0 @ 0x7f3c7c003140] color_range:pc color_space:gbr color_primaries:unknown color_trc:unknown\n[Parsed_showinfo_0 @ 0x7f3c7c003140] n:   2 pts:    200 pts_time:0.2     duration:    100 duration_time:0.1     fmt:bgr0 cl:unspecified sar:0/1 s:8x6 i:P iskey:0 type:I checksum:5B001B30 plane_checksum:[5B001B30] mean:[36] stdev:[38.8]\n[Parsed_showinfo_0 @ 0x7f3c7c003140] color_range:pc color_space:gbr color_primaries:unknown color_trc:unknown\n[Parsed_showinfo_0 @ 0x7f3c7c003140] n:   3 pts:    300 pts_time:0.3     duration:    100 duration_time:0.1     fmt:bgr0 cl:unspecified sar:0/1 s:8x6 i:P iskey:0 type:I checksum:243F1D40 plane_checksum:[243F1D40] mean:[39] stdev:[38.9]\n[Parsed_showinfo_0 @ 0x7f3c7c003140] color_range:pc color_space:gbr color_primaries:unknown color_trc:unknown\n[Parsed_showinfo_0 @ 0x7f3c7c003140] n:   4 pts:    400 pts_time:0.4     duration:    100 duration_time:0.1     fmt:bgr0 cl:unspecified sar:0/1 s:8x6 i:P iskey:0 type:I checksum:ED6F1F50 plane_checksum:[ED6F1F50] mean:[42] stdev:[39.1]\n[Parsed_showinfo_0 @ 0x7f3c7c003140] color_range:pc color_space:gbr color_primaries:unknown color_trc:unknown\n[Parsed_showinfo_0 @ 0x7f3c7c003140] n:   5 pts:    500 pts_time:0.5     duration:    100 duration_time:0.1     fmt:bgr0 cl:unspecified sar:0/1 s:8x6 i:P iskey:0 type:I checksum:B6AE2160 plane_checksum:[B6AE2160] mean:[45] stdev:[39.5]\n[Parsed_showinfo_0 @ 0x7f3c7c003140] color_range:pc color_space:gbr color_primaries:unknown color_trc:unknown\n[Parsed_showinfo_0 @ 0x7f3c7c003140] n:   6 pts:    600 pts_time:0.6     duration:    100 duration_time:0.1     fmt:bgr0 cl:unspecified sar:0/1 s:8x6 i:P iskey:0 type:I checksum:7FED2370 plane_checksum:[7FED2370] mean:[47] stdev:[40.1]\n[Parsed_showinfo_0 @ 0x7f3c7c003140] color_range:pc color_space:gbr color_primaries:unknown color_trc:unknown\n[Parsed_showinfo_0 @ 0x7f3c7c003140] n:   7 pts:    700 pts_time:0.7     duration:    100 duration_time:0.1     fmt:bgr0 cl:unspecified sar:0/1 s:8x6 i:P iskey:0 type:I checksum:492C2580 plane_checksum:[492C2580] mean:[50] stdev:[40.9]\n[Parsed_showinfo_0 @ 0x7f3c7c003140] color_range:pc color_space:gbr color_primaries:unknown color_trc:unknown\n[out#0/null @ 0x561352720b40] video:3KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nframe=    8 fps=0.0 q=-0.0 Lsize=N/A time=00:00:00.80 bitrate=N/A speed= 337x    \n"
+    },
+    {
+      "command": [
+        "/usr/bin/ffprobe",
+        "-v",
+        "error",
+        "-select_streams",
+        "v:0",
+        "-count_frames",
+        "-show_entries",
+        "stream=codec_name,width,height,nb_read_frames",
+        "-of",
+        "json",
+        "/tmp/fieldwork-tools-539e_s3a/fixture.mkv"
+      ],
+      "returncode": 0,
+      "stdout": "{\n    \"programs\": [\n\n    ],\n    \"stream_groups\": [\n\n    ],\n    \"streams\": [\n        {\n            \"codec_name\": \"ffv1\",\n            \"width\": 8,\n            \"height\": 6,\n            \"nb_read_frames\": \"8\"\n        }\n    ]\n}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/usr/bin/ffprobe",
+        "-version"
+      ],
+      "returncode": 0,
+      "stdout": "ffprobe version 7.1.5-0+deb13u1 Copyright (c) 2007-2026 the FFmpeg developers\nbuilt with gcc 14 (Debian 14.2.0-19)\nconfiguration: --prefix=/usr --extra-version=0+deb13u1 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-libmfx --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libcaca --enable-libdvdnav --enable-libdvdread --enable-libjack --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-pocketsphinx --enable-librsvg --enable-libjxl --enable-shared\nlibavutil      59. 39.100 / 59. 39.100\nlibavcodec     61. 19.101 / 61. 19.101\nlibavformat    61.  7.103 / 61.  7.103\nlibavdevice    61.  3.100 / 61.  3.100\nlibavfilter    10.  5.100 / 10.  5.100\nlibswscale      8.  3.100 /  8.  3.100\nlibswresample   5.  3.100 /  5.  3.100\nlibpostproc    58.  3.100 / 58.  3.100\n",
+      "stderr": ""
+    }
+  ]
+}

@@ -1,0 +1,3913 @@
+{
+  "method": "Public HEAD, then streamed GET on failure. Status codes include any responses from the network gateway. Fragments are outside this check.",
+  "results": [
+    {
+      "url": "https://eel.is/c++draft/unique.ptr",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://eel.is/c++draft/unique.ptr"
+    },
+    {
+      "url": "https://docs.kernel.org/driver-api/dma-buf.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.kernel.org/driver-api/dma-buf.html"
+    },
+    {
+      "url": "https://docs.opencv.org/4.x/d9/d0c/group__calib3d.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.opencv.org/4.13.0/d9/d0c/group__calib3d.html"
+    },
+    {
+      "url": "https://gstreamer.freedesktop.org/documentation/application-development/advanced/pipeline-manipulation.html",
+      "status": 200,
+      "method": "GET",
+      "final": "https://gstreamer.freedesktop.org/documentation/application-development/advanced/pipeline-manipulation.html"
+    },
+    {
+      "url": "https://docs.pytorch.org/docs/stable/nn",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.pytorch.org/docs/stable/nn"
+    },
+    {
+      "url": "https://docs.nvidia.com/cuda/cuda-programming-guide/02-basics/writing-cuda-kernels.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.nvidia.com/cuda/cuda-programming-guide/02-basics/writing-cuda-kernels.html"
+    },
+    {
+      "url": "https://registry.khronos.org/OpenCL/specs/unified/refpages/man/html/get_global_id.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://registry.khronos.org/OpenCL/specs/unified/refpages/man/html/get_global_id.html"
+    },
+    {
+      "url": "https://onnx.ai/onnx/operators/onnx__Conv.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://onnx.ai/onnx/operators/onnx__Conv.html"
+    },
+    {
+      "url": "https://arxiv.org/abs/1603.07285",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://arxiv.org/abs/1603.07285"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/cpp/standard-library/weak-ptr-class?view=msvc-170",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://learn.microsoft.com/en-us/cpp/standard-library/weak-ptr-class?view=msvc-170"
+    },
+    {
+      "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/pages/lecture-notes/",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/pages/lecture-notes/"
+    },
+    {
+      "url": "https://cses.fi/book/book.pdf",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://cses.fi/book/book.pdf"
+    },
+    {
+      "url": "https://www.boost.org/doc/libs/latest/libs/icl/doc/html/index.html",
+      "status": 200,
+      "method": "GET",
+      "final": "https://www.boost.org/doc/libs/latest/libs/icl/doc/html/index.html"
+    },
+    {
+      "url": "https://doi.org/10.1145/368996.369025",
+      "status": 403,
+      "method": "GET"
+    },
+    {
+      "url": "https://cmake.org/cmake/help/latest/manual/cmake-toolchains.7.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://cmake.org/cmake/help/latest/manual/cmake-toolchains.7.html"
+    },
+    {
+      "url": "https://gcc.gnu.org/onlinedocs/gcc/Optimize-Options.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://gcc.gnu.org/onlinedocs/gcc/Optimize-Options.html"
+    },
+    {
+      "url": "https://timsong-cpp.github.io/cppwp/n4659/util.smartptr.shared.atomic",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://timsong-cpp.github.io/cppwp/n4659/util.smartptr.shared.atomic"
+    },
+    {
+      "url": "https://research.ibm.com/publications/hazard-pointers-safe-memory-reclamation-for-lock-free-objects",
+      "status": 403,
+      "method": "GET"
+    },
+    {
+      "url": "https://jmlr.org/papers/v15/srivastava14a.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://jmlr.org/papers/v15/srivastava14a.html"
+    },
+    {
+      "url": "https://www.deeplearningbook.org/",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://www.deeplearningbook.org/"
+    },
+    {
+      "url": "https://scikit-learn.org/stable/modules/cross_validation.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://scikit-learn.org/stable/modules/cross_validation.html"
+    },
+    {
+      "url": "http://proceedings.mlr.press/v9/glorot10a.html",
+      "status": 200,
+      "method": "GET",
+      "final": "http://proceedings.mlr.press/v9/glorot10a.html"
+    },
+    {
+      "url": "https://ieeexplore.ieee.org/document/4011071",
+      "status": 202,
+      "method": "HEAD",
+      "final": "https://ieeexplore.ieee.org/document/4011071"
+    },
+    {
+      "url": "https://docs.ultralytics.com/",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.ultralytics.com/"
+    },
+    {
+      "url": "https://www.robots.ox.ac.uk/~vgg/projects/pascal/VOC/pubs/everingham10.html",
+      "status": 200,
+      "method": "GET",
+      "final": "https://www.robots.ox.ac.uk/~vgg/projects/pascal/VOC/pubs/everingham10.html"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/cocodataset/cocoapi/master/PythonAPI/pycocotools/cocoeval.py",
+      "status": 200,
+      "method": "GET",
+      "final": "https://raw.githubusercontent.com/cocodataset/cocoapi/master/PythonAPI/pycocotools/cocoeval.py"
+    },
+    {
+      "url": "https://www.iso.org/",
+      "status": 403,
+      "method": "GET"
+    },
+    {
+      "url": "https://link.springer.com/article/10.1007/s11263-021-01453-z",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://link.springer.com/article/10.1007/s11263-021-01453-z?error=cookies_not_supported&code=1c99646e-f48f-4ed6-b356-816be3976c55"
+    },
+    {
+      "url": "https://classic.d2l.ai/chapter_preliminaries/probability.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://classic.d2l.ai/chapter_preliminaries/probability.html"
+    },
+    {
+      "url": "https://en.d2l.ai/chapter_appendix-mathematics-for-deep-learning/information-theory.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://d2l.ai/chapter_mdl-information-theory/mdl-information-theory.html"
+    },
+    {
+      "url": "http://incompleteideas.net/book/the-book-2nd.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "http://incompleteideas.net/book/the-book-2nd.html"
+    },
+    {
+      "url": "https://d2l.ai/chapter_linear-regression/linear-regression.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://d2l.ai/chapter_linear-regression/linear-regression.html"
+    },
+    {
+      "url": "https://numpy.org/doc/stable/reference/generated/numpy.cov.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://numpy.org/doc/stable/reference/generated/numpy.cov.html"
+    },
+    {
+      "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.bootstrap.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.bootstrap.html"
+    },
+    {
+      "url": "https://pillow.readthedocs.io/en/stable/reference/Image.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://pillow.readthedocs.io/en/stable/reference/Image.html"
+    },
+    {
+      "url": "https://cocodataset.org/",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://cocodataset.org/"
+    },
+    {
+      "url": "https://docs.python.org/3/library/concurrent.futures.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.python.org/3/library/concurrent.futures.html"
+    },
+    {
+      "url": "https://onnxruntime.ai/docs/execution-providers/",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://onnxruntime.ai/docs/execution-providers/"
+    },
+    {
+      "url": "https://ijcai.org/proceedings/1981/127",
+      "status": 200,
+      "method": "GET",
+      "final": "https://ijcai.org/proceedings/1981/127"
+    },
+    {
+      "url": "https://www.open3d.org/docs/release/tutorial/pipelines/icp_registration.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://www.open3d.org/docs/release/tutorial/pipelines/icp_registration.html"
+    },
+    {
+      "url": "https://reps.openrobotics.org/rep-0103/",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://reps.openrobotics.org/rep-0103/"
+    },
+    {
+      "url": "https://cmp.felk.cvut.cz/ftp/articles/cech/Soukupova-TR-2016-05.pdf",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://cmp.felk.cvut.cz/ftp/articles/cech/Soukupova-TR-2016-05.pdf"
+    },
+    {
+      "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/3-3-1-homogeneous-transformation-matrices/",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/3-3-1-homogeneous-transformation-matrices/"
+    },
+    {
+      "url": "https://web.stanford.edu/~boyd/cvxbook/",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://web.stanford.edu/~boyd/cvxbook/"
+    },
+    {
+      "url": "https://www.analog.com/media/en/technical-documentation/data-sheets/adxl354_adxl355.pdf",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://www.analog.com/media/en/technical-documentation/data-sheets/adxl354_adxl355.pdf"
+    },
+    {
+      "url": "https://www.emva.org/standards-technology/emva-1288/",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://www.emva.org/standards-technology/emva-1288/"
+    },
+    {
+      "url": "https://www.baslerweb.com/en-us/learning/cmos-rolling-shutter-cameras/",
+      "status": 406,
+      "method": "GET"
+    },
+    {
+      "url": "https://www.edmundoptics.eu/knowledge-center/application-notes/imaging/understanding-focal-length-and-field-of-view/",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://www.edmundoptics.eu/knowledge-center/application-notes/imaging/understanding-focal-length-and-field-of-view/"
+    },
+    {
+      "url": "https://www.edmundoptics.com/knowledge-center/application-notes/optics/introduction-to-modulation-transfer-function",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://www.edmundoptics.com/knowledge-center/application-notes/optics/introduction-to-modulation-transfer-function"
+    },
+    {
+      "url": "https://www.ti.com/lit/wp/spyy005a/spyy005a.pdf",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://www.ti.com/lit/wp/spyy005a/spyy005a.pdf"
+    },
+    {
+      "url": "https://dev.ti.com/tirex/explore/content/radar_academy_2_10_00_2/_build_radar_academy_2_10_00_2/source/introduction/terminology.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://dev.ti.com/tirex/explore/content/radar_academy_2_10_00_2/_build_radar_academy_2_10_00_2/source/introduction/terminology.html"
+    },
+    {
+      "url": "https://content.u-blox.com/sites/default/files/products/documents/u-blox8-M8_ReceiverDescrProtSpec_UBX-13003221.pdf",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://content.u-blox.com/sites/default/files/products/documents/u-blox8-M8_ReceiverDescrProtSpec_UBX-13003221.pdf"
+    },
+    {
+      "url": "https://training-dev.ti.com/en-us/technologies/current-sensing-solutions",
+      "status": 503,
+      "method": "GET"
+    },
+    {
+      "url": "https://www.w3.org/TR/css-color-4/",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://www.w3.org/TR/css-color-4/"
+    },
+    {
+      "url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines"
+    },
+    {
+      "url": "https://sre.google/sre-book/handling-overload/",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://sre.google/sre-book/handling-overload/"
+    },
+    {
+      "url": "https://opentelemetry.io/docs/concepts/signals/",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://opentelemetry.io/docs/concepts/signals/"
+    },
+    {
+      "url": "https://man7.org/linux/man-pages/man7/sched.7.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://man7.org/linux/man-pages/man7/sched.7.html"
+    },
+    {
+      "url": "https://www.gnu.org/software/bash/manual/bash.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://www.gnu.org/software/bash/manual/bash.html"
+    },
+    {
+      "url": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/V3_chap02.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/V3_chap02.html"
+    },
+    {
+      "url": "https://docs.u-boot.org/en/v2024.07/board/hisilicon/hikey960.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.u-boot.org/en/v2024.07/board/hisilicon/hikey960.html"
+    },
+    {
+      "url": "https://www.freedesktop.org/software/systemd/man/latest/systemd.service.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://www.freedesktop.org/software/systemd/man/latest/systemd.service.html"
+    },
+    {
+      "url": "https://docs.yoctoproject.org/5.0.12/overview-manual/concepts.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.yoctoproject.org/5.0.12/overview-manual/concepts.html"
+    },
+    {
+      "url": "https://buildroot.org/downloads/manual/manual.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://buildroot.org/downloads/manual/manual.html"
+    },
+    {
+      "url": "https://reproducible-builds.org/docs/definition/",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://reproducible-builds.org/docs/definition/"
+    },
+    {
+      "url": "https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-orin/",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-orin/"
+    },
+    {
+      "url": "https://developer.nvidia.com/embedded/jetpack-sdk-61",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://developer.nvidia.com/embedded/jetpack-sdk-61"
+    },
+    {
+      "url": "https://dragonwingdocs.qualcomm.com/Linux/devices/iq9075-evk/device-overview",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://dragonwingdocs.qualcomm.com/Linux/devices/iq9075-evk/device-overview"
+    },
+    {
+      "url": "https://www.qualcomm.com/developer/hardware/qualcomm-iq-9075-evaluation-kit-evk",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://www.qualcomm.com/developer/hardware/qualcomm-iq-9075-evaluation-kit-evk"
+    },
+    {
+      "url": "https://docs.qualcomm.com/bundle/publicresource/topics/80-63442-10/linux_setup.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.qualcomm.com/bundle/publicresource/topics/80-63442-10/linux_setup.html"
+    },
+    {
+      "url": "https://www.renesas.com/en/products/r-car-v4h",
+      "status": 403,
+      "method": "GET"
+    },
+    {
+      "url": "https://github.com/ros2/examples/tree/jazzy/rclcpp",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://github.com/ros2/examples/tree/jazzy/rclcpp"
+    },
+    {
+      "url": "https://design.ros2.org/articles/node_lifecycle.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://design.ros2.org/articles/node_lifecycle.html"
+    },
+    {
+      "url": "https://carla.readthedocs.io/en/0.9.15/adv_synchrony_timestep/",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://carla.readthedocs.io/en/0.9.15/adv_synchrony_timestep/"
+    },
+    {
+      "url": "https://gazebosim.org/docs/harmonic/",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://gazebosim.org/docs/harmonic/"
+    },
+    {
+      "url": "https://isaac-sim.github.io/IsaacLab/main/index.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://isaac-sim.github.io/IsaacLab/main/index.html"
+    },
+    {
+      "url": "https://docs.isaacsim.omniverse.nvidia.com/latest/installation/requirements.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.isaacsim.omniverse.nvidia.com/latest/installation/requirements.html"
+    },
+    {
+      "url": "https://www.mathworks.com/products/simulink.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://www.mathworks.com/products/simulink.html"
+    },
+    {
+      "url": "https://www.carsim.com/products/carsim/",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://www.carsim.com/products/carsim/"
+    },
+    {
+      "url": "https://www.keysight.com/pl/en/assets/9018-04576/user-manuals/9018-04576.pdf",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://www.keysight.com/pl/en/assets/9018-04576/user-manuals/9018-04576.pdf"
+    },
+    {
+      "url": "https://www.tek.com/en/documents/whitepaper/abcs-probes-primer",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://www.tek.com/en/documents/whitepaper/abcs-probes-primer"
+    },
+    {
+      "url": "https://www.fluke.com/en-us/product/electrical-testing/digital-multimeters/fluke-279-fc",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://www.fluke.com/en-us/product/electrical-testing/digital-multimeters/fluke-279-fc"
+    },
+    {
+      "url": "https://www.saleae.com/support/logic-software/capturing-data/what-sample-rate-is-required",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://www.saleae.com/support/logic-software/capturing-data/what-sample-rate-is-required"
+    },
+    {
+      "url": "https://openocd.org/doc/html/index.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://openocd.org/doc/html/index.html"
+    },
+    {
+      "url": "https://docs.docker.com/get-started/docker-concepts/the-basics/what-is-a-container/",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.docker.com/learn/content/what-is-a-container/"
+    },
+    {
+      "url": "https://clang.llvm.org/docs/CrossCompilation.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://clang.llvm.org/docs/CrossCompilation.html"
+    },
+    {
+      "url": "https://people.freedesktop.org/~dbn/pkg-config-guide.html",
+      "status": 418,
+      "method": "GET"
+    },
+    {
+      "url": "https://git-scm.com/docs",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://git-scm.com/docs"
+    },
+    {
+      "url": "https://sourceware.org/gdb/current/onlinedocs/gdb.html/Backtrace.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://sourceware.org/gdb/current/onlinedocs/gdb.html/Backtrace.html"
+    },
+    {
+      "url": "https://valgrind.org/docs/manual/mc-manual.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://valgrind.org/docs/manual/mc-manual.html"
+    },
+    {
+      "url": "https://lttng.org/docs/",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://lttng.org/docs/"
+    },
+    {
+      "url": "https://docs.vulkan.org/guide/latest/validation_overview.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.vulkan.org/guide/latest/validation_overview.html"
+    },
+    {
+      "url": "https://ffmpeg.org/ffprobe.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://ffmpeg.org/ffprobe.html"
+    },
+    {
+      "url": "https://docs.pytest.org/en/stable/how-to/tmp_path.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.pytest.org/en/stable/how-to/tmp_path.html"
+    },
+    {
+      "url": "https://mcap.dev/spec",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://mcap.dev/spec"
+    },
+    {
+      "url": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-keys.html",
+      "status": 403,
+      "method": "GET"
+    },
+    {
+      "url": "https://www.rfc-editor.org/rfc/rfc9110",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://www.rfc-editor.org/info/rfc9110/"
+    },
+    {
+      "url": "https://www.wireshark.org/docs/wsug_html_chunked/",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://www.wireshark.org/docs/wsug_html_chunked/"
+    },
+    {
+      "url": "https://www.vector.com/int/en/products/products-a-z/software/canoe/",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://www.vector.com/en/product/canoe/"
+    },
+    {
+      "url": "https://coverage.readthedocs.io/en/latest/branch.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://coverage.readthedocs.io/en/latest/branch.html"
+    },
+    {
+      "url": "https://google.github.io/googletest/primer.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://google.github.io/googletest/primer.html"
+    },
+    {
+      "url": "https://docs.ros.org/en/jazzy/Concepts.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.ros.org/en/jazzy/Concepts.html"
+    },
+    {
+      "url": "https://pip.pypa.io/en/stable/topics/repeatable-installs/",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://pip.pypa.io/en/stable/topics/repeatable-installs/"
+    },
+    {
+      "url": "https://rauc.readthedocs.io/en/latest/basic.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://rauc.readthedocs.io/en/latest/basic.html"
+    },
+    {
+      "url": "https://documen.tician.de/pyopencl/runtime_program.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://documen.tician.de/pyopencl/runtime_program.html"
+    },
+    {
+      "url": "https://portablecl.org/docs/html/using.html",
+      "status": 200,
+      "method": "GET",
+      "final": "https://portablecl.org/docs/html/using.html"
+    },
+    {
+      "url": "https://moderngl.readthedocs.io/en/stable/reference/context.html",
+      "status": 200,
+      "method": "GET",
+      "final": "https://moderngl.readthedocs.io/en/stable/reference/context.html"
+    },
+    {
+      "url": "https://wikis.khronos.org/opengl/Main_Page",
+      "status": 403,
+      "method": "GET"
+    },
+    {
+      "url": "https://developer.arm.com/graphics",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://developer.arm.com/mobile-graphics-and-gaming"
+    },
+    {
+      "url": "https://docs.nersc.gov/tools/performance/roofline/",
+      "status": 200,
+      "method": "GET",
+      "final": "https://docs.nersc.gov/tools/performance/roofline/"
+    },
+    {
+      "url": "https://www.openmp.org/specifications/",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://www.openmp.org/specifications/"
+    },
+    {
+      "url": "https://www.mpi-forum.org/docs/",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://www.mpi-forum.org/docs/"
+    },
+    {
+      "url": "https://www.nasa.gov/ivv/",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://www.nasa.gov/katherine-johnson-ivv-facility/"
+    },
+    {
+      "url": "https://hypothesis.readthedocs.io/en/latest/explanation/domain.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://hypothesis.readthedocs.io/en/latest/explanation/domain.html"
+    },
+    {
+      "url": "https://cppcheck.sourceforge.io/manual.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://cppcheck.sourceforge.io/manual.html"
+    },
+    {
+      "url": "https://llvm.org/docs/LibFuzzer.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://llvm.org/docs/LibFuzzer.html"
+    },
+    {
+      "url": "https://aflplus.plus/docs/",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://aflplus.plus/docs/"
+    },
+    {
+      "url": "https://www.itl.nist.gov/div898/handbook/",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://www.itl.nist.gov/div898/handbook/"
+    },
+    {
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Worker/terminate",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://developer.mozilla.org/en-US/docs/Web/API/Worker/terminate"
+    },
+    {
+      "url": "https://docs.oasis-open.org/mqtt/mqtt/v5.0/os/mqtt-v5.0-os.html",
+      "status": 200,
+      "method": "GET",
+      "final": "https://docs.oasis-open.org/mqtt/mqtt/v5.0/os/mqtt-v5.0-os.html"
+    },
+    {
+      "url": "https://www.nxp.com/docs/en/user-guide/UM10204.pdf",
+      "status": 200,
+      "method": "GET",
+      "final": "https://www.nxp.com/docs/en/user-guide/UM10204.pdf"
+    },
+    {
+      "url": "https://onlinedocs.microchip.com/oxy/GUID-B990D80E-52D0-4869-8631-E8A045F89631-en-US-4/GUID-24859506-5273-4ECA-A26F-0DABBF7D777C.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://onlinedocs.microchip.com/oxy/GUID-B990D80E-52D0-4869-8631-E8A045F89631-en-US-4/GUID-24859506-5273-4ECA-A26F-0DABBF7D777C.html"
+    },
+    {
+      "url": "https://www.can-cia.org/can-knowledge/can-cc",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://www.can-cia.org/can-knowledge/can-cc"
+    },
+    {
+      "url": "https://www.csselectronics.com/pages/lin-bus-protocol-intro-basics",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://www.csselectronics.com/pages/lin-bus-protocol-intro-basics"
+    },
+    {
+      "url": "https://udsoncan.readthedocs.io/en/latest/udsoncan/services.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://udsoncan.readthedocs.io/en/latest/udsoncan/services.html"
+    },
+    {
+      "url": "https://www.linuxptp.org/documentation/ptp4l/",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://www.linuxptp.org/documentation/ptp4l/"
+    },
+    {
+      "url": "https://1.ieee802.org/tsn/",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://1.ieee802.org/tsn/"
+    },
+    {
+      "url": "https://www.mipi.org/specifications/csi-2",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://www.mipi.org/specifications/csi-2"
+    },
+    {
+      "url": "https://www.bluetooth.com/bluetooth-le-primer/",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://www.bluetooth.com/bluetooth-le-primer/"
+    },
+    {
+      "url": "https://software.es.net/iperf/invoking.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://software.es.net/iperf/invoking.html"
+    },
+    {
+      "url": "https://eel.is/c++draft/smartptr",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://eel.is/c++draft/smartptr"
+    },
+    {
+      "url": "https://docs.kernel.org/userspace-api/media/v4l/pixfmt-packed-yuv.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.kernel.org/userspace-api/media/v4l/pixfmt-packed-yuv.html"
+    },
+    {
+      "url": "https://docs.opencv.org/4.x/db/d58/group__calib3d__fisheye.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.opencv.org/4.13.0/db/d58/group__calib3d__fisheye.html"
+    },
+    {
+      "url": "https://gstreamer.freedesktop.org/documentation/application-development/advanced/clocks.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://gstreamer.freedesktop.org/documentation/application-development/advanced/clocks.html"
+    },
+    {
+      "url": "https://docs.pytorch.org/docs/stable/optim.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.pytorch.org/docs/stable/optim.html"
+    },
+    {
+      "url": "https://docs.nvidia.com/cuda/cuda-compiler-driver-nvcc/index.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.nvidia.com/cuda/cuda-compiler-driver-nvcc/index.html"
+    },
+    {
+      "url": "https://registry.khronos.org/OpenCL/specs/unified/refpages/man/html/clEnqueueNDRangeKernel.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://registry.khronos.org/OpenCL/specs/unified/refpages/man/html/clEnqueueNDRangeKernel.html"
+    },
+    {
+      "url": "https://onnx.ai/onnx/operators/onnx__AveragePool.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://onnx.ai/onnx/operators/onnx__AveragePool.html"
+    },
+    {
+      "url": "https://arxiv.org/abs/1301.3557",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://arxiv.org/abs/1301.3557"
+    },
+    {
+      "url": "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/"
+    },
+    {
+      "url": "https://www.boost.org/doc/libs/latest/libs/graph/doc/html/graph/algorithms/topological_sort/topological_sort_overview.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://www.boost.org/doc/libs/latest/libs/graph/doc/html/graph/algorithms/topological_sort/topological_sort_overview.html"
+    },
+    {
+      "url": "https://cmake.org/cmake/help/latest/guide/importing-exporting/index.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://cmake.org/cmake/help/latest/guide/importing-exporting/index.html"
+    },
+    {
+      "url": "https://gcc.gnu.org/onlinedocs/gcc/Instrumentation-Options.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://gcc.gnu.org/onlinedocs/gcc/Instrumentation-Options.html"
+    },
+    {
+      "url": "https://scikit-learn.org/stable/modules/calibration.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://scikit-learn.org/stable/modules/calibration.html"
+    },
+    {
+      "url": "https://proceedings.mlr.press/v9/glorot10a.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://proceedings.mlr.press/v9/glorot10a.html"
+    },
+    {
+      "url": "https://ieeexplore.ieee.org/",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://ieeexplore.ieee.org/Xplore/home.jsp"
+    },
+    {
+      "url": "https://docs.ultralytics.com/models/",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.ultralytics.com/models"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ARM-software/abi-aa/main/aapcs64/aapcs64.rst",
+      "status": 200,
+      "method": "GET",
+      "final": "https://raw.githubusercontent.com/ARM-software/abi-aa/main/aapcs64/aapcs64.rst"
+    },
+    {
+      "url": "https://www.iso.org/standard/77490.html",
+      "status": 403,
+      "method": "GET"
+    },
+    {
+      "url": "https://en.d2l.ai/chapter_linear-regression/generalization.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://d2l.ai/chapter_linear-regression/generalization.html"
+    },
+    {
+      "url": "https://d2l.ai/chapter_multilayer-perceptrons/backprop.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://d2l.ai/chapter_multilayer-perceptrons/backprop.html"
+    },
+    {
+      "url": "https://numpy.org/doc/stable/reference/random/generated/numpy.random.Generator.choice.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://numpy.org/doc/stable/reference/random/generated/numpy.random.Generator.choice.html"
+    },
+    {
+      "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.linear_sum_assignment.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.linear_sum_assignment.html"
+    },
+    {
+      "url": "https://docs.python.org/3/library/subprocess.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.python.org/3/library/subprocess.html"
+    },
+    {
+      "url": "https://onnxruntime.ai/docs/performance/model-optimizations/quantization.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://onnxruntime.ai/docs/performance/model-optimizations/quantization.html"
+    },
+    {
+      "url": "https://www.open3d.org/docs/release/tutorial/geometry/pointcloud.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://www.open3d.org/docs/release/tutorial/geometry/pointcloud.html"
+    },
+    {
+      "url": "https://reps.openrobotics.org/rep-0105/",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://reps.openrobotics.org/rep-0105/"
+    },
+    {
+      "url": "https://www.analog.com/media/en/training-seminars/tutorials/MT-229.pdf",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://www.analog.com/media/en/training-seminars/tutorials/MT-229.pdf"
+    },
+    {
+      "url": "https://www.emva.org/wp-content/uploads/EMVA1288Linear_4.0Release.pdf",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://www.emva.org/wp-content/uploads/EMVA1288Linear_4.0Release.pdf"
+    },
+    {
+      "url": "https://www.baslerweb.com/en/learning/ccd-cmos/",
+      "status": 406,
+      "method": "GET"
+    },
+    {
+      "url": "https://www.ti.com/technologies/sensing.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://www.ti.com/en-us/technologies/sensing"
+    },
+    {
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://www.w3.org/TR/WCAG22/"
+    },
+    {
+      "url": "https://sre.google/workbook/monitoring/",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://sre.google/workbook/monitoring/"
+    },
+    {
+      "url": "https://opentelemetry.io/docs/concepts/",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://opentelemetry.io/docs/concepts/"
+    },
+    {
+      "url": "https://man7.org/linux/man-pages/man2/fork.2.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://man7.org/linux/man-pages/man2/fork.2.html"
+    },
+    {
+      "url": "https://www.gnu.org/software/coreutils/manual/coreutils.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://www.gnu.org/software/coreutils/manual/coreutils.html"
+    },
+    {
+      "url": "https://docs.yoctoproject.org/",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.yoctoproject.org/"
+    },
+    {
+      "url": "https://developer.nvidia.com/isaac/ros",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://developer.nvidia.com/isaac/ros"
+    },
+    {
+      "url": "https://dragonwingdocs.qualcomm.com/Linux",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://dragonwingdocs.qualcomm.com/login?redirect=%2FLinux"
+    },
+    {
+      "url": "https://www.renesas.com/en/design-resources/boards-kits/rtp8a779g0askb0fs0sa000",
+      "status": 403,
+      "method": "GET"
+    },
+    {
+      "url": "https://github.com/ros2/rmw",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://github.com/ros2/rmw"
+    },
+    {
+      "url": "https://carla.readthedocs.io/en/0.9.15/ref_sensors/",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://carla.readthedocs.io/en/0.9.15/ref_sensors/"
+    },
+    {
+      "url": "https://gazebosim.org/docs/harmonic/ros_installation/",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://gazebosim.org/docs/harmonic/ros_installation/"
+    },
+    {
+      "url": "https://www.mathworks.com/discovery/hardware-in-the-loop-hil.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://www.mathworks.com/discovery/hardware-in-the-loop-hil.html"
+    },
+    {
+      "url": "https://www.saleae.com/support/protocol-analyzers/analyzer-user-guides/using-i2c",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://www.saleae.com/support/protocol-analyzers/analyzer-user-guides/using-i2c"
+    },
+    {
+      "url": "https://openocd.org/doc/html/Reset-Configuration.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://openocd.org/doc/html/Reset-Configuration.html"
+    },
+    {
+      "url": "https://docs.docker.com/build/building/best-practices/",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.docker.com/build/building/best-practices/"
+    },
+    {
+      "url": "https://clang.llvm.org/docs/AddressSanitizer.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://clang.llvm.org/docs/AddressSanitizer.html"
+    },
+    {
+      "url": "https://docs.vulkan.org/spec/latest/",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.vulkan.org/spec/latest/"
+    },
+    {
+      "url": "https://ffmpeg.org/ffmpeg.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://ffmpeg.org/ffmpeg.html"
+    },
+    {
+      "url": "https://docs.pytest.org/en/stable/how-to/assert.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.pytest.org/en/stable/how-to/assert.html"
+    },
+    {
+      "url": "https://docs.aws.amazon.com/sdkref/latest/guide/feature-retry-behavior.html",
+      "status": 403,
+      "method": "GET"
+    },
+    {
+      "url": "https://www.rfc-editor.org/rfc/rfc894.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://www.rfc-editor.org/rfc/rfc894.html"
+    },
+    {
+      "url": "https://www.wireshark.org/docs/man-pages/tshark.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://www.wireshark.org/docs/man-pages/tshark.html"
+    },
+    {
+      "url": "https://www.vector.com/int/en/products/products-a-z/software/vectorcast/",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://www.vector.com/en/product/vectorcast/"
+    },
+    {
+      "url": "https://google.github.io/googletest/gmock_cook_book.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://google.github.io/googletest/gmock_cook_book.html"
+    },
+    {
+      "url": "https://docs.ros.org/en/rolling/Tutorials/Beginner-CLI-Tools/Recording-And-Playing-Back-Data/Recording-And-Playing-Back-Data.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.ros.org/en/rolling/Tutorials/Beginner-CLI-Tools/Recording-And-Playing-Back-Data/Recording-And-Playing-Back-Data.html"
+    },
+    {
+      "url": "https://documen.tician.de/pyopencl/runtime_memory.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://documen.tician.de/pyopencl/runtime_memory.html"
+    },
+    {
+      "url": "https://www.nxp.com/docs/en/user-manual/UM11732.pdf",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://www.nxp.com/docs/en/user-manual/UM11732.pdf"
+    },
+    {
+      "url": "https://onlinedocs.microchip.com/oxy/GUID-74578654-4F5F-4B29-9F3C-6C3B1F1DF670-en-US-2/GUID-A7DA5A86-7BEA-4E52-9A30-68D9FEF59332.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://onlinedocs.microchip.com/oxy/GUID-74578654-4F5F-4B29-9F3C-6C3B1F1DF670-en-US-2/GUID-A7DA5A86-7BEA-4E52-9A30-68D9FEF59332.html"
+    },
+    {
+      "url": "https://www.can-cia.org/can-knowledge/can-fd-the-basic-idea",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://www.can-cia.org/can-knowledge/can-fd-the-basic-idea"
+    },
+    {
+      "url": "https://eel.is/c++draft/basic.life",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://eel.is/c++draft/basic.life"
+    },
+    {
+      "url": "https://docs.kernel.org/userspace-api/media/v4l/pixfmt-yuv-planar.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.kernel.org/userspace-api/media/v4l/pixfmt-yuv-planar.html"
+    },
+    {
+      "url": "https://docs.opencv.org/4.13.0/d6/d0f/group__dnn.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.opencv.org/4.13.0/d6/d0f/group__dnn.html"
+    },
+    {
+      "url": "https://gstreamer.freedesktop.org/documentation/tutorials/basic/debugging-tools.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://gstreamer.freedesktop.org/documentation/tutorials/basic/debugging-tools.html"
+    },
+    {
+      "url": "https://docs.pytorch.org/docs/stable/generated/torch.optim.AdamW",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.pytorch.org/docs/stable/generated/torch.optim.AdamW"
+    },
+    {
+      "url": "https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__DRIVER.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.nvidia.com/cuda/cuda-runtime-api/cuda_runtime_api/group__CUDART__DRIVER.html"
+    },
+    {
+      "url": "https://registry.khronos.org/OpenCL/specs/unified/refpages/man/html/syncFunctions.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://registry.khronos.org/OpenCL/specs/unified/refpages/man/html/syncFunctions.html"
+    },
+    {
+      "url": "https://onnx.ai/onnx/operators/onnx__MaxPool.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://onnx.ai/onnx/operators/onnx__MaxPool.html"
+    },
+    {
+      "url": "https://arxiv.org/abs/1609.05158",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://arxiv.org/abs/1609.05158"
+    },
+    {
+      "url": "https://cmake.org/cmake/help/v3.31/manual/cmake-toolchains.7.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://cmake.org/cmake/help/v3.31/manual/cmake-toolchains.7.html"
+    },
+    {
+      "url": "https://gcc.gnu.org/onlinedocs/gcc/Invoking-Gcov.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://gcc.gnu.org/onlinedocs/gcc/Invoking-Gcov.html"
+    },
+    {
+      "url": "https://scikit-learn.org/stable/common_pitfalls.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://scikit-learn.org/stable/common_pitfalls.html"
+    },
+    {
+      "url": "https://docs.ultralytics.com/models/yolov8/",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.ultralytics.com/models/yolov8"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ros2/ros2_documentation/jazzy/source/Concepts.rst",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://raw.githubusercontent.com/ros2/ros2_documentation/jazzy/source/Concepts.rst"
+    },
+    {
+      "url": "https://numpy.org/doc/2.3/reference/generated/numpy.linalg.lstsq.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://numpy.org/doc/2.3/reference/generated/numpy.linalg.lstsq.html"
+    },
+    {
+      "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.spatial.transform.Rotation.from_quat.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.spatial.transform.Rotation.from_quat.html"
+    },
+    {
+      "url": "https://docs.python.org/3/library/queue.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.python.org/3/library/queue.html"
+    },
+    {
+      "url": "https://onnxruntime.ai/docs/performance/",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://onnxruntime.ai/docs/performance/"
+    },
+    {
+      "url": "https://www.open3d.org/docs/release/tutorial/geometry/voxelization.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://www.open3d.org/docs/release/tutorial/geometry/voxelization.html"
+    },
+    {
+      "url": "https://www.analog.com/en/resources/analog-dialogue/articles/time-of-flight-system-design-part-1-system-overview.html",
+      "status": 200,
+      "method": "GET",
+      "final": "https://www.analog.com/en/resources/analog-dialogue/articles/time-of-flight-system-design-part-1-system-overview.html"
+    },
+    {
+      "url": "https://www.emva.org/wp-content/uploads/EMVA1288General_4.0Release.pdf",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://www.emva.org/wp-content/uploads/EMVA1288General_4.0Release.pdf"
+    },
+    {
+      "url": "https://www.ti.com/lit/an/sdaa236b/sdaa236b.pdf",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://www.ti.com/lit/an/sdaa236b/sdaa236b.pdf"
+    },
+    {
+      "url": "https://man7.org/linux/man-pages/man2/dup.2.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://man7.org/linux/man-pages/man2/dup.2.html"
+    },
+    {
+      "url": "https://developer.nvidia.com/tools-overview",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://developer.nvidia.com/tools-overview"
+    },
+    {
+      "url": "https://dragonwingdocs.qualcomm.com/llms.txt",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://dragonwingdocs.qualcomm.com/llms.txt"
+    },
+    {
+      "url": "https://www.renesas.com/en/software-tool/rox-software-development-kit",
+      "status": 403,
+      "method": "GET"
+    },
+    {
+      "url": "https://github.com/ros/robot_state_publisher/tree/jazzy",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://github.com/ros/robot_state_publisher/tree/jazzy"
+    },
+    {
+      "url": "https://carla.readthedocs.io/en/latest/adv_synchrony_timestep/",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://carla.readthedocs.io/en/latest/adv_synchrony_timestep/"
+    },
+    {
+      "url": "https://www.mathworks.com/help/ecoder/software-in-the-loop-sil-simulation.html",
+      "status": 200,
+      "method": "GET",
+      "final": "https://www.mathworks.com/help/ecoder/software-in-the-loop-sil-simulation.html"
+    },
+    {
+      "url": "https://clang.llvm.org/extra/clang-tidy/",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://clang.llvm.org/extra/clang-tidy/"
+    },
+    {
+      "url": "https://docs.vulkan.org/guide/latest/",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.vulkan.org/guide/latest/"
+    },
+    {
+      "url": "https://www.rfc-editor.org/rfc/rfc6349.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://www.rfc-editor.org/rfc/rfc6349.html"
+    },
+    {
+      "url": "https://www.vector.com/en/product/vectorcast/",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://www.vector.com/en/product/vectorcast/"
+    },
+    {
+      "url": "https://docs.ros.org/en/jazzy/Concepts/Intermediate/About-Quality-of-Service-Settings.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.ros.org/en/jazzy/Concepts/Intermediate/About-Quality-of-Service-Settings.html"
+    },
+    {
+      "url": "https://documen.tician.de/pyopencl/runtime_queue.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://documen.tician.de/pyopencl/runtime_queue.html"
+    },
+    {
+      "url": "https://eel.is/c++draft/basic.stc",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://eel.is/c++draft/basic.stc"
+    },
+    {
+      "url": "https://docs.kernel.org/userspace-api/media/v4l/colorspaces-defs.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.kernel.org/userspace-api/media/v4l/colorspaces-defs.html"
+    },
+    {
+      "url": "https://docs.opencv.org/4.12.0/d4/d86/group__imgproc__filter.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.opencv.org/4.12.0/d4/d86/group__imgproc__filter.html"
+    },
+    {
+      "url": "https://gstreamer.freedesktop.org/documentation/application-development/basics/elements.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://gstreamer.freedesktop.org/documentation/application-development/basics/elements.html"
+    },
+    {
+      "url": "https://docs.pytorch.org/docs/2.15/tensor_view.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.pytorch.org/docs/2.15/tensor_view.html"
+    },
+    {
+      "url": "https://docs.nvidia.com/cuda/cuda-programming-guide/02-basics/asynchronous-execution.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.nvidia.com/cuda/cuda-programming-guide/02-basics/asynchronous-execution.html"
+    },
+    {
+      "url": "https://registry.khronos.org/OpenCL/specs/unified/refpages/man/html/clFlush.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://registry.khronos.org/OpenCL/specs/unified/refpages/man/html/clFlush.html"
+    },
+    {
+      "url": "https://onnx.ai/onnx/operators/onnx__Resize.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://onnx.ai/onnx/operators/onnx__Resize.html"
+    },
+    {
+      "url": "https://arxiv.org/abs/1711.05101",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://arxiv.org/abs/1711.05101"
+    },
+    {
+      "url": "https://cmake.org/cmake/help/v3.31/manual/cmake-buildsystem.7.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://cmake.org/cmake/help/v3.31/manual/cmake-buildsystem.7.html"
+    },
+    {
+      "url": "https://scikit-learn.org/stable/supervised_learning.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://scikit-learn.org/stable/supervised_learning.html"
+    },
+    {
+      "url": "https://docs.ultralytics.com/reference/nn/modules/head/",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.ultralytics.com/reference/nn/modules/head"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ros-infrastructure/rep/master/rep-0103.rst",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://raw.githubusercontent.com/ros-infrastructure/rep/master/rep-0103.rst"
+    },
+    {
+      "url": "https://numpy.org/doc/2.3/reference/generated/numpy.cov.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://numpy.org/doc/2.3/reference/generated/numpy.cov.html"
+    },
+    {
+      "url": "https://docs.python.org/3/library/profile.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.python.org/3/library/profile.html"
+    },
+    {
+      "url": "https://onnxruntime.ai/docs/api/python/api_summary.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://onnxruntime.ai/docs/api/python/api_summary.html"
+    },
+    {
+      "url": "https://www.analog.com/en/resources/analog-dialogue/raqs/raq-issue-139.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://www.analog.com/en/resources/analog-dialogue/raqs/raq-issue-139.html"
+    },
+    {
+      "url": "https://man7.org/linux/man-pages/man2/mmap.2.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://man7.org/linux/man-pages/man2/mmap.2.html"
+    },
+    {
+      "url": "https://www.renesas.com/en/software-tool/hybrid-compiler-hyco",
+      "status": 403,
+      "method": "GET"
+    },
+    {
+      "url": "https://github.com/ros2/geometry2/tree/jazzy",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://github.com/ros2/geometry2/tree/jazzy"
+    },
+    {
+      "url": "https://www.mathworks.com/help/ecoder/processor-in-the-loop.html",
+      "status": 200,
+      "method": "GET",
+      "final": "https://www.mathworks.com/help/ecoder/processor-in-the-loop.html"
+    },
+    {
+      "url": "https://clang.llvm.org/docs/ThreadSanitizer.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://clang.llvm.org/docs/ThreadSanitizer.html"
+    },
+    {
+      "url": "https://docs.vulkan.org/guide/latest/swapchain_semaphore_reuse.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.vulkan.org/guide/latest/swapchain_semaphore_reuse.html"
+    },
+    {
+      "url": "https://www.rfc-editor.org/rfc/rfc8085.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://www.rfc-editor.org/rfc/rfc8085.html"
+    },
+    {
+      "url": "https://eel.is/c++draft/basic.link",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://eel.is/c++draft/basic.link"
+    },
+    {
+      "url": "https://docs.kernel.org/userspace-api/media/v4l/colorspaces-details.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.kernel.org/userspace-api/media/v4l/colorspaces-details.html"
+    },
+    {
+      "url": "https://docs.opencv.org/4.12.0/d3/d63/classcv_1_1Mat.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.opencv.org/4.12.0/d3/d63/classcv_1_1Mat.html"
+    },
+    {
+      "url": "https://gstreamer.freedesktop.org/documentation/application-development/basics/pads.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://gstreamer.freedesktop.org/documentation/application-development/basics/pads.html"
+    },
+    {
+      "url": "https://docs.pytorch.org/docs/2.15/notes/broadcasting.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.pytorch.org/docs/2.15/notes/broadcasting.html"
+    },
+    {
+      "url": "https://docs.nvidia.com/deeplearning/tensorrt/developer-guide/index.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.nvidia.com/deeplearning/tensorrt/latest/architecture/architecture-overview.html"
+    },
+    {
+      "url": "https://registry.khronos.org/OpenCL/specs/unified/refpages/man/html/clFinish.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://registry.khronos.org/OpenCL/specs/unified/refpages/man/html/clFinish.html"
+    },
+    {
+      "url": "https://onnx.ai/onnx/intro/",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://onnx.ai/onnx/intro/"
+    },
+    {
+      "url": "https://arxiv.org/abs/1803.08494",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://arxiv.org/abs/1803.08494"
+    },
+    {
+      "url": "https://cmake.org/cmake/help/v3.31/manual/ctest.1.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://cmake.org/cmake/help/v3.31/manual/ctest.1.html"
+    },
+    {
+      "url": "https://scikit-learn.org/stable/unsupervised_learning.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://scikit-learn.org/stable/unsupervised_learning.html"
+    },
+    {
+      "url": "https://docs.ultralytics.com/reference/utils/loss/",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.ultralytics.com/reference/utils/loss"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ros-infrastructure/rep/master/rep-0105.rst",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://raw.githubusercontent.com/ros-infrastructure/rep/master/rep-0105.rst"
+    },
+    {
+      "url": "https://numpy.org/doc/stable/reference/routines.fft.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://numpy.org/doc/stable/reference/routines.fft.html"
+    },
+    {
+      "url": "https://docs.python.org/3.12/tutorial/",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.python.org/3.12/tutorial/"
+    },
+    {
+      "url": "https://man7.org/linux/man-pages/man2/read.2.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://man7.org/linux/man-pages/man2/read.2.html"
+    },
+    {
+      "url": "https://www.renesas.com/en/software-tool/r-car-dnn-compiler",
+      "status": 403,
+      "method": "GET"
+    },
+    {
+      "url": "https://github.com/ros2/rosbag2/tree/jazzy",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://github.com/ros2/rosbag2/tree/jazzy"
+    },
+    {
+      "url": "https://docs.vulkan.org/guide/latest/extensions/external.html",
+      "status": 200,
+      "method": "GET",
+      "final": "https://docs.vulkan.org/guide/latest/extensions/external.html"
+    },
+    {
+      "url": "https://www.rfc-editor.org/rfc/rfc826.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://www.rfc-editor.org/rfc/rfc826.html"
+    },
+    {
+      "url": "https://eel.is/c++draft/stmt.dcl",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://eel.is/c++draft/stmt.dcl"
+    },
+    {
+      "url": "https://docs.kernel.org/driver-api/media/camera-sensor.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.kernel.org/driver-api/media/camera-sensor.html"
+    },
+    {
+      "url": "https://docs.opencv.org/4.12.0/d8/d01/group__imgproc__color__conversions.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.opencv.org/4.12.0/d8/d01/group__imgproc__color__conversions.html"
+    },
+    {
+      "url": "https://gstreamer.freedesktop.org/documentation/gstreamer/gstobject.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://gstreamer.freedesktop.org/documentation/gstreamer/gstobject.html"
+    },
+    {
+      "url": "https://docs.pytorch.org/docs/2.15/generated/torch.nn.Conv2d.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.pytorch.org/docs/2.15/generated/torch.nn.Conv2d.html"
+    },
+    {
+      "url": "https://docs.nvidia.com/deeplearning/tensorrt/latest/performance/benchmarking.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.nvidia.com/deeplearning/tensorrt/latest/performance/benchmarking.html"
+    },
+    {
+      "url": "https://registry.khronos.org/OpenCL/specs/unified/refpages/man/html/clEnqueueMapBuffer.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://registry.khronos.org/OpenCL/specs/unified/refpages/man/html/clEnqueueMapBuffer.html"
+    },
+    {
+      "url": "https://onnx.ai/onnx/api/checker.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://onnx.ai/onnx/api/checker.html"
+    },
+    {
+      "url": "https://arxiv.org/abs/1502.01852",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://arxiv.org/abs/1502.01852"
+    },
+    {
+      "url": "https://scikit-learn.org/stable/auto_examples/classification/plot_classifier_comparison.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://scikit-learn.org/stable/auto_examples/classification/plot_classifier_comparison.html"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ros2/ros2_documentation/jazzy/source/Concepts/Intermediate/About-Quality-of-Service-Settings.rst",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://raw.githubusercontent.com/ros2/ros2_documentation/jazzy/source/Concepts/Intermediate/About-Quality-of-Service-Settings.rst"
+    },
+    {
+      "url": "https://numpy.org/doc/2.3/reference/generated/numpy.linalg.cond.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://numpy.org/doc/2.3/reference/generated/numpy.linalg.cond.html"
+    },
+    {
+      "url": "https://docs.python.org/3.12/library/typing.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.python.org/3.12/library/typing.html"
+    },
+    {
+      "url": "https://man7.org/linux/man-pages/man7/epoll.7.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://man7.org/linux/man-pages/man7/epoll.7.html"
+    },
+    {
+      "url": "https://github.com/ros2/ros2_tracing/tree/jazzy",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://github.com/ros2/ros2_tracing/tree/jazzy"
+    },
+    {
+      "url": "https://www.rfc-editor.org/rfc/rfc4632.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://www.rfc-editor.org/rfc/rfc4632.html"
+    },
+    {
+      "url": "https://eel.is/c++draft/class.virtual",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://eel.is/c++draft/class.virtual"
+    },
+    {
+      "url": "https://docs.kernel.org/userspace-api/media/v4l/v4l2.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.kernel.org/userspace-api/media/v4l/v4l2.html"
+    },
+    {
+      "url": "https://docs.opencv.org/4.12.0/dd/d1a/group__imgproc__feature.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.opencv.org/4.12.0/dd/d1a/group__imgproc__feature.html"
+    },
+    {
+      "url": "https://gstreamer.freedesktop.org/documentation/gstreamer/gstbin.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://gstreamer.freedesktop.org/documentation/gstreamer/gstbin.html"
+    },
+    {
+      "url": "https://docs.pytorch.org/docs/2.15/generated/torch.nn.AdaptiveAvgPool2d.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.pytorch.org/docs/2.15/generated/torch.nn.AdaptiveAvgPool2d.html"
+    },
+    {
+      "url": "https://docs.nvidia.com/jetson/archives/r36.5/DeveloperGuide/SD/CameraDevelopment/JetsonVirtualChannelWithGmslCameraFramework.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.nvidia.com/jetson/archives/r36.5/DeveloperGuide/SD/CameraDevelopment/JetsonVirtualChannelWithGmslCameraFramework.html"
+    },
+    {
+      "url": "https://registry.khronos.org/OpenCL/specs/unified/refpages/man/html/clEnqueueUnmapMemObject.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://registry.khronos.org/OpenCL/specs/unified/refpages/man/html/clEnqueueUnmapMemObject.html"
+    },
+    {
+      "url": "https://onnx.ai/onnx/repo-docs/ShapeInference.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://onnx.ai/onnx/repo-docs/ShapeInference.html"
+    },
+    {
+      "url": "https://arxiv.org/abs/1512.03385",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://arxiv.org/abs/1512.03385"
+    },
+    {
+      "url": "https://scikit-learn.org/1.8/modules/clustering.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://scikit-learn.org/1.8/modules/clustering.html"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ros2/ros2_documentation/jazzy/source/Concepts/Intermediate/About-Executors.rst",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://raw.githubusercontent.com/ros2/ros2_documentation/jazzy/source/Concepts/Intermediate/About-Executors.rst"
+    },
+    {
+      "url": "https://numpy.org/doc/stable/user/basics.broadcasting.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://numpy.org/doc/stable/user/basics.broadcasting.html"
+    },
+    {
+      "url": "https://docs.python.org/3.12/library/pathlib.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.python.org/3.12/library/pathlib.html"
+    },
+    {
+      "url": "https://man7.org/linux/man-pages/man7/signal-safety.7.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://man7.org/linux/man-pages/man7/signal-safety.7.html"
+    },
+    {
+      "url": "https://github.com/ros2/rviz/tree/jazzy",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://github.com/ros2/rviz/tree/jazzy"
+    },
+    {
+      "url": "https://www.rfc-editor.org/rfc/rfc4861.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://www.rfc-editor.org/rfc/rfc4861.html"
+    },
+    {
+      "url": "https://eel.is/c++draft/class.derived",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://eel.is/c++draft/class.derived"
+    },
+    {
+      "url": "https://docs.kernel.org/userspace-api/media/v4l/pixfmt-srggb10p.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.kernel.org/userspace-api/media/v4l/pixfmt-srggb10p.html"
+    },
+    {
+      "url": "https://docs.opencv.org/4.12.0/da/d22/tutorial_py_canny.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.opencv.org/4.12.0/da/d22/tutorial_py_canny.html"
+    },
+    {
+      "url": "https://gstreamer.freedesktop.org/documentation/plugin-development/advanced/negotiation.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://gstreamer.freedesktop.org/documentation/plugin-development/advanced/negotiation.html"
+    },
+    {
+      "url": "https://docs.pytorch.org/docs/stable/nn.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.pytorch.org/docs/stable/nn.html"
+    },
+    {
+      "url": "https://docs.nvidia.com/jetson/archives/r36.4/DeveloperGuide/",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.nvidia.com/jetson/archives/r36.4/DeveloperGuide/"
+    },
+    {
+      "url": "https://registry.khronos.org/OpenCL/specs/unified/html/OpenCL_C.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://registry.khronos.org/OpenCL/specs/unified/html/OpenCL_C.html"
+    },
+    {
+      "url": "https://onnx.ai/onnx/operators/onnx__QuantizeLinear.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://onnx.ai/onnx/operators/onnx__QuantizeLinear.html"
+    },
+    {
+      "url": "https://arxiv.org/abs/1911.11929",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://arxiv.org/abs/1911.11929"
+    },
+    {
+      "url": "https://scikit-learn.org/1.8/modules/generated/sklearn.decomposition.PCA.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://scikit-learn.org/1.8/modules/generated/sklearn.decomposition.PCA.html"
+    },
+    {
+      "url": "https://numpy.org/doc/stable/user/basics.copies.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://numpy.org/doc/stable/user/basics.copies.html"
+    },
+    {
+      "url": "https://docs.python.org/3.12/library/subprocess.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.python.org/3.12/library/subprocess.html"
+    },
+    {
+      "url": "https://man7.org/linux/man-pages/man7/unix.7.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://man7.org/linux/man-pages/man7/unix.7.html"
+    },
+    {
+      "url": "https://github.com/gazebosim/ros_gz/tree/jazzy/ros_gz_bridge",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://github.com/gazebosim/ros_gz/tree/jazzy/ros_gz_bridge"
+    },
+    {
+      "url": "https://www.rfc-editor.org/rfc/rfc2131.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://www.rfc-editor.org/rfc/rfc2131.html"
+    },
+    {
+      "url": "https://eel.is/c++draft/dcl.fct.default",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://eel.is/c++draft/dcl.fct.default"
+    },
+    {
+      "url": "https://docs.kernel.org/core-api/wrappers/memory-barriers.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.kernel.org/core-api/wrappers/memory-barriers.html"
+    },
+    {
+      "url": "https://docs.opencv.org/4.12.0/d3/dc0/group__imgproc__shape.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.opencv.org/4.12.0/d3/dc0/group__imgproc__shape.html"
+    },
+    {
+      "url": "https://gstreamer.freedesktop.org/documentation/gstreamer/gstcaps.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://gstreamer.freedesktop.org/documentation/gstreamer/gstcaps.html"
+    },
+    {
+      "url": "https://docs.pytorch.org/docs/stable/generated/torch.nn.GELU.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.pytorch.org/docs/stable/generated/torch.nn.GELU.html"
+    },
+    {
+      "url": "https://docs.nvidia.com/jetson/archives/r36.4/DeveloperGuide/SD/CameraDevelopment/CameraSoftwareDevelopmentSolution.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.nvidia.com/jetson/archives/r36.4/DeveloperGuide/SD/CameraDevelopment/CameraSoftwareDevelopmentSolution.html"
+    },
+    {
+      "url": "https://registry.khronos.org/OpenCL/specs/unified/refpages/man/html/clGetEventProfilingInfo.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://registry.khronos.org/OpenCL/specs/unified/refpages/man/html/clGetEventProfilingInfo.html"
+    },
+    {
+      "url": "https://arxiv.org/abs/1612.03144",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://arxiv.org/abs/1612.03144"
+    },
+    {
+      "url": "https://scikit-learn.org/1.7/modules/model_evaluation.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://scikit-learn.org/1.7/modules/model_evaluation.html"
+    },
+    {
+      "url": "https://docs.python.org/3.12/library/argparse.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.python.org/3.12/library/argparse.html"
+    },
+    {
+      "url": "https://man7.org/linux/man-pages/man7/shm_overview.7.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://man7.org/linux/man-pages/man7/shm_overview.7.html"
+    },
+    {
+      "url": "https://github.com/baldurk/renderdoc",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://github.com/baldurk/renderdoc"
+    },
+    {
+      "url": "https://www.rfc-editor.org/rfc/rfc1034.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://www.rfc-editor.org/rfc/rfc1034.html"
+    },
+    {
+      "url": "https://eel.is/c++draft/class.member.lookup",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://eel.is/c++draft/class.member.lookup"
+    },
+    {
+      "url": "https://docs.kernel.org/core-api/dma-api-howto.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.kernel.org/core-api/dma-api-howto.html"
+    },
+    {
+      "url": "https://docs.opencv.org/4.12.0/dc/dc3/tutorial_py_matcher.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.opencv.org/4.12.0/dc/dc3/tutorial_py_matcher.html"
+    },
+    {
+      "url": "https://gstreamer.freedesktop.org/documentation/gstreamer/gstcapsfeatures.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://gstreamer.freedesktop.org/documentation/gstreamer/gstcapsfeatures.html"
+    },
+    {
+      "url": "https://docs.pytorch.org/docs/stable/generated/torch.nn.BCEWithLogitsLoss.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.pytorch.org/docs/stable/generated/torch.nn.BCEWithLogitsLoss.html"
+    },
+    {
+      "url": "https://docs.nvidia.com/deeplearning/tensorrt/latest/",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.nvidia.com/deeplearning/tensorrt/latest/"
+    },
+    {
+      "url": "https://registry.khronos.org/OpenGL-Refpages/gl4/html/glMemoryBarrier.xhtml",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://registry.khronos.org/OpenGL-Refpages/gl4/html/glMemoryBarrier.xhtml"
+    },
+    {
+      "url": "https://arxiv.org/abs/1803.01534",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://arxiv.org/abs/1803.01534"
+    },
+    {
+      "url": "https://scikit-learn.org/1.7/modules/calibration.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://scikit-learn.org/1.7/modules/calibration.html"
+    },
+    {
+      "url": "https://docs.python.org/3.12/library/hashlib.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.python.org/3.12/library/hashlib.html"
+    },
+    {
+      "url": "https://man7.org/linux/man-pages/man7/sysvipc.7.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://man7.org/linux/man-pages/man7/sysvipc.7.html"
+    },
+    {
+      "url": "https://github.com/lutzroeder/netron",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://github.com/lutzroeder/netron"
+    },
+    {
+      "url": "https://www.rfc-editor.org/rfc/rfc3022.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://www.rfc-editor.org/rfc/rfc3022.html"
+    },
+    {
+      "url": "https://eel.is/c++draft/class.cdtor",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://eel.is/c++draft/class.cdtor"
+    },
+    {
+      "url": "https://docs.kernel.org/mm/page_tables.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.kernel.org/mm/page_tables.html"
+    },
+    {
+      "url": "https://docs.opencv.org/4.12.0/da/df5/tutorial_py_sift_intro.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.opencv.org/4.12.0/da/df5/tutorial_py_sift_intro.html"
+    },
+    {
+      "url": "https://gstreamer.freedesktop.org/documentation/plugin-development/advanced/allocation.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://gstreamer.freedesktop.org/documentation/plugin-development/advanced/allocation.html"
+    },
+    {
+      "url": "https://docs.pytorch.org/docs/stable/generated/torch.nn.CrossEntropyLoss.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.pytorch.org/docs/stable/generated/torch.nn.CrossEntropyLoss.html"
+    },
+    {
+      "url": "https://docs.nvidia.com/jetson/archives/r36.4/DeveloperGuide/SD/FlashingSupport.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.nvidia.com/jetson/archives/r36.4/DeveloperGuide/SD/FlashingSupport.html"
+    },
+    {
+      "url": "https://registry.khronos.org/OpenGL-Refpages/gl4/html/glFenceSync.xhtml",
+      "status": 200,
+      "method": "GET",
+      "final": "https://registry.khronos.org/OpenGL-Refpages/gl4/html/glFenceSync.xhtml"
+    },
+    {
+      "url": "https://arxiv.org/abs/1804.02767",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://arxiv.org/abs/1804.02767"
+    },
+    {
+      "url": "https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.GroupKFold.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.GroupKFold.html"
+    },
+    {
+      "url": "https://docs.python.org/3.12/library/gzip.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.python.org/3.12/library/gzip.html"
+    },
+    {
+      "url": "https://man7.org/linux/man-pages/man7/signal.7.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://man7.org/linux/man-pages/man7/signal.7.html"
+    },
+    {
+      "url": "https://github.com/linux-can/can-utils",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://github.com/linux-can/can-utils"
+    },
+    {
+      "url": "https://www.rfc-editor.org/rfc/rfc9293.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://www.rfc-editor.org/rfc/rfc9293.html"
+    },
+    {
+      "url": "https://eel.is/c++draft/class.base.init",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://eel.is/c++draft/class.base.init"
+    },
+    {
+      "url": "https://docs.kernel.org/locking/rt-mutex-design.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.kernel.org/locking/rt-mutex-design.html"
+    },
+    {
+      "url": "https://docs.opencv.org/4.12.0/df/d0c/tutorial_py_fast.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.opencv.org/4.12.0/df/d0c/tutorial_py_fast.html"
+    },
+    {
+      "url": "https://gstreamer.freedesktop.org/documentation/additional/design/states.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://gstreamer.freedesktop.org/documentation/additional/design/states.html"
+    },
+    {
+      "url": "https://docs.pytorch.org/docs/stable/generated/torch.optim.AdamW.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.pytorch.org/docs/stable/generated/torch.optim.AdamW.html"
+    },
+    {
+      "url": "https://docs.nvidia.com/jetson/archives/r36.4/DeveloperGuide/SD/CameraDevelopment/JetsonVirtualChannelWithGmslCameraFramework.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.nvidia.com/jetson/archives/r36.4/DeveloperGuide/SD/CameraDevelopment/JetsonVirtualChannelWithGmslCameraFramework.html"
+    },
+    {
+      "url": "https://registry.khronos.org/OpenCL/specs/unified/html/OpenCL_API.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://registry.khronos.org/OpenCL/specs/unified/html/OpenCL_API.html"
+    },
+    {
+      "url": "https://arxiv.org/abs/1904.01355",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://arxiv.org/abs/1904.01355"
+    },
+    {
+      "url": "https://docs.python.org/3.12/library/http.server.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.python.org/3.12/library/http.server.html"
+    },
+    {
+      "url": "https://man7.org/linux/man-pages/man1/strace.1.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://man7.org/linux/man-pages/man1/strace.1.html"
+    },
+    {
+      "url": "https://github.com/NVIDIA/cccl",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://github.com/NVIDIA/cccl"
+    },
+    {
+      "url": "https://www.rfc-editor.org/rfc/rfc5681.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://www.rfc-editor.org/rfc/rfc5681.html"
+    },
+    {
+      "url": "https://eel.is/c++draft/class.abstract",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://eel.is/c++draft/class.abstract"
+    },
+    {
+      "url": "https://docs.kernel.org/devicetree/usage-model.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.kernel.org/devicetree/usage-model.html"
+    },
+    {
+      "url": "https://docs.opencv.org/4.12.0/d9/d0c/group__calib3d.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.opencv.org/4.12.0/d9/d0c/group__calib3d.html"
+    },
+    {
+      "url": "https://gstreamer.freedesktop.org/documentation/application-development/basics/bus.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://gstreamer.freedesktop.org/documentation/application-development/basics/bus.html"
+    },
+    {
+      "url": "https://docs.pytorch.org/docs/stable/generated/torch.nn.HuberLoss.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.pytorch.org/docs/stable/generated/torch.nn.HuberLoss.html"
+    },
+    {
+      "url": "https://docs.nvidia.com/cuda/cuda-programming-guide/",
+      "status": 200,
+      "method": "GET",
+      "final": "https://docs.nvidia.com/cuda/cuda-programming-guide/"
+    },
+    {
+      "url": "https://registry.khronos.org/OpenGL/specs/gl/glspec33.core.pdf",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://registry.khronos.org/OpenGL/specs/gl/glspec33.core.pdf"
+    },
+    {
+      "url": "https://arxiv.org/abs/1704.04503",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://arxiv.org/abs/1704.04503"
+    },
+    {
+      "url": "https://docs.python.org/3.12/library/json.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.python.org/3.12/library/json.html"
+    },
+    {
+      "url": "https://man7.org/linux/man-pages/man1/perf.1.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://man7.org/linux/man-pages/man1/perf.1.html"
+    },
+    {
+      "url": "https://github.com/KhronosGroup/Vulkan-Samples",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://github.com/KhronosGroup/Vulkan-Samples"
+    },
+    {
+      "url": "https://www.rfc-editor.org/rfc/rfc9110.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://www.rfc-editor.org/rfc/rfc9110.html"
+    },
+    {
+      "url": "https://eel.is/c++draft/expr.delete",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://eel.is/c++draft/expr.delete"
+    },
+    {
+      "url": "https://docs.kernel.org/filesystems/ramfs-rootfs-initramfs.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.kernel.org/filesystems/ramfs-rootfs-initramfs.html"
+    },
+    {
+      "url": "https://docs.opencv.org/4.12.0/da/d54/group__imgproc__transform.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.opencv.org/4.12.0/da/d54/group__imgproc__transform.html"
+    },
+    {
+      "url": "https://gstreamer.freedesktop.org/documentation/gstreamer/gstelement.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://gstreamer.freedesktop.org/documentation/gstreamer/gstelement.html"
+    },
+    {
+      "url": "https://docs.pytorch.org/docs/stable/generated/torch.nn.SmoothL1Loss.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.pytorch.org/docs/stable/generated/torch.nn.SmoothL1Loss.html"
+    },
+    {
+      "url": "https://docs.nvidia.com/compute-sanitizer/ComputeSanitizer/",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.nvidia.com/compute-sanitizer/ComputeSanitizer/"
+    },
+    {
+      "url": "https://registry.khronos.org/OpenGL/specs/gl/GLSLangSpec.3.30.pdf",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://registry.khronos.org/OpenGL/specs/gl/GLSLangSpec.3.30.pdf"
+    },
+    {
+      "url": "https://arxiv.org/abs/1505.04597",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://arxiv.org/abs/1505.04597"
+    },
+    {
+      "url": "https://docs.python.org/3.12/library/venv.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.python.org/3.12/library/venv.html"
+    },
+    {
+      "url": "https://man7.org/linux/man-pages/man2/connect.2.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://man7.org/linux/man-pages/man2/connect.2.html"
+    },
+    {
+      "url": "https://github.com/COVESA/vsomeip/wiki/vsomeip-in-10-minutes",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://github.com/COVESA/vsomeip/wiki/vsomeip-in-10-minutes"
+    },
+    {
+      "url": "https://www.rfc-editor.org/rfc/rfc8446.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://www.rfc-editor.org/rfc/rfc8446.html"
+    },
+    {
+      "url": "https://eel.is/c++draft/dcl.array",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://eel.is/c++draft/dcl.array"
+    },
+    {
+      "url": "https://docs.kernel.org/kbuild/modules.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.kernel.org/kbuild/modules.html"
+    },
+    {
+      "url": "https://docs.opencv.org/4.12.0/da/d6e/tutorial_py_geometric_transformations.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.opencv.org/4.12.0/da/d6e/tutorial_py_geometric_transformations.html"
+    },
+    {
+      "url": "https://gstreamer.freedesktop.org/documentation/additional/design/live-source.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://gstreamer.freedesktop.org/documentation/additional/design/live-source.html"
+    },
+    {
+      "url": "https://docs.pytorch.org/docs/2.15/generated/torch.optim.lr_scheduler.CosineAnnealingLR.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.pytorch.org/docs/2.15/generated/torch.optim.lr_scheduler.CosineAnnealingLR.html"
+    },
+    {
+      "url": "https://docs.nvidia.com/jetson/archives/r36.4.3/DeveloperGuide/",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.nvidia.com/jetson/archives/r36.4.3/DeveloperGuide/"
+    },
+    {
+      "url": "https://registry.khronos.org/OpenGL/specs/gl/glspec46.core.pdf",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://registry.khronos.org/OpenGL/specs/gl/glspec46.core.pdf"
+    },
+    {
+      "url": "https://arxiv.org/abs/1606.00915",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://arxiv.org/abs/1606.00915"
+    },
+    {
+      "url": "https://docs.python.org/3/library/time.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.python.org/3/library/time.html"
+    },
+    {
+      "url": "https://man7.org/linux/man-pages/man2/poll.2.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://man7.org/linux/man-pages/man2/poll.2.html"
+    },
+    {
+      "url": "https://www.rfc-editor.org/rfc/rfc6455.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://www.rfc-editor.org/rfc/rfc6455.html"
+    },
+    {
+      "url": "https://eel.is/c++draft/conv.array",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://eel.is/c++draft/conv.array"
+    },
+    {
+      "url": "https://docs.kernel.org/driver-api/ioctl.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.kernel.org/driver-api/ioctl.html"
+    },
+    {
+      "url": "https://docs.opencv.org/4.12.0/dc/d6b/group__video__track.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.opencv.org/4.12.0/dc/d6b/group__video__track.html"
+    },
+    {
+      "url": "https://gstreamer.freedesktop.org/documentation/gstreamer/gstbuffer.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://gstreamer.freedesktop.org/documentation/gstreamer/gstbuffer.html"
+    },
+    {
+      "url": "https://docs.pytorch.org/docs/stable/notes/autograd.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.pytorch.org/docs/stable/notes/autograd.html"
+    },
+    {
+      "url": "https://docs.nvidia.com/cuda/archive/12.6.3/cuda-c-programming-guide/index.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.nvidia.com/cuda/archive/12.6.3/cuda-c-programming-guide/index.html"
+    },
+    {
+      "url": "https://registry.khronos.org/OpenGL-Refpages/gl4/",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://registry.khronos.org/OpenGL-Refpages/gl4/"
+    },
+    {
+      "url": "https://arxiv.org/abs/1706.03762",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://arxiv.org/abs/1706.03762"
+    },
+    {
+      "url": "https://www.rfc-editor.org/rfc/rfc3550.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://www.rfc-editor.org/rfc/rfc3550.html"
+    },
+    {
+      "url": "https://eel.is/c++draft/dcl.ref",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://eel.is/c++draft/dcl.ref"
+    },
+    {
+      "url": "https://docs.kernel.org/driver-api/misc_devices.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.kernel.org/driver-api/misc_devices.html"
+    },
+    {
+      "url": "https://docs.opencv.org/4.12.0/d4/dee/tutorial_optical_flow.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.opencv.org/4.12.0/d4/dee/tutorial_optical_flow.html"
+    },
+    {
+      "url": "https://gstreamer.freedesktop.org/documentation/gstreamer/gstsample.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://gstreamer.freedesktop.org/documentation/gstreamer/gstsample.html"
+    },
+    {
+      "url": "https://docs.pytorch.org/docs/stable/generated/torch.nn.utils.clip_grad_norm_.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.pytorch.org/docs/stable/generated/torch.nn.utils.clip_grad_norm_.html"
+    },
+    {
+      "url": "https://docs.nvidia.com/cuda/cuda-c-best-practices-guide/",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.nvidia.com/cuda/cuda-c-best-practices-guide/"
+    },
+    {
+      "url": "https://registry.khronos.org/OpenGL/specs/es/3.2/es_spec_3.2.pdf",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://registry.khronos.org/OpenGL/specs/es/3.2/es_spec_3.2.pdf"
+    },
+    {
+      "url": "https://arxiv.org/abs/2010.11929",
+      "status": 200,
+      "method": "GET",
+      "final": "https://arxiv.org/abs/2010.11929"
+    },
+    {
+      "url": "https://www.rfc-editor.org/rfc/rfc6184.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://www.rfc-editor.org/rfc/rfc6184.html"
+    },
+    {
+      "url": "https://eel.is/c++draft/expr.add",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://eel.is/c++draft/expr.add"
+    },
+    {
+      "url": "https://docs.kernel.org/driver-api/driver-model/devres.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.kernel.org/driver-api/driver-model/devres.html"
+    },
+    {
+      "url": "https://docs.opencv.org/4.12.0/d2/d85/classcv_1_1StereoSGBM.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.opencv.org/4.12.0/d2/d85/classcv_1_1StereoSGBM.html"
+    },
+    {
+      "url": "https://gstreamer.freedesktop.org/documentation/gstreamer/gstbufferpool.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://gstreamer.freedesktop.org/documentation/gstreamer/gstbufferpool.html"
+    },
+    {
+      "url": "https://docs.pytorch.org/docs/stable/generated/torch.nn.BatchNorm2d.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.pytorch.org/docs/stable/generated/torch.nn.BatchNorm2d.html"
+    },
+    {
+      "url": "https://docs.nvidia.com/cuda/cuda-for-tegra-appnote/",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.nvidia.com/cuda/cuda-for-tegra-appnote/"
+    },
+    {
+      "url": "https://registry.khronos.org/OpenGL/specs/es/3.2/GLSL_ES_Specification_3.20.pdf",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://registry.khronos.org/OpenGL/specs/es/3.2/GLSL_ES_Specification_3.20.pdf"
+    },
+    {
+      "url": "https://arxiv.org/abs/2103.13630",
+      "status": 200,
+      "method": "GET",
+      "final": "https://arxiv.org/abs/2103.13630"
+    },
+    {
+      "url": "https://www.rfc-editor.org/rfc/rfc7826.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://www.rfc-editor.org/rfc/rfc7826.html"
+    },
+    {
+      "url": "https://eel.is/c++draft/views.span",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://eel.is/c++draft/views.span"
+    },
+    {
+      "url": "https://docs.kernel.org/locking/locktypes.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.kernel.org/locking/locktypes.html"
+    },
+    {
+      "url": "https://docs.opencv.org/4.12.0/dd/d53/tutorial_py_depthmap.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.opencv.org/4.12.0/dd/d53/tutorial_py_depthmap.html"
+    },
+    {
+      "url": "https://gstreamer.freedesktop.org/documentation/video/video-frame.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://gstreamer.freedesktop.org/documentation/video/video-frame.html"
+    },
+    {
+      "url": "https://docs.pytorch.org/docs/stable/generated/torch.nn.LayerNorm.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.pytorch.org/docs/stable/generated/torch.nn.LayerNorm.html"
+    },
+    {
+      "url": "https://docs.nvidia.com/cuda/cuda-compiler-driver-nvcc/",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.nvidia.com/cuda/cuda-compiler-driver-nvcc/"
+    },
+    {
+      "url": "https://registry.khronos.org/EGL/specs/eglspec.1.5.pdf",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://registry.khronos.org/EGL/specs/eglspec.1.5.pdf"
+    },
+    {
+      "url": "https://arxiv.org/abs/2004.10934",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://arxiv.org/abs/2004.10934"
+    },
+    {
+      "url": "https://eel.is/c++draft/basic.lval",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://eel.is/c++draft/basic.lval"
+    },
+    {
+      "url": "https://docs.kernel.org/core-api/workqueue.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.kernel.org/core-api/workqueue.html"
+    },
+    {
+      "url": "https://docs.opencv.org/4.12.0/db/d58/group__calib3d__fisheye.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.opencv.org/4.12.0/db/d58/group__calib3d__fisheye.html"
+    },
+    {
+      "url": "https://gstreamer.freedesktop.org/documentation/additional/design/synchronisation.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://gstreamer.freedesktop.org/documentation/additional/design/synchronisation.html"
+    },
+    {
+      "url": "https://docs.pytorch.org/docs/stable/generated/torch.nn.GroupNorm.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.pytorch.org/docs/stable/generated/torch.nn.GroupNorm.html"
+    },
+    {
+      "url": "https://docs.nvidia.com/cuda/cuda-runtime-api/driver-vs-runtime-api.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.nvidia.com/cuda/cuda-runtime-api/driver-vs-runtime-api.html"
+    },
+    {
+      "url": "https://registry.khronos.org/EGL/extensions/EXT/EGL_EXT_image_dma_buf_import.txt",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://registry.khronos.org/EGL/extensions/EXT/EGL_EXT_image_dma_buf_import.txt"
+    },
+    {
+      "url": "https://arxiv.org/abs/1405.0312",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://arxiv.org/abs/1405.0312"
+    },
+    {
+      "url": "https://eel.is/c++draft/expr.pre",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://eel.is/c++draft/expr.pre"
+    },
+    {
+      "url": "https://docs.kernel.org/RCU/whatisRCU.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.kernel.org/RCU/whatisRCU.html"
+    },
+    {
+      "url": "https://docs.opencv.org/4.12.0/d9/d46/group__stitching__blend.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.opencv.org/4.12.0/d9/d46/group__stitching__blend.html"
+    },
+    {
+      "url": "https://gstreamer.freedesktop.org/documentation/gstreamer/gstsegment.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://gstreamer.freedesktop.org/documentation/gstreamer/gstsegment.html"
+    },
+    {
+      "url": "https://docs.pytorch.org/docs/stable/generated/torch.nn.Dropout.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.pytorch.org/docs/stable/generated/torch.nn.Dropout.html"
+    },
+    {
+      "url": "https://docs.nvidia.com/compute-sanitizer/ComputeSanitizer/index.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.nvidia.com/compute-sanitizer/ComputeSanitizer/index.html"
+    },
+    {
+      "url": "https://registry.khronos.org/EGL/extensions/EXT/EGL_EXT_image_dma_buf_import_modifiers.txt",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://registry.khronos.org/EGL/extensions/EXT/EGL_EXT_image_dma_buf_import_modifiers.txt"
+    },
+    {
+      "url": "https://arxiv.org/abs/1503.02531",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://arxiv.org/abs/1503.02531"
+    },
+    {
+      "url": "https://eel.is/c++draft/intro.execution",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://eel.is/c++draft/intro.execution"
+    },
+    {
+      "url": "https://docs.kernel.org/userspace-api/media/v4l/mmap.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.kernel.org/userspace-api/media/v4l/mmap.html"
+    },
+    {
+      "url": "https://docs.opencv.org/4.12.0/dd/dff/group__stitching__exposure.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.opencv.org/4.12.0/dd/dff/group__stitching__exposure.html"
+    },
+    {
+      "url": "https://gstreamer.freedesktop.org/documentation/additional/design/latency.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://gstreamer.freedesktop.org/documentation/additional/design/latency.html"
+    },
+    {
+      "url": "https://docs.pytorch.org/docs/stable/data.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.pytorch.org/docs/stable/data.html"
+    },
+    {
+      "url": "https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__STREAM.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.nvidia.com/cuda/cuda-runtime-api/cuda_runtime_api/group__CUDART__STREAM.html"
+    },
+    {
+      "url": "https://arxiv.org/abs/1704.04861",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://arxiv.org/abs/1704.04861"
+    },
+    {
+      "url": "https://eel.is/c++draft/expr.call",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://eel.is/c++draft/expr.call"
+    },
+    {
+      "url": "https://docs.kernel.org/userspace-api/media/v4l/dmabuf.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.kernel.org/userspace-api/media/v4l/dmabuf.html"
+    },
+    {
+      "url": "https://docs.opencv.org/4.12.0/d6/d0f/group__dnn.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.opencv.org/4.12.0/d6/d0f/group__dnn.html"
+    },
+    {
+      "url": "https://gstreamer.freedesktop.org/documentation/plugin-development/advanced/qos.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://gstreamer.freedesktop.org/documentation/plugin-development/advanced/qos.html"
+    },
+    {
+      "url": "https://docs.pytorch.org/docs/stable/notes/randomness.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.pytorch.org/docs/stable/notes/randomness.html"
+    },
+    {
+      "url": "https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__GRAPH.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.nvidia.com/cuda/cuda-runtime-api/cuda_runtime_api/group__CUDART__GRAPH.html"
+    },
+    {
+      "url": "https://arxiv.org/abs/2201.03545",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://arxiv.org/abs/2201.03545"
+    },
+    {
+      "url": "https://eel.is/c++draft/dcl.init.list",
+      "status": 200,
+      "method": "GET",
+      "final": "https://eel.is/c++draft/dcl.init.list"
+    },
+    {
+      "url": "https://docs.kernel.org/userspace-api/media/v4l/vidioc-qbuf.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.kernel.org/userspace-api/media/v4l/vidioc-qbuf.html"
+    },
+    {
+      "url": "https://docs.opencv.org/4.12.0/dd/d6a/classcv_1_1KalmanFilter.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.opencv.org/4.12.0/dd/d6a/classcv_1_1KalmanFilter.html"
+    },
+    {
+      "url": "https://gstreamer.freedesktop.org/documentation/coreelements/queue.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://gstreamer.freedesktop.org/documentation/coreelements/queue.html"
+    },
+    {
+      "url": "https://docs.pytorch.org/docs/stable/notes/gradcheck.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.pytorch.org/docs/stable/notes/gradcheck.html"
+    },
+    {
+      "url": "https://docs.nvidia.com/cuda/cublas/",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.nvidia.com/cuda/cublas/"
+    },
+    {
+      "url": "https://arxiv.org/abs/1905.11946",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://arxiv.org/abs/1905.11946"
+    },
+    {
+      "url": "https://eel.is/c++draft/expr.assign",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://eel.is/c++draft/expr.assign"
+    },
+    {
+      "url": "https://docs.kernel.org/driver-api/media/v4l2-videobuf2.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.kernel.org/driver-api/media/v4l2-videobuf2.html"
+    },
+    {
+      "url": "https://docs.opencv.org/4.12.0/d5/d1f/calib3d_solvePnP.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.opencv.org/4.12.0/d5/d1f/calib3d_solvePnP.html"
+    },
+    {
+      "url": "https://gstreamer.freedesktop.org/documentation/coreelements/tee.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://gstreamer.freedesktop.org/documentation/coreelements/tee.html"
+    },
+    {
+      "url": "https://docs.pytorch.org/docs/stable/notes/amp_examples.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.pytorch.org/docs/stable/notes/amp_examples.html"
+    },
+    {
+      "url": "https://docs.nvidia.com/deeplearning/cudnn/latest/",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.nvidia.com/cudnn/overview"
+    },
+    {
+      "url": "https://arxiv.org/abs/2001.07685",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://arxiv.org/abs/2001.07685"
+    },
+    {
+      "url": "https://eel.is/c++draft/expr.log.and",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://eel.is/c++draft/expr.log.and"
+    },
+    {
+      "url": "https://docs.kernel.org/trace/ftrace.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.kernel.org/trace/ftrace.html"
+    },
+    {
+      "url": "https://docs.opencv.org/4.12.0/da/de9/tutorial_py_epipolar_geometry.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.opencv.org/4.12.0/da/de9/tutorial_py_epipolar_geometry.html"
+    },
+    {
+      "url": "https://gstreamer.freedesktop.org/documentation/coreelements/multiqueue.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://gstreamer.freedesktop.org/documentation/coreelements/multiqueue.html"
+    },
+    {
+      "url": "https://docs.pytorch.org/tutorials/recipes/recipes/saving_and_loading_a_general_checkpoint.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.pytorch.org/tutorials/recipes/recipes/saving_and_loading_a_general_checkpoint.html"
+    },
+    {
+      "url": "https://docs.nvidia.com/nsight-systems/UserGuide/index.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.nvidia.com/nsight-systems/UserGuide/index.html"
+    },
+    {
+      "url": "https://arxiv.org/abs/2002.05709",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://arxiv.org/abs/2002.05709"
+    },
+    {
+      "url": "https://eel.is/c++draft/dcl.type.decltype",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://eel.is/c++draft/dcl.type.decltype"
+    },
+    {
+      "url": "https://docs.kernel.org/dev-tools/kasan.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.kernel.org/dev-tools/kasan.html"
+    },
+    {
+      "url": "https://docs.opencv.org/4.12.0/d4/d13/tutorial_py_filtering.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.opencv.org/4.12.0/d4/d13/tutorial_py_filtering.html"
+    },
+    {
+      "url": "https://gstreamer.freedesktop.org/documentation/applib/gstappsrc.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://gstreamer.freedesktop.org/documentation/applib/gstappsrc.html"
+    },
+    {
+      "url": "https://docs.pytorch.org/vision/stable/transforms.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.pytorch.org/vision/stable/transforms.html"
+    },
+    {
+      "url": "https://docs.nvidia.com/nsight-compute/ProfilingGuide/index.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.nvidia.com/nsight-compute/ProfilingGuide/index.html"
+    },
+    {
+      "url": "https://arxiv.org/abs/2111.06377",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://arxiv.org/abs/2111.06377"
+    },
+    {
+      "url": "https://eel.is/c++draft/class.copy.ctor",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://eel.is/c++draft/class.copy.ctor"
+    },
+    {
+      "url": "https://docs.kernel.org/dev-tools/kcsan.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.kernel.org/dev-tools/kcsan.html"
+    },
+    {
+      "url": "https://docs.opencv.org/4.x/dc/dbb/tutorial_py_calibration.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.opencv.org/4.13.0/dc/dbb/tutorial_py_calibration.html"
+    },
+    {
+      "url": "https://gstreamer.freedesktop.org/documentation/applib/gstappsink.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://gstreamer.freedesktop.org/documentation/applib/gstappsink.html"
+    },
+    {
+      "url": "https://docs.pytorch.org/docs/stable/generated/torch.nn.Linear.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.pytorch.org/docs/stable/generated/torch.nn.Linear.html"
+    },
+    {
+      "url": "https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__INTEROP.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.nvidia.com/cuda/cuda-runtime-api/cuda_runtime_api/group__CUDART__INTEROP.html"
+    },
+    {
+      "url": "https://arxiv.org/abs/2212.04356",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://arxiv.org/abs/2212.04356"
+    },
+    {
+      "url": "https://eel.is/c++draft/class.copy.assign",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://eel.is/c++draft/class.copy.assign"
+    },
+    {
+      "url": "https://docs.kernel.org/locking/lockdep-design.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.kernel.org/locking/lockdep-design.html"
+    },
+    {
+      "url": "https://docs.opencv.org/4.x/d3/df2/tutorial_py_basic_ops.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.opencv.org/4.13.0/d3/df2/tutorial_py_basic_ops.html"
+    },
+    {
+      "url": "https://gstreamer.freedesktop.org/documentation/app/appsrc.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://gstreamer.freedesktop.org/documentation/app/appsrc.html"
+    },
+    {
+      "url": "https://docs.pytorch.org/docs/2.9/notes/autograd.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.pytorch.org/docs/2.9/notes/autograd.html"
+    },
+    {
+      "url": "https://docs.nvidia.com/jetson/archives/r36.4.3/DeveloperGuide/SD/Multimedia/AcceleratedGstreamer.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.nvidia.com/jetson/archives/r36.4.3/DeveloperGuide/SD/Multimedia/AcceleratedGstreamer.html"
+    },
+    {
+      "url": "https://arxiv.org/abs/2005.11401",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://arxiv.org/abs/2005.11401"
+    },
+    {
+      "url": "https://eel.is/c++draft/class.copy.elision",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://eel.is/c++draft/class.copy.elision"
+    },
+    {
+      "url": "https://docs.kernel.org/bpf/",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.kernel.org/bpf/"
+    },
+    {
+      "url": "https://docs.opencv.org/4.x/d8/d01/group__imgproc__color__conversions.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.opencv.org/4.13.0/d8/d01/group__imgproc__color__conversions.html"
+    },
+    {
+      "url": "https://gstreamer.freedesktop.org/documentation/app/appsink.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://gstreamer.freedesktop.org/documentation/app/appsink.html"
+    },
+    {
+      "url": "https://docs.pytorch.org/docs/2.9/generated/torch.func.jvp.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.pytorch.org/docs/2.9/generated/torch.func.jvp.html"
+    },
+    {
+      "url": "https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__EVENT.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.nvidia.com/cuda/cuda-runtime-api/cuda_runtime_api/group__CUDART__EVENT.html"
+    },
+    {
+      "url": "https://arxiv.org/abs/1904.09751",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://arxiv.org/abs/1904.09751"
+    },
+    {
+      "url": "https://eel.is/c++draft/forward",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://eel.is/c++draft/forward"
+    },
+    {
+      "url": "https://docs.kernel.org/networking/can.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.kernel.org/networking/can.html"
+    },
+    {
+      "url": "https://docs.opencv.org/4.x/d3/d63/classcv_1_1Mat.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.opencv.org/4.13.0/d3/d63/classcv_1_1Mat.html"
+    },
+    {
+      "url": "https://gstreamer.freedesktop.org/documentation/additional/design/dmabuf.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://gstreamer.freedesktop.org/documentation/additional/design/dmabuf.html"
+    },
+    {
+      "url": "https://docs.pytorch.org/docs/2.9/generated/torch.func.vjp.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.pytorch.org/docs/2.9/generated/torch.func.vjp.html"
+    },
+    {
+      "url": "https://docs.nvidia.com/jetson/archives/r36.4.4/DeveloperGuide/SD/CameraDevelopment/JetsonVirtualChannelWithGmslCameraFramework.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.nvidia.com/jetson/archives/r36.4.4/DeveloperGuide/SD/CameraDevelopment/JetsonVirtualChannelWithGmslCameraFramework.html"
+    },
+    {
+      "url": "https://arxiv.org/abs/1710.09412",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://arxiv.org/abs/1710.09412"
+    },
+    {
+      "url": "https://eel.is/c++draft/except.spec",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://eel.is/c++draft/except.spec"
+    },
+    {
+      "url": "https://docs.kernel.org/userspace-api/media/v4l/buffer.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.kernel.org/userspace-api/media/v4l/buffer.html"
+    },
+    {
+      "url": "https://gstreamer.freedesktop.org/documentation/allocators/gstdmabuf.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://gstreamer.freedesktop.org/documentation/allocators/gstdmabuf.html"
+    },
+    {
+      "url": "https://docs.pytorch.org/docs/2.9/generated/torch.nn.Conv1d.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.pytorch.org/docs/2.9/generated/torch.nn.Conv1d.html"
+    },
+    {
+      "url": "https://arxiv.org/abs/1905.04899",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://arxiv.org/abs/1905.04899"
+    },
+    {
+      "url": "https://eel.is/c++draft/lib.types.movedfrom",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://eel.is/c++draft/lib.types.movedfrom"
+    },
+    {
+      "url": "https://docs.kernel.org/driver-api/thermal/sysfs-api.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.kernel.org/driver-api/thermal/sysfs-api.html"
+    },
+    {
+      "url": "https://gstreamer.freedesktop.org/documentation/rtpmanager/rtpjitterbuffer.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://gstreamer.freedesktop.org/documentation/rtpmanager/rtpjitterbuffer.html"
+    },
+    {
+      "url": "https://docs.pytorch.org/docs/2.9/generated/torch.nn.MaxPool1d.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.pytorch.org/docs/2.9/generated/torch.nn.MaxPool1d.html"
+    },
+    {
+      "url": "https://arxiv.org/abs/1706.02515",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://arxiv.org/abs/1706.02515"
+    },
+    {
+      "url": "https://eel.is/c++draft/dcl.init",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://eel.is/c++draft/dcl.init"
+    },
+    {
+      "url": "https://docs.kernel.org/spi/spi-summary.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.kernel.org/spi/spi-summary.html"
+    },
+    {
+      "url": "https://gstreamer.freedesktop.org/documentation/rtpmanager/rtpbin.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://gstreamer.freedesktop.org/documentation/rtpmanager/rtpbin.html"
+    },
+    {
+      "url": "https://docs.pytorch.org/docs/2.9/generated/torch.nn.utils.clip_grad_norm_.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.pytorch.org/docs/2.9/generated/torch.nn.utils.clip_grad_norm_.html"
+    },
+    {
+      "url": "https://arxiv.org/abs/1708.02002",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://arxiv.org/abs/1708.02002"
+    },
+    {
+      "url": "https://eel.is/c++draft/stmt.return",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://eel.is/c++draft/stmt.return"
+    },
+    {
+      "url": "https://docs.kernel.org/i2c/i2c-protocol.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.kernel.org/i2c/i2c-protocol.html"
+    },
+    {
+      "url": "https://gstreamer.freedesktop.org/documentation/rtsp/rtspsrc.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://gstreamer.freedesktop.org/documentation/rtsp/rtspsrc.html"
+    },
+    {
+      "url": "https://docs.pytorch.org/docs/2.9/nn.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.pytorch.org/docs/2.9/nn.html"
+    },
+    {
+      "url": "https://arxiv.org/abs/1911.08287",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://arxiv.org/abs/1911.08287"
+    },
+    {
+      "url": "https://eel.is/c++draft/vector.modifiers",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://eel.is/c++draft/vector.modifiers"
+    },
+    {
+      "url": "https://docs.kernel.org/networking/iso15765-2.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.kernel.org/networking/iso15765-2.html"
+    },
+    {
+      "url": "https://gstreamer.freedesktop.org/documentation/rtp/rtpvp8pay.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://gstreamer.freedesktop.org/documentation/rtp/rtpvp8pay.html"
+    },
+    {
+      "url": "https://docs.pytorch.org/docs/2.9/generated/torch.nn.Hardswish.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.pytorch.org/docs/2.9/generated/torch.nn.Hardswish.html"
+    },
+    {
+      "url": "https://arxiv.org/abs/1801.07698",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://arxiv.org/abs/1801.07698"
+    },
+    {
+      "url": "https://eel.is/c%2B%2Bdraft/mem",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://eel.is/c%2B%2Bdraft/mem"
+    },
+    {
+      "url": "https://docs.kernel.org/driver-api/usb/usb.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.kernel.org/driver-api/usb/usb.html"
+    },
+    {
+      "url": "https://gstreamer.freedesktop.org/documentation/matroska/webmmux.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://gstreamer.freedesktop.org/documentation/matroska/webmmux.html"
+    },
+    {
+      "url": "https://docs.pytorch.org/docs/2.9/generated/torch.nn.SELU.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.pytorch.org/docs/2.9/generated/torch.nn.SELU.html"
+    },
+    {
+      "url": "https://arxiv.org/abs/1603.09382",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://arxiv.org/abs/1603.09382"
+    },
+    {
+      "url": "https://eel.is/c++draft/except.ctor",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://eel.is/c++draft/except.ctor"
+    },
+    {
+      "url": "https://docs.kernel.org/PCI/pci.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.kernel.org/PCI/pci.html"
+    },
+    {
+      "url": "https://gstreamer.freedesktop.org/documentation/base/gstbasetransform.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://gstreamer.freedesktop.org/documentation/base/gstbasetransform.html"
+    },
+    {
+      "url": "https://docs.pytorch.org/docs/2.9/generated/torch.nn.CrossEntropyLoss.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.pytorch.org/docs/2.9/generated/torch.nn.CrossEntropyLoss.html"
+    },
+    {
+      "url": "https://arxiv.org/abs/1709.01507",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://arxiv.org/abs/1709.01507"
+    },
+    {
+      "url": "https://eel.is/c++draft/over.match",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://eel.is/c++draft/over.match"
+    },
+    {
+      "url": "https://docs.kernel.org/networking/timestamping.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.kernel.org/networking/timestamping.html"
+    },
+    {
+      "url": "https://gstreamer.freedesktop.org/documentation/plugin-development/index.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://gstreamer.freedesktop.org/documentation/plugin-development/index.html"
+    },
+    {
+      "url": "https://docs.pytorch.org/docs/2.9/generated/torch.optim.SGD.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.pytorch.org/docs/2.9/generated/torch.optim.SGD.html"
+    },
+    {
+      "url": "https://arxiv.org/abs/1409.4842",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://arxiv.org/abs/1409.4842"
+    },
+    {
+      "url": "https://eel.is/c++draft/expr.prim.lambda.capture",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://eel.is/c++draft/expr.prim.lambda.capture"
+    },
+    {
+      "url": "https://gstreamer.freedesktop.org/documentation/additional/design/tracing.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://gstreamer.freedesktop.org/documentation/additional/design/tracing.html"
+    },
+    {
+      "url": "https://docs.pytorch.org/docs/2.9/generated/torch.optim.AdamW.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.pytorch.org/docs/2.9/generated/torch.optim.AdamW.html"
+    },
+    {
+      "url": "https://arxiv.org/abs/1911.09070",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://arxiv.org/abs/1911.09070"
+    },
+    {
+      "url": "https://eel.is/c++draft/vector.capacity",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://eel.is/c++draft/vector.capacity"
+    },
+    {
+      "url": "https://docs.pytorch.org/docs/2.9/generated/torch.optim.LBFGS.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.pytorch.org/docs/2.9/generated/torch.optim.LBFGS.html"
+    },
+    {
+      "url": "https://arxiv.org/abs/2006.04388",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://arxiv.org/abs/2006.04388"
+    },
+    {
+      "url": "https://eel.is/c++draft/containers",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://eel.is/c++draft/containers"
+    },
+    {
+      "url": "https://docs.pytorch.org/docs/2.9/optim.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.pytorch.org/docs/2.9/optim.html"
+    },
+    {
+      "url": "https://arxiv.org/abs/1506.01497",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://arxiv.org/abs/1506.01497"
+    },
+    {
+      "url": "https://eel.is/c++draft/lower.bound",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://eel.is/c++draft/lower.bound"
+    },
+    {
+      "url": "https://docs.pytorch.org/docs/2.9/generated/torch.optim.lr_scheduler.OneCycleLR.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.pytorch.org/docs/2.9/generated/torch.optim.lr_scheduler.OneCycleLR.html"
+    },
+    {
+      "url": "https://arxiv.org/abs/2005.12872",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://arxiv.org/abs/2005.12872"
+    },
+    {
+      "url": "https://eel.is/c++draft/algorithms",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://eel.is/c++draft/algorithms"
+    },
+    {
+      "url": "https://docs.pytorch.org/docs/2.9/generated/torch.optim.lr_scheduler.ReduceLROnPlateau.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.pytorch.org/docs/2.9/generated/torch.optim.lr_scheduler.ReduceLROnPlateau.html"
+    },
+    {
+      "url": "https://arxiv.org/abs/1411.4038",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://arxiv.org/abs/1411.4038"
+    },
+    {
+      "url": "https://eel.is/c++draft/array",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://eel.is/c++draft/array"
+    },
+    {
+      "url": "https://docs.pytorch.org/docs/2.9/generated/torch.optim.swa_utils.AveragedModel.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.pytorch.org/docs/2.9/generated/torch.optim.swa_utils.AveragedModel.html"
+    },
+    {
+      "url": "https://arxiv.org/abs/1706.05587",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://arxiv.org/abs/1706.05587"
+    },
+    {
+      "url": "https://eel.is/c++draft/optional",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://eel.is/c++draft/optional"
+    },
+    {
+      "url": "https://docs.pytorch.org/docs/2.9/nn.init.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.pytorch.org/docs/2.9/nn.init.html"
+    },
+    {
+      "url": "https://arxiv.org/abs/1801.04381",
+      "status": 200,
+      "method": "GET",
+      "final": "https://arxiv.org/abs/1801.04381"
+    },
+    {
+      "url": "https://eel.is/c++draft/priority.queue",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://eel.is/c++draft/priority.queue"
+    },
+    {
+      "url": "https://docs.pytorch.org/docs/2.9/notes/randomness.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.pytorch.org/docs/2.9/notes/randomness.html"
+    },
+    {
+      "url": "https://arxiv.org/abs/1807.11164",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://arxiv.org/abs/1807.11164"
+    },
+    {
+      "url": "https://eel.is/c++draft/unord.req",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://eel.is/c++draft/unord.req"
+    },
+    {
+      "url": "https://docs.pytorch.org/docs/2.9/generated/torch.nn.BatchNorm2d.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.pytorch.org/docs/2.9/generated/torch.nn.BatchNorm2d.html"
+    },
+    {
+      "url": "https://arxiv.org/abs/2103.14030",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://arxiv.org/abs/2103.14030"
+    },
+    {
+      "url": "https://eel.is/c++draft/alg.sorting",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://eel.is/c++draft/alg.sorting"
+    },
+    {
+      "url": "https://docs.pytorch.org/docs/2.9/generated/torch.nn.GroupNorm.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.pytorch.org/docs/2.9/generated/torch.nn.GroupNorm.html"
+    },
+    {
+      "url": "https://arxiv.org/abs/1803.01271",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://arxiv.org/abs/1803.01271"
+    },
+    {
+      "url": "https://eel.is/c++draft/temp.deduct.call",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://eel.is/c++draft/temp.deduct.call"
+    },
+    {
+      "url": "https://docs.pytorch.org/docs/2.9/generated/torch.nn.LayerNorm.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.pytorch.org/docs/2.9/generated/torch.nn.LayerNorm.html"
+    },
+    {
+      "url": "https://arxiv.org/abs/1609.01775",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://arxiv.org/abs/1609.01775"
+    },
+    {
+      "url": "https://eel.is/c++draft/temp",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://eel.is/c++draft/temp"
+    },
+    {
+      "url": "https://docs.pytorch.org/docs/2.9/generated/torch.nn.RMSNorm.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.pytorch.org/docs/2.9/generated/torch.nn.RMSNorm.html"
+    },
+    {
+      "url": "https://arxiv.org/abs/1712.05877",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://arxiv.org/abs/1712.05877"
+    },
+    {
+      "url": "https://eel.is/c++draft/string.view",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://eel.is/c++draft/string.view"
+    },
+    {
+      "url": "https://docs.pytorch.org/docs/2.9/generated/torch.nn.Dropout.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.pytorch.org/docs/2.9/generated/torch.nn.Dropout.html"
+    },
+    {
+      "url": "https://arxiv.org/abs/1602.00763",
+      "status": 200,
+      "method": "GET",
+      "final": "https://arxiv.org/abs/1602.00763"
+    },
+    {
+      "url": "https://eel.is/c++draft/utilities",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://eel.is/c++draft/utilities"
+    },
+    {
+      "url": "https://docs.pytorch.org/docs/2.9/generated/torch.optim.Adam.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.pytorch.org/docs/2.9/generated/torch.optim.Adam.html"
+    },
+    {
+      "url": "https://arxiv.org/abs/2009.07736",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://arxiv.org/abs/2009.07736"
+    },
+    {
+      "url": "https://eel.is/c++draft/alg.sort",
+      "status": 200,
+      "method": "GET",
+      "final": "https://eel.is/c++draft/alg.sort"
+    },
+    {
+      "url": "https://docs.pytorch.org/docs/2.9/generated/torch.nn.functional.interpolate.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.pytorch.org/docs/2.9/generated/torch.nn.functional.interpolate.html"
+    },
+    {
+      "url": "https://arxiv.org/abs/2205.13542",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://arxiv.org/abs/2205.13542"
+    },
+    {
+      "url": "https://eel.is/c++draft/expr.arith.conv",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://eel.is/c++draft/expr.arith.conv"
+    },
+    {
+      "url": "https://docs.pytorch.org/docs/2.9/generated/torch.nn.ConvTranspose2d.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.pytorch.org/docs/2.9/generated/torch.nn.ConvTranspose2d.html"
+    },
+    {
+      "url": "https://arxiv.org/abs/1801.00868",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://arxiv.org/abs/1801.00868"
+    },
+    {
+      "url": "https://eel.is/c++draft/dcl.constexpr",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://eel.is/c++draft/dcl.constexpr"
+    },
+    {
+      "url": "https://docs.pytorch.org/docs/2.9/generated/torch.nn.PixelShuffle.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.pytorch.org/docs/2.9/generated/torch.nn.PixelShuffle.html"
+    },
+    {
+      "url": "https://eel.is/c++draft/temp.constr",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://eel.is/c++draft/temp.constr"
+    },
+    {
+      "url": "https://docs.pytorch.org/docs/2.9/generated/torch.nn.Conv2d.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.pytorch.org/docs/2.9/generated/torch.nn.Conv2d.html"
+    },
+    {
+      "url": "https://eel.is/c++draft/alg.remove",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://eel.is/c++draft/alg.remove"
+    },
+    {
+      "url": "https://docs.pytorch.org/vision/0.24/generated/torchvision.ops.roi_align.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.pytorch.org/vision/0.24/generated/torchvision.ops.roi_align.html"
+    },
+    {
+      "url": "https://eel.is/c++draft/ranges",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://eel.is/c++draft/ranges"
+    },
+    {
+      "url": "https://docs.pytorch.org/vision/0.24/models.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.pytorch.org/vision/0.24/models.html"
+    },
+    {
+      "url": "https://eel.is/c++draft/class",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://eel.is/c++draft/class"
+    },
+    {
+      "url": "https://docs.pytorch.org/docs/2.9/generated/torch.nn.functional.scaled_dot_product_attention.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.pytorch.org/docs/2.9/generated/torch.nn.functional.scaled_dot_product_attention.html"
+    },
+    {
+      "url": "https://eel.is/c++draft/mem.res",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://eel.is/c++draft/mem.res"
+    },
+    {
+      "url": "https://docs.pytorch.org/docs/2.9/generated/torch.nn.MultiheadAttention.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.pytorch.org/docs/2.9/generated/torch.nn.MultiheadAttention.html"
+    },
+    {
+      "url": "https://eel.is/c++draft/except",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://eel.is/c++draft/except"
+    },
+    {
+      "url": "https://docs.pytorch.org/docs/2.9/generated/torch.nn.GRU.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.pytorch.org/docs/2.9/generated/torch.nn.GRU.html"
+    },
+    {
+      "url": "https://eel.is/c++draft/lex.phases",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://eel.is/c++draft/lex.phases"
+    },
+    {
+      "url": "https://docs.pytorch.org/docs/2.9/generated/torch.nn.LSTM.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.pytorch.org/docs/2.9/generated/torch.nn.LSTM.html"
+    },
+    {
+      "url": "https://eel.is/c++draft/thread.condition.condvar",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://eel.is/c++draft/thread.condition.condvar"
+    },
+    {
+      "url": "https://docs.pytorch.org/docs/2.9/generated/torch.nn.RNN.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.pytorch.org/docs/2.9/generated/torch.nn.RNN.html"
+    },
+    {
+      "url": "https://eel.is/c++draft/thread",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://eel.is/c++draft/thread"
+    },
+    {
+      "url": "https://docs.pytorch.org/docs/2.9/notes/amp_examples.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.pytorch.org/docs/2.9/notes/amp_examples.html"
+    },
+    {
+      "url": "https://eel.is/c++draft/atomics.order",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://eel.is/c++draft/atomics.order"
+    },
+    {
+      "url": "https://docs.pytorch.org/docs/2.9/generated/torch.nn.parallel.DistributedDataParallel.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.pytorch.org/docs/2.9/generated/torch.nn.parallel.DistributedDataParallel.html"
+    },
+    {
+      "url": "https://eel.is/c++draft/futures.async",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://eel.is/c++draft/futures.async"
+    },
+    {
+      "url": "https://docs.pytorch.org/docs/2.9/onnx.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.pytorch.org/docs/2.9/onnx.html"
+    },
+    {
+      "url": "https://eel.is/c++draft/dcl.fct.def.coroutine",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://eel.is/c++draft/dcl.fct.def.coroutine"
+    },
+    {
+      "url": "https://docs.pytorch.org/docs/2.9/generated/torch.fake_quantize_per_tensor_affine.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.pytorch.org/docs/2.9/generated/torch.fake_quantize_per_tensor_affine.html"
+    },
+    {
+      "url": "https://eel.is/c++draft/expr.dynamic.cast",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://eel.is/c++draft/expr.dynamic.cast"
+    },
+    {
+      "url": "https://docs.pytorch.org/tutorials/intermediate/pruning_tutorial.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.pytorch.org/tutorials/intermediate/pruning_tutorial.html"
+    },
+    {
+      "url": "https://eel.is/c++draft/class.mi",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://eel.is/c++draft/class.mi"
+    },
+    {
+      "url": "https://docs.pytorch.org/docs/2.9/generated/torch.linalg.svd.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.pytorch.org/docs/2.9/generated/torch.linalg.svd.html"
+    },
+    {
+      "url": "https://eel.is/c++draft/intro.compliance",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://eel.is/c++draft/intro.compliance"
+    },
+    {
+      "url": "https://docs.pytorch.org/docs/2.9/generated/torch.nn.CTCLoss.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.pytorch.org/docs/2.9/generated/torch.nn.CTCLoss.html"
+    },
+    {
+      "url": "https://eel.is/c++draft/dcl.link",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://eel.is/c++draft/dcl.link"
+    },
+    {
+      "url": "https://docs.pytorch.org/docs/2.9/generated/torch.stft.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.pytorch.org/docs/2.9/generated/torch.stft.html"
+    },
+    {
+      "url": "https://eel.is/c++draft/basic.def.odr",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://eel.is/c++draft/basic.def.odr"
+    },
+    {
+      "url": "https://docs.pytorch.org/docs/2.15/notes/gradcheck.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.pytorch.org/docs/2.15/notes/gradcheck.html"
+    },
+    {
+      "url": "https://eel.is/c++draft/intro.abstract",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://eel.is/c++draft/intro.abstract"
+    },
+    {
+      "url": "https://docs.pytorch.org/docs/2.15/notes/randomness.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.pytorch.org/docs/2.15/notes/randomness.html"
+    },
+    {
+      "url": "https://eel.is/c++draft/basic.fundamental",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://eel.is/c++draft/basic.fundamental"
+    },
+    {
+      "url": "https://docs.pytorch.org/docs/2.15/generated/torch.optim.SGD.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.pytorch.org/docs/2.15/generated/torch.optim.SGD.html"
+    },
+    {
+      "url": "https://docs.pytorch.org/tutorials/beginner/saving_loading_models.html",
+      "status": 200,
+      "method": "HEAD",
+      "final": "https://docs.pytorch.org/tutorials/beginner/saving_loading_models.html"
+    }
+  ]
+}

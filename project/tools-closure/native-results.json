@@ -1,0 +1,220 @@
+{
+  "passed": 30,
+  "checks": [
+    "PY01 actual CLI accepts ordered JSONL",
+    "PY01 invalid input exits2 and preserves previous output",
+    "PY01 bounded line rejects oversize",
+    "PY02 actual NumPy/OpenCV layouts channels dtype and wrong-axis fixture",
+    "PY03 subprocess list preserves literal argument",
+    "PY03 real child nonzero exit preserved",
+    "PY03 real direct child timeout",
+    "DATA01 actual SHA256 gzip canonical manifest and corruption rejection",
+    "DATA01 replay clock reversal rejected",
+    "DATA02 no credential rejected",
+    "DATA02 read role cannot PUT",
+    "DATA02 bounded retry after injected503",
+    "DATA02 repeated content-key PUT idempotent",
+    "DATA02 retrieved bytes match original",
+    "DATA02 wrong hash rejected",
+    "DATA02 oversized body rejected",
+    "DATA03 event accept duplicate and conflicting identity",
+    "DATA03 malformed JSON rejected",
+    "DATA03 actual health endpoint",
+    "TOOL06 actual ONNX checker and CPU runtime matches NumPy on3 inputs",
+    "TOOL08 original PCAP parser extracts known UDP payload",
+    "TOOL09 actual pytest requirements tests pass",
+    "TOOL09 actual branch/statement coverage report generated",
+    "TOOL09 zero boundary kills deliberate strict-positive mutant",
+    "TOOL10 bounded common-clock scenario rejects stale observation",
+    "TOOL07 deployment tuple and model hash match",
+    "TOOL07 different runtime rejected",
+    "TOOL12 exhausted trials select known-good",
+    "TOOL12 healthy bounded trial selects new",
+    "TOOL11 actual environment package identity recorded"
+  ],
+  "environment": {
+    "python": "3.12.14",
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "packages": {
+      "numpy": "2.5.5",
+      "onnx": "1.17.0",
+      "onnxruntime": "1.20.1",
+      "pytest": "8.3.5",
+      "coverage": "7.8.0",
+      "opencv-python-headless": "4.11.0.86"
+    }
+  },
+  "observations": {
+    "numeric": {
+      "shape": [
+        2,
+        3,
+        3
+      ],
+      "transpose_strides": [
+        4,
+        12
+      ],
+      "normalization": [
+        0.5,
+        0.0019608139991760254,
+        -0.5
+      ],
+      "wrong_axis_detected": true,
+      "numpy": "2.5.5",
+      "opencv": "4.11.0"
+    },
+    "artifacts": {
+      "manifest": {
+        "schema": 1,
+        "size": 53,
+        "sha256": "bae35b52aa268d2ecde1549dc677782f6bff08668c708987051f1f3b7291fe3a",
+        "encoding": "utf-8-json"
+      },
+      "compressed_bytes": 72,
+      "roundtrip": true,
+      "deterministic_in_recorded_environment": true
+    },
+    "http": {
+      "bind": "127.0.0.1 ephemeral port",
+      "retry_statuses": [
+        503,
+        201
+      ],
+      "event_statuses": [
+        201,
+        200,
+        409
+      ],
+      "requests": 13,
+      "production_service": false,
+      "durable": false
+    },
+    "model": {
+      "sha256": "964baa820e413679cf8d964da65cc0bd0475e31af686e016b8ec85c4f46bd192",
+      "operators": [
+        "MatMul",
+        "Add",
+        "Relu"
+      ],
+      "opset": 13,
+      "ir": 8,
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "comparisons": [
+        {
+          "input": [
+            1,
+            2
+          ],
+          "output": [
+            [
+              4.0,
+              1.5
+            ]
+          ],
+          "max_abs": 0.0
+        },
+        {
+          "input": [
+            -1,
+            -2
+          ],
+          "output": [
+            [
+              0.0,
+              0.0
+            ]
+          ],
+          "max_abs": 0.0
+        },
+        {
+          "input": [
+            0,
+            0
+          ],
+          "output": [
+            [
+              0.0,
+              0.5
+            ]
+          ],
+          "max_abs": 0.0
+        }
+      ],
+      "onnx": "1.17.0",
+      "onnxruntime": "1.20.1"
+    },
+    "packet": {
+      "source_port": 12345,
+      "destination_port": 9000,
+      "payload": "frame=7",
+      "timestamp_us": 1000000
+    },
+    "pytest": {
+      "output": ".................                                                        [100%]\n------- generated xml file: /tmp/fieldwork-workflows-22_wkt9m/junit.xml --------\n17 passed in 0.03s\n",
+      "coverage_totals": {
+        "covered_lines": 110,
+        "num_statements": 420,
+        "percent_covered": 27.413127413127413,
+        "percent_covered_display": "27",
+        "missing_lines": 310,
+        "excluded_lines": 0,
+        "num_branches": 98,
+        "num_partial_branches": 8,
+        "covered_branches": 32,
+        "missing_branches": 66
+      },
+      "coverage_scope": "pytest requirements suite only; not all integration exercises",
+      "coverage_is_correctness_proof": false
+    },
+    "mutation": {
+      "change": ">=0 to >0",
+      "detected": true,
+      "exit": 1
+    },
+    "scenario": {
+      "observation_ms": [
+        0,
+        20,
+        40
+      ],
+      "decision_ms": 45,
+      "budget_ms": 30,
+      "fresh": [
+        false,
+        true,
+        true
+      ],
+      "simulator_executed": false
+    }
+  },
+  "source_hashes": {
+    ".dockerignore": "4ac991c37a953acafc7739708f731b788011f3cf7fb857490ac54f2b4a64bfd0",
+    "Dockerfile": "58449d0030ffd77bf6c19195797935081bb3fe175facb1d316adefad8c756c68",
+    "README.md": "feea1ea8433385b3a69b47eb1b5261d2fce1be4d471e19be218554b7380bf167",
+    "artifacts.py": "360e8adcd24ce3064bd1796dfd5934b98bc0cbb79388ea6e5461883a1e49ba29",
+    "board-record.md": "b483bf5621ab0b38a847d90515e30429d300a413663371d83a5ae9715a157f47",
+    "contracts.py": "b6fed097649502899b4c2f97073ae91c7c07feaf693cc263a28ff6d3abc626f7",
+    "deployment.py": "5544241c6db18fd227210c497bf1b9e121caa38a478fbe7da4da80c41e0f90b2",
+    "engineer.py": "56f23483325c7ef9deed30003e3a8358d9bd6798069ec9720f90e5ccd8795797",
+    "local_service.py": "6e57642d22093f37e6424333db8c5dc75346fa4f5f0c579d400d24aa27917d08",
+    "model_lab.py": "6853c73127c30b15267d28747fff74d0b4a6989bd1f8b6d041cd93223deb1c9c",
+    "numeric.py": "3be7f222d60894235c662977a0952ddb74c44b1d1d9a8ac567792447aeefbbba",
+    "packet_lab.py": "b8f0be700c00b4793db68cdbcafc22c9970694f842538073f2089c32797a39fe",
+    "test_contracts.py": "93f66949592226542220a467973c6bb54a208a0a30fc55486fbeee68e15b2a8b",
+    "torch_recipe.py": "7c0bd71a819d0a1970910a1ae1e563f91014bb6526c9b6176d563e85dccd94af",
+    "verify.py": "d63b2597b4376cae083656739ce24d1aa06c47c5ad91344dfa57b6e15ff663b1"
+  },
+  "not_executed": [
+    "PyTorch optional recipe and exporter; Netron GUI",
+    "TensorRT, QAIRT/QNN, HyCo and physical accelerators",
+    "Wireshark/tshark, SocketCAN live bus, CANoe/CANalyzer",
+    "GoogleTest/Catch2 and VectorCAST in this batch; prior CTest evidence retained",
+    "ROS2, Gazebo, CARLA, Isaac, MATLAB/Simulink and CarSim runtimes",
+    "Docker image build/runtime and real cloud storage",
+    "Board provisioning, boot, kernel/module load, firmware and physical recovery",
+    "Broad browser/mobile/offline/release checks deferred by user"
+  ]
+}

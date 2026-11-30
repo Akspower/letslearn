@@ -1,0 +1,35 @@
+{
+  "passed": 5,
+  "results": [
+    {
+      "name": "gst-queues-backpressure-and-probes",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "policy=0 queue: 0 1 2 rejected=0 evicted=0\npolicy=1 queue: 0 1 2 rejected=3 evicted=0\npolicy=2 queue: 3 4 5 rejected=0 evicted=3\n"
+    },
+    {
+      "name": "gst-appsrc-appsink-cpp-bridge",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "owned pixels: 10 20 30 40 50 60\ncopy_bytes=6 original_stride=4\n"
+    },
+    {
+      "name": "gst-hardware-memory-paths",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "NV12 packed_bytes=3110400 copy_bytes_per_s=186624000\ncontracts=7 safe_handoff=0\ncontracts=11 safe_handoff=0\ncontracts=13 safe_handoff=0\ncontracts=14 safe_handoff=0\ncontracts=15 safe_handoff=1\nmodel excludes pitch/modifier/cache overhead; target evidence required\n"
+    },
+    {
+      "name": "gst-codecs-rtp-and-jitter",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "ticks_per_frame=3000\nordered sequence: 100 101 102 104\nmissing_packets=1 decoded_frames_lost=not_determined\n"
+    },
+    {
+      "name": "gst-debugging-and-custom-transform",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "row0: 30 255 50 7\nrow1: 60 70 80 9\n"
+    }
+  ]
+}

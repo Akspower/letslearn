@@ -1,0 +1,27 @@
+{
+  "lessons": 235,
+  "gpu": 24,
+  "native": 44,
+  "wasm": 12,
+  "tests": 234,
+  "routes": 1200,
+  "remainingGroups": 43,
+  "summary": {
+    "accepted": 780,
+    "total": 968,
+    "percent": "80.6",
+    "content": {
+      "done": 764,
+      "total": 936
+    },
+    "features": {
+      "done": 16,
+      "total": 20
+    },
+    "release": {
+      "done": 0,
+      "total": 12
+    },
+    "checkedGroups": 191
+  }
+}

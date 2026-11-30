@@ -1,0 +1,41 @@
+{
+  "passed": 6,
+  "results": [
+    {
+      "name": "cuda-toolchain-evidence",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "bad_index=33\nbad_count=1 fixed_count=0\n"
+    },
+    {
+      "name": "opencl-discovery-to-kernel",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "groups=16 global=1024 inactive=21\n"
+    },
+    {
+      "name": "opencl-memory-ownership",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "0: aligned\n8: reject\n16: aligned\n24: reject\n"
+    },
+    {
+      "name": "opencl-events-and-clock",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "submit_delay_ns=30 queue_delay_ns=100 execution_ns=60\n"
+    },
+    {
+      "name": "opencl-portable-optimization",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "partials=16 last_valid=43 last_padding=21\n"
+    },
+    {
+      "name": "opengl-state-to-pixels",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "scale_then_translate=5 translate_then_scale=8\n"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "passed": 8,
+  "results": [
+    {
+      "name": "c-linkage-c++17",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "C linkage result 42\n"
+    },
+    {
+      "name": "c-linkage-c++20",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "C linkage result 42\n"
+    },
+    {
+      "name": "build-targets-c++17",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "host adapter -> core: 100\n"
+    },
+    {
+      "name": "build-targets-c++20",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "host adapter -> core: 100\n"
+    },
+    {
+      "name": "optimizer-contract-c++17",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "checked 1001 bounded sums\n"
+    },
+    {
+      "name": "optimizer-contract-c++20",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "checked 1001 bounded sums\n"
+    },
+    {
+      "name": "contention-reclamation-c++17",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "result 4000 shared updates 4000 merge inputs 4\n"
+    },
+    {
+      "name": "contention-reclamation-c++20",
+      "passed": true,
+      "version": "clang version 20.1.2 (https://github.com/llvm/llvm-project.git 58df0ef89dd64126512e4ee27b4ac3fd8ddf6247)",
+      "observed_stdout": "result 4000 shared updates 4000 merge inputs 4\n"
+    }
+  ]
+}

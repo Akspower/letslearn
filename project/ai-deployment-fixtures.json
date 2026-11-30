@@ -1,0 +1,30 @@
+[
+  {
+    "id": "runtime-parity",
+    "file": "runtime_parity.cpp",
+    "standard": "c++17",
+    "output": "roundtrip 1\nreshape_equal 0\nNHWC_pixel0 0 12\n",
+    "sha256": "0a269823edc73177144df4fc8daaf87f4d3050ce305535a42d709078000b3cdf"
+  },
+  {
+    "id": "quantization-evidence",
+    "file": "quantization_evidence.cpp",
+    "standard": "c++17",
+    "output": "-2.000000 -8 -0.800000\n-0.200000 -2 -0.200000\n0.000000 0 0.000000\n0.200000 2 0.200000\n2.000000 7 0.700000\nrange -0.800000 0.700000\n",
+    "sha256": "e53150461525fb997c10b04fb11c11da3b83d8405032c7f2db74f5d8470faf8e"
+  },
+  {
+    "id": "compression-measurements",
+    "file": "compression_measurements.cpp",
+    "standard": "c++17",
+    "output": "dense_weights 2048\nrank8_weights 768\ndense_FP32_bytes 8192\nzeroed_dense_FP32_bytes 8192\nmedian_ms 3\n",
+    "sha256": "b5fc45a8e601d962096df5270a0ebbb4249184250fa1c2b60b599a56826420d6"
+  },
+  {
+    "id": "voice-token-workflows",
+    "file": "voice_token_workflows.cpp",
+    "standard": "c++17",
+    "output": "CTC 1\nCTC 1 1\nKV_bytes 640\ntop_p 0 1\n",
+    "sha256": "45bf316fbdb6336aa9495bb5d6ed622b37a8aa24cc4573b975ffec460d0012e6"
+  }
+]

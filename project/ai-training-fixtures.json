@@ -1,0 +1,23 @@
+[
+  {
+    "id": "checkpoint-replay",
+    "file": "checkpoint_replay.cpp",
+    "standard": "c++17",
+    "output": "full 3.106447\nresumed 3.106447\nmissing_momentum 1.897124\nweighted 1.400000\nworker_mean 1.250000\n",
+    "sha256": "356b7d174b9bc358b9f2156f53351a1ef412246bd28a9c9a533d36c9123d6d19"
+  },
+  {
+    "id": "reference-evaluation",
+    "file": "reference_evaluation.cpp",
+    "standard": "c++17",
+    "output": "AP101 0.834983\nBrier 0.158125\nECE_two_bins 0.087500\nIDF1 0.666667\nMOTA 0.666667\n",
+    "sha256": "e2e74a3cf3dfcafae8e5f66bceb4c257b1f2ac979eb499f779b7be82746bb27b"
+  },
+  {
+    "id": "learning-signal-lab",
+    "file": "learning_signal_lab.cpp",
+    "standard": "c++17",
+    "output": "accepted 0 2 3\naudited_precision 0.666667\nQ_nonterminal 1.370000\nQ_terminal 1.100000\n",
+    "sha256": "a2d04dc2cb892852a06afa52b2a3c988f2fb14d874a1217e2854d9426288ac41"
+  }
+]

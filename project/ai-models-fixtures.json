@@ -1,0 +1,37 @@
+[
+  {
+    "id": "detection-operators",
+    "file": "detection_operators.cpp",
+    "standard": "c++17",
+    "output": "agnostic 0 3\naware 0 2 3\nIoU 0.680672\nmatching 3.100000\n",
+    "sha256": "597fa69f2ae2370395ab1e2dc14e3350fbff0065df0deec65b583b64b83c19e6"
+  },
+  {
+    "id": "dense-task-heads",
+    "file": "dense_task_heads.cpp",
+    "standard": "c++17",
+    "output": "Dice 0.500000\nvalid_MAE 1.000000\ndown 4 5\nresize_target 7 9\n",
+    "sha256": "5c13932cd1ec945382729a13a8765cae172555ad884f942325e46678160d190d"
+  },
+  {
+    "id": "cnn-family-contracts",
+    "file": "cnn_family_contracts.cpp",
+    "standard": "c++17",
+    "output": "dense_MAC 18874368\nseparable_MAC 2392064\nratio 7.890411\n",
+    "sha256": "9a742a3d4b30ce97cca3e4c335fe0a4d16db99cb3312fd1054ad360a14cae448"
+  },
+  {
+    "id": "attention-contracts",
+    "file": "attention_contracts.cpp",
+    "standard": "c++17",
+    "output": "query 0 output 1.000000\nquery 1 output 1.500000\nquery 2 output 2.000000\nquery 3 output 2.500000\nglobal_pairs 256\nwindow_pairs 64\n",
+    "sha256": "8933d2910f9a057e0909e820be93ab51572e36151a371e5e0166f64790afb124"
+  },
+  {
+    "id": "sequence-state",
+    "file": "sequence_state.cpp",
+    "standard": "c++17",
+    "output": "0.000000 0.000000 1\n0.100000 0.393469 0\n0.200000 0.632121 0\n1.200000 0.000000 1\n1.300000 0.393469 0\ncausal 0 3 6 11 16 22 28 34\n",
+    "sha256": "4067994766aaceb473af03c8ca3369cd9fdf3b77f11cfd225512a4f89713fd4f"
+  }
+]

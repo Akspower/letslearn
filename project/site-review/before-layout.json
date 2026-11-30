@@ -1,0 +1,242 @@
+{
+  "browser": "158.0.8127.0",
+  "origin": "file:// extracted site",
+  "runs": [
+    {
+      "width": 1280,
+      "theme": "light",
+      "loaded_seconds": 0.261,
+      "stats": {
+        "routes": 786,
+        "lessons": 264,
+        "depths": 792,
+        "quiz": 264,
+        "labs": 264,
+        "changed": 246
+      },
+      "issues": [],
+      "overflow": [
+        [
+          "topic/SEN-07",
+          1280,
+          1457,
+          []
+        ]
+      ],
+      "inert": [
+        "gpu-indexing",
+        "gpu-handoff",
+        "pixel-formats",
+        "tensor-layout",
+        "pooling",
+        "resampling",
+        "activations",
+        "classification-loss",
+        "optimizers",
+        "learning-rate",
+        "pyramid-paths",
+        "pixel-neighborhoods",
+        "edges-and-regions",
+        "driver-state-over-time",
+        "scene-labels-and-space",
+        "sensor-message-contracts"
+      ],
+      "clips": [
+        [
+          "gst-clocks-segments-and-latency",
+          "project/video-foundations/synthetic-ball.webm"
+        ]
+      ],
+      "missing_local_links": [],
+      "local_link_count": 75
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "loaded_seconds": 0.142,
+      "stats": {
+        "routes": 786,
+        "lessons": 264,
+        "depths": 792,
+        "quiz": 264,
+        "labs": 264,
+        "changed": 246
+      },
+      "issues": [],
+      "overflow": [
+        [
+          "subject/camera",
+          390,
+          488,
+          []
+        ],
+        [
+          "topic/SYSX-01",
+          390,
+          457,
+          []
+        ],
+        [
+          "topic/SYSX-03",
+          390,
+          549,
+          []
+        ],
+        [
+          "topic/SYSX-06",
+          390,
+          506,
+          []
+        ],
+        [
+          "topic/SYSX-11",
+          390,
+          395,
+          []
+        ],
+        [
+          "topic/SYSX-12",
+          390,
+          416,
+          []
+        ],
+        [
+          "topic/SYSX-13",
+          390,
+          415,
+          []
+        ],
+        [
+          "topic/SYSX-15",
+          390,
+          541,
+          []
+        ],
+        [
+          "topic/GST-03",
+          390,
+          458,
+          []
+        ],
+        [
+          "topic/GST-04",
+          390,
+          621,
+          []
+        ],
+        [
+          "topic/GST-09",
+          390,
+          476,
+          []
+        ],
+        [
+          "topic/NET-03",
+          390,
+          405,
+          []
+        ],
+        [
+          "topic/NET-07",
+          390,
+          428,
+          []
+        ],
+        [
+          "topic/NET-12",
+          390,
+          558,
+          []
+        ],
+        [
+          "topic/SEN-05",
+          390,
+          483,
+          []
+        ],
+        [
+          "topic/SEN-06",
+          390,
+          602,
+          []
+        ],
+        [
+          "topic/SEN-07",
+          390,
+          826,
+          []
+        ],
+        [
+          "topic/TOOL-02",
+          390,
+          453,
+          []
+        ],
+        [
+          "topic/TOOL-04",
+          390,
+          412,
+          []
+        ],
+        [
+          "topic/TOOL-08",
+          390,
+          407,
+          []
+        ],
+        [
+          "topic/VFY-02",
+          390,
+          599,
+          []
+        ],
+        [
+          "topic/VFY-05",
+          390,
+          530,
+          []
+        ],
+        [
+          "topic/VFY-11",
+          390,
+          428,
+          []
+        ],
+        [
+          "topic/VFY-15",
+          390,
+          475,
+          []
+        ]
+      ],
+      "inert": [
+        "gpu-indexing",
+        "gpu-handoff",
+        "pixel-formats",
+        "tensor-layout",
+        "pooling",
+        "resampling",
+        "activations",
+        "classification-loss",
+        "optimizers",
+        "learning-rate",
+        "pyramid-paths",
+        "pixel-neighborhoods",
+        "edges-and-regions",
+        "driver-state-over-time",
+        "scene-labels-and-space",
+        "sensor-message-contracts"
+      ],
+      "clips": [
+        [
+          "gst-clocks-segments-and-latency",
+          "project/video-foundations/synthetic-ball.webm"
+        ]
+      ],
+      "missing_local_links": [],
+      "local_link_count": 75
+    }
+  ],
+  "errors": [],
+  "failed_responses": []
+}

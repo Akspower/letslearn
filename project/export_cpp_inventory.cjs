@@ -1,0 +1,1 @@
+const fs=require('fs');const {load,root}=require('./review/load.cjs');const lessons=load().STUDIO_DATA.lessons.filter(l=>l.subject==='cpp');fs.writeFileSync(root+'/project/cpp-reviewed-inventory.json',JSON.stringify(lessons,null,2));console.log(lessons.length+' C++ lessons, '+new Set(lessons.map(l=>l.topic)).size+' topic groups');

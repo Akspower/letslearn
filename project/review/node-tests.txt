@@ -1,0 +1,62 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm.
+
+> fieldwork-engineering-studio@0.1.4-dev test
+> node --test tests/engine.test.cjs tests/gpu-engine.test.cjs tests/curriculum.test.cjs tests/vision-engine.test.cjs tests/training-engine.test.cjs tests/optimization-engine.test.cjs tests/ai-review-engine.test.cjs tests/ai-content.test.cjs
+
+✔ all 36 AI topics now have real lessons; availability does not imply full acceptance (3.315067ms)
+✔ prerequisite graph has no missing targets or cycles (1.891676ms)
+✔ reviewed traces have current source hashes, actual outputs and matched frames (3.730592ms)
+✔ important technical corrections survive in revision cards and quizzes too (1.491664ms)
+✔ Bayesian base rates change precision while conditional detector rates stay fixed (1.124131ms)
+✔ group axes include correct endpoints and reject indivisible groups (1.05036ms)
+✔ gradient branch agrees with finite differences away from the corner (0.359351ms)
+✔ spatial memory scales quadratically and separable cost is not always lower (0.209626ms)
+✔ sampling and generation probabilities remain normalized with distinct controls (0.236656ms)
+✔ decoder, saturation, EMA and distillation have independent reference limits (0.291568ms)
+✔ each supported bounded model remains finite; invalid contracts fail visibly (12.518152ms)
+✔ baseline preserves all mapped topics and has no duplicate identities (5.877722ms)
+✔ lesson navigation, quizzes and source files have valid targets (10.184441ms)
+✔ progress counts gates, not lesson cards or available examples (3.476265ms)
+✔ advanced scope companions and runnable scenarios are integrated (1.401599ms)
+✔ all 34 C++ topic acceptances have scope, lesson and evidence mappings (2.276635ms)
+✔ camera reference geometry and limits (1.403211ms)
+✔ queue conservation, timestamps and overload across supported settings (36.57986ms)
+✔ forward fixture and one head update (4.677977ms)
+✔ head gradients and activation derivatives match central differences at smooth points (0.895478ms)
+✔ AdamW first step uses bias correction and decoupled weight decay (2.227321ms)
+✔ byte addressing: known pitched RGB value and in-allocation semantic error (2.852792ms)
+✔ byte addressing stays inside its allocation and packed layouts agree (31.396952ms)
+✔ uneven launch enumerates each valid element exactly once, including offset origin (27.995086ms)
+✔ known image and volume tails use logical dimensions, not rounded strides (0.266251ms)
+✔ completion is not dependency correctness; reuse boundaries differ per resource (1.414553ms)
+✔ invalid model inputs fail explicitly instead of silently generating a diagram (0.725912ms)
+✔ regression derivatives and Huber/SmoothL1 scaling (3.251181ms)
+✔ SGD closed form on quadratic and explicit momentum convention (1.463872ms)
+✔ Adam bias correction and decoupled decay have independent arithmetic (0.547634ms)
+✔ accumulators, zero learning rate, deterministic replay and finite supported trajectories (14.156581ms)
+✔ reject malformed optimizer and loss contracts (1.756943ms)
+✔ schedule boundaries, warmup and replay use documented rates (1.24991ms)
+✔ activation gradients agree with central differences away from corners (16.529608ms)
+✔ stable losses withstand extreme logits (0.27879ms)
+✔ softmax cross entropy gradients and shift invariance (0.839613ms)
+✔ BCE gradient and input rejection (0.364548ms)
+✔ extended activation constants and stable tails (0.14621ms)
+Convolution configurations: 522
+✔ all bounded pixel addresses point to visible samples, never padding (45.968603ms)
+✔ color contracts preserve neutral black/white and distinguish range/matrix (0.635777ms)
+✔ tensor permutation maps every coordinate uniquely; normalization follows output channel (2.946333ms)
+✔ broadcast detects mismatch but also exposes legal wrong-axis normalization (0.574545ms)
+✔ convolution agrees with independent scatter reference across group/shape/tail matrix (33.818636ms)
+✔ pooling values, negative borders, ties, and adaptive overlaps are explicit (0.999533ms)
+✔ pooling gradients match finite differences away from ties, including padded denominators (9.994015ms)
+✔ resampling exposes phase aliasing and bounded interpolated values (1.124201ms)
+✔ letterbox actual scales and asymmetric integer padding round-trip coordinates (0.539351ms)
+✔ invalid contracts fail visibly rather than returning plausible numbers (0.635646ms)
+ℹ tests 48
+ℹ suites 0
+ℹ pass 48
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 508.461959

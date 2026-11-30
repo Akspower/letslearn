@@ -1,0 +1,1 @@
+CPP-18 partial. Vector capacity and live-element distinction, reallocation and erase invalidation introduced. Native C++17/20 output checked; shipped compiler evidence in containers-compiler-results.json. Remaining: string/deque/list/associative comparisons, allocation instrumentation, invalidation exercises, browser UI review. No complete-topic claim.

@@ -1,0 +1,22 @@
+[
+  {
+    "file": "examples/member_construction.cpp",
+    "standard": "c++17",
+    "output": "construct input\nconstruct output\nbody width 640\ndelegating body\ndevice body\ndestroy output\ndestroy input\n"
+  },
+  {
+    "file": "native/construction/partial_failure.cpp",
+    "standard": "c++17",
+    "output": "start first\nstart second\ndestroy first\ncaught\n"
+  },
+  {
+    "file": "examples/member_construction.cpp",
+    "standard": "c++20",
+    "output": "construct input\nconstruct output\nbody width 640\ndelegating body\ndevice body\ndestroy output\ndestroy input\n"
+  },
+  {
+    "file": "native/construction/partial_failure.cpp",
+    "standard": "c++20",
+    "output": "start first\nstart second\ndestroy first\ncaught\n"
+  }
+]

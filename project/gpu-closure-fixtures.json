@@ -1,0 +1,86 @@
+[
+  {
+    "id": "gl-images-and-framebuffers",
+    "file": "gl_images_and_framebuffers.cpp",
+    "standard": "c++17",
+    "output": "useful=15 stride4=16 allocation=48\nlinear half encoded=0.735357\n",
+    "sha256": "500c91bba6c7517d406286256c35bc8067369204bbe725aab3d8aeee8795c3e5"
+  },
+  {
+    "id": "gl-streaming-and-compute",
+    "file": "gl_streaming_and_compute.cpp",
+    "standard": "c++17",
+    "output": "frame2 before completion=blocked\nslot0 owner=2 slot1 owner=1\n",
+    "sha256": "d2a723356fa357ba45e9e06decf503f5c892cfe032ef4400c6ed51536fe1e449"
+  },
+  {
+    "id": "gles-mobile-contracts",
+    "file": "gles_mobile_contracts.cpp",
+    "standard": "c++17",
+    "output": "bits=10 bound_px=2.0000 observed_px=1.1968\nbits=12 bound_px=0.5000 observed_px=0.1968\n",
+    "sha256": "1237bcbde4182c84a83d44abc4ad1ddb361983cb861eacfaac4554aa96049a08"
+  },
+  {
+    "id": "egl-images-and-ownership",
+    "file": "egl_images_and_ownership.cpp",
+    "standard": "c++17",
+    "output": "linear NV12 valid=1\nY offset=0 UV offset=322560 allocation=483840\nproducer FD ownership retained; completion tracked separately\n",
+    "sha256": "5943958986180253bf805cff117659c9e5642255835913fee82e22712fe980e4"
+  },
+  {
+    "id": "vulkan-device-and-command-contract",
+    "file": "vulkan_device_and_command_contract.cpp",
+    "standard": "c++17",
+    "output": "family=0 compatible=1\nfamily=1 compatible=0\nfamily=2 compatible=0\nreset while pending=0\nafter completion reset=1\n",
+    "sha256": "3c9755fc7bbba62115c63cb816ae76c5d5d013b21976bd4d8ccae24df374bdc2"
+  },
+  {
+    "id": "vulkan-memory-and-image-contract",
+    "file": "vulkan_memory_and_image_contract.cpp",
+    "standard": "c++17",
+    "output": "flush [64,192) bytes=128\nbind offset=64 end=164\n",
+    "sha256": "317e41e3401af8efa2777ed89cf005fb0ecc2f2a93700e2331301bed603880c0"
+  },
+  {
+    "id": "vulkan-shaders-and-bindings",
+    "file": "vulkan_shaders_and_bindings.cpp",
+    "standard": "c++17",
+    "output": "host type=1 compatible=1\nhost type=2 compatible=0\ngroups=16 guarded=21\n",
+    "sha256": "752fd180ea053d61e71432c304ae8fe40b943cbed922b0ac35538b1606b42d7a"
+  },
+  {
+    "id": "vulkan-dependencies-and-visibility",
+    "file": "vulkan_dependencies_and_visibility.cpp",
+    "standard": "c++17",
+    "output": "wrong consumer scopes=0\nvertex consumer scopes=1\ncross-family ownership valid=0\ncross-family ownership valid=1\n",
+    "sha256": "805676bc9db406713033ebb32fa3ca3f63aca47d45447bd977eb867380eb9d20"
+  },
+  {
+    "id": "vulkan-frames-and-presentation",
+    "file": "vulkan_frames_and_presentation.cpp",
+    "standard": "c++17",
+    "output": "out-of-date retains signaled fence=1\nticks=16 elapsed_ns=32\nframe0 owns present semaphore for image=2\n",
+    "sha256": "13ecd23310d6490fd003a189b58372d6db9adfc23c99623c18576808e434a273"
+  },
+  {
+    "id": "vulkan-performance-and-portability",
+    "file": "vulkan_performance_and_portability.cpp",
+    "standard": "c++17",
+    "output": "frames=10 baseline_ms=22.0 candidate_ms=37.0\nframes=40 baseline_ms=88.0 candidate_ms=88.0\nframes=100 baseline_ms=220.0 candidate_ms=190.0\nillustrative median_ms=2.2 max_ms=8.0\n",
+    "sha256": "24cf83b755e6374bade25040ee1aee6332e1c6600f977e735a98b1cf8c4b695d"
+  },
+  {
+    "id": "cross-api-memory-and-fences",
+    "file": "cross_api_memory_and_fences.cpp",
+    "standard": "c++17",
+    "output": "handoff=0\nhandoff=0\nhandoff=1\nframe_bytes=8294400 copy_bytes_per_s=497664000\n",
+    "sha256": "ae6cf65d48905660e874a1f6829ad57d245ca62505d3108966b4a98550a7a0a4"
+  },
+  {
+    "id": "hpc-scaling-and-efficiency",
+    "file": "hpc_scaling_and_efficiency.cpp",
+    "standard": "c++17",
+    "output": "amdahl=4.705882 gustafson=7.300000\nroofline_Gops_s=200.000000\nJ_per_result_A=0.400000 B=0.333333\n",
+    "sha256": "596c63187626558ecc0900c04d92e13955a2be6c2b72b6db705df9fac798397c"
+  }
+]

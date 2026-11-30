@@ -1,0 +1,92 @@
+{
+  "passed": 50,
+  "checks": [
+    "empty deployment template is rejected",
+    "complete synthetic manifest passes schema only",
+    "reject missing board",
+    "reject missing soc",
+    "reject missing carrier_revision",
+    "reject missing bsp",
+    "reject missing runtime",
+    "reject missing model_sha256",
+    "reject invalid model hash characters",
+    "quantized zero point",
+    "positive half rounds away from zero",
+    "negative half rounds away from zero",
+    "high saturation",
+    "low saturation",
+    "invalid scale 0",
+    "invalid scale -1",
+    "invalid scale inf",
+    "invalid scale nan",
+    "reject nonfinite input",
+    "reject out-of-range zero point",
+    "optical point becomes expected base point",
+    "reject incomplete point",
+    "reject nonfinite point",
+    "URDF has all frame names",
+    "URDF joint links resolve: camera_mount",
+    "URDF joint links resolve: optical_convention",
+    "URDF tree matches frame chain",
+    "URDF optical basis (1, 0, 0)",
+    "URDF optical basis (0, 1, 0)",
+    "URDF optical basis (0, 0, 1)",
+    "CSV replay finds both missing IDs and time jump",
+    "empty replay has no invented failures",
+    "out-of-order exact frame is returned",
+    "future frame is retained",
+    "missing frame remains missing",
+    "future buffer stays bounded",
+    "overflow discards oldest keys",
+    "new epoch clears retained frames",
+    "invalid frame capacity rejected",
+    "specified random stream repeats exactly",
+    "different seeds change the stream",
+    "noise remains in declared range",
+    "Python syntax parsed: carla_frames.py",
+    "Python syntax parsed: contracts.py",
+    "Python syntax parsed: ros_ws/src/fieldwork_lab/launch/demo.launch.py",
+    "Python syntax parsed: verify.py",
+    "ROS package manifest has no stray text",
+    "ROS package declares rclcpp",
+    "cube inertia agrees with mass and side length",
+    "world step and gravity declared"
+  ],
+  "source_hashes": {
+    "README.md": "42f1e0a88748b6ca46632fa97d2d2515165dfaf20bad5b7286c410a5839b56b3",
+    "board-contracts.md": "cadc6aca23162c6f7227c268d452ff79b3c3ea6aa8c8bec851ca64e82d731f01",
+    "box.sdf": "f3fab733e1ca0844aa0851f11a099bc26479a47a26151944d18014f14b318d4a",
+    "carla_frames.py": "f3367c9151141b2e32ba046e1c3b6f80c383b5c987f9864bd737f9bc942f44bb",
+    "contracts.py": "5604ed0d36a781639abef6e381669dff1ddd8e412a564750818a04a173c22e57",
+    "manifest.example.json": "f3b8a6b779bf56e3c5054e7f73b5e535e6221a8eca650e7bb3697558d8c6a272",
+    "ros_ws/src/fieldwork_lab/CMakeLists.txt": "c07f089b156f7acebdf849c21138f06b00a8d988a1a8e265ea4cb34f43e138e2",
+    "ros_ws/src/fieldwork_lab/launch/demo.launch.py": "e3f17fddadaca010ab51c763eff6e765ac24c615168bcca0297951a7f30828c0",
+    "ros_ws/src/fieldwork_lab/package.xml": "002b54e5d7db4d7258998b61aef9be69ed88b82b2d5ddaf46a756106276f7d5e",
+    "ros_ws/src/fieldwork_lab/src/camera_contract.cpp": "c1784d6cbac2b41d211cf5d870b172fdebbb6b3763ae9e89208878f47280650e",
+    "ros_ws/src/fieldwork_lab/urdf/camera.urdf": "6e71eff35dc1afc71cbff8265e3b583fd23ba21dd833874a292a227d72be88cf",
+    "simulation-contract.md": "79f0893ddaea5af0ed5d32b08c3b45992bb752d0789c9cb13290480342fcf8e0",
+    "verify.py": "129f112b8f9ff914cf22ab49efc324b7b18792c0f53b92adfc4297b817d907f1"
+  },
+  "environment": {
+    "python": "3.14.7",
+    "machine": "arm64"
+  },
+  "executed": [
+    "portable Python manifest/numeric/transform/replay/frame-buffer/noise checks",
+    "Python AST and XML parsing; URDF rotation and SDF inertia math"
+  ],
+  "not_executed": [
+    "ROS 2 C++ build or middleware execution",
+    "Gazebo, CARLA or Isaac runtime",
+    "vendor SDK/compiler/runtime execution",
+    "real board boot/camera/accelerator/thermal profiling"
+  ],
+  "observations": {
+    "replay": {
+      "gaps": 2,
+      "backward_jumps": 1
+    },
+    "noise_count": 1000,
+    "manifest_scope": "schema, not compatibility"
+  }
+}
